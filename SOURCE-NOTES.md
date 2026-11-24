@@ -1,6 +1,6 @@
 # SOURCE-NOTES — conteúdo por módulo (T2–T5) + troca de cor
 
-Fiel ao vídeo Matt Pocock × David Ondrej. Use como substância dos módulos. Tom INEMA: direto, prático, confiante, didático, PT-BR.
+Fiel ao vídeo Matt Pocock × David Ondrej. Use como substância dos módulos. Tom ARCKHÉ: direto, prático, confiante, didático, PT-BR.
 
 ## TABELA DE TROCA DE COR (a partir do exemplar emerald)
 Ao replicar `curso/trilha1/modulo-1-1.html` (emerald), troque TODA ocorrência de emerald pela cor da trilha. No fim, faça `grep -c emerald` no seu arquivo → deve dar **0**.
@@ -12,9 +12,9 @@ Ao replicar `curso/trilha1/modulo-1-1.html` (emerald), troque TODA ocorrência d
 | T4 | amber | "Avançado" | #92400e | 217,119,6 | #fbbf24 / #f59e0b / #1f1604 |
 | T5 | teal | "Soluções" | #0d9488 | 13,148,136 | #2dd4bf / #14b8a6 / #0c1f1c |
 
-Trocas: `text-emerald-400`→`text-COR-400`; `bg-emerald-500/20`→`bg-COR-500/20`; `bg-emerald-500/10`; `border-emerald-500/30`; `hover:bg-emerald-500/30`; `from-emerald-900/30` e `from-emerald-900/40`; `emerald-600`→`COR-600`; `emerald-500`→`COR-500`. No bloco CSS light-mode "acento": troque os valores emerald (#059669 / rgba(5,150,105,…)) pelos da tabela. No nav, a aba da SUA trilha fica ativa (text-COR-400 bg-COR-500/10) e as outras neutras. Mantenha o ciano #38bdf8 nos SVGs. Mantenha `data-inema-track="N"` correto.
+Trocas: `text-emerald-400`→`text-COR-400`; `bg-emerald-500/20`→`bg-COR-500/20`; `bg-emerald-500/10`; `border-emerald-500/30`; `hover:bg-emerald-500/30`; `from-emerald-900/30` e `from-emerald-900/40`; `emerald-600`→`COR-600`; `emerald-500`→`COR-500`. No bloco CSS light-mode "acento": troque os valores emerald (#059669 / rgba(5,150,105,…)) pelos da tabela. No nav, a aba da SUA trilha fica ativa (text-COR-400 bg-COR-500/10) e as outras neutras. Mantenha o ciano #38bdf8 nos SVGs. Mantenha `data-ARCKHÉ-track="N"` correto.
 
-REL continua `../..`. O `<script data-inema-manifest>` e o anti-FOUC são COPIADOS VERBATIM do exemplar (idênticos em toda página). `data-accent` no anti-FOUC pode ficar 'emerald' (default global) — não impacta a cor da página, que vem das classes Tailwind.
+REL continua `../..`. O `<script data-ARCKHÉ-manifest>` e o anti-FOUC são COPIADOS VERBATIM do exemplar (idênticos em toda página). `data-accent` no anti-FOUC pode ficar 'emerald' (default global) — não impacta a cor da página, que vem das classes Tailwind.
 
 ---
 
@@ -47,7 +47,7 @@ Dois tipos. **Abilities** = o MODELO invoca sozinho (ex.: padrões de código �
 Cada skill VAZA sua descrição no context window; 100 skills = 100 descrições. `disable model invocation: true` → descrição não vaza (skill "engineering zoom out", só invocável pelo usuário). Matt prefere esconder a maioria das descrições e manter o conhecimento no humano. Aplicar: esconder abilities, skills enxutas.
 
 **3-3 🎓 A Teach skill por dentro** — 1)Stateful × stateless 2)mission.md 3)Learning record 4)Lições em HTML 5)Estado local que lembra 6)Recriar o conceito.
-Skill **stateful** (vs stateless). Salva estado local: checa workspace vazio; cria `mission.md` (quem é, o que quer construir, por que importa, como é o sucesso); learning record (lista do que aprendeu, missão, ponto de partida, ZDP, estimativas); reference cheat sheet; lições em **HTML** (ricas, abrem no browser — terminal é brutal); personalizado (checa seu setup, ex.: git instalado). Um professor lembra o que você fez. Aplicar: recriar o conceito (lição HTML, estado local) — no INEMA dark, não no papel claro.
+Skill **stateful** (vs stateless). Salva estado local: checa workspace vazio; cria `mission.md` (quem é, o que quer construir, por que importa, como é o sucesso); learning record (lista do que aprendeu, missão, ponto de partida, ZDP, estimativas); reference cheat sheet; lições em **HTML** (ricas, abrem no browser — terminal é brutal); personalizado (checa seu setup, ex.: git instalado). Um professor lembra o que você fez. Aplicar: recriar o conceito (lição HTML, estado local) — no ARCKHÉ dark, não no papel claro.
 
 **3-4 🌳 Ensino que retém** — 1)ZDP 2)Conhecimento como grafo 3)Caminho linear 4)Quizzes e recall 5)Spaced repetition 6)Personalização.
 Princípios: **zona de desenvolvimento proximal**; conhecimento como um grafo/floresta que você explora, e a skill cria um **caminho linear** por ele; quizzes/recuperação ("storage strength", spaced repetition) são absurdamente eficazes; "aprender = te orientar no mundo, te colocar num lugar novo". Personalização. Aplicar.

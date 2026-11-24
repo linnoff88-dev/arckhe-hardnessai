@@ -4,28 +4,28 @@
 <head>
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
-<meta content="harness" name="inema-course"/>
+<meta content="harness" name="ARCKHÉ-course"/>
 <title>2.2 Tus skills son el techo | HARNESS</title>
 <script>
   (function () {
     try {
       var html = document.documentElement;
-      var DEF = { theme: 'inema-dark', font: 'inter', fontScale: 100, lineWidth: 68, leading: 1.7, accent: 'blue' };
+      var DEF = { theme: 'ARCKHÉ-dark', font: 'inter', fontScale: 100, lineWidth: 68, leading: 1.7, accent: 'blue' };
       function clone(o){var r={};for(var x in o)r[x]=o[x];return r;}
       var p = clone(DEF);
       try {
-        var raw = localStorage.getItem('inema.prefs');
+        var raw = localStorage.getItem('ARCKHÉ.prefs');
         if (raw) { var parsed = JSON.parse(raw); if (parsed && typeof parsed==='object'){ for (var k in DEF) if (parsed[k]!=null) p[k]=parsed[k]; } }
-        else { var legacy = localStorage.getItem('theme'); if (legacy==='light') p.theme='claro'; else if (legacy==='dark') p.theme='inema-dark'; }
+        else { var legacy = localStorage.getItem('theme'); if (legacy==='light') p.theme='claro'; else if (legacy==='dark') p.theme='ARCKHÉ-dark'; }
       } catch (e) { p = clone(DEF); }
-      var THEMES = { 'inema-dark':{dark:true,attr:null,cs:'dark'},'claro':{dark:false,attr:null,cs:'light'},'sepia':{dark:false,attr:'sepia',cs:'light'},'foco':{dark:null,attr:'foco',cs:null},'contraste':{dark:true,attr:'contraste',cs:'dark'} };
-      var t = THEMES[p.theme] || THEMES['inema-dark'];
+      var THEMES = { 'ARCKHÉ-dark':{dark:true,attr:null,cs:'dark'},'claro':{dark:false,attr:null,cs:'light'},'sepia':{dark:false,attr:'sepia',cs:'light'},'foco':{dark:null,attr:'foco',cs:null},'contraste':{dark:true,attr:'contraste',cs:'dark'} };
+      var t = THEMES[p.theme] || THEMES['ARCKHÉ-dark'];
       if (t.dark===true) html.classList.add('dark'); else if (t.dark===false) html.classList.remove('dark');
       if (t.attr) html.setAttribute('data-theme', t.attr); else html.removeAttribute('data-theme');
       html.style.colorScheme = (t.cs ? t.cs : (html.classList.contains('dark')?'dark':'light'));
       html.setAttribute('data-font', p.font||'inter'); html.setAttribute('data-accent', p.accent||'blue');
       var s = html.style, scale=(+p.fontScale||100);
-      s.setProperty('--inema-font-scale',(scale/100).toString()); s.setProperty('font-size',scale+'%');
+      s.setProperty('--ARCKHÉ-font-scale',(scale/100).toString()); s.setProperty('font-size',scale+'%');
       s.setProperty('--measure',(+p.lineWidth||68)+'ch'); s.setProperty('--lh-body',(+p.leading||1.7).toString());
     } catch (err) { try { document.documentElement.classList.add('dark'); document.documentElement.style.colorScheme='dark'; } catch(e){} }
   })();
@@ -36,7 +36,7 @@
   </script>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
 <link href="../../../assets/learn.css" rel="stylesheet"/>
-<script data-inema-manifest="" type="application/json">
+<script data-ARCKHÉ-manifest="" type="application/json">
 {
   "course": "harness",
   "tracks": [
@@ -128,8 +128,8 @@
     .dark .divide-dark-600 > :not([hidden]) ~ :not([hidden]) { border-color: #374151; }
     html:not(.dark) svg[role="img"] { filter: saturate(0.82) brightness(0.96); }
   </style>
-<link href="https://inematds.github.io/hardnessai/curso/trilha2/modulo-2-2.html" hreflang="pt-BR" rel="alternate"/><link href="https://inematds.github.io/hardnessai/en/curso/trilha2/modulo-2-2.html" hreflang="en" rel="alternate"/><link href="https://inematds.github.io/hardnessai/es/curso/trilha2/modulo-2-2.html" hreflang="es" rel="alternate"/></head>
-<body class="bg-dark-900 text-neutral-100 min-h-screen"><div class="inema-lang" style="position:fixed;right:14px;bottom:14px;z-index:9999;display:flex;gap:2px;padding:4px;border-radius:10px;background:rgba(12,12,16,.82);border:1px solid rgba(226,162,59,.45);font:600 12px/1 Sora,Inter,system-ui,sans-serif;backdrop-filter:blur(8px)" translate="no"><a href="../../../curso/trilha2/modulo-2-2.html" hreflang="pt-BR" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">PT</a><a href="../../../en/curso/trilha2/modulo-2-2.html" hreflang="en" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">EN</a><a href="modulo-2-2.html" hreflang="es" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#1a1206;background:#E2A23B">ES</a></div>
+<link href="https://linnoff88-dev.github.io/ hreflang="pt-BR" rel="alternate"/><link href="https://linnoff88-dev.github.io/ hreflang="en" rel="alternate"/><link href="https://linnoff88-dev.github.io/ hreflang="es" rel="alternate"/></head>
+<body class="bg-dark-900 text-neutral-100 min-h-screen"><div class="ARCKHÉ-lang" style="position:fixed;right:14px;bottom:14px;z-index:9999;display:flex;gap:2px;padding:4px;border-radius:10px;background:rgba(12,12,16,.82);border:1px solid rgba(226,162,59,.45);font:600 12px/1 Sora,Inter,system-ui,sans-serif;backdrop-filter:blur(8px)" translate="no"><a href="../../../curso/trilha2/modulo-2-2.html" hreflang="pt-BR" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">PT</a><a href="../../../en/curso/trilha2/modulo-2-2.html" hreflang="en" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">EN</a><a href="modulo-2-2.html" hreflang="es" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#1a1206;background:#E2A23B">ES</a></div>
 <a class="sr-only focus:not-sr-only focus:absolute focus:z-50 focus:top-2 focus:left-2 focus:px-4 focus:py-2 focus:bg-dark-800 focus:text-blue-400 focus:rounded-lg" href="#conteudo">Saltar al contenido</a>
 <nav class="sticky top-0 z-50 bg-dark-900/95 backdrop-blur-sm border-b border-dark-600">
 <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -137,7 +137,7 @@
 <div class="flex items-center space-x-4">
 <a class="flex items-center space-x-2 text-yellow-400 hover:text-yellow-300" href="../../index.html"><span class="text-2xl">🏎️</span><span class="font-bold text-lg hidden sm:inline">HARNESS</span></a>
 <span class="text-neutral-600">|</span>
-<a class="text-sky-400 hover:text-sky-300 text-sm font-medium" href="https://inema.club" target="_blank">INEMA.CLUB</a>
+<a class="text-sky-400 hover:text-sky-300 text-sm font-medium" href="https://ARCKHÉ AI" target="_blank">ARCKHÉ AI</a>
 </div>
 <div class="flex items-center space-x-1 sm:space-x-2">
 <a class="px-3 py-1.5 rounded-lg text-sm font-semibold text-neutral-400 hover:text-emerald-400 hover:bg-emerald-500/10 transition-colors" href="../trilha1/index.html"><span class="sm:hidden">T1</span><span class="hidden sm:inline">Harness</span></a>
@@ -145,7 +145,7 @@
 <a class="px-3 py-1.5 rounded-lg text-sm font-semibold text-neutral-400 hover:text-purple-400 hover:bg-purple-500/10 transition-colors" href="../trilha3/index.html"><span class="sm:hidden">T3</span><span class="hidden sm:inline">Skills</span></a>
 <a class="px-3 py-1.5 rounded-lg text-sm font-semibold text-neutral-400 hover:text-amber-400 hover:bg-amber-500/10 transition-colors" href="../trilha4/index.html"><span class="sm:hidden">T4</span><span class="hidden sm:inline">Avanzado</span></a>
 <a class="px-3 py-1.5 rounded-lg text-sm font-semibold text-neutral-400 hover:text-teal-400 hover:bg-teal-500/10 transition-colors" href="../trilha5/index.html"><span class="sm:hidden">T5</span><span class="hidden sm:inline">Soluciones</span></a>
-<button class="hidden sm:inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg text-sm text-neutral-300 hover:text-neutral-100 hover:bg-dark-700 transition-colors ml-1" data-inema-journey-open="" type="button"><span aria-hidden="true">◷</span><span>Mi recorrido</span><span aria-hidden="true" class="inema-journey-badge hidden"></span></button>
+<button class="hidden sm:inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg text-sm text-neutral-300 hover:text-neutral-100 hover:bg-dark-700 transition-colors ml-1" data-ARCKHÉ-journey-open="" type="button"><span aria-hidden="true">◷</span><span>Mi recorrido</span><span aria-hidden="true" class="ARCKHÉ-journey-badge hidden"></span></button>
 <button aria-label="Cambiar tema" class="p-2 rounded-lg bg-dark-700 hover:bg-dark-600 transition-colors ml-1" id="theme-toggle">
 <svg class="hidden w-5 h-5 text-neutral-300" fill="currentColor" id="theme-toggle-dark-icon" viewbox="0 0 20 20"><path d="M17.293 13.293A8 8 0 016.707 2.707a8.001 8.001 0 1010.586 10.586z"></path></svg>
 <svg class="hidden w-5 h-5 text-neutral-300" fill="currentColor" id="theme-toggle-light-icon" viewbox="0 0 20 20"><path clip-rule="evenodd" d="M10 2a1 1 0 011 1v1a1 1 0 11-2 0V3a1 1 0 011-1zm4 8a4 4 0 11-8 0 4 4 0 018 0zm-.464 4.95l.707.707a1 1 0 001.414-1.414l-.707-.707a1 1 0 00-1.414 1.414zm2.12-10.607a1 1 0 010 1.414l-.706.707a1 1 0 11-1.414-1.414l.707-.707a1 1 0 011.414 0zM17 11a1 1 0 100-2h-1a1 1 0 100 2h1zm-7 4a1 1 0 011 1v1a1 1 0 11-2 0v-1a1 1 0 011-1zM5.05 6.464A1 1 0 106.465 5.05l-.708-.707a1 1 0 00-1.414 1.414l.707.707zm1.414 8.486l-.707.707a1 1 0 01-1.414-1.414l.707-.707a1 1 0 011.414 1.414zM4 11a1 1 0 100-2H3a1 1 0 000 2h1z" fill-rule="evenodd"></path></svg>
@@ -173,28 +173,28 @@
 <div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600"><div class="text-xl font-bold text-blue-400">Teoría</div><div class="text-xs text-neutral-400">Tipo</div></div>
 </div>
 <div class="mt-6 max-w-2xl">
-<div aria-label="Progreso del módulo 2.2" aria-valuemax="100" aria-valuemin="0" class="inema-meter flex items-center gap-3" data-inema-meter="modulo:2-2" role="progressbar">
+<div aria-label="Progreso del módulo 2.2" aria-valuemax="100" aria-valuemin="0" class="ARCKHÉ-meter flex items-center gap-3" data-ARCKHÉ-meter="modulo:2-2" role="progressbar">
 <span class="text-sm text-neutral-400">Progreso:</span>
-<span class="inema-meter-pct text-blue-400 font-bold text-sm">0%</span>
-<span class="inema-meter-count text-xs text-neutral-500">0 de 6</span>
+<span class="ARCKHÉ-meter-pct text-blue-400 font-bold text-sm">0%</span>
+<span class="ARCKHÉ-meter-count text-xs text-neutral-500">0 de 6</span>
 </div>
 </div>
 </div>
 </header>
 <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
 <div class="lg:grid lg:grid-cols-[230px_1fr] lg:gap-10">
-<nav aria-label="Índice de la página" class="hidden lg:block sticky top-24 self-start" data-inema-toc="">
-<p class="text-sm text-neutral-400 mb-3">Sección <span class="inema-toc-pos">1</span> de <span class="inema-toc-total">6</span></p>
+<nav aria-label="Índice de la página" class="hidden lg:block sticky top-24 self-start" data-ARCKHÉ-toc="">
+<p class="text-sm text-neutral-400 mb-3">Sección <span class="ARCKHÉ-toc-pos">1</span> de <span class="ARCKHÉ-toc-total">6</span></p>
 <ul class="space-y-1 text-sm">
-<li><a class="inema-toc-link block px-3 py-1.5 rounded-lg text-neutral-400 hover:text-blue-400 hover:bg-blue-500/10" href="#topico-1">1. El efecto multiplicador</a></li>
-<li><a class="inema-toc-link block px-3 py-1.5 rounded-lg text-neutral-400 hover:text-blue-400 hover:bg-blue-500/10" href="#topico-2">2. Por qué el sénior obtiene 10x</a></li>
-<li><a class="inema-toc-link block px-3 py-1.5 rounded-lg text-neutral-400 hover:text-blue-400 hover:bg-blue-500/10" href="#topico-3">3. Por qué el júnior gana poco</a></li>
-<li><a class="inema-toc-link block px-3 py-1.5 rounded-lg text-neutral-400 hover:text-blue-400 hover:bg-blue-500/10" href="#topico-4">4. Una skill superficial limita a la IA</a></li>
-<li><a class="inema-toc-link block px-3 py-1.5 rounded-lg text-neutral-400 hover:text-blue-400 hover:bg-blue-500/10" href="#topico-5">5. Mejorar tus habilidades</a></li>
-<li><a class="inema-toc-link block px-3 py-1.5 rounded-lg text-neutral-400 hover:text-blue-400 hover:bg-blue-500/10" href="#topico-6">6. Cómo ampliar el límite</a></li>
+<li><a class="ARCKHÉ-toc-link block px-3 py-1.5 rounded-lg text-neutral-400 hover:text-blue-400 hover:bg-blue-500/10" href="#topico-1">1. El efecto multiplicador</a></li>
+<li><a class="ARCKHÉ-toc-link block px-3 py-1.5 rounded-lg text-neutral-400 hover:text-blue-400 hover:bg-blue-500/10" href="#topico-2">2. Por qué el sénior obtiene 10x</a></li>
+<li><a class="ARCKHÉ-toc-link block px-3 py-1.5 rounded-lg text-neutral-400 hover:text-blue-400 hover:bg-blue-500/10" href="#topico-3">3. Por qué el júnior gana poco</a></li>
+<li><a class="ARCKHÉ-toc-link block px-3 py-1.5 rounded-lg text-neutral-400 hover:text-blue-400 hover:bg-blue-500/10" href="#topico-4">4. Una skill superficial limita a la IA</a></li>
+<li><a class="ARCKHÉ-toc-link block px-3 py-1.5 rounded-lg text-neutral-400 hover:text-blue-400 hover:bg-blue-500/10" href="#topico-5">5. Mejorar tus habilidades</a></li>
+<li><a class="ARCKHÉ-toc-link block px-3 py-1.5 rounded-lg text-neutral-400 hover:text-blue-400 hover:bg-blue-500/10" href="#topico-6">6. Cómo ampliar el límite</a></li>
 </ul>
 </nav>
-<main class="inema-prose min-w-0" id="conteudo">
+<main class="ARCKHÉ-prose min-w-0" id="conteudo">
 <!-- GLOSSÁRIO VIVO -->
 <div class="bg-dark-800 border border-blue-500/30 rounded-xl p-6 mb-12">
 <h2 class="text-lg font-bold text-blue-400 mb-2 flex items-center"><span class="mr-2">📖</span> Glosario vivo (lee antes — vuelve siempre que lo necesites)</h2>
@@ -211,16 +211,16 @@
 </div>
 </div>
 <!-- TÓPICO 1 -->
-<section class="mb-16" data-inema-topic="modulo-2-2#topico-1" id="topico-1">
+<section class="mb-16" data-ARCKHÉ-topic="modulo-2-2#topico-1" id="topico-1">
 <div class="flex items-center justify-between gap-4 mb-6">
 <div class="flex items-center space-x-4"><span class="flex items-center justify-center w-12 h-12 rounded-full bg-blue-500/20 text-blue-400 font-bold text-xl flex-shrink-0">1</span><h2 class="text-2xl font-bold">✖️ El efecto multiplicador</h2></div>
-<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm flex-shrink-0" data-inema-doubt-toggle="" title="Marcar una duda en este tema" type="button"><span aria-hidden="true">?</span><span class="hidden sm:inline">Tengo una duda</span></button>
+<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm flex-shrink-0" data-ARCKHÉ-doubt-toggle="" title="Marcar una duda en este tema" type="button"><span aria-hidden="true">?</span><span class="hidden sm:inline">Tengo una duda</span></button>
 </div>
 <div class="bg-primary/10 border border-primary/30 rounded-xl p-5 mb-6">
 <p class="text-neutral-200"><strong class="text-primary">🧠 Imagínalo así:</strong> una lupa bajo el sol. La lupa no crea fuego por sí sola: <em>amplifica</em> la luz que ya llega. Apunta a la nada y no pasa nada; apunta a un foco bien definido y quema la hoja. La IA es la lupa. La luz es tu habilidad. Multiplica lo que aportas — no lo inventa de cero.</p>
 </div>
-<p class="text-neutral-300 mb-4 leading-relaxed" data-inema-block="m2-2-t1-p1">La frase central de Matt Pocock sobre este tema es directa: <em>"My skills are a multiplier for AI."</em> — mis habilidades son un <span class="termo" title="Algo que amplifica lo que ya existe; la IA multiplica tu habilidad, no se suma a ella.">multiplicador</span> de la IA. Fíjate en la palabra elegida: no es "suma", es <strong class="text-blue-400">multiplicación</strong>. Cuando sumas, incluso un cero de tu lado deja intacto el resultado de la IA. Cuando multiplicas, si tu factor es bajo, todo el resultado se reduce. Por eso dos personas que usan <em>igual</em> los modelos producen trabajos de calidades completamente diferentes.</p>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m2-2-t1-p2">El mecanismo es el <span class="termo" title="Toda la información que le das a la IA antes de que actúe: qué construir, cómo y con qué estándares.">contexto</span>. En sus palabras: si tú <span class="termo" title="Mirar lo que hizo la IA y juzgar si está bien, según tus conocimientos.">supervisa</span> un codebase y sabe cómo funcionan las cosas <em>deben</em> construirse —y se lo dices a la IA—, entonces "la IA tiene un contexto mucho más rico". Deja de adivinar y empieza a seguir tu patrón. Quien no sabe qué es un buen resultado no puede describirlo; por lo tanto, la IA recibe una solicitud pobre y devuelve algo pobre. El multiplicador, entonces, tiene menos que ver con "escribir más" y más con <strong>tener algo que decir</strong>. <strong>Error común:</strong> creer que la IA "compensa" lo que no sabes. Amplifica lo que sabes, incluso tu falta de claridad.</p>
+<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHÉ-block="m2-2-t1-p1">La frase central de Matt Pocock sobre este tema es directa: <em>"My skills are a multiplier for AI."</em> — mis habilidades son un <span class="termo" title="Algo que amplifica lo que ya existe; la IA multiplica tu habilidad, no se suma a ella.">multiplicador</span> de la IA. Fíjate en la palabra elegida: no es "suma", es <strong class="text-blue-400">multiplicación</strong>. Cuando sumas, incluso un cero de tu lado deja intacto el resultado de la IA. Cuando multiplicas, si tu factor es bajo, todo el resultado se reduce. Por eso dos personas que usan <em>igual</em> los modelos producen trabajos de calidades completamente diferentes.</p>
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m2-2-t1-p2">El mecanismo es el <span class="termo" title="Toda la información que le das a la IA antes de que actúe: qué construir, cómo y con qué estándares.">contexto</span>. En sus palabras: si tú <span class="termo" title="Mirar lo que hizo la IA y juzgar si está bien, según tus conocimientos.">supervisa</span> un codebase y sabe cómo funcionan las cosas <em>deben</em> construirse —y se lo dices a la IA—, entonces "la IA tiene un contexto mucho más rico". Deja de adivinar y empieza a seguir tu patrón. Quien no sabe qué es un buen resultado no puede describirlo; por lo tanto, la IA recibe una solicitud pobre y devuelve algo pobre. El multiplicador, entonces, tiene menos que ver con "escribir más" y más con <strong>tener algo que decir</strong>. <strong>Error común:</strong> creer que la IA "compensa" lo que no sabes. Amplifica lo que sabes, incluso tu falta de claridad.</p>
 <div class="rounded-2xl border border-blue-500/30 bg-dark-900/40 p-3 sm:p-4 mb-6 overflow-hidden">
 <svg aria-label="Tu habilidad entra como un factor; la IA multiplica ese factor. Una habilidad baja genera un resultado bajo; una habilidad alta genera un resultado alto" class="w-full h-auto" role="img" viewbox="0 0 1000 250">
 <defs>
@@ -260,20 +260,20 @@
 <p class="text-sm text-neutral-300 mt-3">"Asistente" sugiere que la IA hace parte del trabajo por ti, sumándose a tu producción. Pero si fuera una suma, alguien sin ninguna habilidad obtendría todo el beneficio de la IA — y eso no es lo que se observa en la práctica. "Multiplicador" describe mejor lo que vemos: el beneficio de cada persona es proporcional a lo que ya aporta. Por eso Pocock lo relaciona directamente con el siguiente punto — el sénior, con un factor alto, se dispara.</p>
 </details>
 <div class="flex justify-start mt-6">
-<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-blue-500/20 border border-blue-500/30 text-blue-400 hover:bg-blue-500/30 transition-colors" data-inema-read-toggle="" type="button"><span aria-hidden="true" class="inema-read-icon">○</span><span class="inema-read-label">Marcar como leído</span></button>
+<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-blue-500/20 border border-blue-500/30 text-blue-400 hover:bg-blue-500/30 transition-colors" data-ARCKHÉ-read-toggle="" type="button"><span aria-hidden="true" class="ARCKHÉ-read-icon">○</span><span class="ARCKHÉ-read-label">Marcar como leído</span></button>
 </div>
 </section>
 <!-- TÓPICO 2 -->
-<section class="mb-16" data-inema-topic="modulo-2-2#topico-2" id="topico-2">
+<section class="mb-16" data-ARCKHÉ-topic="modulo-2-2#topico-2" id="topico-2">
 <div class="flex items-center justify-between gap-4 mb-6">
 <div class="flex items-center space-x-4"><span class="flex items-center justify-center w-12 h-12 rounded-full bg-blue-500/20 text-blue-400 font-bold text-xl flex-shrink-0">2</span><h2 class="text-2xl font-bold">🚀 Por qué el sénior gana 10x</h2></div>
-<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm flex-shrink-0" data-inema-doubt-toggle="" title="Marcar una duda en este tema" type="button"><span aria-hidden="true">?</span><span class="hidden sm:inline">Tengo una duda</span></button>
+<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm flex-shrink-0" data-ARCKHÉ-doubt-toggle="" title="Marcar una duda en este tema" type="button"><span aria-hidden="true">?</span><span class="hidden sm:inline">Tengo una duda</span></button>
 </div>
 <div class="bg-primary/10 border border-primary/30 rounded-xl p-5 mb-6">
 <p class="text-neutral-200"><strong class="text-primary">🧠 Imagínalo así:</strong> dale una orquesta de clase mundial a un director experimentado y a un principiante. El principiante ni siquiera sabe qué pedir; el director logra una sinfonía. La orquesta es la misma: quien sabe dirigir es quien determina el resultado.</p>
 </div>
-<p class="text-neutral-300 mb-4 leading-relaxed" data-inema-block="m2-2-t2-p1">Pocock es categórico: <em>"AI makes senior developers 10x better."</em> — la IA convierte a los devs en <span class="termo" title="Dev experimentado, que conoce los patrones y sabe juzgar qué es un buen resultado.">seniors</span> 10 veces mejores. ¿Por qué diez y no dos? Porque el sénior tiene tres cosas que al multiplicador le encantan: él <strong>sabe qué pedir</strong> (describe la tarea con patrones claros), él <strong>sabe leer lo que vuelve</strong> (ve al instante si la IA rompió algo) y él <strong>tiene experiencia con casos</strong> (ya se equivocó antes, así que previene errores que un principiante ni siquiera ve). Cada una de estas cosas alimenta el contexto, y un contexto rico es justamente lo que hace que la IA rinda.</p>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m2-2-t2-p2">Esto tiene una consecuencia de mercado que señala sin rodeos: <em>no tiene tanto sentido contratar un ejército de desarrolladores junior</em>, porque ahora «un senior con IA hace el trabajo de muchos». La idea no es menospreciar a nadie: es mostrar dónde está la palanca. El senior no es 10 veces más rápido al escribir; es 10 veces mejor para <strong>delegar y supervisar</strong>. La IA se convirtió en esa "flota infinita de programadores tácticos" del módulo anterior, y quien comanda la flota con mano firme obtiene todo el multiplicador. <strong>Error común:</strong> medir el beneficio de la IA por las líneas escritas. El beneficio del sénior se ve en el <em>criterio</em> — en lo que acepta, rechaza y corrige.</p>
+<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHÉ-block="m2-2-t2-p1">Pocock es categórico: <em>"AI makes senior developers 10x better."</em> — la IA convierte a los devs en <span class="termo" title="Dev experimentado, que conoce los patrones y sabe juzgar qué es un buen resultado.">seniors</span> 10 veces mejores. ¿Por qué diez y no dos? Porque el sénior tiene tres cosas que al multiplicador le encantan: él <strong>sabe qué pedir</strong> (describe la tarea con patrones claros), él <strong>sabe leer lo que vuelve</strong> (ve al instante si la IA rompió algo) y él <strong>tiene experiencia con casos</strong> (ya se equivocó antes, así que previene errores que un principiante ni siquiera ve). Cada una de estas cosas alimenta el contexto, y un contexto rico es justamente lo que hace que la IA rinda.</p>
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m2-2-t2-p2">Esto tiene una consecuencia de mercado que señala sin rodeos: <em>no tiene tanto sentido contratar un ejército de desarrolladores junior</em>, porque ahora «un senior con IA hace el trabajo de muchos». La idea no es menospreciar a nadie: es mostrar dónde está la palanca. El senior no es 10 veces más rápido al escribir; es 10 veces mejor para <strong>delegar y supervisar</strong>. La IA se convirtió en esa "flota infinita de programadores tácticos" del módulo anterior, y quien comanda la flota con mano firme obtiene todo el multiplicador. <strong>Error común:</strong> medir el beneficio de la IA por las líneas escritas. El beneficio del sénior se ve en el <em>criterio</em> — en lo que acepta, rechaza y corrige.</p>
 <div class="rounded-2xl border border-blue-500/30 bg-dark-900/40 p-3 sm:p-4 mb-6 overflow-hidden">
 <svg aria-label="La capacidad del sénior crece 10x con IA; la del júnior crece solo un poco" class="w-full h-auto" role="img" viewbox="0 0 1000 240">
 <defs>
@@ -299,29 +299,29 @@
 </svg>
 </div>
 <img alt="Ilustración: un director experimentado frente a una orquesta luminosa, que logra una gran interpretación" class="w-full h-auto rounded-xl mb-6" loading="lazy" src="../../../curso/trilha2/assets/img/m2-2-2.png"/>
-<div class="inema-check mb-6 bg-dark-800 border border-dark-600 rounded-xl p-6" data-inema-check="modulo-2-2#q1">
+<div class="ARCKHÉ-check mb-6 bg-dark-800 border border-dark-600 rounded-xl p-6" data-ARCKHÉ-check="modulo-2-2#q1">
 <p class="font-medium mb-4">Recuperación rápida: ¿por qué la IA hace que un senior sea «10x mejor»?</p>
-<div class="inema-check-options space-y-2">
-<button class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm" data-inema-check-option="0" type="button">Porque el senior escribe mucho más rápido que el junior.</button>
-<button class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm" data-inema-check-option="1" type="button">Porque sabe pedir, leer lo que recibe y tiene experiencia, así que aporta mucho contexto y supervisa bien.</button>
-<button class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm" data-inema-check-option="2" type="button">Porque usa un modelo de IA mejor que el del junior.</button>
+<div class="ARCKHÉ-check-options space-y-2">
+<button class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm" data-ARCKHÉ-check-option="0" type="button">Porque el senior escribe mucho más rápido que el junior.</button>
+<button class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm" data-ARCKHÉ-check-option="1" type="button">Porque sabe pedir, leer lo que recibe y tiene experiencia, así que aporta mucho contexto y supervisa bien.</button>
+<button class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm" data-ARCKHÉ-check-option="2" type="button">Porque usa un modelo de IA mejor que el del junior.</button>
 </div>
-<div aria-live="polite" class="mt-4 text-sm" data-inema-check-feedback="" role="status"></div>
+<div aria-live="polite" class="mt-4 text-sm" data-ARCKHÉ-check-feedback="" role="status"></div>
 </div>
 <div class="bg-dark-800/60 border-l-4 border-blue-500 rounded-r-lg p-4 mb-6"><p class="text-sm text-neutral-300"><strong class="text-blue-400">En 1 frase:</strong> el sénior avanza 10x porque sabe pedir, sabe juzgar y tiene experiencia — no porque escriba rápido.</p></div>
 <div class="flex justify-start mt-6">
-<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-blue-500/20 border border-blue-500/30 text-blue-400 hover:bg-blue-500/30 transition-colors" data-inema-read-toggle="" type="button"><span aria-hidden="true" class="inema-read-icon">○</span><span class="inema-read-label">Marcar como leído</span></button>
+<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-blue-500/20 border border-blue-500/30 text-blue-400 hover:bg-blue-500/30 transition-colors" data-ARCKHÉ-read-toggle="" type="button"><span aria-hidden="true" class="ARCKHÉ-read-icon">○</span><span class="ARCKHÉ-read-label">Marcar como leído</span></button>
 </div>
 </section>
 <!-- TÓPICO 3 -->
-<section class="mb-16" data-inema-topic="modulo-2-2#topico-3" id="topico-3">
+<section class="mb-16" data-ARCKHÉ-topic="modulo-2-2#topico-3" id="topico-3">
 <div class="flex items-center justify-between gap-4 mb-6">
 <div class="flex items-center space-x-4"><span class="flex items-center justify-center w-12 h-12 rounded-full bg-blue-500/20 text-blue-400 font-bold text-xl flex-shrink-0">3</span><h2 class="text-2xl font-bold">🌱 Por qué el junior gana poco</h2></div>
-<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm flex-shrink-0" data-inema-doubt-toggle="" title="Marcar una duda en este tema" type="button"><span aria-hidden="true">?</span><span class="hidden sm:inline">Tengo una duda</span></button>
+<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm flex-shrink-0" data-ARCKHÉ-doubt-toggle="" title="Marcar una duda en este tema" type="button"><span aria-hidden="true">?</span><span class="hidden sm:inline">Tengo una duda</span></button>
 </div>
 <div class="bg-primary/10 border border-primary/30 rounded-xl p-5 mb-6"><p class="text-neutral-200"><strong class="text-primary">🧠 Imagínalo así:</strong> dale una cámara profesional a un fotógrafo y a alguien que nunca ha tomado fotos. El primero hace una portada de revista; el segundo mejora un poco, pero aún corta cabezas y desenfoca todo. La cámara es la misma: le falta el ojo entrenado para usarla.</p></div>
-<p class="text-neutral-300 mb-4 leading-relaxed" data-inema-block="m2-2-t3-p1">Si el senior rinde 10x, el <span class="termo" title="Developer principiante, con poca experiencia y aún sin criterio afinado para juzgar los resultados.">junior</span> gana — en palabras de Pocock — apenas "un pequeño empujón". No es que la IA sea inútil para él: es que solo puede multiplicar el factor que existe, y el factor del junior todavía es pequeño. No sabe describir el patrón correcto (así que el contexto es pobre), no se da cuenta cuando la IA rompió algo (así que acepta el error sin verlo) y no tiene casos anteriores para prever dificultades. El resultado mejora, pero poco — y a veces empeora, porque ahora produce código malo <em>más rápido</em>.</p>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m2-2-t3-p2">Aquí hay una trampa peligrosa: la IA puede darle al junior la <strong>sensación</strong> de competencia sin tener la competencia. El código compila, la pantalla se abre: parece listo. Pero sin criterio para evaluarlo, no sabe qué hay de frágil debajo. Por eso Pocock insiste en que la salida para el junior no es «depender más de la IA», sino <strong>subir tu propio factor</strong>: aprender fundamentos, adquirir experiencia y desarrollar el criterio. La buena noticia (y él se asegura de decirlo): el entusiasmo y la mentalidad experimental cuentan mucho; un junior entusiasmado que aprende rápido prospera. <strong>Error común:</strong> usar la IA como muleta para <em>nunca</em> aprender el fundamento. Eso congela el factor bajo para siempre.</p>
+<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHÉ-block="m2-2-t3-p1">Si el senior rinde 10x, el <span class="termo" title="Developer principiante, con poca experiencia y aún sin criterio afinado para juzgar los resultados.">junior</span> gana — en palabras de Pocock — apenas "un pequeño empujón". No es que la IA sea inútil para él: es que solo puede multiplicar el factor que existe, y el factor del junior todavía es pequeño. No sabe describir el patrón correcto (así que el contexto es pobre), no se da cuenta cuando la IA rompió algo (así que acepta el error sin verlo) y no tiene casos anteriores para prever dificultades. El resultado mejora, pero poco — y a veces empeora, porque ahora produce código malo <em>más rápido</em>.</p>
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m2-2-t3-p2">Aquí hay una trampa peligrosa: la IA puede darle al junior la <strong>sensación</strong> de competencia sin tener la competencia. El código compila, la pantalla se abre: parece listo. Pero sin criterio para evaluarlo, no sabe qué hay de frágil debajo. Por eso Pocock insiste en que la salida para el junior no es «depender más de la IA», sino <strong>subir tu propio factor</strong>: aprender fundamentos, adquirir experiencia y desarrollar el criterio. La buena noticia (y él se asegura de decirlo): el entusiasmo y la mentalidad experimental cuentan mucho; un junior entusiasmado que aprende rápido prospera. <strong>Error común:</strong> usar la IA como muleta para <em>nunca</em> aprender el fundamento. Eso congela el factor bajo para siempre.</p>
 <div class="rounded-2xl border border-blue-500/30 bg-dark-900/40 p-3 sm:p-4 mb-6 overflow-hidden">
 <svg aria-label="El mismo impulso de IA aplicado a un factor bajo genera una ganancia pequeña; aplicado a un factor alto genera una ganancia grande" class="w-full h-auto" role="img" viewbox="0 0 1000 210">
 <defs><pattern height="32" id="v22c-grid" patternunits="userSpaceOnUse" width="32"><circle cx="1.3" cy="1.3" fill="#3b82f6" opacity="0.12" r="1.3"></circle></pattern><filter height="180%" id="v22c-glow" width="180%" x="-40%" y="-40%"><fegaussianblur result="b" stddeviation="1.8"></fegaussianblur><femerge><femergenode in="b"></femergenode><femergenode in="SourceGraphic"></femergenode></femerge></filter><marker id="v22c-ah" markerheight="9" markerwidth="9" orient="auto" refx="6.5" refy="4.5"><path d="M0,0 L8,4.5 L0,9 L2.4,4.5 Z" fill="#60a5fa"></path></marker></defs>
@@ -351,18 +351,18 @@
 </div>
 <div class="bg-dark-800/60 border-l-4 border-blue-500 rounded-r-lg p-4 mb-6"><p class="text-sm text-neutral-300"><strong class="text-blue-400">En 1 frase:</strong> la IA solo multiplica el factor que existe — factor bajo, ganancia pequeña (y riesgo de producir errores más rápido).</p></div>
 <div class="flex justify-start mt-6">
-<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-blue-500/20 border border-blue-500/30 text-blue-400 hover:bg-blue-500/30 transition-colors" data-inema-read-toggle="" type="button"><span aria-hidden="true" class="inema-read-icon">○</span><span class="inema-read-label">Marcar como leído</span></button>
+<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-blue-500/20 border border-blue-500/30 text-blue-400 hover:bg-blue-500/30 transition-colors" data-ARCKHÉ-read-toggle="" type="button"><span aria-hidden="true" class="ARCKHÉ-read-icon">○</span><span class="ARCKHÉ-read-label">Marcar como leído</span></button>
 </div>
 </section>
 <!-- TÓPICO 4 -->
-<section class="mb-16" data-inema-topic="modulo-2-2#topico-4" id="topico-4">
+<section class="mb-16" data-ARCKHÉ-topic="modulo-2-2#topico-4" id="topico-4">
 <div class="flex items-center justify-between gap-4 mb-6">
 <div class="flex items-center space-x-4"><span class="flex items-center justify-center w-12 h-12 rounded-full bg-blue-500/20 text-blue-400 font-bold text-xl flex-shrink-0">4</span><h2 class="text-2xl font-bold">🪟 Una skill poco desarrollada limita la IA</h2></div>
-<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm flex-shrink-0" data-inema-doubt-toggle="" title="Marcar una duda en este tema" type="button"><span aria-hidden="true">?</span><span class="hidden sm:inline">Tengo una duda</span></button>
+<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm flex-shrink-0" data-ARCKHÉ-doubt-toggle="" title="Marcar una duda en este tema" type="button"><span aria-hidden="true">?</span><span class="hidden sm:inline">Tengo una duda</span></button>
 </div>
 <div class="bg-primary/10 border border-primary/30 rounded-xl p-5 mb-6"><p class="text-neutral-200"><strong class="text-primary">🧠 Imagínalo así:</strong> un techo bajo en una habitación. Por más alto que salte alguien, se golpea la cabeza con el techo. La IA es quien salta. Tu techo es la altura de la habitación. Techo bajo = se golpea y se detiene, por muy «potente» que sea.</p></div>
-<p class="text-neutral-300 mb-4 leading-relaxed" data-inema-block="m2-2-t4-p1">Aquí está la frase que da nombre al módulo, citada literalmente: <em>"Tus habilidades son el límite de lo que la IA puede hacer. Si tus habilidades son limitadas, la IA no puede ir más allá."</em> — tus habilidades son el <span class="termo" title="El límite máximo de calidad que puede alcanzar el trabajo; Pocock dice que ese límite es tu habilidad.">techo</span> de lo que la IA puede hacer; si tus skills son bajas, la IA no va más allá. Observa la diferencia con respecto al multiplicador: el multiplicador habla de <em>tamaño</em> del resultado; el límite habla de <strong>límite de calidad</strong>. La IA puede producir mucho, pero no puede producir <em>mejor de lo que sabes reconocer como bueno</em>. Llega al límite de tu habilidad y se detiene ahí.</p>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m2-2-t4-p2">¿Por qué ocurre esto? Porque juzgar la calidad exige criterio, y el criterio viene de tu experiencia. Si no sabes distinguir una arquitectura sólida de una frágil, la IA puede ofrecerte ambas y tú aprobar la equivocada: el límite de tu percepción se convirtió en el límite del producto. Es un efecto silencioso y peligroso: <strong>aplana</strong> la IA hacia abajo sin que te des cuenta, porque todo «parece» funcionar. Por eso Pocock conecta todo en una sola conclusión práctica: <em>"ser bueno con la IA = ser bueno en tu área"</em>. Subir el límite no es un truco de prompt; es elevarte tú. <strong>Error común:</strong> buscar «el prompt mágico» para sacar una calidad por encima de tu límite. No existe: el prompt no inventa criterios que no tienes.</p>
+<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHÉ-block="m2-2-t4-p1">Aquí está la frase que da nombre al módulo, citada literalmente: <em>"Tus habilidades son el límite de lo que la IA puede hacer. Si tus habilidades son limitadas, la IA no puede ir más allá."</em> — tus habilidades son el <span class="termo" title="El límite máximo de calidad que puede alcanzar el trabajo; Pocock dice que ese límite es tu habilidad.">techo</span> de lo que la IA puede hacer; si tus skills son bajas, la IA no va más allá. Observa la diferencia con respecto al multiplicador: el multiplicador habla de <em>tamaño</em> del resultado; el límite habla de <strong>límite de calidad</strong>. La IA puede producir mucho, pero no puede producir <em>mejor de lo que sabes reconocer como bueno</em>. Llega al límite de tu habilidad y se detiene ahí.</p>
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m2-2-t4-p2">¿Por qué ocurre esto? Porque juzgar la calidad exige criterio, y el criterio viene de tu experiencia. Si no sabes distinguir una arquitectura sólida de una frágil, la IA puede ofrecerte ambas y tú aprobar la equivocada: el límite de tu percepción se convirtió en el límite del producto. Es un efecto silencioso y peligroso: <strong>aplana</strong> la IA hacia abajo sin que te des cuenta, porque todo «parece» funcionar. Por eso Pocock conecta todo en una sola conclusión práctica: <em>"ser bueno con la IA = ser bueno en tu área"</em>. Subir el límite no es un truco de prompt; es elevarte tú. <strong>Error común:</strong> buscar «el prompt mágico» para sacar una calidad por encima de tu límite. No existe: el prompt no inventa criterios que no tienes.</p>
 <div class="rounded-2xl border border-blue-500/30 bg-dark-900/40 p-3 sm:p-4 mb-6 overflow-hidden">
 <svg aria-label="La IA intenta subir, pero alcanza un límite; cuando ese límite sube, la IA puede subir más" class="w-full h-auto" role="img" viewbox="0 0 1000 230">
 <defs><lineargradient id="v22d-grad" x1="0" x2="0" y1="1" y2="0"><stop offset="0" stop-color="#3b82f6"></stop><stop offset="1" stop-color="#60a5fa"></stop></lineargradient><filter height="180%" id="v22d-glow" width="180%" x="-40%" y="-40%"><fegaussianblur result="b" stddeviation="1.8"></fegaussianblur><femerge><femergenode in="b"></femergenode><femergenode in="SourceGraphic"></femergenode></femerge></filter><pattern height="32" id="v22d-grid" patternunits="userSpaceOnUse" width="32"><circle cx="1.3" cy="1.3" fill="#3b82f6" opacity="0.12" r="1.3"></circle></pattern><marker id="v22d-ah" markerheight="9" markerwidth="9" orient="auto" refx="4.5" refy="6.5"><path d="M0,8 L4.5,0 L9,8 L4.5,6 Z" fill="#34d399"></path></marker></defs>
@@ -379,18 +379,18 @@
 <img alt="Ilustración: una figura que salta contra un techo luminoso que limita hasta dónde puede llegar" class="w-full h-auto rounded-xl mb-6" loading="lazy" src="../../../curso/trilha2/assets/img/m2-2-3.png"/>
 <div class="bg-dark-800/60 border-l-4 border-blue-500 rounded-r-lg p-4 mb-6"><p class="text-sm text-neutral-300"><strong class="text-blue-400">En 1 frase:</strong> la IA no supera el límite de tu habilidad — así que volverte bueno con IA es volverte bueno en tu campo.</p></div>
 <div class="flex justify-start mt-6">
-<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-blue-500/20 border border-blue-500/30 text-blue-400 hover:bg-blue-500/30 transition-colors" data-inema-read-toggle="" type="button"><span aria-hidden="true" class="inema-read-icon">○</span><span class="inema-read-label">Marcar como leído</span></button>
+<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-blue-500/20 border border-blue-500/30 text-blue-400 hover:bg-blue-500/30 transition-colors" data-ARCKHÉ-read-toggle="" type="button"><span aria-hidden="true" class="ARCKHÉ-read-icon">○</span><span class="ARCKHÉ-read-label">Marcar como leído</span></button>
 </div>
 </section>
 <!-- TÓPICO 5 -->
-<section class="mb-16" data-inema-topic="modulo-2-2#topico-5" id="topico-5">
+<section class="mb-16" data-ARCKHÉ-topic="modulo-2-2#topico-5" id="topico-5">
 <div class="flex items-center justify-between gap-4 mb-6">
 <div class="flex items-center space-x-4"><span class="flex items-center justify-center w-12 h-12 rounded-full bg-blue-500/20 text-blue-400 font-bold text-xl flex-shrink-0">5</span><h2 class="text-2xl font-bold">🏋️ Desarrolla tus habilidades</h2></div>
-<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm flex-shrink-0" data-inema-doubt-toggle="" title="Marcar una duda en este tema" type="button"><span aria-hidden="true">?</span><span class="hidden sm:inline">Tengo una duda</span></button>
+<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm flex-shrink-0" data-ARCKHÉ-doubt-toggle="" title="Marcar una duda en este tema" type="button"><span aria-hidden="true">?</span><span class="hidden sm:inline">Tengo una duda</span></button>
 </div>
 <div class="bg-primary/10 border border-primary/30 rounded-xl p-5 mb-6"><p class="text-neutral-200"><strong class="text-primary">🧠 Imagínalo así:</strong> dos inversionistas. Uno gasta todos sus ingresos en gadgets nuevos (el "modelo de la semana"); el otro invierte en un índice que genera interés compuesto (la propia habilidad). En 5 años, el segundo está en otro nivel. Mejorar tus habilidades es interés compuesto.</p></div>
-<p class="text-neutral-300 mb-4 leading-relaxed" data-inema-block="m2-2-t5-p1">Si tú eres el límite, la palanca obvia es el <span class="termo" title="Invertir en desarrollar tu propia habilidad; en el mundo de la IA, equivale a volverte bueno en tu área.">upskill</span> — invertir en ti, no solo en la herramienta. Es el contraste directo con el «<span class="termo" title="Quien crea apps con IA sin dominar los fundamentos y cambia de herramienta con cada moda.">vibe coder</span>" de la Ruta 1, que persigue el modelo nuevo cada semana y nunca eleva su propio techo. Pocock une los dos extremos: cómo la IA multiplica y el techo es tu skill, <strong>cada punto que avanzas en habilidad rinde el doble</strong> — una vez en tu trabajo directo y otra en cuánto puede sacar la IA de ti. Es la inversión con el mejor retorno disponible hoy.</p>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m2-2-t5-p2">En la práctica, esto reorganiza dónde gastas energía. En vez de «¿cuál es el modelo más nuevo?», la pregunta pasa a ser «¿qué fundamento de mi <span class="termo" title="El área en la que trabajas: donde realmente está tu límite.">dominio</span> ¿todavía no domino?». Se trata de aprender a reconocer una buena arquitectura, entender por qué una prueba detecta el bug y saber nombrar el patrón correcto. Estas son habilidades que <em>no vencen</em> cuando cambia el modelo, a diferencia de los trucos vinculados a una herramienta específica. Y hay un extra que cierra el ciclo del curso: en las siguientes rutas aprenderás a <strong>empaquetar</strong> parte de tu habilidad dentro de skills reutilizables, para que la IA aplique tu criterio incluso cuando no estás mirando. <strong>Error común:</strong> confundir "aprender prompts" con mejorar tus habilidades. El prompt es la superficie; el límite lo pone el conocimiento de fondo.</p>
+<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHÉ-block="m2-2-t5-p1">Si tú eres el límite, la palanca obvia es el <span class="termo" title="Invertir en desarrollar tu propia habilidad; en el mundo de la IA, equivale a volverte bueno en tu área.">upskill</span> — invertir en ti, no solo en la herramienta. Es el contraste directo con el «<span class="termo" title="Quien crea apps con IA sin dominar los fundamentos y cambia de herramienta con cada moda.">vibe coder</span>" de la Ruta 1, que persigue el modelo nuevo cada semana y nunca eleva su propio techo. Pocock une los dos extremos: cómo la IA multiplica y el techo es tu skill, <strong>cada punto que avanzas en habilidad rinde el doble</strong> — una vez en tu trabajo directo y otra en cuánto puede sacar la IA de ti. Es la inversión con el mejor retorno disponible hoy.</p>
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m2-2-t5-p2">En la práctica, esto reorganiza dónde gastas energía. En vez de «¿cuál es el modelo más nuevo?», la pregunta pasa a ser «¿qué fundamento de mi <span class="termo" title="El área en la que trabajas: donde realmente está tu límite.">dominio</span> ¿todavía no domino?». Se trata de aprender a reconocer una buena arquitectura, entender por qué una prueba detecta el bug y saber nombrar el patrón correcto. Estas son habilidades que <em>no vencen</em> cuando cambia el modelo, a diferencia de los trucos vinculados a una herramienta específica. Y hay un extra que cierra el ciclo del curso: en las siguientes rutas aprenderás a <strong>empaquetar</strong> parte de tu habilidad dentro de skills reutilizables, para que la IA aplique tu criterio incluso cuando no estás mirando. <strong>Error común:</strong> confundir "aprender prompts" con mejorar tus habilidades. El prompt es la superficie; el límite lo pone el conocimiento de fondo.</p>
 <div class="rounded-2xl border border-blue-500/30 bg-dark-900/40 p-3 sm:p-4 mb-6 overflow-hidden">
 <svg aria-label="Dos curvas en el tiempo: invertir en la herramienta se mantiene plano; invertir en ti crece de forma compuesta" class="w-full h-auto" role="img" viewbox="0 0 1000 220">
 <defs><lineargradient id="v22e-grad" x1="0" x2="1" y1="0" y2="1"><stop offset="0" stop-color="#60a5fa"></stop><stop offset="1" stop-color="#3b82f6"></stop></lineargradient><filter height="180%" id="v22e-glow" width="180%" x="-40%" y="-40%"><fegaussianblur result="b" stddeviation="1.8"></fegaussianblur><femerge><femergenode in="b"></femergenode><femergenode in="SourceGraphic"></femergenode></femerge></filter><pattern height="32" id="v22e-grid" patternunits="userSpaceOnUse" width="32"><circle cx="1.3" cy="1.3" fill="#3b82f6" opacity="0.12" r="1.3"></circle></pattern></defs>
@@ -410,17 +410,17 @@
 </div>
 <div class="bg-dark-800/60 border-l-4 border-blue-500 rounded-r-lg p-4 mb-6"><p class="text-sm text-neutral-300"><strong class="text-blue-400">En 1 frase:</strong> mejorarte rinde el doble — en tu trabajo y en lo que la IA extrae de ti.</p></div>
 <div class="flex justify-start mt-6">
-<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-blue-500/20 border border-blue-500/30 text-blue-400 hover:bg-blue-500/30 transition-colors" data-inema-read-toggle="" type="button"><span aria-hidden="true" class="inema-read-icon">○</span><span class="inema-read-label">Marcar como leído</span></button>
+<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-blue-500/20 border border-blue-500/30 text-blue-400 hover:bg-blue-500/30 transition-colors" data-ARCKHÉ-read-toggle="" type="button"><span aria-hidden="true" class="ARCKHÉ-read-icon">○</span><span class="ARCKHÉ-read-label">Marcar como leído</span></button>
 </div>
 </section>
 <!-- TÓPICO 6 -->
-<section class="mb-16" data-inema-topic="modulo-2-2#topico-6" id="topico-6">
+<section class="mb-16" data-ARCKHÉ-topic="modulo-2-2#topico-6" id="topico-6">
 <div class="flex items-center justify-between gap-4 mb-6">
 <div class="flex items-center space-x-4"><span class="flex items-center justify-center w-12 h-12 rounded-full bg-blue-500/20 text-blue-400 font-bold text-xl flex-shrink-0">6</span><h2 class="text-2xl font-bold">🎯 Cómo aumentar el límite</h2></div>
-<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm flex-shrink-0" data-inema-doubt-toggle="" title="Marcar una duda en este tema" type="button"><span aria-hidden="true">?</span><span class="hidden sm:inline">Tengo una duda</span></button>
+<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm flex-shrink-0" data-ARCKHÉ-doubt-toggle="" title="Marcar una duda en este tema" type="button"><span aria-hidden="true">?</span><span class="hidden sm:inline">Tengo una duda</span></button>
 </div>
 <div class="bg-primary/10 border border-primary/30 rounded-xl p-5 mb-6"><p class="text-neutral-200"><strong class="text-primary">🧠 Imagínalo así:</strong> un plan de entrenamiento en el gimnasio. No te vuelves fuerte mirando videos de musculación: te vuelves fuerte haciendo la rutina, cada semana, con más peso. Elevar el techo es una rutina, no una revelación aislada.</p></div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m2-2-t6-p1">Para cerrar: cada vez que pienses «¿cómo hago que la IA rinda más?», tradúcelo como «<strong class="text-blue-400">¿cómo subo mi límite?</strong>". A continuación hay un plan sencillo, fiel a lo que predica Pocock — no es un truco de prompt, sino un hábito que eleva tu habilidad (y, con ella, lo que la IA puede extraer). Cópialo, pégalo en tus notas y revísalo cada semana:</p>
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m2-2-t6-p1">Para cerrar: cada vez que pienses «¿cómo hago que la IA rinda más?», tradúcelo como «<strong class="text-blue-400">¿cómo subo mi límite?</strong>". A continuación hay un plan sencillo, fiel a lo que predica Pocock — no es un truco de prompt, sino un hábito que eleva tu habilidad (y, con ella, lo que la IA puede extraer). Cópialo, pégalo en tus notas y revísalo cada semana:</p>
 <div class="copybox bg-dark-900 border border-blue-500/30 rounded-xl overflow-hidden mb-6">
 <div class="flex items-center justify-between px-4 py-2 bg-dark-800 border-b border-dark-600">
 <span class="text-xs text-blue-400 font-mono">crescer-o-teto.txt</span>
@@ -449,18 +449,18 @@ Regra de ouro: ficar bom com IA = ficar bom no seu domínio.</pre>
 <path d="M860,122 C860,160 125,160 125,117" fill="none" marker-end="url(#v22f-ah)" opacity="0.6" stroke="#60a5fa" stroke-dasharray="5 5" stroke-width="2"></path>
 </svg>
 </div>
-<div class="inema-check mb-6 bg-dark-800 border border-dark-600 rounded-xl p-6" data-inema-check="modulo-2-2#q2">
+<div class="ARCKHÉ-check mb-6 bg-dark-800 border border-dark-600 rounded-xl p-6" data-ARCKHÉ-check="modulo-2-2#q2">
 <p class="font-medium mb-4">Recuperación rápida: ¿cuál es la forma correcta de "hacer que la IA rinda más"?</p>
-<div class="inema-check-options space-y-2">
-<button class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm" data-inema-check-option="0" type="button">Encontrar el prompt mágico definitivo.</button>
-<button class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm" data-inema-check-option="1" type="button">Cambiar al modelo más nuevo en cuanto salga.</button>
-<button class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm" data-inema-check-option="2" type="button">Elevar tu límite: estudiar los fundamentos del dominio y supervisar con criterio.</button>
+<div class="ARCKHÉ-check-options space-y-2">
+<button class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm" data-ARCKHÉ-check-option="0" type="button">Encontrar el prompt mágico definitivo.</button>
+<button class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm" data-ARCKHÉ-check-option="1" type="button">Cambiar al modelo más nuevo en cuanto salga.</button>
+<button class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm" data-ARCKHÉ-check-option="2" type="button">Elevar tu límite: estudiar los fundamentos del dominio y supervisar con criterio.</button>
 </div>
-<div aria-live="polite" class="mt-4 text-sm" data-inema-check-feedback="" role="status"></div>
+<div aria-live="polite" class="mt-4 text-sm" data-ARCKHÉ-check-feedback="" role="status"></div>
 </div>
 <div class="bg-dark-800/60 border-l-4 border-blue-500 rounded-r-lg p-4 mb-6"><p class="text-sm text-neutral-300"><strong class="text-blue-400">En 1 frase:</strong> "hacer que la IA rinda más" = elevar tu límite — con hábitos, no con trucos.</p></div>
 <div class="flex justify-start mt-6">
-<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-blue-500/20 border border-blue-500/30 text-blue-400 hover:bg-blue-500/30 transition-colors" data-inema-read-toggle="" type="button"><span aria-hidden="true" class="inema-read-icon">○</span><span class="inema-read-label">Marcar como leído</span></button>
+<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-blue-500/20 border border-blue-500/30 text-blue-400 hover:bg-blue-500/30 transition-colors" data-ARCKHÉ-read-toggle="" type="button"><span aria-hidden="true" class="ARCKHÉ-read-icon">○</span><span class="ARCKHÉ-read-label">Marcar como leído</span></button>
 </div>
 </section>
 <!-- RESUMO -->
@@ -480,10 +480,10 @@ Regra de ouro: ficar bom com IA = ficar bom no seu domínio.</pre>
 </main>
 </div>
 </div>
-<footer class="border-t border-dark-600 py-8 mt-16"><div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 text-center text-neutral-500 text-sm"><p>HARNESS — Ingeniería agéntica · el método Matt Pocock · <a class="text-sky-400 hover:text-sky-300" href="https://inema.club" target="_blank">INEMA.CLUB</a></p></div></footer>
+<footer class="border-t border-dark-600 py-8 mt-16"><div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 text-center text-neutral-500 text-sm"><p>HARNESS — Ingeniería agéntica · el método Matt Pocock · <a class="text-sky-400 hover:text-sky-300" href="https://ARCKHÉ AI" target="_blank">ARCKHÉ AI</a></p></div></footer>
 <script>
     function toggleTopic(button){ const ti=button.closest('.topic-item'); if(!ti)return; const e=ti.querySelector('.topic-explanation'); if(e){e.classList.toggle('active'); button.setAttribute('aria-expanded', e.classList.contains('active'));} }
-    (function(){ const tt=document.getElementById('theme-toggle'),di=document.getElementById('theme-toggle-dark-icon'),li=document.getElementById('theme-toggle-light-icon'),h=document.documentElement; function s(){ if(h.classList.contains('dark')){li.classList.remove('hidden');di.classList.add('hidden');}else{di.classList.remove('hidden');li.classList.add('hidden');} } s(); tt&&tt.addEventListener('click',function(){h.classList.toggle('dark');var d=h.classList.contains('dark');h.style.colorScheme=d?'dark':'light';try{var p=JSON.parse(localStorage.getItem('inema.prefs')||'{}');p.theme=d?'inema-dark':'claro';localStorage.setItem('inema.prefs',JSON.stringify(p));localStorage.setItem('theme',d?'dark':'light');}catch(e){}s();}); })();
+    (function(){ const tt=document.getElementById('theme-toggle'),di=document.getElementById('theme-toggle-dark-icon'),li=document.getElementById('theme-toggle-light-icon'),h=document.documentElement; function s(){ if(h.classList.contains('dark')){li.classList.remove('hidden');di.classList.add('hidden');}else{di.classList.remove('hidden');li.classList.add('hidden');} } s(); tt&&tt.addEventListener('click',function(){h.classList.toggle('dark');var d=h.classList.contains('dark');h.style.colorScheme=d?'dark':'light';try{var p=JSON.parse(localStorage.getItem('ARCKHÉ.prefs')||'{}');p.theme=d?'ARCKHÉ-dark':'claro';localStorage.setItem('ARCKHÉ.prefs',JSON.stringify(p));localStorage.setItem('theme',d?'dark':'light');}catch(e){}s();}); })();
     function openModal(id){var m=document.getElementById(id);if(m){m.classList.remove('hidden');document.body.style.overflow='hidden';}}
     function closeModal(){document.querySelectorAll('.modal').forEach(function(m){m.classList.add('hidden');});document.body.style.overflow='auto';}
     document.addEventListener('keydown',function(e){if(e.key==='Escape')closeModal();});
@@ -492,10 +492,10 @@ Regra de ouro: ficar bom com IA = ficar bom no seu domínio.</pre>
 <script src="../../../assets/learn.js"></script>
 <script>
     document.addEventListener('DOMContentLoaded', function () {
-      if (window.INEMA && typeof INEMA.init === 'function') INEMA.init();
-      if (window.INEMA && INEMA.registerCheck) {
-        INEMA.registerCheck('modulo-2-2#q1', { answer: 1, explain: { 0: 'Velocidade de digitação não é o ponto — o sênior ganha no julgamento.', 1: 'Isso! Saber pedir, ler o que volta e ter repertório gera contexto rico e boa supervisão.', 2: 'O modelo costuma ser o mesmo; a diferença está na habilidade humana.' } });
-        INEMA.registerCheck('modulo-2-2#q2', { answer: 2, explain: { 0: 'Não existe prompt mágico que invente critério que você não tem.', 1: 'Trocar de modelo não sobe o seu teto — ele continua o mesmo.', 2: 'Exato! O teto é você; subir o domínio sobe o que a IA consegue extrair.' } });
+      if (window.ARCKHÉ && typeof ARCKHÉ.init === 'function') ARCKHÉ.init();
+      if (window.ARCKHÉ && ARCKHÉ.registerCheck) {
+        ARCKHÉ.registerCheck('modulo-2-2#q1', { answer: 1, explain: { 0: 'Velocidade de digitação não é o ponto — o sênior ganha no julgamento.', 1: 'Isso! Saber pedir, ler o que volta e ter repertório gera contexto rico e boa supervisão.', 2: 'O modelo costuma ser o mesmo; a diferença está na habilidade humana.' } });
+        ARCKHÉ.registerCheck('modulo-2-2#q2', { answer: 2, explain: { 0: 'Não existe prompt mágico que invente critério que você não tem.', 1: 'Trocar de modelo não sobe o seu teto — ele continua o mesmo.', 2: 'Exato! O teto é você; subir o domínio sobe o que a IA consegue extrair.' } });
       }
     });
   </script>

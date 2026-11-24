@@ -4,28 +4,28 @@
 <head>
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
-<meta content="harness" name="inema-course"/>
+<meta content="harness" name="ARCKHÉ-course"/>
 <title>2.4 Fundamentos de delegación | HARNESS</title>
 <script>
   (function () {
     try {
       var html = document.documentElement;
-      var DEF = { theme: 'inema-dark', font: 'inter', fontScale: 100, lineWidth: 68, leading: 1.7, accent: 'blue' };
+      var DEF = { theme: 'ARCKHÉ-dark', font: 'inter', fontScale: 100, lineWidth: 68, leading: 1.7, accent: 'blue' };
       function clone(o){var r={};for(var x in o)r[x]=o[x];return r;}
       var p = clone(DEF);
       try {
-        var raw = localStorage.getItem('inema.prefs');
+        var raw = localStorage.getItem('ARCKHÉ.prefs');
         if (raw) { var parsed = JSON.parse(raw); if (parsed && typeof parsed==='object'){ for (var k in DEF) if (parsed[k]!=null) p[k]=parsed[k]; } }
-        else { var legacy = localStorage.getItem('theme'); if (legacy==='light') p.theme='claro'; else if (legacy==='dark') p.theme='inema-dark'; }
+        else { var legacy = localStorage.getItem('theme'); if (legacy==='light') p.theme='claro'; else if (legacy==='dark') p.theme='ARCKHÉ-dark'; }
       } catch (e) { p = clone(DEF); }
-      var THEMES = { 'inema-dark':{dark:true,attr:null,cs:'dark'},'claro':{dark:false,attr:null,cs:'light'},'sepia':{dark:false,attr:'sepia',cs:'light'},'foco':{dark:null,attr:'foco',cs:null},'contraste':{dark:true,attr:'contraste',cs:'dark'} };
-      var t = THEMES[p.theme] || THEMES['inema-dark'];
+      var THEMES = { 'ARCKHÉ-dark':{dark:true,attr:null,cs:'dark'},'claro':{dark:false,attr:null,cs:'light'},'sepia':{dark:false,attr:'sepia',cs:'light'},'foco':{dark:null,attr:'foco',cs:null},'contraste':{dark:true,attr:'contraste',cs:'dark'} };
+      var t = THEMES[p.theme] || THEMES['ARCKHÉ-dark'];
       if (t.dark===true) html.classList.add('dark'); else if (t.dark===false) html.classList.remove('dark');
       if (t.attr) html.setAttribute('data-theme', t.attr); else html.removeAttribute('data-theme');
       html.style.colorScheme = (t.cs ? t.cs : (html.classList.contains('dark')?'dark':'light'));
       html.setAttribute('data-font', p.font||'inter'); html.setAttribute('data-accent', p.accent||'blue');
       var s = html.style, scale=(+p.fontScale||100);
-      s.setProperty('--inema-font-scale',(scale/100).toString()); s.setProperty('font-size',scale+'%');
+      s.setProperty('--ARCKHÉ-font-scale',(scale/100).toString()); s.setProperty('font-size',scale+'%');
       s.setProperty('--measure',(+p.lineWidth||68)+'ch'); s.setProperty('--lh-body',(+p.leading||1.7).toString());
     } catch (err) { try { document.documentElement.classList.add('dark'); document.documentElement.style.colorScheme='dark'; } catch(e){} }
   })();
@@ -36,7 +36,7 @@
   </script>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
 <link href="../../../assets/learn.css" rel="stylesheet"/>
-<script data-inema-manifest="" type="application/json">
+<script data-ARCKHÉ-manifest="" type="application/json">
 {
   "course": "harness",
   "tracks": [
@@ -128,8 +128,8 @@
     .dark .divide-dark-600 > :not([hidden]) ~ :not([hidden]) { border-color: #374151; }
     html:not(.dark) svg[role="img"] { filter: saturate(0.82) brightness(0.96); }
   </style>
-<link href="https://inematds.github.io/hardnessai/curso/trilha2/modulo-2-4.html" hreflang="pt-BR" rel="alternate"/><link href="https://inematds.github.io/hardnessai/en/curso/trilha2/modulo-2-4.html" hreflang="en" rel="alternate"/><link href="https://inematds.github.io/hardnessai/es/curso/trilha2/modulo-2-4.html" hreflang="es" rel="alternate"/></head>
-<body class="bg-dark-900 text-neutral-100 min-h-screen"><div class="inema-lang" style="position:fixed;right:14px;bottom:14px;z-index:9999;display:flex;gap:2px;padding:4px;border-radius:10px;background:rgba(12,12,16,.82);border:1px solid rgba(226,162,59,.45);font:600 12px/1 Sora,Inter,system-ui,sans-serif;backdrop-filter:blur(8px)" translate="no"><a href="../../../curso/trilha2/modulo-2-4.html" hreflang="pt-BR" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">PT</a><a href="../../../en/curso/trilha2/modulo-2-4.html" hreflang="en" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">EN</a><a href="modulo-2-4.html" hreflang="es" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#1a1206;background:#E2A23B">ES</a></div>
+<link href="https://linnoff88-dev.github.io/ hreflang="pt-BR" rel="alternate"/><link href="https://linnoff88-dev.github.io/ hreflang="en" rel="alternate"/><link href="https://linnoff88-dev.github.io/ hreflang="es" rel="alternate"/></head>
+<body class="bg-dark-900 text-neutral-100 min-h-screen"><div class="ARCKHÉ-lang" style="position:fixed;right:14px;bottom:14px;z-index:9999;display:flex;gap:2px;padding:4px;border-radius:10px;background:rgba(12,12,16,.82);border:1px solid rgba(226,162,59,.45);font:600 12px/1 Sora,Inter,system-ui,sans-serif;backdrop-filter:blur(8px)" translate="no"><a href="../../../curso/trilha2/modulo-2-4.html" hreflang="pt-BR" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">PT</a><a href="../../../en/curso/trilha2/modulo-2-4.html" hreflang="en" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">EN</a><a href="modulo-2-4.html" hreflang="es" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#1a1206;background:#E2A23B">ES</a></div>
 <a class="sr-only focus:not-sr-only focus:absolute focus:z-50 focus:top-2 focus:left-2 focus:px-4 focus:py-2 focus:bg-dark-800 focus:text-blue-400 focus:rounded-lg" href="#conteudo">Saltar al contenido</a>
 <nav class="sticky top-0 z-50 bg-dark-900/95 backdrop-blur-sm border-b border-dark-600">
 <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -137,7 +137,7 @@
 <div class="flex items-center space-x-4">
 <a class="flex items-center space-x-2 text-yellow-400 hover:text-yellow-300" href="../../index.html"><span class="text-2xl">🏎️</span><span class="font-bold text-lg hidden sm:inline">HARNESS</span></a>
 <span class="text-neutral-600">|</span>
-<a class="text-sky-400 hover:text-sky-300 text-sm font-medium" href="https://inema.club" target="_blank">INEMA.CLUB</a>
+<a class="text-sky-400 hover:text-sky-300 text-sm font-medium" href="https://ARCKHÉ AI" target="_blank">ARCKHÉ AI</a>
 </div>
 <div class="flex items-center space-x-1 sm:space-x-2">
 <a class="px-3 py-1.5 rounded-lg text-sm font-semibold text-neutral-400 hover:text-emerald-400 hover:bg-emerald-500/10 transition-colors" href="../trilha1/index.html"><span class="sm:hidden">T1</span><span class="hidden sm:inline">Harness</span></a>
@@ -145,7 +145,7 @@
 <a class="px-3 py-1.5 rounded-lg text-sm font-semibold text-neutral-400 hover:text-purple-400 hover:bg-purple-500/10 transition-colors" href="../trilha3/index.html"><span class="sm:hidden">T3</span><span class="hidden sm:inline">Skills</span></a>
 <a class="px-3 py-1.5 rounded-lg text-sm font-semibold text-neutral-400 hover:text-amber-400 hover:bg-amber-500/10 transition-colors" href="../trilha4/index.html"><span class="sm:hidden">T4</span><span class="hidden sm:inline">Avanzado</span></a>
 <a class="px-3 py-1.5 rounded-lg text-sm font-semibold text-neutral-400 hover:text-teal-400 hover:bg-teal-500/10 transition-colors" href="../trilha5/index.html"><span class="sm:hidden">T5</span><span class="hidden sm:inline">Soluciones</span></a>
-<button class="hidden sm:inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg text-sm text-neutral-300 hover:text-neutral-100 hover:bg-dark-700 transition-colors ml-1" data-inema-journey-open="" type="button"><span aria-hidden="true">◷</span><span>Mi recorrido</span><span aria-hidden="true" class="inema-journey-badge hidden"></span></button>
+<button class="hidden sm:inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg text-sm text-neutral-300 hover:text-neutral-100 hover:bg-dark-700 transition-colors ml-1" data-ARCKHÉ-journey-open="" type="button"><span aria-hidden="true">◷</span><span>Mi recorrido</span><span aria-hidden="true" class="ARCKHÉ-journey-badge hidden"></span></button>
 <button aria-label="Cambiar tema" class="p-2 rounded-lg bg-dark-700 hover:bg-dark-600 transition-colors ml-1" id="theme-toggle">
 <svg class="hidden w-5 h-5 text-neutral-300" fill="currentColor" id="theme-toggle-dark-icon" viewbox="0 0 20 20"><path d="M17.293 13.293A8 8 0 016.707 2.707a8.001 8.001 0 1010.586 10.586z"></path></svg>
 <svg class="hidden w-5 h-5 text-neutral-300" fill="currentColor" id="theme-toggle-light-icon" viewbox="0 0 20 20"><path clip-rule="evenodd" d="M10 2a1 1 0 011 1v1a1 1 0 11-2 0V3a1 1 0 011-1zm4 8a4 4 0 11-8 0 4 4 0 018 0zm-.464 4.95l.707.707a1 1 0 001.414-1.414l-.707-.707a1 1 0 00-1.414 1.414zm2.12-10.607a1 1 0 010 1.414l-.706.707a1 1 0 11-1.414-1.414l.707-.707a1 1 0 011.414 0zM17 11a1 1 0 100-2h-1a1 1 0 100 2h1zm-7 4a1 1 0 011 1v1a1 1 0 11-2 0v-1a1 1 0 011-1zM5.05 6.464A1 1 0 106.465 5.05l-.708-.707a1 1 0 00-1.414 1.414l.707.707zm1.414 8.486l-.707.707a1 1 0 01-1.414-1.414l.707-.707a1 1 0 011.414 1.414zM4 11a1 1 0 100-2H3a1 1 0 000 2h1z" fill-rule="evenodd"></path></svg>
@@ -173,28 +173,28 @@
 <div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600"><div class="text-xl font-bold text-blue-400">Práctica</div><div class="text-xs text-neutral-400">Tipo</div></div>
 </div>
 <div class="mt-6 max-w-2xl">
-<div aria-label="Progreso del módulo 2.4" aria-valuemax="100" aria-valuemin="0" class="inema-meter flex items-center gap-3" data-inema-meter="modulo:2-4" role="progressbar">
+<div aria-label="Progreso del módulo 2.4" aria-valuemax="100" aria-valuemin="0" class="ARCKHÉ-meter flex items-center gap-3" data-ARCKHÉ-meter="modulo:2-4" role="progressbar">
 <span class="text-sm text-neutral-400">Progreso:</span>
-<span class="inema-meter-pct text-blue-400 font-bold text-sm">0%</span>
-<span class="inema-meter-count text-xs text-neutral-500">0 de 6</span>
+<span class="ARCKHÉ-meter-pct text-blue-400 font-bold text-sm">0%</span>
+<span class="ARCKHÉ-meter-count text-xs text-neutral-500">0 de 6</span>
 </div>
 </div>
 </div>
 </header>
 <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
 <div class="lg:grid lg:grid-cols-[230px_1fr] lg:gap-10">
-<nav aria-label="Índice de la página" class="hidden lg:block sticky top-24 self-start" data-inema-toc="">
-<p class="text-sm text-neutral-400 mb-3">Sección <span class="inema-toc-pos">1</span> de <span class="inema-toc-total">6</span></p>
+<nav aria-label="Índice de la página" class="hidden lg:block sticky top-24 self-start" data-ARCKHÉ-toc="">
+<p class="text-sm text-neutral-400 mb-3">Sección <span class="ARCKHÉ-toc-pos">1</span> de <span class="ARCKHÉ-toc-total">6</span></p>
 <ul class="space-y-1 text-sm">
-<li><a class="inema-toc-link block px-3 py-1.5 rounded-lg text-neutral-400 hover:text-blue-400 hover:bg-blue-500/10" href="#topico-1">1. Diseñar las partes difíciles</a></li>
-<li><a class="inema-toc-link block px-3 py-1.5 rounded-lg text-neutral-400 hover:text-blue-400 hover:bg-blue-500/10" href="#topico-2">2. Alcance claro</a></li>
-<li><a class="inema-toc-link block px-3 py-1.5 rounded-lg text-neutral-400 hover:text-blue-400 hover:bg-blue-500/10" href="#topico-3">3. Interfaces entre módulos</a></li>
-<li><a class="inema-toc-link block px-3 py-1.5 rounded-lg text-neutral-400 hover:text-blue-400 hover:bg-blue-500/10" href="#topico-4">4. Pruebas y escenarios</a></li>
-<li><a class="inema-toc-link block px-3 py-1.5 rounded-lg text-neutral-400 hover:text-blue-400 hover:bg-blue-500/10" href="#topico-5">5. Documentación suficiente</a></li>
-<li><a class="inema-toc-link block px-3 py-1.5 rounded-lg text-neutral-400 hover:text-blue-400 hover:bg-blue-500/10" href="#topico-6">6. Delegar como a un junior</a></li>
+<li><a class="ARCKHÉ-toc-link block px-3 py-1.5 rounded-lg text-neutral-400 hover:text-blue-400 hover:bg-blue-500/10" href="#topico-1">1. Diseñar las partes difíciles</a></li>
+<li><a class="ARCKHÉ-toc-link block px-3 py-1.5 rounded-lg text-neutral-400 hover:text-blue-400 hover:bg-blue-500/10" href="#topico-2">2. Alcance claro</a></li>
+<li><a class="ARCKHÉ-toc-link block px-3 py-1.5 rounded-lg text-neutral-400 hover:text-blue-400 hover:bg-blue-500/10" href="#topico-3">3. Interfaces entre módulos</a></li>
+<li><a class="ARCKHÉ-toc-link block px-3 py-1.5 rounded-lg text-neutral-400 hover:text-blue-400 hover:bg-blue-500/10" href="#topico-4">4. Pruebas y escenarios</a></li>
+<li><a class="ARCKHÉ-toc-link block px-3 py-1.5 rounded-lg text-neutral-400 hover:text-blue-400 hover:bg-blue-500/10" href="#topico-5">5. Documentación suficiente</a></li>
+<li><a class="ARCKHÉ-toc-link block px-3 py-1.5 rounded-lg text-neutral-400 hover:text-blue-400 hover:bg-blue-500/10" href="#topico-6">6. Delegar como a un junior</a></li>
 </ul>
 </nav>
-<main class="inema-prose min-w-0" id="conteudo">
+<main class="ARCKHÉ-prose min-w-0" id="conteudo">
 <!-- GLOSSÁRIO VIVO -->
 <div class="bg-dark-800 border border-blue-500/30 rounded-xl p-6 mb-12">
 <h2 class="text-lg font-bold text-blue-400 mb-2 flex items-center"><span class="mr-2">📖</span> Glosario vivo (lee antes — vuelve siempre que lo necesites)</h2>
@@ -211,16 +211,16 @@
 </div>
 </div>
 <!-- TÓPICO 1 -->
-<section class="mb-16" data-inema-topic="modulo-2-4#topico-1" id="topico-1">
+<section class="mb-16" data-ARCKHÉ-topic="modulo-2-4#topico-1" id="topico-1">
 <div class="flex items-center justify-between gap-4 mb-6">
 <div class="flex items-center space-x-4"><span class="flex items-center justify-center w-12 h-12 rounded-full bg-blue-500/20 text-blue-400 font-bold text-xl flex-shrink-0">1</span><h2 class="text-2xl font-bold">🧩 Diseñar las partes difíciles</h2></div>
-<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm flex-shrink-0" data-inema-doubt-toggle="" title="Marcar una duda en este tema" type="button"><span aria-hidden="true">?</span><span class="hidden sm:inline">Tengo una duda</span></button>
+<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm flex-shrink-0" data-ARCKHÉ-doubt-toggle="" title="Marcar una duda en este tema" type="button"><span aria-hidden="true">?</span><span class="hidden sm:inline">Tengo una duda</span></button>
 </div>
 <div class="bg-primary/10 border border-primary/30 rounded-xl p-5 mb-6">
 <p class="text-neutral-200"><strong class="text-primary">🧠 Imagínalo así:</strong> un arquitecto contrata albañiles rápidos y fuertes. Pero no les dice "construyan una casa" y desaparece — él <em>dibuja el plano</em> primero, resolviendo los cimientos y la estructura difícil sobre el papel. Los albañiles levantan las paredes. Con la IA es igual: tú diseñas las partes difíciles; la IA construye el resto.</p>
 </div>
-<p class="text-neutral-300 mb-4 leading-relaxed" data-inema-block="m2-4-t1-p1">Pocock hace una afirmación que lo destraba todo: <em>"la programación estratégica no cambió con la IA: solo cambiamos delegar en juniors por delegar en la IA."</em> Es decir, <span class="termo" title="Entregarle una tarea a otra persona para que la ejecute en vez de hacerla tú mismo.">delegar</span> siempre fue la habilidad del programador sénior, y sigue igual. Lo único que cambió fue <em>para quién</em> tú delegas. Y la primera regla para delegar bien es: <strong class="text-blue-400">dibuja las partes difíciles primero</strong> — tú, como persona, antes de soltar la tarea.</p>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m2-4-t1-p2">¿Por qué? Porque la IA, como un <span class="termo" title="Programador principiante: rápido y entusiasmado, pero necesita instrucciones claras.">junior</span>, es excelente ejecutando una decisión ya tomada y pésima para <em>tomar</em> la decisión difícil por sí sola. Las «partes difíciles» son las decisiones de arquitectura: cómo estructurar los datos, qué enfoque usar, dónde están los riesgos. Si te saltas esto y dices «resuelve el problema X», la IA inventará cualquier solución — quizá plausible en la superficie, pero frágil. La <strong>error común</strong> aquí es confundir velocidad con delegación: pasarle un problema mal pensado a la IA y creer que «ella va a pensar por mí». No va a pensar <em>estratégicamente</em> por ti: ese es justamente el trabajo que te quedó por hacer.</p>
+<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHÉ-block="m2-4-t1-p1">Pocock hace una afirmación que lo destraba todo: <em>"la programación estratégica no cambió con la IA: solo cambiamos delegar en juniors por delegar en la IA."</em> Es decir, <span class="termo" title="Entregarle una tarea a otra persona para que la ejecute en vez de hacerla tú mismo.">delegar</span> siempre fue la habilidad del programador sénior, y sigue igual. Lo único que cambió fue <em>para quién</em> tú delegas. Y la primera regla para delegar bien es: <strong class="text-blue-400">dibuja las partes difíciles primero</strong> — tú, como persona, antes de soltar la tarea.</p>
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m2-4-t1-p2">¿Por qué? Porque la IA, como un <span class="termo" title="Programador principiante: rápido y entusiasmado, pero necesita instrucciones claras.">junior</span>, es excelente ejecutando una decisión ya tomada y pésima para <em>tomar</em> la decisión difícil por sí sola. Las «partes difíciles» son las decisiones de arquitectura: cómo estructurar los datos, qué enfoque usar, dónde están los riesgos. Si te saltas esto y dices «resuelve el problema X», la IA inventará cualquier solución — quizá plausible en la superficie, pero frágil. La <strong>error común</strong> aquí es confundir velocidad con delegación: pasarle un problema mal pensado a la IA y creer que «ella va a pensar por mí». No va a pensar <em>estratégicamente</em> por ti: ese es justamente el trabajo que te quedó por hacer.</p>
 <div class="rounded-2xl border border-blue-500/30 bg-dark-900/40 p-3 sm:p-4 mb-6 overflow-hidden">
 <svg aria-label="El humano diseña las partes difíciles (plano/arquitectura) y la IA ejecuta las fáciles (construcción)" class="w-full h-auto" role="img" viewbox="0 0 1000 250">
 <defs>
@@ -258,20 +258,20 @@
 <p class="text-sm text-neutral-300 mt-3">Pocock dice que <em>"AI has basically eaten tactical programming"</em> — las tareas del día a día de escribir sintaxis, la IA las hace mejor y más barato. Pero lo estratégico (cómo debe ser el sistema, cómo dividir las tareas) sigue siendo humano. Diseñar las partes difíciles es pura estrategia: es exactamente el trabajo que la IA <em>no</em> comió, y por eso es donde más vale tu hora.</p>
 </details>
 <div class="flex justify-start mt-6">
-<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-blue-500/20 border border-blue-500/30 text-blue-400 hover:bg-blue-500/30 transition-colors" data-inema-read-toggle="" type="button"><span aria-hidden="true" class="inema-read-icon">○</span><span class="inema-read-label">Marcar como leído</span></button>
+<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-blue-500/20 border border-blue-500/30 text-blue-400 hover:bg-blue-500/30 transition-colors" data-ARCKHÉ-read-toggle="" type="button"><span aria-hidden="true" class="ARCKHÉ-read-icon">○</span><span class="ARCKHÉ-read-label">Marcar como leído</span></button>
 </div>
 </section>
 <!-- TÓPICO 2 -->
-<section class="mb-16" data-inema-topic="modulo-2-4#topico-2" id="topico-2">
+<section class="mb-16" data-ARCKHÉ-topic="modulo-2-4#topico-2" id="topico-2">
 <div class="flex items-center justify-between gap-4 mb-6">
 <div class="flex items-center space-x-4"><span class="flex items-center justify-center w-12 h-12 rounded-full bg-blue-500/20 text-blue-400 font-bold text-xl flex-shrink-0">2</span><h2 class="text-2xl font-bold">✂️ Alcance claro</h2></div>
-<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm flex-shrink-0" data-inema-doubt-toggle="" title="Marcar una duda en este tema" type="button"><span aria-hidden="true">?</span><span class="hidden sm:inline">Tengo una duda</span></button>
+<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm flex-shrink-0" data-ARCKHÉ-doubt-toggle="" title="Marcar una duda en este tema" type="button"><span aria-hidden="true">?</span><span class="hidden sm:inline">Tengo una duda</span></button>
 </div>
 <div class="bg-primary/10 border border-primary/30 rounded-xl p-5 mb-6">
 <p class="text-neutral-200"><strong class="text-primary">🧠 Imagínalo así:</strong> pedirle a un pasante «organiza la oficina» es vago: puede pasarse el día entero haciendo algo equivocado. Pedirle «etiqueta y archiva estas 30 carpetas en orden alfabético antes de las 17 h» tiene <em>alcance</em>. El segundo pedido siempre sale mejor, con IA o con personas.</p>
 </div>
-<p class="text-neutral-300 mb-4 leading-relaxed" data-inema-block="m2-4-t2-p1">La segunda palanca de Pocock es <strong class="text-blue-400">definir muy bien el alcance de las tareas</strong>. <span class="termo" title="Los límites de la tarea: qué incluye y qué NO incluye.">Alcance</span> es el recorte: lo que incluye la tarea, lo que excluye y cuál es su tamaño. Una tarea con un alcance claro tiene un comienzo, un desarrollo y un final definidos: la IA sabe exactamente cuándo terminó y no se «va por las ramas» hacia áreas que no pediste.</p>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m2-4-t2-p2">¿Por qué esto importa tanto con la IA? Porque un junior rápido con un alcance impreciso es peligroso: hace <em>mucha</em> algo, rápido, y buena parte fuera de objetivo. Las tareas demasiado grandes también agotan la memoria de trabajo de la IA (el <span class="termo" title="La ventana de contexto: cuánto puede «recordar» la IA de una vez. Lo vimos en la Ruta 1.">context window</span>) y pierde el hilo. La regla práctica: divide las tareas en partes pequeñas y verificables, con un criterio explícito de "listo". El <strong>error común</strong> es el pedido cajón de sastre («refactoriza todo el sistema»): sin alcance ni criterio de éxito, la IA entrega un montón de cambios que ni siquiera puedes revisar.</p>
+<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHÉ-block="m2-4-t2-p1">La segunda palanca de Pocock es <strong class="text-blue-400">definir muy bien el alcance de las tareas</strong>. <span class="termo" title="Los límites de la tarea: qué incluye y qué NO incluye.">Alcance</span> es el recorte: lo que incluye la tarea, lo que excluye y cuál es su tamaño. Una tarea con un alcance claro tiene un comienzo, un desarrollo y un final definidos: la IA sabe exactamente cuándo terminó y no se «va por las ramas» hacia áreas que no pediste.</p>
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m2-4-t2-p2">¿Por qué esto importa tanto con la IA? Porque un junior rápido con un alcance impreciso es peligroso: hace <em>mucha</em> algo, rápido, y buena parte fuera de objetivo. Las tareas demasiado grandes también agotan la memoria de trabajo de la IA (el <span class="termo" title="La ventana de contexto: cuánto puede «recordar» la IA de una vez. Lo vimos en la Ruta 1.">context window</span>) y pierde el hilo. La regla práctica: divide las tareas en partes pequeñas y verificables, con un criterio explícito de "listo". El <strong>error común</strong> es el pedido cajón de sastre («refactoriza todo el sistema»): sin alcance ni criterio de éxito, la IA entrega un montón de cambios que ni siquiera puedes revisar.</p>
 <div class="rounded-2xl border border-blue-500/30 bg-dark-900/40 p-3 sm:p-4 mb-6 overflow-hidden">
 <svg aria-label="Comparación: tarea vaga y enorme frente a tarea de alcance claro y pequeño" class="w-full h-auto" role="img" viewbox="0 0 1000 230">
 <defs>
@@ -292,29 +292,29 @@
 <text fill="#9fc2f0" font-family="Inter,sans-serif" font-size="12" text-anchor="middle" x="750" y="160">→ pequeño · verificable · con un resultado claro</text>
 </svg>
 </div>
-<div class="inema-check mb-6 bg-dark-800 border border-dark-600 rounded-xl p-6" data-inema-check="modulo-2-4#q1">
+<div class="ARCKHÉ-check mb-6 bg-dark-800 border border-dark-600 rounded-xl p-6" data-ARCKHÉ-check="modulo-2-4#q1">
 <p class="font-medium mb-4">Recuperación rápida: ¿cuál de estas solicitudes tiene un alcance claro?</p>
-<div class="inema-check-options space-y-2">
-<button class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm" data-inema-check-option="0" type="button">"Mejora la app."</button>
-<button class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm" data-inema-check-option="1" type="button">"Agrega un botón 'olvidé mi contraseña' en la pantalla de inicio de sesión, que envíe un correo electrónico, con una prueba que cubra el caso de un correo inexistente."</button>
-<button class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm" data-inema-check-option="2" type="button">"Haz que todo quede bien."</button>
+<div class="ARCKHÉ-check-options space-y-2">
+<button class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm" data-ARCKHÉ-check-option="0" type="button">"Mejora la app."</button>
+<button class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm" data-ARCKHÉ-check-option="1" type="button">"Agrega un botón 'olvidé mi contraseña' en la pantalla de inicio de sesión, que envíe un correo electrónico, con una prueba que cubra el caso de un correo inexistente."</button>
+<button class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm" data-ARCKHÉ-check-option="2" type="button">"Haz que todo quede bien."</button>
 </div>
-<div aria-live="polite" class="mt-4 text-sm" data-inema-check-feedback="" role="status"></div>
+<div aria-live="polite" class="mt-4 text-sm" data-ARCKHÉ-check-feedback="" role="status"></div>
 </div>
 <div class="bg-dark-800/60 border-l-4 border-blue-500 rounded-r-lg p-4 mb-6"><p class="text-sm text-neutral-300"><strong class="text-blue-400">En 1 frase:</strong> tarea pequeña, con límites y criterio de «lista» = la IA acierta; pedido tipo cajón de sastre = la IA se pierde.</p></div>
 <div class="flex justify-start mt-6">
-<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-blue-500/20 border border-blue-500/30 text-blue-400 hover:bg-blue-500/30 transition-colors" data-inema-read-toggle="" type="button"><span aria-hidden="true" class="inema-read-icon">○</span><span class="inema-read-label">Marcar como leído</span></button>
+<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-blue-500/20 border border-blue-500/30 text-blue-400 hover:bg-blue-500/30 transition-colors" data-ARCKHÉ-read-toggle="" type="button"><span aria-hidden="true" class="ARCKHÉ-read-icon">○</span><span class="ARCKHÉ-read-label">Marcar como leído</span></button>
 </div>
 </section>
 <!-- TÓPICO 3 -->
-<section class="mb-16" data-inema-topic="modulo-2-4#topico-3" id="topico-3">
+<section class="mb-16" data-ARCKHÉ-topic="modulo-2-4#topico-3" id="topico-3">
 <div class="flex items-center justify-between gap-4 mb-6">
 <div class="flex items-center space-x-4"><span class="flex items-center justify-center w-12 h-12 rounded-full bg-blue-500/20 text-blue-400 font-bold text-xl flex-shrink-0">3</span><h2 class="text-2xl font-bold">🔌 Interfaces entre módulos</h2></div>
-<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm flex-shrink-0" data-inema-doubt-toggle="" title="Marcar una duda en este tema" type="button"><span aria-hidden="true">?</span><span class="hidden sm:inline">Tengo una duda</span></button>
+<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm flex-shrink-0" data-ARCKHÉ-doubt-toggle="" title="Marcar una duda en este tema" type="button"><span aria-hidden="true">?</span><span class="hidden sm:inline">Tengo una duda</span></button>
 </div>
 <div class="bg-primary/10 border border-primary/30 rounded-xl p-5 mb-6"><p class="text-neutral-200"><strong class="text-primary">🧠 Imagínalo así:</strong> un tomacorriente y un enchufe. No importa quién fabricó la plancha o quién instaló el cableado de la casa: si ambos respetan el estándar del tomacorriente, encajan. La <em>interfaz</em> es el enchufe: el contrato que permite que dos partes desarrolladas por separado funcionen juntas.</p></div>
-<p class="text-neutral-300 mb-4 leading-relaxed" data-inema-block="m2-4-t3-p1">Tercera palanca: <strong class="text-blue-400">pensar en las interfaces entre módulos</strong>. Un <span class="termo" title="Una parte del sistema con una sola responsabilidad.">módulo</span> es una parte del sistema con una sola responsabilidad (el módulo de pagos, el de correo electrónico, el de inicio de sesión). La <span class="termo" title="El contrato entre dos módulos: qué datos entran y qué datos salen.">interfaz</span> es el contrato entre ellos: cómo uno llama al otro, qué recibe y qué devuelve.</p>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m2-4-t3-p2">Esto es lo que hace que la delegación <em>escalable</em>. Si defines la interfaz primero, puedes asignar cada módulo a una «instancia» diferente de la IA (o a distintos desarrolladores júnior) y trabajan en paralelo sin estorbarse, porque cada una solo necesita respetar el contrato, no conocer los detalles internos de la otra. Es el mismo principio que permite a una fábrica ensamblar piezas por separado que luego encajan. El <strong>error común</strong>: dejar las interfaces implícitas. Entonces la IA del módulo A «supone» un formato, la del módulo B supone otro y, al juntarlos, nada encaja: el famoso «funcionaba en mi parte».</p>
+<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHÉ-block="m2-4-t3-p1">Tercera palanca: <strong class="text-blue-400">pensar en las interfaces entre módulos</strong>. Un <span class="termo" title="Una parte del sistema con una sola responsabilidad.">módulo</span> es una parte del sistema con una sola responsabilidad (el módulo de pagos, el de correo electrónico, el de inicio de sesión). La <span class="termo" title="El contrato entre dos módulos: qué datos entran y qué datos salen.">interfaz</span> es el contrato entre ellos: cómo uno llama al otro, qué recibe y qué devuelve.</p>
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m2-4-t3-p2">Esto es lo que hace que la delegación <em>escalable</em>. Si defines la interfaz primero, puedes asignar cada módulo a una «instancia» diferente de la IA (o a distintos desarrolladores júnior) y trabajan en paralelo sin estorbarse, porque cada una solo necesita respetar el contrato, no conocer los detalles internos de la otra. Es el mismo principio que permite a una fábrica ensamblar piezas por separado que luego encajan. El <strong>error común</strong>: dejar las interfaces implícitas. Entonces la IA del módulo A «supone» un formato, la del módulo B supone otro y, al juntarlos, nada encaja: el famoso «funcionaba en mi parte».</p>
 <div class="rounded-2xl border border-blue-500/30 bg-dark-900/40 p-3 sm:p-4 mb-6 overflow-hidden">
 <svg aria-label="Dos módulos conectados por una interfaz central que define el contrato de datos entre ellos" class="w-full h-auto" role="img" viewbox="0 0 1000 220">
 <defs>
@@ -340,18 +340,18 @@
 <img alt="Ilustración: piezas modulares que encajan mediante conectores luminosos estandarizados" class="w-full h-auto rounded-xl mb-6" loading="lazy" src="../../../curso/trilha2/assets/img/m2-4-2.png"/>
 <div class="bg-dark-800/60 border-l-4 border-blue-500 rounded-r-lg p-4 mb-6"><p class="text-sm text-neutral-300"><strong class="text-blue-400">En 1 frase:</strong> define el «contrato» (interfaz) entre las partes y la IA puede construir cada parte por su cuenta, en paralelo.</p></div>
 <div class="flex justify-start mt-6">
-<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-blue-500/20 border border-blue-500/30 text-blue-400 hover:bg-blue-500/30 transition-colors" data-inema-read-toggle="" type="button"><span aria-hidden="true" class="inema-read-icon">○</span><span class="inema-read-label">Marcar como leído</span></button>
+<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-blue-500/20 border border-blue-500/30 text-blue-400 hover:bg-blue-500/30 transition-colors" data-ARCKHÉ-read-toggle="" type="button"><span aria-hidden="true" class="ARCKHÉ-read-icon">○</span><span class="ARCKHÉ-read-label">Marcar como leído</span></button>
 </div>
 </section>
 <!-- TÓPICO 4 -->
-<section class="mb-16" data-inema-topic="modulo-2-4#topico-4" id="topico-4">
+<section class="mb-16" data-ARCKHÉ-topic="modulo-2-4#topico-4" id="topico-4">
 <div class="flex items-center justify-between gap-4 mb-6">
 <div class="flex items-center space-x-4"><span class="flex items-center justify-center w-12 h-12 rounded-full bg-blue-500/20 text-blue-400 font-bold text-xl flex-shrink-0">4</span><h2 class="text-2xl font-bold">🧪 Pruebas y escenarios</h2></div>
-<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm flex-shrink-0" data-inema-doubt-toggle="" title="Marcar una duda en este tema" type="button"><span aria-hidden="true">?</span><span class="hidden sm:inline">Tengo una duda</span></button>
+<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm flex-shrink-0" data-ARCKHÉ-doubt-toggle="" title="Marcar una duda en este tema" type="button"><span aria-hidden="true">?</span><span class="hidden sm:inline">Tengo una duda</span></button>
 </div>
 <div class="bg-primary/10 border border-primary/30 rounded-xl p-5 mb-6"><p class="text-neutral-200"><strong class="text-primary">🧠 Imagínalo así:</strong> tú le das al junior una lista de verificación antes de que entregue: "¿lo probaste con el nombre en blanco? ¿con edad negativa? ¿si se cae Internet?". Esa lista es lo que separa "parece funcionar" de "realmente funciona". La IA necesita la misma lista.</p></div>
-<p class="text-neutral-300 mb-4 leading-relaxed" data-inema-block="m2-4-t4-p1">Cuarta palanca: <strong class="text-blue-400">pensar en pruebas y escenarios</strong>. Un <span class="termo" title="Código que verifica por sí solo si otro código hace lo que debería.">prueba</span> es un pequeño código que se ejecuta y dice "pasó" o "falló". Los <span class="termo" title="Situaciones fuera de lo común que pueden romper el código: campo vacío, número negativo, se cayó internet.">escenarios (casos límite)</span> son las situaciones fuera de lo común que suelen romperlo todo. Pensar en esos escenarios <em>a la hora de delegar</em> es la mitad del diseño, porque ahí está la mayoría de los bugs.</p>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m2-4-t4-p2">Las pruebas tienen un papel especial cuando delegas en la IA: son el <strong>barrera automática de calidad</strong>. Si entregas la tarea junto con pruebas (o le pides a la IA que escriba primero las pruebas), la propia IA puede ejecutarlas y saber si acertó, sin depender de que revises cada línea. Así se cierra el ciclo: la IA ejecuta, prueba, corrige y repite. El <strong>error común</strong> es delegar solo el «camino feliz» y olvidarse de los escenarios malos; la IA, como alguien júnior, entregará felizmente algo que solo funciona en el caso ideal y falla al primer campo vacío de un usuario real.</p>
+<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHÉ-block="m2-4-t4-p1">Cuarta palanca: <strong class="text-blue-400">pensar en pruebas y escenarios</strong>. Un <span class="termo" title="Código que verifica por sí solo si otro código hace lo que debería.">prueba</span> es un pequeño código que se ejecuta y dice "pasó" o "falló". Los <span class="termo" title="Situaciones fuera de lo común que pueden romper el código: campo vacío, número negativo, se cayó internet.">escenarios (casos límite)</span> son las situaciones fuera de lo común que suelen romperlo todo. Pensar en esos escenarios <em>a la hora de delegar</em> es la mitad del diseño, porque ahí está la mayoría de los bugs.</p>
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m2-4-t4-p2">Las pruebas tienen un papel especial cuando delegas en la IA: son el <strong>barrera automática de calidad</strong>. Si entregas la tarea junto con pruebas (o le pides a la IA que escriba primero las pruebas), la propia IA puede ejecutarlas y saber si acertó, sin depender de que revises cada línea. Así se cierra el ciclo: la IA ejecuta, prueba, corrige y repite. El <strong>error común</strong> es delegar solo el «camino feliz» y olvidarse de los escenarios malos; la IA, como alguien júnior, entregará felizmente algo que solo funciona en el caso ideal y falla al primer campo vacío de un usuario real.</p>
 <div class="bg-blue-900/20 border border-blue-500/30 rounded-xl p-6 mb-6">
 <h3 class="font-semibold text-blue-400 mb-3">🔬 Ejemplo resuelto: delegando una función de registro</h3>
 <p class="text-neutral-300 text-sm mb-3">Tarea: "crear la función que registra a un usuario". Mira la diferencia entre delegar con y sin escenarios:</p>
@@ -363,18 +363,18 @@
 </div>
 <div class="bg-dark-800/60 border-l-4 border-blue-500 rounded-r-lg p-4 mb-6"><p class="text-sm text-neutral-300"><strong class="text-blue-400">En 1 frase:</strong> entrega los escenarios y las pruebas junto con la tarea: se convierten en la puerta de calidad que la IA usa por sí sola.</p></div>
 <div class="flex justify-start mt-6">
-<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-blue-500/20 border border-blue-500/30 text-blue-400 hover:bg-blue-500/30 transition-colors" data-inema-read-toggle="" type="button"><span aria-hidden="true" class="inema-read-icon">○</span><span class="inema-read-label">Marcar como leído</span></button>
+<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-blue-500/20 border border-blue-500/30 text-blue-400 hover:bg-blue-500/30 transition-colors" data-ARCKHÉ-read-toggle="" type="button"><span aria-hidden="true" class="ARCKHÉ-read-icon">○</span><span class="ARCKHÉ-read-label">Marcar como leído</span></button>
 </div>
 </section>
 <!-- TÓPICO 5 -->
-<section class="mb-16" data-inema-topic="modulo-2-4#topico-5" id="topico-5">
+<section class="mb-16" data-ARCKHÉ-topic="modulo-2-4#topico-5" id="topico-5">
 <div class="flex items-center justify-between gap-4 mb-6">
 <div class="flex items-center space-x-4"><span class="flex items-center justify-center w-12 h-12 rounded-full bg-blue-500/20 text-blue-400 font-bold text-xl flex-shrink-0">5</span><h2 class="text-2xl font-bold">🗺️ Documentación suficiente</h2></div>
-<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm flex-shrink-0" data-inema-doubt-toggle="" title="Marcar una duda en este tema" type="button"><span aria-hidden="true">?</span><span class="hidden sm:inline">Tengo una duda</span></button>
+<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm flex-shrink-0" data-ARCKHÉ-doubt-toggle="" title="Marcar una duda en este tema" type="button"><span aria-hidden="true">?</span><span class="hidden sm:inline">Tengo una duda</span></button>
 </div>
 <div class="bg-primary/10 border border-primary/30 rounded-xl p-5 mb-6"><p class="text-neutral-200"><strong class="text-primary">🧠 Imagínalo así:</strong> un mapa del tesoro no describe cada grano de arena: marca dónde cavar. La documentación suficiente es el mapa: señala a la IA los lugares correctos del proyecto, sin convertirse en una novela que nadie lee.</p></div>
-<p class="text-neutral-300 mb-4 leading-relaxed" data-inema-block="m2-4-t5-p1">Quinta palanca: <strong class="text-blue-400">documentación suficiente</strong>. Pocock es preciso con la palabra: no es documentación <em>exhaustiva</em>, es documentación <em>suficiente</em> "para guiar a IA hacia los lugares correctos". La diferencia es enorme: nadie mantiene demasiada documentación (y se vuelve obsoleta, y miente); muy poca documentación hace que la IA tenga que adivinar. El punto justo es lo mínimo necesario para orientarla.</p>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m2-4-t5-p2">En la práctica, esto casi siempre se convierte en un archivo de contexto en la raíz del proyecto (lo verás a fondo en la Trilha 3, con las <span class="termo" title="Procedimientos reutilizables guardados para que la IA los siga siempre de la misma manera. Tema de la Trilha 3.">skills</span>). Describe la arquitectura a grandes rasgos, dónde está cada cosa y los patrones del proyecto. Es como dejarle notas al nuevo: "los componentes están en /src/ui, las pruebas van junto al archivo, siempre ejecuta el lint antes de hacer commit". El <strong>error común</strong> es tratar la documentación como un favor para "otra persona", cuando, con IA, es una palanca de productividad <em>tu</em>: cada nota bien ubicada ahorra diez idas y vueltas.</p>
+<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHÉ-block="m2-4-t5-p1">Quinta palanca: <strong class="text-blue-400">documentación suficiente</strong>. Pocock es preciso con la palabra: no es documentación <em>exhaustiva</em>, es documentación <em>suficiente</em> "para guiar a IA hacia los lugares correctos". La diferencia es enorme: nadie mantiene demasiada documentación (y se vuelve obsoleta, y miente); muy poca documentación hace que la IA tenga que adivinar. El punto justo es lo mínimo necesario para orientarla.</p>
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m2-4-t5-p2">En la práctica, esto casi siempre se convierte en un archivo de contexto en la raíz del proyecto (lo verás a fondo en la Trilha 3, con las <span class="termo" title="Procedimientos reutilizables guardados para que la IA los siga siempre de la misma manera. Tema de la Trilha 3.">skills</span>). Describe la arquitectura a grandes rasgos, dónde está cada cosa y los patrones del proyecto. Es como dejarle notas al nuevo: "los componentes están en /src/ui, las pruebas van junto al archivo, siempre ejecuta el lint antes de hacer commit". El <strong>error común</strong> es tratar la documentación como un favor para "otra persona", cuando, con IA, es una palanca de productividad <em>tu</em>: cada nota bien ubicada ahorra diez idas y vueltas.</p>
 <div class="rounded-2xl border border-blue-500/30 bg-dark-900/40 p-3 sm:p-4 mb-6 overflow-hidden">
 <svg aria-label="Gráfico en U: documentar poco y documentar demasiado son malos; el punto suficiente en el medio es el ideal" class="w-full h-auto" role="img" viewbox="0 0 1000 210">
 <defs>
@@ -396,18 +396,18 @@
 <img alt="Ilustración: un mapa luminoso que marca puntos clave de un proyecto, en vez de abarcarlo todo" class="w-full h-auto rounded-xl mb-6" loading="lazy" src="../../../curso/trilha2/assets/img/m2-4-3.png"/>
 <div class="bg-dark-800/60 border-l-4 border-blue-500 rounded-r-lg p-4 mb-6"><p class="text-sm text-neutral-300"><strong class="text-blue-400">En 1 frase:</strong> no documentes todo — documenta lo suficiente para guiar a la IA a los lugares correctos.</p></div>
 <div class="flex justify-start mt-6">
-<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-blue-500/20 border border-blue-500/30 text-blue-400 hover:bg-blue-500/30 transition-colors" data-inema-read-toggle="" type="button"><span aria-hidden="true" class="inema-read-icon">○</span><span class="inema-read-label">Marcar como leído</span></button>
+<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-blue-500/20 border border-blue-500/30 text-blue-400 hover:bg-blue-500/30 transition-colors" data-ARCKHÉ-read-toggle="" type="button"><span aria-hidden="true" class="ARCKHÉ-read-icon">○</span><span class="ARCKHÉ-read-label">Marcar como leído</span></button>
 </div>
 </section>
 <!-- TÓPICO 6 -->
-<section class="mb-16" data-inema-topic="modulo-2-4#topico-6" id="topico-6">
+<section class="mb-16" data-ARCKHÉ-topic="modulo-2-4#topico-6" id="topico-6">
 <div class="flex items-center justify-between gap-4 mb-6">
 <div class="flex items-center space-x-4"><span class="flex items-center justify-center w-12 h-12 rounded-full bg-blue-500/20 text-blue-400 font-bold text-xl flex-shrink-0">6</span><h2 class="text-2xl font-bold">🧑‍🎓 Delegar como a un junior</h2></div>
-<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm flex-shrink-0" data-inema-doubt-toggle="" title="Marcar una duda en este tema" type="button"><span aria-hidden="true">?</span><span class="hidden sm:inline">Tengo una duda</span></button>
+<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm flex-shrink-0" data-ARCKHÉ-doubt-toggle="" title="Marcar una duda en este tema" type="button"><span aria-hidden="true">?</span><span class="hidden sm:inline">Tengo una duda</span></button>
 </div>
 <div class="bg-primary/10 border border-primary/30 rounded-xl p-5 mb-6"><p class="text-neutral-200"><strong class="text-primary">🧠 Imagínalo así:</strong> un gerente con experiencia sabe exactamente cómo asignarle una tarea al pasante: contexto, límites, qué verificar, dónde encontrar las cosas. Cuando usa IA, ese mismo gerente solo aprovecha el instinto que ya tiene. A quien nunca ha delegado en personas le cuesta delegar en una máquina.</p></div>
-<p class="text-neutral-300 mb-4 leading-relaxed" data-inema-block="m2-4-t6-p1">La gran idea de Pocock es unirlo todo en una frase: <strong class="text-blue-400">delegar en la IA es delegar en un junior</strong>. No es una metáfora bonita: es literal. La IA tiene el perfil de un <span class="termo" title="Principiante: rápido, entusiasta, sin visión global, necesita instrucciones claras.">junior</span> excelente: rapidísima, incansable, entusiasta, pero sin la visión estratégica del conjunto. Pocock incluso señala que <em>"AI makes senior developers 10x better"</em> justamente porque el senior ya tiene el hábito de delegar: le señala algo a la IA, ella lo hace y el multiplicador es enorme.</p>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m2-4-t6-p2">La consecuencia práctica es liberadora: no necesitas aprender un «arte secreto de los prompts». Necesitas convertirte en un buen gerente. Las cinco palancas de este módulo son exactamente lo que hace un buen gerente al asignar una tarea: diseña lo difícil, delimita el alcance, define las interfaces, pide los escenarios y deja el mapa. El <strong>error común</strong> final es tratar a la IA como un oráculo ("lo sabe todo") en vez de como un junior ("ejecuta lo que yo sepa delegar"). Quien la trata como un oráculo se frustra; quien la trata como junior se multiplica. Usa la lista de verificación de abajo cada vez antes de asignar una tarea:</p>
+<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHÉ-block="m2-4-t6-p1">La gran idea de Pocock es unirlo todo en una frase: <strong class="text-blue-400">delegar en la IA es delegar en un junior</strong>. No es una metáfora bonita: es literal. La IA tiene el perfil de un <span class="termo" title="Principiante: rápido, entusiasta, sin visión global, necesita instrucciones claras.">junior</span> excelente: rapidísima, incansable, entusiasta, pero sin la visión estratégica del conjunto. Pocock incluso señala que <em>"AI makes senior developers 10x better"</em> justamente porque el senior ya tiene el hábito de delegar: le señala algo a la IA, ella lo hace y el multiplicador es enorme.</p>
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m2-4-t6-p2">La consecuencia práctica es liberadora: no necesitas aprender un «arte secreto de los prompts». Necesitas convertirte en un buen gerente. Las cinco palancas de este módulo son exactamente lo que hace un buen gerente al asignar una tarea: diseña lo difícil, delimita el alcance, define las interfaces, pide los escenarios y deja el mapa. El <strong>error común</strong> final es tratar a la IA como un oráculo ("lo sabe todo") en vez de como un junior ("ejecuta lo que yo sepa delegar"). Quien la trata como un oráculo se frustra; quien la trata como junior se multiplica. Usa la lista de verificación de abajo cada vez antes de asignar una tarea:</p>
 <div class="copybox bg-dark-900 border border-blue-500/30 rounded-xl overflow-hidden mb-6">
 <div class="flex items-center justify-between px-4 py-2 bg-dark-800 border-b border-dark-600">
 <span class="text-xs text-blue-400 font-mono">checklist-de-delegacao.txt</span>
@@ -442,18 +442,18 @@ Se um item está em branco, é AÍ que a IA vai errar. Preencha antes de soltar.
 <text fill="#bcd6ff" font-family="Inter,sans-serif" font-size="12" text-anchor="middle" x="800" y="108">solo te conviertes en un buen gerente</text>
 </svg>
 </div>
-<div class="inema-check mb-6 bg-dark-800 border border-dark-600 rounded-xl p-6" data-inema-check="modulo-2-4#q2">
+<div class="ARCKHÉ-check mb-6 bg-dark-800 border border-dark-600 rounded-xl p-6" data-ARCKHÉ-check="modulo-2-4#q2">
 <p class="font-medium mb-4">Recuperación rápida: según Pocock, ¿qué cambió en el pensamiento estratégico con la llegada de la IA?</p>
-<div class="inema-check-options space-y-2">
-<button class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm" data-inema-check-option="0" type="button">Todo cambió: ahora la IA piensa estratégicamente por ti.</button>
-<button class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm" data-inema-check-option="1" type="button">Nada en esencia: solo cambiamos «delegar a los juniors» por «delegar a la IA»; las habilidades para delegar siguen siendo las mismas.</button>
-<button class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm" data-inema-check-option="2" type="button">Delegar dejó de importar; ahora basta con un buen prompt.</button>
+<div class="ARCKHÉ-check-options space-y-2">
+<button class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm" data-ARCKHÉ-check-option="0" type="button">Todo cambió: ahora la IA piensa estratégicamente por ti.</button>
+<button class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm" data-ARCKHÉ-check-option="1" type="button">Nada en esencia: solo cambiamos «delegar a los juniors» por «delegar a la IA»; las habilidades para delegar siguen siendo las mismas.</button>
+<button class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm" data-ARCKHÉ-check-option="2" type="button">Delegar dejó de importar; ahora basta con un buen prompt.</button>
 </div>
-<div aria-live="polite" class="mt-4 text-sm" data-inema-check-feedback="" role="status"></div>
+<div aria-live="polite" class="mt-4 text-sm" data-ARCKHÉ-check-feedback="" role="status"></div>
 </div>
 <div class="bg-dark-800/60 border-l-4 border-blue-500 rounded-r-lg p-4 mb-6"><p class="text-sm text-neutral-300"><strong class="text-blue-400">En 1 frase:</strong> no te conviertas en un "maestro de prompts" — conviértete en un buen gerente; la IA es tu desarrollador junior más rápido.</p></div>
 <div class="flex justify-start mt-6">
-<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-blue-500/20 border border-blue-500/30 text-blue-400 hover:bg-blue-500/30 transition-colors" data-inema-read-toggle="" type="button"><span aria-hidden="true" class="inema-read-icon">○</span><span class="inema-read-label">Marcar como leído</span></button>
+<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-blue-500/20 border border-blue-500/30 text-blue-400 hover:bg-blue-500/30 transition-colors" data-ARCKHÉ-read-toggle="" type="button"><span aria-hidden="true" class="ARCKHÉ-read-icon">○</span><span class="ARCKHÉ-read-label">Marcar como leído</span></button>
 </div>
 </section>
 <!-- RESUMO -->
@@ -475,10 +475,10 @@ Se um item está em branco, é AÍ que a IA vai errar. Preencha antes de soltar.
 </main>
 </div>
 </div>
-<footer class="border-t border-dark-600 py-8 mt-16"><div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 text-center text-neutral-500 text-sm"><p>HARNESS — Ingeniería agéntica · el método Matt Pocock · <a class="text-sky-400 hover:text-sky-300" href="https://inema.club" target="_blank">INEMA.CLUB</a></p></div></footer>
+<footer class="border-t border-dark-600 py-8 mt-16"><div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 text-center text-neutral-500 text-sm"><p>HARNESS — Ingeniería agéntica · el método Matt Pocock · <a class="text-sky-400 hover:text-sky-300" href="https://ARCKHÉ AI" target="_blank">ARCKHÉ AI</a></p></div></footer>
 <script>
     function toggleTopic(button){ const ti=button.closest('.topic-item'); if(!ti)return; const e=ti.querySelector('.topic-explanation'); if(e){e.classList.toggle('active'); button.setAttribute('aria-expanded', e.classList.contains('active'));} }
-    (function(){ const tt=document.getElementById('theme-toggle'),di=document.getElementById('theme-toggle-dark-icon'),li=document.getElementById('theme-toggle-light-icon'),h=document.documentElement; function s(){ if(h.classList.contains('dark')){li.classList.remove('hidden');di.classList.add('hidden');}else{di.classList.remove('hidden');li.classList.add('hidden');} } s(); tt&&tt.addEventListener('click',function(){h.classList.toggle('dark');var d=h.classList.contains('dark');h.style.colorScheme=d?'dark':'light';try{var p=JSON.parse(localStorage.getItem('inema.prefs')||'{}');p.theme=d?'inema-dark':'claro';localStorage.setItem('inema.prefs',JSON.stringify(p));localStorage.setItem('theme',d?'dark':'light');}catch(e){}s();}); })();
+    (function(){ const tt=document.getElementById('theme-toggle'),di=document.getElementById('theme-toggle-dark-icon'),li=document.getElementById('theme-toggle-light-icon'),h=document.documentElement; function s(){ if(h.classList.contains('dark')){li.classList.remove('hidden');di.classList.add('hidden');}else{di.classList.remove('hidden');li.classList.add('hidden');} } s(); tt&&tt.addEventListener('click',function(){h.classList.toggle('dark');var d=h.classList.contains('dark');h.style.colorScheme=d?'dark':'light';try{var p=JSON.parse(localStorage.getItem('ARCKHÉ.prefs')||'{}');p.theme=d?'ARCKHÉ-dark':'claro';localStorage.setItem('ARCKHÉ.prefs',JSON.stringify(p));localStorage.setItem('theme',d?'dark':'light');}catch(e){}s();}); })();
     function openModal(id){var m=document.getElementById(id);if(m){m.classList.remove('hidden');document.body.style.overflow='hidden';}}
     function closeModal(){document.querySelectorAll('.modal').forEach(function(m){m.classList.add('hidden');});document.body.style.overflow='auto';}
     document.addEventListener('keydown',function(e){if(e.key==='Escape')closeModal();});
@@ -487,10 +487,10 @@ Se um item está em branco, é AÍ que a IA vai errar. Preencha antes de soltar.
 <script src="../../../assets/learn.js"></script>
 <script>
     document.addEventListener('DOMContentLoaded', function () {
-      if (window.INEMA && typeof INEMA.init === 'function') INEMA.init();
-      if (window.INEMA && INEMA.registerCheck) {
-        INEMA.registerCheck('modulo-2-4#q1', { answer: 1, explain: { 0: '"Melhore o app" não tem limite nem critério de pronto — escopo frouxo.', 1: 'Isso! Recorte claro, com o que entra, o cenário a cobrir e o critério de pronto.', 2: '"Tudo ficar bom" é o pedido-balde clássico, sem escopo nenhum.' } });
-        INEMA.registerCheck('modulo-2-4#q2', { answer: 1, explain: { 0: 'A IA executa, não pensa estrategicamente por você — esse trabalho continua seu.', 1: 'Exato — Pocock diz que só trocamos delegar a juniores por delegar à IA; o resto é igual.', 2: 'Delegar virou MAIS importante, não menos — é a habilidade central agora.' } });
+      if (window.ARCKHÉ && typeof ARCKHÉ.init === 'function') ARCKHÉ.init();
+      if (window.ARCKHÉ && ARCKHÉ.registerCheck) {
+        ARCKHÉ.registerCheck('modulo-2-4#q1', { answer: 1, explain: { 0: '"Melhore o app" não tem limite nem critério de pronto — escopo frouxo.', 1: 'Isso! Recorte claro, com o que entra, o cenário a cobrir e o critério de pronto.', 2: '"Tudo ficar bom" é o pedido-balde clássico, sem escopo nenhum.' } });
+        ARCKHÉ.registerCheck('modulo-2-4#q2', { answer: 1, explain: { 0: 'A IA executa, não pensa estrategicamente por você — esse trabalho continua seu.', 1: 'Exato — Pocock diz que só trocamos delegar a juniores por delegar à IA; o resto é igual.', 2: 'Delegar virou MAIS importante, não menos — é a habilidade central agora.' } });
       }
     });
   </script>

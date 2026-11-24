@@ -4,28 +4,28 @@
 <head>
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
-<meta content="harness" name="inema-course"/>
+<meta content="harness" name="ARCKHÉ-course"/>
 <title>1.4 DX × AX | HARNESS</title>
 <script>
   (function () {
     try {
       var html = document.documentElement;
-      var DEF = { theme: 'inema-dark', font: 'inter', fontScale: 100, lineWidth: 68, leading: 1.7, accent: 'emerald' };
+      var DEF = { theme: 'ARCKHÉ-dark', font: 'inter', fontScale: 100, lineWidth: 68, leading: 1.7, accent: 'emerald' };
       function clone(o){var r={};for(var x in o)r[x]=o[x];return r;}
       var p = clone(DEF);
       try {
-        var raw = localStorage.getItem('inema.prefs');
+        var raw = localStorage.getItem('ARCKHÉ.prefs');
         if (raw) { var parsed = JSON.parse(raw); if (parsed && typeof parsed==='object'){ for (var k in DEF) if (parsed[k]!=null) p[k]=parsed[k]; } }
-        else { var legacy = localStorage.getItem('theme'); if (legacy==='light') p.theme='claro'; else if (legacy==='dark') p.theme='inema-dark'; }
+        else { var legacy = localStorage.getItem('theme'); if (legacy==='light') p.theme='claro'; else if (legacy==='dark') p.theme='ARCKHÉ-dark'; }
       } catch (e) { p = clone(DEF); }
-      var THEMES = { 'inema-dark':{dark:true,attr:null,cs:'dark'},'claro':{dark:false,attr:null,cs:'light'},'sepia':{dark:false,attr:'sepia',cs:'light'},'foco':{dark:null,attr:'foco',cs:null},'contraste':{dark:true,attr:'contraste',cs:'dark'} };
-      var t = THEMES[p.theme] || THEMES['inema-dark'];
+      var THEMES = { 'ARCKHÉ-dark':{dark:true,attr:null,cs:'dark'},'claro':{dark:false,attr:null,cs:'light'},'sepia':{dark:false,attr:'sepia',cs:'light'},'foco':{dark:null,attr:'foco',cs:null},'contraste':{dark:true,attr:'contraste',cs:'dark'} };
+      var t = THEMES[p.theme] || THEMES['ARCKHÉ-dark'];
       if (t.dark===true) html.classList.add('dark'); else if (t.dark===false) html.classList.remove('dark');
       if (t.attr) html.setAttribute('data-theme', t.attr); else html.removeAttribute('data-theme');
       html.style.colorScheme = (t.cs ? t.cs : (html.classList.contains('dark')?'dark':'light'));
       html.setAttribute('data-font', p.font||'inter'); html.setAttribute('data-accent', p.accent||'emerald');
       var s = html.style, scale=(+p.fontScale||100);
-      s.setProperty('--inema-font-scale',(scale/100).toString()); s.setProperty('font-size',scale+'%');
+      s.setProperty('--ARCKHÉ-font-scale',(scale/100).toString()); s.setProperty('font-size',scale+'%');
       s.setProperty('--measure',(+p.lineWidth||68)+'ch'); s.setProperty('--lh-body',(+p.leading||1.7).toString());
     } catch (err) { try { document.documentElement.classList.add('dark'); document.documentElement.style.colorScheme='dark'; } catch(e){} }
   })();
@@ -36,7 +36,7 @@
   </script>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
 <link href="../../assets/learn.css" rel="stylesheet"/>
-<script data-inema-manifest="" type="application/json">
+<script data-ARCKHÉ-manifest="" type="application/json">
 {
   "course": "harness",
   "tracks": [
@@ -128,8 +128,8 @@
     .dark .divide-dark-600 > :not([hidden]) ~ :not([hidden]) { border-color: #374151; }
     html:not(.dark) svg[role="img"] { filter: saturate(0.82) brightness(0.96); }
   </style>
-<link href="https://inematds.github.io/hardnessai/curso/trilha1/modulo-1-4.html" hreflang="pt-BR" rel="alternate"/><link href="https://inematds.github.io/hardnessai/en/curso/trilha1/modulo-1-4.html" hreflang="en" rel="alternate"/><link href="https://inematds.github.io/hardnessai/es/curso/trilha1/modulo-1-4.html" hreflang="es" rel="alternate"/></head>
-<body class="bg-dark-900 text-neutral-100 min-h-screen"><div class="inema-lang" style="position:fixed;right:14px;bottom:14px;z-index:9999;display:flex;gap:2px;padding:4px;border-radius:10px;background:rgba(12,12,16,.82);border:1px solid rgba(226,162,59,.45);font:600 12px/1 Sora,Inter,system-ui,sans-serif;backdrop-filter:blur(8px)" translate="no"><a href="modulo-1-4.html" hreflang="pt-BR" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#1a1206;background:#E2A23B">PT</a><a href="../../en/curso/trilha1/modulo-1-4.html" hreflang="en" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">EN</a><a href="../../es/curso/trilha1/modulo-1-4.html" hreflang="es" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">ES</a></div>
+<link href="https://linnoff88-dev.github.io/ hreflang="pt-BR" rel="alternate"/><link href="https://linnoff88-dev.github.io/ hreflang="en" rel="alternate"/><link href="https://linnoff88-dev.github.io/ hreflang="es" rel="alternate"/></head>
+<body class="bg-dark-900 text-neutral-100 min-h-screen"><div class="ARCKHÉ-lang" style="position:fixed;right:14px;bottom:14px;z-index:9999;display:flex;gap:2px;padding:4px;border-radius:10px;background:rgba(12,12,16,.82);border:1px solid rgba(226,162,59,.45);font:600 12px/1 Sora,Inter,system-ui,sans-serif;backdrop-filter:blur(8px)" translate="no"><a href="modulo-1-4.html" hreflang="pt-BR" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#1a1206;background:#E2A23B">PT</a><a href="../../en/curso/trilha1/modulo-1-4.html" hreflang="en" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">EN</a><a href="../../es/curso/trilha1/modulo-1-4.html" hreflang="es" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">ES</a></div>
 <a class="sr-only focus:not-sr-only focus:absolute focus:z-50 focus:top-2 focus:left-2 focus:px-4 focus:py-2 focus:bg-dark-800 focus:text-emerald-400 focus:rounded-lg" href="#conteudo">Pular para o conteúdo</a>
 <nav class="sticky top-0 z-50 bg-dark-900/95 backdrop-blur-sm border-b border-dark-600">
 <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -137,7 +137,7 @@
 <div class="flex items-center space-x-4">
 <a class="flex items-center space-x-2 text-yellow-400 hover:text-yellow-300" href="../../index.html"><span class="text-2xl">🏎️</span><span class="font-bold text-lg hidden sm:inline">HARNESS</span></a>
 <span class="text-neutral-600">|</span>
-<a class="text-sky-400 hover:text-sky-300 text-sm font-medium" href="https://inema.club" target="_blank">INEMA.CLUB</a>
+<a class="text-sky-400 hover:text-sky-300 text-sm font-medium" href="https://ARCKHÉ AI" target="_blank">ARCKHÉ AI</a>
 </div>
 <div class="flex items-center space-x-1 sm:space-x-2">
 <a class="px-3 py-1.5 rounded-lg text-sm font-semibold text-emerald-400 bg-emerald-500/10" href="index.html"><span class="sm:hidden">T1</span><span class="hidden sm:inline">Harness</span></a>
@@ -145,7 +145,7 @@
 <a class="px-3 py-1.5 rounded-lg text-sm font-semibold text-neutral-400 hover:text-purple-400 hover:bg-purple-500/10 transition-colors" href="../trilha3/index.html"><span class="sm:hidden">T3</span><span class="hidden sm:inline">Skills</span></a>
 <a class="px-3 py-1.5 rounded-lg text-sm font-semibold text-neutral-400 hover:text-amber-400 hover:bg-amber-500/10 transition-colors" href="../trilha4/index.html"><span class="sm:hidden">T4</span><span class="hidden sm:inline">Avançado</span></a>
 <a class="px-3 py-1.5 rounded-lg text-sm font-semibold text-neutral-400 hover:text-teal-400 hover:bg-teal-500/10 transition-colors" href="../trilha5/index.html"><span class="sm:hidden">T5</span><span class="hidden sm:inline">Soluções</span></a>
-<button class="hidden sm:inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg text-sm text-neutral-300 hover:text-neutral-100 hover:bg-dark-700 transition-colors ml-1" data-inema-journey-open="" type="button"><span aria-hidden="true">◷</span><span>Minha jornada</span><span aria-hidden="true" class="inema-journey-badge hidden"></span></button>
+<button class="hidden sm:inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg text-sm text-neutral-300 hover:text-neutral-100 hover:bg-dark-700 transition-colors ml-1" data-ARCKHÉ-journey-open="" type="button"><span aria-hidden="true">◷</span><span>Minha jornada</span><span aria-hidden="true" class="ARCKHÉ-journey-badge hidden"></span></button>
 <button aria-label="Alternar tema" class="p-2 rounded-lg bg-dark-700 hover:bg-dark-600 transition-colors ml-1" id="theme-toggle">
 <svg class="hidden w-5 h-5 text-neutral-300" fill="currentColor" id="theme-toggle-dark-icon" viewbox="0 0 20 20"><path d="M17.293 13.293A8 8 0 016.707 2.707a8.001 8.001 0 1010.586 10.586z"></path></svg>
 <svg class="hidden w-5 h-5 text-neutral-300" fill="currentColor" id="theme-toggle-light-icon" viewbox="0 0 20 20"><path clip-rule="evenodd" d="M10 2a1 1 0 011 1v1a1 1 0 11-2 0V3a1 1 0 011-1zm4 8a4 4 0 11-8 0 4 4 0 018 0zm-.464 4.95l.707.707a1 1 0 001.414-1.414l-.707-.707a1 1 0 00-1.414 1.414zm2.12-10.607a1 1 0 010 1.414l-.706.707a1 1 0 11-1.414-1.414l.707-.707a1 1 0 011.414 0zM17 11a1 1 0 100-2h-1a1 1 0 100 2h1zm-7 4a1 1 0 011 1v1a1 1 0 11-2 0v-1a1 1 0 011-1zM5.05 6.464A1 1 0 106.465 5.05l-.708-.707a1 1 0 00-1.414 1.414l.707.707zm1.414 8.486l-.707.707a1 1 0 01-1.414-1.414l.707-.707a1 1 0 011.414 1.414zM4 11a1 1 0 100-2H3a1 1 0 000 2h1z" fill-rule="evenodd"></path></svg>
@@ -173,28 +173,28 @@
 <div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600"><div class="text-xl font-bold text-emerald-400">Prática</div><div class="text-xs text-neutral-400">Tipo</div></div>
 </div>
 <div class="mt-6 max-w-2xl">
-<div aria-label="Progresso do módulo 1.4" aria-valuemax="100" aria-valuemin="0" class="inema-meter flex items-center gap-3" data-inema-meter="modulo:1-4" role="progressbar">
+<div aria-label="Progresso do módulo 1.4" aria-valuemax="100" aria-valuemin="0" class="ARCKHÉ-meter flex items-center gap-3" data-ARCKHÉ-meter="modulo:1-4" role="progressbar">
 <span class="text-sm text-neutral-400">Progresso:</span>
-<span class="inema-meter-pct text-emerald-400 font-bold text-sm">0%</span>
-<span class="inema-meter-count text-xs text-neutral-500">0 de 6</span>
+<span class="ARCKHÉ-meter-pct text-emerald-400 font-bold text-sm">0%</span>
+<span class="ARCKHÉ-meter-count text-xs text-neutral-500">0 de 6</span>
 </div>
 </div>
 </div>
 </header>
 <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
 <div class="lg:grid lg:grid-cols-[230px_1fr] lg:gap-10">
-<nav aria-label="Índice da página" class="hidden lg:block sticky top-24 self-start" data-inema-toc="">
-<p class="text-sm text-neutral-400 mb-3">Seção <span class="inema-toc-pos">1</span> de <span class="inema-toc-total">6</span></p>
+<nav aria-label="Índice da página" class="hidden lg:block sticky top-24 self-start" data-ARCKHÉ-toc="">
+<p class="text-sm text-neutral-400 mb-3">Seção <span class="ARCKHÉ-toc-pos">1</span> de <span class="ARCKHÉ-toc-total">6</span></p>
 <ul class="space-y-1 text-sm">
-<li><a class="inema-toc-link block px-3 py-1.5 rounded-lg text-neutral-400 hover:text-emerald-400 hover:bg-emerald-500/10" href="#topico-1">1. O que é Agent Experience</a></li>
-<li><a class="inema-toc-link block px-3 py-1.5 rounded-lg text-neutral-400 hover:text-emerald-400 hover:bg-emerald-500/10" href="#topico-2">2. O overlap DX/AX</a></li>
-<li><a class="inema-toc-link block px-3 py-1.5 rounded-lg text-neutral-400 hover:text-emerald-400 hover:bg-emerald-500/10" href="#topico-3">3. Guard rails e navegabilidade</a></li>
-<li><a class="inema-toc-link block px-3 py-1.5 rounded-lg text-neutral-400 hover:text-emerald-400 hover:bg-emerald-500/10" href="#topico-4">4. Documentação que aponta o caminho</a></li>
-<li><a class="inema-toc-link block px-3 py-1.5 rounded-lg text-neutral-400 hover:text-emerald-400 hover:bg-emerald-500/10" href="#topico-5">5. O codebase como ambiente do agente</a></li>
-<li><a class="inema-toc-link block px-3 py-1.5 rounded-lg text-neutral-400 hover:text-emerald-400 hover:bg-emerald-500/10" href="#topico-6">6. Medindo boa AX</a></li>
+<li><a class="ARCKHÉ-toc-link block px-3 py-1.5 rounded-lg text-neutral-400 hover:text-emerald-400 hover:bg-emerald-500/10" href="#topico-1">1. O que é Agent Experience</a></li>
+<li><a class="ARCKHÉ-toc-link block px-3 py-1.5 rounded-lg text-neutral-400 hover:text-emerald-400 hover:bg-emerald-500/10" href="#topico-2">2. O overlap DX/AX</a></li>
+<li><a class="ARCKHÉ-toc-link block px-3 py-1.5 rounded-lg text-neutral-400 hover:text-emerald-400 hover:bg-emerald-500/10" href="#topico-3">3. Guard rails e navegabilidade</a></li>
+<li><a class="ARCKHÉ-toc-link block px-3 py-1.5 rounded-lg text-neutral-400 hover:text-emerald-400 hover:bg-emerald-500/10" href="#topico-4">4. Documentação que aponta o caminho</a></li>
+<li><a class="ARCKHÉ-toc-link block px-3 py-1.5 rounded-lg text-neutral-400 hover:text-emerald-400 hover:bg-emerald-500/10" href="#topico-5">5. O codebase como ambiente do agente</a></li>
+<li><a class="ARCKHÉ-toc-link block px-3 py-1.5 rounded-lg text-neutral-400 hover:text-emerald-400 hover:bg-emerald-500/10" href="#topico-6">6. Medindo boa AX</a></li>
 </ul>
 </nav>
-<main class="inema-prose min-w-0" id="conteudo">
+<main class="ARCKHÉ-prose min-w-0" id="conteudo">
 <!-- GLOSSÁRIO VIVO -->
 <div class="bg-dark-800 border border-emerald-500/30 rounded-xl p-6 mb-12">
 <h2 class="text-lg font-bold text-emerald-400 mb-2 flex items-center"><span class="mr-2">📖</span> Glossário vivo (leia antes — volte sempre que precisar)</h2>
@@ -209,16 +209,16 @@
 </div>
 </div>
 <!-- TÓPICO 1 -->
-<section class="mb-16" data-inema-topic="modulo-1-4#topico-1" id="topico-1">
+<section class="mb-16" data-ARCKHÉ-topic="modulo-1-4#topico-1" id="topico-1">
 <div class="flex items-center justify-between gap-4 mb-6">
 <div class="flex items-center space-x-4"><span class="flex items-center justify-center w-12 h-12 rounded-full bg-emerald-500/20 text-emerald-400 font-bold text-xl flex-shrink-0">1</span><h2 class="text-2xl font-bold">🤖 O que é Agent Experience</h2></div>
-<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm flex-shrink-0" data-inema-doubt-toggle="" title="Marcar dúvida neste tópico" type="button"><span aria-hidden="true">?</span><span class="hidden sm:inline">Tenho dúvida</span></button>
+<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm flex-shrink-0" data-ARCKHÉ-doubt-toggle="" title="Marcar dúvida neste tópico" type="button"><span aria-hidden="true">?</span><span class="hidden sm:inline">Tenho dúvida</span></button>
 </div>
 <div class="bg-primary/10 border border-primary/30 rounded-xl p-5 mb-6">
 <p class="text-neutral-200"><strong class="text-primary">🧠 Imagine assim:</strong> um funcionário novo chega na sua empresa. Se a mesa está organizada, há um manual na gaveta e cada coisa tem etiqueta, ele produz no primeiro dia. Se é uma bagunça sem mapa, ele passa a semana perdido. O <em>agente</em> é esse funcionário novo — e o codebase é a empresa que o recebe.</p>
 </div>
-<p class="text-neutral-300 mb-4 leading-relaxed" data-inema-block="m1-4-t1-p1">Você já conhece <span class="termo" title="Developer Experience — a experiência de quem programa: quão fácil é entender, navegar e mudar o projeto.">DX</span> (Developer Experience): tudo que torna o projeto agradável para um <strong>humano</strong> programar — nomes claros, scripts prontos, mensagens de erro legíveis. Matt Pocock introduz o irmão dele: <strong class="text-emerald-400">AX</strong>, de <span class="termo" title="Agent Experience — a experiência que o agente tem dentro do codebase: quão fácil é pra IA achar, entender e mudar as coisas.">Agent Experience</span> — literalmente, <em>"a experiência que o agente tem no codebase"</em>. É a mesma pergunta, só que feita do ponto de vista da IA: quando o <span class="termo" title="O modelo com ferramentas, agindo em passos por conta própria.">agente</span> entra no seu projeto, ele se acha? Entende o que faz o quê? Consegue mudar sem quebrar três outras coisas?</p>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m1-4-t1-p2">Por que isso importa, e por que agora? Porque o agente passou a ser um "colaborador" que trabalha no seu <span class="termo" title="O conjunto de arquivos do seu projeto — o terreno onde o agente trabalha.">codebase</span> de verdade: ele lê arquivos, roda comandos, edita código. Se o codebase é um labirinto, o agente se perde igual a um humano — só que ele "se perde" gastando <span class="termo" title="Os pedacinhos de texto que o modelo lê e escreve; é o que você paga.">tokens</span>, tentando, errando, relendo. Boa AX não é um detalhe estético: é o que faz o agente acertar na primeira e custar barato. O <strong>erro comum</strong> aqui é tratar AX como "coisa de IA, separada do meu trabalho de dev" — quando, como veremos, é quase o mesmo trabalho.</p>
+<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHÉ-block="m1-4-t1-p1">Você já conhece <span class="termo" title="Developer Experience — a experiência de quem programa: quão fácil é entender, navegar e mudar o projeto.">DX</span> (Developer Experience): tudo que torna o projeto agradável para um <strong>humano</strong> programar — nomes claros, scripts prontos, mensagens de erro legíveis. Matt Pocock introduz o irmão dele: <strong class="text-emerald-400">AX</strong>, de <span class="termo" title="Agent Experience — a experiência que o agente tem dentro do codebase: quão fácil é pra IA achar, entender e mudar as coisas.">Agent Experience</span> — literalmente, <em>"a experiência que o agente tem no codebase"</em>. É a mesma pergunta, só que feita do ponto de vista da IA: quando o <span class="termo" title="O modelo com ferramentas, agindo em passos por conta própria.">agente</span> entra no seu projeto, ele se acha? Entende o que faz o quê? Consegue mudar sem quebrar três outras coisas?</p>
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m1-4-t1-p2">Por que isso importa, e por que agora? Porque o agente passou a ser um "colaborador" que trabalha no seu <span class="termo" title="O conjunto de arquivos do seu projeto — o terreno onde o agente trabalha.">codebase</span> de verdade: ele lê arquivos, roda comandos, edita código. Se o codebase é um labirinto, o agente se perde igual a um humano — só que ele "se perde" gastando <span class="termo" title="Os pedacinhos de texto que o modelo lê e escreve; é o que você paga.">tokens</span>, tentando, errando, relendo. Boa AX não é um detalhe estético: é o que faz o agente acertar na primeira e custar barato. O <strong>erro comum</strong> aqui é tratar AX como "coisa de IA, separada do meu trabalho de dev" — quando, como veremos, é quase o mesmo trabalho.</p>
 <div class="rounded-2xl border border-emerald-500/30 bg-dark-900/40 p-3 sm:p-4 mb-6 overflow-hidden">
 <svg aria-label="Dois personagens entrando no mesmo codebase: um humano (DX) e um agente de IA (AX), fazendo as mesmas perguntas" class="w-full h-auto" role="img" viewbox="0 0 1000 250">
 <defs>
@@ -262,20 +262,20 @@
 <p class="text-sm text-neutral-300 mt-3">"Experiência" é maior que "código bonito". Inclui o <em>processo</em> de trabalhar ali: quanto tempo até achar o arquivo certo, se o erro avisa cedo ou tarde, se há um caminho óbvio. Por isso AX (assim como DX) mede a jornada inteira do trabalho — não só o resultado final estático.</p>
 </details>
 <div class="flex justify-start mt-6">
-<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-emerald-500/20 border border-emerald-500/30 text-emerald-400 hover:bg-emerald-500/30 transition-colors" data-inema-read-toggle="" type="button"><span aria-hidden="true" class="inema-read-icon">○</span><span class="inema-read-label">Marcar como lido</span></button>
+<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-emerald-500/20 border border-emerald-500/30 text-emerald-400 hover:bg-emerald-500/30 transition-colors" data-ARCKHÉ-read-toggle="" type="button"><span aria-hidden="true" class="ARCKHÉ-read-icon">○</span><span class="ARCKHÉ-read-label">Marcar como lido</span></button>
 </div>
 </section>
 <!-- TÓPICO 2 -->
-<section class="mb-16" data-inema-topic="modulo-1-4#topico-2" id="topico-2">
+<section class="mb-16" data-ARCKHÉ-topic="modulo-1-4#topico-2" id="topico-2">
 <div class="flex items-center justify-between gap-4 mb-6">
 <div class="flex items-center space-x-4"><span class="flex items-center justify-center w-12 h-12 rounded-full bg-emerald-500/20 text-emerald-400 font-bold text-xl flex-shrink-0">2</span><h2 class="text-2xl font-bold">🔵 O overlap DX/AX</h2></div>
-<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm flex-shrink-0" data-inema-doubt-toggle="" title="Marcar dúvida neste tópico" type="button"><span aria-hidden="true">?</span><span class="hidden sm:inline">Tenho dúvida</span></button>
+<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm flex-shrink-0" data-ARCKHÉ-doubt-toggle="" title="Marcar dúvida neste tópico" type="button"><span aria-hidden="true">?</span><span class="hidden sm:inline">Tenho dúvida</span></button>
 </div>
 <div class="bg-primary/10 border border-primary/30 rounded-xl p-5 mb-6">
 <p class="text-neutral-200"><strong class="text-primary">🧠 Imagine assim:</strong> uma rampa de acessibilidade na entrada de um prédio. Foi feita pensando em cadeira de rodas — mas quem empurra um carrinho, carrega mala ou tem o joelho ruim também ganha. Você não precisou de duas obras: uma só serviu pra todo mundo. DX e AX são assim.</p>
 </div>
-<p class="text-neutral-300 mb-4 leading-relaxed" data-inema-block="m1-4-t2-p1">Aqui está o coração do módulo, e a frase exata de Pocock: <em>"Huge overlap between good DX and good AX"</em> — há uma <span class="termo" title="A área em comum entre duas coisas; aqui, quase tudo que ajuda o humano também ajuda o agente.">sobreposição enorme</span> entre boa experiência de dev e boa experiência de agente. Por quê? Porque as duas batem nos mesmos obstáculos. Um nome de variável confuso confunde o humano <em>e</em> o agente. Um teste que falha cedo protege os dois. Uma pasta organizada deixa os dois acharem o que precisam. Não são dois trabalhos separados — é quase o mesmo trabalho rendendo duas vezes.</p>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m1-4-t2-p2">Pocock lista o que melhora o resultado da IA: <strong>melhores skills, um modelo mais forte, melhor harness — e melhorar o codebase</strong>, que ele chama de "o mais frequentemente esquecido". E remata: <em>"um sênior bom sabe construir DX que vira AX"</em>. Ou seja: as habilidades que tornam você um bom engenheiro para humanos são exatamente as que tornam seu codebase bom para agentes. O <strong>erro comum</strong> é imaginar que IA exige um conjunto de práticas exótico e novo; quase sempre, é caprichar no básico que você já deveria fazer. Atenção a um detalhe honesto: o overlap é <em>enorme</em>, não 100% — há ajustes só-pra-agente (ex.: um arquivo de instruções que o agente lê), mas a base é compartilhada.</p>
+<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHÉ-block="m1-4-t2-p1">Aqui está o coração do módulo, e a frase exata de Pocock: <em>"Huge overlap between good DX and good AX"</em> — há uma <span class="termo" title="A área em comum entre duas coisas; aqui, quase tudo que ajuda o humano também ajuda o agente.">sobreposição enorme</span> entre boa experiência de dev e boa experiência de agente. Por quê? Porque as duas batem nos mesmos obstáculos. Um nome de variável confuso confunde o humano <em>e</em> o agente. Um teste que falha cedo protege os dois. Uma pasta organizada deixa os dois acharem o que precisam. Não são dois trabalhos separados — é quase o mesmo trabalho rendendo duas vezes.</p>
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m1-4-t2-p2">Pocock lista o que melhora o resultado da IA: <strong>melhores skills, um modelo mais forte, melhor harness — e melhorar o codebase</strong>, que ele chama de "o mais frequentemente esquecido". E remata: <em>"um sênior bom sabe construir DX que vira AX"</em>. Ou seja: as habilidades que tornam você um bom engenheiro para humanos são exatamente as que tornam seu codebase bom para agentes. O <strong>erro comum</strong> é imaginar que IA exige um conjunto de práticas exótico e novo; quase sempre, é caprichar no básico que você já deveria fazer. Atenção a um detalhe honesto: o overlap é <em>enorme</em>, não 100% — há ajustes só-pra-agente (ex.: um arquivo de instruções que o agente lê), mas a base é compartilhada.</p>
 <div class="rounded-2xl border border-emerald-500/30 bg-dark-900/40 p-3 sm:p-4 mb-6 overflow-hidden">
 <svg aria-label="Diagrama de Venn: o círculo DX e o círculo AX se sobrepõem quase totalmente; a interseção brilhante contém nomes claros, testes, pasta organizada e docs" class="w-full h-auto" role="img" viewbox="0 0 1000 260">
 <defs>
@@ -299,29 +299,29 @@
 </svg>
 </div>
 <img alt="Ilustração: dois mundos sobrepostos, o do desenvolvedor humano e o do agente de IA, compartilhando uma mesma estrutura de código bem cuidada" class="w-full h-auto rounded-xl mb-6" loading="lazy" src="assets/img/m1-4-2.png"/>
-<div class="inema-check mb-6 bg-dark-800 border border-dark-600 rounded-xl p-6" data-inema-check="modulo-1-4#q1">
+<div class="ARCKHÉ-check mb-6 bg-dark-800 border border-dark-600 rounded-xl p-6" data-ARCKHÉ-check="modulo-1-4#q1">
 <p class="font-medium mb-4">Recuperação rápida: por que cuidar do DX já melhora o AX?</p>
-<div class="inema-check-options space-y-2">
-<button class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm" data-inema-check-option="0" type="button">Porque o agente lê a documentação da Anthropic antes de programar.</button>
-<button class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm" data-inema-check-option="1" type="button">Porque humano e agente batem nos mesmos obstáculos: o que ajuda um quase sempre ajuda o outro (huge overlap).</button>
-<button class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm" data-inema-check-option="2" type="button">Porque DX e AX são exatamente a mesma coisa, sem nenhuma diferença.</button>
+<div class="ARCKHÉ-check-options space-y-2">
+<button class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm" data-ARCKHÉ-check-option="0" type="button">Porque o agente lê a documentação da Anthropic antes de programar.</button>
+<button class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm" data-ARCKHÉ-check-option="1" type="button">Porque humano e agente batem nos mesmos obstáculos: o que ajuda um quase sempre ajuda o outro (huge overlap).</button>
+<button class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm" data-ARCKHÉ-check-option="2" type="button">Porque DX e AX são exatamente a mesma coisa, sem nenhuma diferença.</button>
 </div>
-<div aria-live="polite" class="mt-4 text-sm" data-inema-check-feedback="" role="status"></div>
+<div aria-live="polite" class="mt-4 text-sm" data-ARCKHÉ-check-feedback="" role="status"></div>
 </div>
 <div class="bg-dark-800/60 border-l-4 border-emerald-500 rounded-r-lg p-4 mb-6"><p class="text-sm text-neutral-300"><strong class="text-emerald-400">Em 1 frase:</strong> há overlap enorme entre DX e AX — caprichar no básico para humanos já entrega um codebase bom para agentes.</p></div>
 <div class="flex justify-start mt-6">
-<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-emerald-500/20 border border-emerald-500/30 text-emerald-400 hover:bg-emerald-500/30 transition-colors" data-inema-read-toggle="" type="button"><span aria-hidden="true" class="inema-read-icon">○</span><span class="inema-read-label">Marcar como lido</span></button>
+<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-emerald-500/20 border border-emerald-500/30 text-emerald-400 hover:bg-emerald-500/30 transition-colors" data-ARCKHÉ-read-toggle="" type="button"><span aria-hidden="true" class="ARCKHÉ-read-icon">○</span><span class="ARCKHÉ-read-label">Marcar como lido</span></button>
 </div>
 </section>
 <!-- TÓPICO 3 -->
-<section class="mb-16" data-inema-topic="modulo-1-4#topico-3" id="topico-3">
+<section class="mb-16" data-ARCKHÉ-topic="modulo-1-4#topico-3" id="topico-3">
 <div class="flex items-center justify-between gap-4 mb-6">
 <div class="flex items-center space-x-4"><span class="flex items-center justify-center w-12 h-12 rounded-full bg-emerald-500/20 text-emerald-400 font-bold text-xl flex-shrink-0">3</span><h2 class="text-2xl font-bold">🛡️ Guard rails e navegabilidade</h2></div>
-<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm flex-shrink-0" data-inema-doubt-toggle="" title="Marcar dúvida neste tópico" type="button"><span aria-hidden="true">?</span><span class="hidden sm:inline">Tenho dúvida</span></button>
+<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm flex-shrink-0" data-ARCKHÉ-doubt-toggle="" title="Marcar dúvida neste tópico" type="button"><span aria-hidden="true">?</span><span class="hidden sm:inline">Tenho dúvida</span></button>
 </div>
 <div class="bg-primary/10 border border-primary/30 rounded-xl p-5 mb-6"><p class="text-neutral-200"><strong class="text-primary">🧠 Imagine assim:</strong> uma estrada na montanha. As <em>grades de proteção</em> (guard rails) não deixam o carro cair no abismo se ele sair da pista; e as <em>placas</em> dizem onde virar. Você dirige rápido e confiante porque sabe que, se errar, é avisado na hora — não três curvas depois.</p></div>
-<p class="text-neutral-300 mb-4 leading-relaxed" data-inema-block="m1-4-t3-p1">Duas alavancas concretas de AX. A primeira são os <span class="termo" title="Cercas que impedem o erro: tipos, testes, linter, validação — avisam na hora.">guard rails</span> (grades de proteção): tipos, testes automatizados, <span class="termo" title="Ferramenta que aponta problemas de estilo/erro no código antes de rodar.">linter</span>, validações. Eles transformam um erro silencioso (que só aparece três passos depois) num erro <strong>ruidoso e imediato</strong>. Pocock liga isso direto a custo: com guard rails, o modelo erra menos e gasta <em>"fewer tokens banging its head against the wall"</em> — menos tokens batendo a cabeça na parede. Sem eles, a IA tenta, quebra algo longe, descobre tarde, e refaz tudo — caro e lento.</p>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m1-4-t3-p2">A segunda alavanca é a <span class="termo" title="Quão fácil é achar onde mora cada coisa e ir de um arquivo ao outro sem se perder.">navegabilidade</span>: o agente precisa <em>achar</em> as coisas. Pastas com nomes que dizem o que contêm, arquivos no lugar previsível, módulos com fronteiras claras. Um codebase navegável é um mapa; um bagunçado é um labirinto. E note: as duas alavancas servem humano e agente igualmente — é o overlap do tópico 2 em ação. O <strong>erro comum</strong> é desligar os guard rails "pra ir mais rápido": você troca um aviso barato e imediato por um bug caro e tardio.</p>
+<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHÉ-block="m1-4-t3-p1">Duas alavancas concretas de AX. A primeira são os <span class="termo" title="Cercas que impedem o erro: tipos, testes, linter, validação — avisam na hora.">guard rails</span> (grades de proteção): tipos, testes automatizados, <span class="termo" title="Ferramenta que aponta problemas de estilo/erro no código antes de rodar.">linter</span>, validações. Eles transformam um erro silencioso (que só aparece três passos depois) num erro <strong>ruidoso e imediato</strong>. Pocock liga isso direto a custo: com guard rails, o modelo erra menos e gasta <em>"fewer tokens banging its head against the wall"</em> — menos tokens batendo a cabeça na parede. Sem eles, a IA tenta, quebra algo longe, descobre tarde, e refaz tudo — caro e lento.</p>
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m1-4-t3-p2">A segunda alavanca é a <span class="termo" title="Quão fácil é achar onde mora cada coisa e ir de um arquivo ao outro sem se perder.">navegabilidade</span>: o agente precisa <em>achar</em> as coisas. Pastas com nomes que dizem o que contêm, arquivos no lugar previsível, módulos com fronteiras claras. Um codebase navegável é um mapa; um bagunçado é um labirinto. E note: as duas alavancas servem humano e agente igualmente — é o overlap do tópico 2 em ação. O <strong>erro comum</strong> é desligar os guard rails "pra ir mais rápido": você troca um aviso barato e imediato por um bug caro e tardio.</p>
 <div class="rounded-2xl border border-emerald-500/30 bg-dark-900/40 p-3 sm:p-4 mb-6 overflow-hidden">
 <svg aria-label="Uma estrada com grades de proteção dos dois lados: o agente avança rápido e é barrado cedo por tipos, testes e linter antes de cair no abismo do bug" class="w-full h-auto" role="img" viewbox="0 0 1000 220">
 <defs>
@@ -346,18 +346,18 @@
 </div>
 <div class="bg-dark-800/60 border-l-4 border-emerald-500 rounded-r-lg p-4 mb-6"><p class="text-sm text-neutral-300"><strong class="text-emerald-400">Em 1 frase:</strong> guard rails avisam o erro cedo (menos tokens) e a navegabilidade evita que o agente se perca — as duas servem humano e IA.</p></div>
 <div class="flex justify-start mt-6">
-<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-emerald-500/20 border border-emerald-500/30 text-emerald-400 hover:bg-emerald-500/30 transition-colors" data-inema-read-toggle="" type="button"><span aria-hidden="true" class="inema-read-icon">○</span><span class="inema-read-label">Marcar como lido</span></button>
+<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-emerald-500/20 border border-emerald-500/30 text-emerald-400 hover:bg-emerald-500/30 transition-colors" data-ARCKHÉ-read-toggle="" type="button"><span aria-hidden="true" class="ARCKHÉ-read-icon">○</span><span class="ARCKHÉ-read-label">Marcar como lido</span></button>
 </div>
 </section>
 <!-- TÓPICO 4 -->
-<section class="mb-16" data-inema-topic="modulo-1-4#topico-4" id="topico-4">
+<section class="mb-16" data-ARCKHÉ-topic="modulo-1-4#topico-4" id="topico-4">
 <div class="flex items-center justify-between gap-4 mb-6">
 <div class="flex items-center space-x-4"><span class="flex items-center justify-center w-12 h-12 rounded-full bg-emerald-500/20 text-emerald-400 font-bold text-xl flex-shrink-0">4</span><h2 class="text-2xl font-bold">🧭 Documentação que aponta o caminho</h2></div>
-<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm flex-shrink-0" data-inema-doubt-toggle="" title="Marcar dúvida neste tópico" type="button"><span aria-hidden="true">?</span><span class="hidden sm:inline">Tenho dúvida</span></button>
+<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm flex-shrink-0" data-ARCKHÉ-doubt-toggle="" title="Marcar dúvida neste tópico" type="button"><span aria-hidden="true">?</span><span class="hidden sm:inline">Tenho dúvida</span></button>
 </div>
 <div class="bg-primary/10 border border-primary/30 rounded-xl p-5 mb-6"><p class="text-neutral-200"><strong class="text-primary">🧠 Imagine assim:</strong> num shopping enorme, o que mais te ajuda não é o folheto de 80 páginas — é a plaquinha "VOCÊ ESTÁ AQUI" com a seta para a loja que você quer. Boa documentação para o agente é a seta, não a enciclopédia.</p></div>
-<p class="text-neutral-300 mb-4 leading-relaxed" data-inema-block="m1-4-t4-p1">Documentação faz parte do AX — mas o tipo certo. Não é texto longo e genérico que ninguém lê: é doc que <strong>aponta o caminho</strong>. Pense em três coisas: (1) um arquivo de entrada que diz "este projeto faz X, comece por aqui, rode tal comando"; (2) <span class="termo" title="Quando, ao mexer numa parte, o código aponta para a parte relacionada que também precisa mudar.">notas que conectam as partes</span> ("se você mudar isto, olhe também aquilo"); e (3) exemplos de "como fazemos as coisas aqui" (o padrão do projeto). Para o agente, isso é ouro: economiza dezenas de leituras tentativa-e-erro.</p>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m1-4-t4-p2">E de novo, o overlap: a mesma plaquinha que orienta o agente orienta o humano novo no time. A regra de ouro é <strong>documentar o caminho, não tudo</strong> — uma seta no lugar certo vale mais que mil páginas. O <strong>erro comum</strong> tem duas faces: ou zero docs (o agente adivinha e erra o padrão), ou docs <em>demais</em> (o agente — e o humano — se afoga e o texto envelhece desatualizado, virando uma armadilha que aponta para o lugar errado). O alvo é o meio: poucas setas, certeiras e atualizadas.</p>
+<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHÉ-block="m1-4-t4-p1">Documentação faz parte do AX — mas o tipo certo. Não é texto longo e genérico que ninguém lê: é doc que <strong>aponta o caminho</strong>. Pense em três coisas: (1) um arquivo de entrada que diz "este projeto faz X, comece por aqui, rode tal comando"; (2) <span class="termo" title="Quando, ao mexer numa parte, o código aponta para a parte relacionada que também precisa mudar.">notas que conectam as partes</span> ("se você mudar isto, olhe também aquilo"); e (3) exemplos de "como fazemos as coisas aqui" (o padrão do projeto). Para o agente, isso é ouro: economiza dezenas de leituras tentativa-e-erro.</p>
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m1-4-t4-p2">E de novo, o overlap: a mesma plaquinha que orienta o agente orienta o humano novo no time. A regra de ouro é <strong>documentar o caminho, não tudo</strong> — uma seta no lugar certo vale mais que mil páginas. O <strong>erro comum</strong> tem duas faces: ou zero docs (o agente adivinha e erra o padrão), ou docs <em>demais</em> (o agente — e o humano — se afoga e o texto envelhece desatualizado, virando uma armadilha que aponta para o lugar errado). O alvo é o meio: poucas setas, certeiras e atualizadas.</p>
 <div class="rounded-2xl border border-emerald-500/30 bg-dark-900/40 p-3 sm:p-4 mb-6 overflow-hidden">
 <svg aria-label="Uma placa você está aqui com setas curtas apontando para os arquivos certos, em vez de um bloco gigante de texto" class="w-full h-auto" role="img" viewbox="0 0 1000 210">
 <defs>
@@ -389,18 +389,18 @@
 </div>
 <div class="bg-dark-800/60 border-l-4 border-emerald-500 rounded-r-lg p-4 mb-6"><p class="text-sm text-neutral-300"><strong class="text-emerald-400">Em 1 frase:</strong> documente o <em>caminho</em> (setas certeiras), não tudo — a IA e o humano novo seguem a mesma seta.</p></div>
 <div class="flex justify-start mt-6">
-<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-emerald-500/20 border border-emerald-500/30 text-emerald-400 hover:bg-emerald-500/30 transition-colors" data-inema-read-toggle="" type="button"><span aria-hidden="true" class="inema-read-icon">○</span><span class="inema-read-label">Marcar como lido</span></button>
+<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-emerald-500/20 border border-emerald-500/30 text-emerald-400 hover:bg-emerald-500/30 transition-colors" data-ARCKHÉ-read-toggle="" type="button"><span aria-hidden="true" class="ARCKHÉ-read-icon">○</span><span class="ARCKHÉ-read-label">Marcar como lido</span></button>
 </div>
 </section>
 <!-- TÓPICO 5 -->
-<section class="mb-16" data-inema-topic="modulo-1-4#topico-5" id="topico-5">
+<section class="mb-16" data-ARCKHÉ-topic="modulo-1-4#topico-5" id="topico-5">
 <div class="flex items-center justify-between gap-4 mb-6">
 <div class="flex items-center space-x-4"><span class="flex items-center justify-center w-12 h-12 rounded-full bg-emerald-500/20 text-emerald-400 font-bold text-xl flex-shrink-0">5</span><h2 class="text-2xl font-bold">🏗️ O codebase como ambiente do agente</h2></div>
-<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm flex-shrink-0" data-inema-doubt-toggle="" title="Marcar dúvida neste tópico" type="button"><span aria-hidden="true">?</span><span class="hidden sm:inline">Tenho dúvida</span></button>
+<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm flex-shrink-0" data-ARCKHÉ-doubt-toggle="" title="Marcar dúvida neste tópico" type="button"><span aria-hidden="true">?</span><span class="hidden sm:inline">Tenho dúvida</span></button>
 </div>
 <div class="bg-primary/10 border border-primary/30 rounded-xl p-5 mb-6"><p class="text-neutral-200"><strong class="text-primary">🧠 Imagine assim:</strong> uma cozinha profissional. O chef (a IA) é ótimo — mas se as bancadas estão sujas, as facas escondidas e os ingredientes sem rótulo, ele cozinha devagar e erra. Organize a cozinha e o mesmo chef triplica de rendimento. O codebase é a cozinha.</p></div>
-<p class="text-neutral-300 mb-4 leading-relaxed" data-inema-block="m1-4-t5-p1">Volte ao módulo 1.1: o harness são quatro coisas — prompts, skills, ambiente e <strong>codebase</strong>. Pocock destaca que o codebase é a peça "mais frequentemente esquecida" quando se quer melhorar o resultado da IA. As pessoas afiam o prompt e caçam skills, mas deixam o terreno bagunçado. Melhorar o codebase <em>é</em> melhorar o ambiente onde o agente vive — e como vimos no glossário, ambiente confuso = mais tokens batendo a cabeça, ou seja, mais caro e mais erro.</p>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m1-4-t5-p2">Aqui está a ponte para o resto da Trilha 1, na frase exata de Pocock: <em>"Have a codebase that's easier to make changes in → you can employ a stupider/cheaper model to do the same work"</em>. Traduzindo: um codebase fácil de mudar permite usar um <strong>modelo mais barato</strong> para o mesmo trabalho — porque os guard rails poupam tentativas. E o contrário: <em>"Hamstring your model from day one → you need a smart model"</em> — se você sabota a IA com um codebase ruim desde o dia um, vai precisar (e pagar por) um modelo caro só pra compensar. Esse é exatamente o tema do próximo módulo, 1.5 — Economia de tokens. O <strong>erro comum</strong>: tratar "refatorar o codebase" como luxo opcional; na verdade é a alavanca de custo mais barata que você tem.</p>
+<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHÉ-block="m1-4-t5-p1">Volte ao módulo 1.1: o harness são quatro coisas — prompts, skills, ambiente e <strong>codebase</strong>. Pocock destaca que o codebase é a peça "mais frequentemente esquecida" quando se quer melhorar o resultado da IA. As pessoas afiam o prompt e caçam skills, mas deixam o terreno bagunçado. Melhorar o codebase <em>é</em> melhorar o ambiente onde o agente vive — e como vimos no glossário, ambiente confuso = mais tokens batendo a cabeça, ou seja, mais caro e mais erro.</p>
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m1-4-t5-p2">Aqui está a ponte para o resto da Trilha 1, na frase exata de Pocock: <em>"Have a codebase that's easier to make changes in → you can employ a stupider/cheaper model to do the same work"</em>. Traduzindo: um codebase fácil de mudar permite usar um <strong>modelo mais barato</strong> para o mesmo trabalho — porque os guard rails poupam tentativas. E o contrário: <em>"Hamstring your model from day one → you need a smart model"</em> — se você sabota a IA com um codebase ruim desde o dia um, vai precisar (e pagar por) um modelo caro só pra compensar. Esse é exatamente o tema do próximo módulo, 1.5 — Economia de tokens. O <strong>erro comum</strong>: tratar "refatorar o codebase" como luxo opcional; na verdade é a alavanca de custo mais barata que você tem.</p>
 <div class="rounded-2xl border border-emerald-500/30 bg-dark-900/40 p-3 sm:p-4 mb-6 overflow-hidden">
 <svg aria-label="Comparação: codebase ruim exige modelo caro; codebase bom permite modelo barato fazer o mesmo trabalho" class="w-full h-auto" role="img" viewbox="0 0 1000 220">
 <defs>
@@ -429,17 +429,17 @@
 </details>
 <div class="bg-dark-800/60 border-l-4 border-emerald-500 rounded-r-lg p-4 mb-6"><p class="text-sm text-neutral-300"><strong class="text-emerald-400">Em 1 frase:</strong> o codebase é o ambiente do agente — facilitá-lo deixa um modelo mais barato fazer o mesmo trabalho.</p></div>
 <div class="flex justify-start mt-6">
-<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-emerald-500/20 border border-emerald-500/30 text-emerald-400 hover:bg-emerald-500/30 transition-colors" data-inema-read-toggle="" type="button"><span aria-hidden="true" class="inema-read-icon">○</span><span class="inema-read-label">Marcar como lido</span></button>
+<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-emerald-500/20 border border-emerald-500/30 text-emerald-400 hover:bg-emerald-500/30 transition-colors" data-ARCKHÉ-read-toggle="" type="button"><span aria-hidden="true" class="ARCKHÉ-read-icon">○</span><span class="ARCKHÉ-read-label">Marcar como lido</span></button>
 </div>
 </section>
 <!-- TÓPICO 6 -->
-<section class="mb-16" data-inema-topic="modulo-1-4#topico-6" id="topico-6">
+<section class="mb-16" data-ARCKHÉ-topic="modulo-1-4#topico-6" id="topico-6">
 <div class="flex items-center justify-between gap-4 mb-6">
 <div class="flex items-center space-x-4"><span class="flex items-center justify-center w-12 h-12 rounded-full bg-emerald-500/20 text-emerald-400 font-bold text-xl flex-shrink-0">6</span><h2 class="text-2xl font-bold">📏 Medindo boa AX</h2></div>
-<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm flex-shrink-0" data-inema-doubt-toggle="" title="Marcar dúvida neste tópico" type="button"><span aria-hidden="true">?</span><span class="hidden sm:inline">Tenho dúvida</span></button>
+<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm flex-shrink-0" data-ARCKHÉ-doubt-toggle="" title="Marcar dúvida neste tópico" type="button"><span aria-hidden="true">?</span><span class="hidden sm:inline">Tenho dúvida</span></button>
 </div>
 <div class="bg-primary/10 border border-primary/30 rounded-xl p-5 mb-6"><p class="text-neutral-200"><strong class="text-primary">🧠 Imagine assim:</strong> você não sabe se a cozinha melhorou de verdade pelo "achismo" — você cronometra: o prato sai mais rápido? Sai certo na primeira? Com o codebase é igual: AX se mede pelo comportamento do agente, não pela sua impressão.</p></div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m1-4-t6-p1">Fechando: como saber se a sua AX é boa? Não por sensação — por <strong>sinais observáveis</strong> no trabalho do agente. Acertou de primeira ou refez várias vezes? Achou o arquivo certo rápido ou leu meio projeto? Quebrou outra coisa ou os guard rails barraram? Gastou poucos ou muitos tokens? Toda vez que você for "melhorar a IA", traduza isso em "melhorar a AX" — e use o checklist abaixo como diagnóstico. Copie e cole quando o agente patinar no seu projeto:</p>
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m1-4-t6-p1">Fechando: como saber se a sua AX é boa? Não por sensação — por <strong>sinais observáveis</strong> no trabalho do agente. Acertou de primeira ou refez várias vezes? Achou o arquivo certo rápido ou leu meio projeto? Quebrou outra coisa ou os guard rails barraram? Gastou poucos ou muitos tokens? Toda vez que você for "melhorar a IA", traduza isso em "melhorar a AX" — e use o checklist abaixo como diagnóstico. Copie e cole quando o agente patinar no seu projeto:</p>
 <div class="copybox bg-dark-900 border border-emerald-500/30 rounded-xl overflow-hidden mb-6">
 <div class="flex items-center justify-between px-4 py-2 bg-dark-800 border-b border-dark-600">
 <span class="text-xs text-emerald-400 font-mono">checklist-de-AX.txt</span>
@@ -467,18 +467,18 @@ Se 2+ falharam, o problema é a AX (o ambiente) — não o modelo.</pre>
 <rect fill="#0e2018" height="64" rx="14" stroke="#34d399" stroke-width="2.5" width="300" x="660" y="58"></rect><text fill="#34d399" font-family="Inter,sans-serif" font-size="15" font-weight="600" text-anchor="middle" x="810" y="86">boa AX</text><text fill="#9fe7c8" font-family="Inter,sans-serif" font-size="11.5" text-anchor="middle" x="810" y="107">acerta de 1a · poucos tokens</text>
 </svg>
 </div>
-<div class="inema-check mb-6 bg-dark-800 border border-dark-600 rounded-xl p-6" data-inema-check="modulo-1-4#q2">
+<div class="ARCKHÉ-check mb-6 bg-dark-800 border border-dark-600 rounded-xl p-6" data-ARCKHÉ-check="modulo-1-4#q2">
 <p class="font-medium mb-4">Recuperação rápida: qual é o melhor sinal de que sua AX está BOA?</p>
-<div class="inema-check-options space-y-2">
-<button class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm" data-inema-check-option="0" type="button">Você "sente" que o codebase está bonito.</button>
-<button class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm" data-inema-check-option="1" type="button">O agente acerta de primeira, acha rápido, não quebra o resto e gasta poucos tokens.</button>
-<button class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm" data-inema-check-option="2" type="button">Você está usando o modelo mais caro disponível.</button>
+<div class="ARCKHÉ-check-options space-y-2">
+<button class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm" data-ARCKHÉ-check-option="0" type="button">Você "sente" que o codebase está bonito.</button>
+<button class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm" data-ARCKHÉ-check-option="1" type="button">O agente acerta de primeira, acha rápido, não quebra o resto e gasta poucos tokens.</button>
+<button class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm" data-ARCKHÉ-check-option="2" type="button">Você está usando o modelo mais caro disponível.</button>
 </div>
-<div aria-live="polite" class="mt-4 text-sm" data-inema-check-feedback="" role="status"></div>
+<div aria-live="polite" class="mt-4 text-sm" data-ARCKHÉ-check-feedback="" role="status"></div>
 </div>
 <div class="bg-dark-800/60 border-l-4 border-emerald-500 rounded-r-lg p-4 mb-6"><p class="text-sm text-neutral-300"><strong class="text-emerald-400">Em 1 frase:</strong> meça a AX pelo comportamento do agente — acerto de primeira, rapidez para achar, nada quebrado, poucos tokens.</p></div>
 <div class="flex justify-start mt-6">
-<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-emerald-500/20 border border-emerald-500/30 text-emerald-400 hover:bg-emerald-500/30 transition-colors" data-inema-read-toggle="" type="button"><span aria-hidden="true" class="inema-read-icon">○</span><span class="inema-read-label">Marcar como lido</span></button>
+<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-emerald-500/20 border border-emerald-500/30 text-emerald-400 hover:bg-emerald-500/30 transition-colors" data-ARCKHÉ-read-toggle="" type="button"><span aria-hidden="true" class="ARCKHÉ-read-icon">○</span><span class="ARCKHÉ-read-label">Marcar como lido</span></button>
 </div>
 </section>
 <!-- RESUMO -->
@@ -498,10 +498,10 @@ Se 2+ falharam, o problema é a AX (o ambiente) — não o modelo.</pre>
 </main>
 </div>
 </div>
-<footer class="border-t border-dark-600 py-8 mt-16"><div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 text-center text-neutral-500 text-sm"><p>HARNESS — Engenharia Agêntica · o método Matt Pocock · <a class="text-sky-400 hover:text-sky-300" href="https://inema.club" target="_blank">INEMA.CLUB</a></p></div></footer>
+<footer class="border-t border-dark-600 py-8 mt-16"><div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 text-center text-neutral-500 text-sm"><p>HARNESS — Engenharia Agêntica · o método Matt Pocock · <a class="text-sky-400 hover:text-sky-300" href="https://ARCKHÉ AI" target="_blank">ARCKHÉ AI</a></p></div></footer>
 <script>
     function toggleTopic(button){ const ti=button.closest('.topic-item'); if(!ti)return; const e=ti.querySelector('.topic-explanation'); if(e){e.classList.toggle('active'); button.setAttribute('aria-expanded', e.classList.contains('active'));} }
-    (function(){ const tt=document.getElementById('theme-toggle'),di=document.getElementById('theme-toggle-dark-icon'),li=document.getElementById('theme-toggle-light-icon'),h=document.documentElement; function s(){ if(h.classList.contains('dark')){li.classList.remove('hidden');di.classList.add('hidden');}else{di.classList.remove('hidden');li.classList.add('hidden');} } s(); tt&&tt.addEventListener('click',function(){h.classList.toggle('dark');var d=h.classList.contains('dark');h.style.colorScheme=d?'dark':'light';try{var p=JSON.parse(localStorage.getItem('inema.prefs')||'{}');p.theme=d?'inema-dark':'claro';localStorage.setItem('inema.prefs',JSON.stringify(p));localStorage.setItem('theme',d?'dark':'light');}catch(e){}s();}); })();
+    (function(){ const tt=document.getElementById('theme-toggle'),di=document.getElementById('theme-toggle-dark-icon'),li=document.getElementById('theme-toggle-light-icon'),h=document.documentElement; function s(){ if(h.classList.contains('dark')){li.classList.remove('hidden');di.classList.add('hidden');}else{di.classList.remove('hidden');li.classList.add('hidden');} } s(); tt&&tt.addEventListener('click',function(){h.classList.toggle('dark');var d=h.classList.contains('dark');h.style.colorScheme=d?'dark':'light';try{var p=JSON.parse(localStorage.getItem('ARCKHÉ.prefs')||'{}');p.theme=d?'ARCKHÉ-dark':'claro';localStorage.setItem('ARCKHÉ.prefs',JSON.stringify(p));localStorage.setItem('theme',d?'dark':'light');}catch(e){}s();}); })();
     function openModal(id){var m=document.getElementById(id);if(m){m.classList.remove('hidden');document.body.style.overflow='hidden';}}
     function closeModal(){document.querySelectorAll('.modal').forEach(function(m){m.classList.add('hidden');});document.body.style.overflow='auto';}
     document.addEventListener('keydown',function(e){if(e.key==='Escape')closeModal();});
@@ -510,10 +510,10 @@ Se 2+ falharam, o problema é a AX (o ambiente) — não o modelo.</pre>
 <script src="../../assets/learn.js"></script>
 <script>
     document.addEventListener('DOMContentLoaded', function () {
-      if (window.INEMA && typeof INEMA.init === 'function') INEMA.init();
-      if (window.INEMA && INEMA.registerCheck) {
-        INEMA.registerCheck('modulo-1-4#q1', { answer: 1, explain: { 0: 'O agente não depende de doc externa pra isso — o ganho vem do overlap.', 1: 'Isso! Humano e agente batem nos mesmos obstáculos — o famoso "huge overlap".', 2: 'Quase: há sobreposição enorme, mas não são 100% idênticas (há ajustes só-pra-agente).' } });
-        INEMA.registerCheck('modulo-1-4#q2', { answer: 1, explain: { 0: 'Bonito não é métrica — AX se mede pelo comportamento do agente.', 1: 'Exato! Acerto de 1ª, rapidez pra achar, nada quebrado e poucos tokens = boa AX.', 2: 'Modelo caro não é sinal de boa AX — boa AX deixa até um modelo barato ir bem.' } });
+      if (window.ARCKHÉ && typeof ARCKHÉ.init === 'function') ARCKHÉ.init();
+      if (window.ARCKHÉ && ARCKHÉ.registerCheck) {
+        ARCKHÉ.registerCheck('modulo-1-4#q1', { answer: 1, explain: { 0: 'O agente não depende de doc externa pra isso — o ganho vem do overlap.', 1: 'Isso! Humano e agente batem nos mesmos obstáculos — o famoso "huge overlap".', 2: 'Quase: há sobreposição enorme, mas não são 100% idênticas (há ajustes só-pra-agente).' } });
+        ARCKHÉ.registerCheck('modulo-1-4#q2', { answer: 1, explain: { 0: 'Bonito não é métrica — AX se mede pelo comportamento do agente.', 1: 'Exato! Acerto de 1ª, rapidez pra achar, nada quebrado e poucos tokens = boa AX.', 2: 'Modelo caro não é sinal de boa AX — boa AX deixa até um modelo barato ir bem.' } });
       }
     });
   </script>

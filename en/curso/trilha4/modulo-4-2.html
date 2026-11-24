@@ -4,28 +4,28 @@
 <head>
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
-<meta content="harness" name="inema-course"/>
+<meta content="harness" name="ARCKHÉ-course"/>
 <title>4.2 Parallelize &amp; sandboxes | HARNESS</title>
 <script>
   (function () {
     try {
       var html = document.documentElement;
-      var DEF = { theme: 'inema-dark', font: 'inter', fontScale: 100, lineWidth: 68, leading: 1.7, accent: 'amber' };
+      var DEF = { theme: 'ARCKHÉ-dark', font: 'inter', fontScale: 100, lineWidth: 68, leading: 1.7, accent: 'amber' };
       function clone(o){var r={};for(var x in o)r[x]=o[x];return r;}
       var p = clone(DEF);
       try {
-        var raw = localStorage.getItem('inema.prefs');
+        var raw = localStorage.getItem('ARCKHÉ.prefs');
         if (raw) { var parsed = JSON.parse(raw); if (parsed && typeof parsed==='object'){ for (var k in DEF) if (parsed[k]!=null) p[k]=parsed[k]; } }
-        else { var legacy = localStorage.getItem('theme'); if (legacy==='light') p.theme='claro'; else if (legacy==='dark') p.theme='inema-dark'; }
+        else { var legacy = localStorage.getItem('theme'); if (legacy==='light') p.theme='claro'; else if (legacy==='dark') p.theme='ARCKHÉ-dark'; }
       } catch (e) { p = clone(DEF); }
-      var THEMES = { 'inema-dark':{dark:true,attr:null,cs:'dark'},'claro':{dark:false,attr:null,cs:'light'},'sepia':{dark:false,attr:'sepia',cs:'light'},'foco':{dark:null,attr:'foco',cs:null},'contraste':{dark:true,attr:'contraste',cs:'dark'} };
-      var t = THEMES[p.theme] || THEMES['inema-dark'];
+      var THEMES = { 'ARCKHÉ-dark':{dark:true,attr:null,cs:'dark'},'claro':{dark:false,attr:null,cs:'light'},'sepia':{dark:false,attr:'sepia',cs:'light'},'foco':{dark:null,attr:'foco',cs:null},'contraste':{dark:true,attr:'contraste',cs:'dark'} };
+      var t = THEMES[p.theme] || THEMES['ARCKHÉ-dark'];
       if (t.dark===true) html.classList.add('dark'); else if (t.dark===false) html.classList.remove('dark');
       if (t.attr) html.setAttribute('data-theme', t.attr); else html.removeAttribute('data-theme');
       html.style.colorScheme = (t.cs ? t.cs : (html.classList.contains('dark')?'dark':'light'));
       html.setAttribute('data-font', p.font||'inter'); html.setAttribute('data-accent', p.accent||'amber');
       var s = html.style, scale=(+p.fontScale||100);
-      s.setProperty('--inema-font-scale',(scale/100).toString()); s.setProperty('font-size',scale+'%');
+      s.setProperty('--ARCKHÉ-font-scale',(scale/100).toString()); s.setProperty('font-size',scale+'%');
       s.setProperty('--measure',(+p.lineWidth||68)+'ch'); s.setProperty('--lh-body',(+p.leading||1.7).toString());
     } catch (err) { try { document.documentElement.classList.add('dark'); document.documentElement.style.colorScheme='dark'; } catch(e){} }
   })();
@@ -36,7 +36,7 @@
   </script>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
 <link href="../../../assets/learn.css" rel="stylesheet"/>
-<script data-inema-manifest="" type="application/json">
+<script data-ARCKHÉ-manifest="" type="application/json">
 {
   "course": "harness",
   "tracks": [
@@ -128,8 +128,8 @@
     .dark .divide-dark-600 > :not([hidden]) ~ :not([hidden]) { border-color: #374151; }
     html:not(.dark) svg[role="img"] { filter: saturate(0.82) brightness(0.96); }
   </style>
-<link href="https://inematds.github.io/hardnessai/curso/trilha4/modulo-4-2.html" hreflang="pt-BR" rel="alternate"/><link href="https://inematds.github.io/hardnessai/en/curso/trilha4/modulo-4-2.html" hreflang="en" rel="alternate"/><link href="https://inematds.github.io/hardnessai/es/curso/trilha4/modulo-4-2.html" hreflang="es" rel="alternate"/></head>
-<body class="bg-dark-900 text-neutral-100 min-h-screen"><div class="inema-lang" style="position:fixed;right:14px;bottom:14px;z-index:9999;display:flex;gap:2px;padding:4px;border-radius:10px;background:rgba(12,12,16,.82);border:1px solid rgba(226,162,59,.45);font:600 12px/1 Sora,Inter,system-ui,sans-serif;backdrop-filter:blur(8px)" translate="no"><a href="../../../curso/trilha4/modulo-4-2.html" hreflang="pt-BR" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">PT</a><a href="modulo-4-2.html" hreflang="en" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#1a1206;background:#E2A23B">EN</a><a href="../../../es/curso/trilha4/modulo-4-2.html" hreflang="es" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">ES</a></div>
+<link href="https://linnoff88-dev.github.io/ hreflang="pt-BR" rel="alternate"/><link href="https://linnoff88-dev.github.io/ hreflang="en" rel="alternate"/><link href="https://linnoff88-dev.github.io/ hreflang="es" rel="alternate"/></head>
+<body class="bg-dark-900 text-neutral-100 min-h-screen"><div class="ARCKHÉ-lang" style="position:fixed;right:14px;bottom:14px;z-index:9999;display:flex;gap:2px;padding:4px;border-radius:10px;background:rgba(12,12,16,.82);border:1px solid rgba(226,162,59,.45);font:600 12px/1 Sora,Inter,system-ui,sans-serif;backdrop-filter:blur(8px)" translate="no"><a href="../../../curso/trilha4/modulo-4-2.html" hreflang="pt-BR" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">PT</a><a href="modulo-4-2.html" hreflang="en" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#1a1206;background:#E2A23B">EN</a><a href="../../../es/curso/trilha4/modulo-4-2.html" hreflang="es" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">ES</a></div>
 <a class="sr-only focus:not-sr-only focus:absolute focus:z-50 focus:top-2 focus:left-2 focus:px-4 focus:py-2 focus:bg-dark-800 focus:text-amber-400 focus:rounded-lg" href="#conteudo">Skip to content</a>
 <nav class="sticky top-0 z-50 bg-dark-900/95 backdrop-blur-sm border-b border-dark-600">
 <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -137,7 +137,7 @@
 <div class="flex items-center space-x-4">
 <a class="flex items-center space-x-2 text-yellow-400 hover:text-yellow-300" href="../../index.html"><span class="text-2xl">🏎️</span><span class="font-bold text-lg hidden sm:inline">HARNESS</span></a>
 <span class="text-neutral-600">|</span>
-<a class="text-sky-400 hover:text-sky-300 text-sm font-medium" href="https://inema.club" target="_blank">INEMA.CLUB</a>
+<a class="text-sky-400 hover:text-sky-300 text-sm font-medium" href="https://ARCKHÉ AI" target="_blank">ARCKHÉ AI</a>
 </div>
 <div class="flex items-center space-x-1 sm:space-x-2">
 <a class="px-3 py-1.5 rounded-lg text-sm font-semibold text-neutral-400 hover:text-emerald-400 hover:bg-emerald-500/10 transition-colors" href="../trilha1/index.html"><span class="sm:hidden">T1</span><span class="hidden sm:inline">Harness</span></a>
@@ -145,7 +145,7 @@
 <a class="px-3 py-1.5 rounded-lg text-sm font-semibold text-neutral-400 hover:text-purple-400 hover:bg-purple-500/10 transition-colors" href="../trilha3/index.html"><span class="sm:hidden">T3</span><span class="hidden sm:inline">Skills</span></a>
 <a class="px-3 py-1.5 rounded-lg text-sm font-semibold text-amber-400 bg-amber-500/10" href="index.html"><span class="sm:hidden">T4</span><span class="hidden sm:inline">Advanced</span></a>
 <a class="px-3 py-1.5 rounded-lg text-sm font-semibold text-neutral-400 hover:text-teal-400 hover:bg-teal-500/10 transition-colors" href="../trilha5/index.html"><span class="sm:hidden">T5</span><span class="hidden sm:inline">Solutions</span></a>
-<button class="hidden sm:inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg text-sm text-neutral-300 hover:text-neutral-100 hover:bg-dark-700 transition-colors ml-1" data-inema-journey-open="" type="button"><span aria-hidden="true">◷</span><span>My journey</span><span aria-hidden="true" class="inema-journey-badge hidden"></span></button>
+<button class="hidden sm:inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg text-sm text-neutral-300 hover:text-neutral-100 hover:bg-dark-700 transition-colors ml-1" data-ARCKHÉ-journey-open="" type="button"><span aria-hidden="true">◷</span><span>My journey</span><span aria-hidden="true" class="ARCKHÉ-journey-badge hidden"></span></button>
 <button aria-label="Switch theme" class="p-2 rounded-lg bg-dark-700 hover:bg-dark-600 transition-colors ml-1" id="theme-toggle">
 <svg class="hidden w-5 h-5 text-neutral-300" fill="currentColor" id="theme-toggle-dark-icon" viewbox="0 0 20 20"><path d="M17.293 13.293A8 8 0 016.707 2.707a8.001 8.001 0 1010.586 10.586z"></path></svg>
 <svg class="hidden w-5 h-5 text-neutral-300" fill="currentColor" id="theme-toggle-light-icon" viewbox="0 0 20 20"><path clip-rule="evenodd" d="M10 2a1 1 0 011 1v1a1 1 0 11-2 0V3a1 1 0 011-1zm4 8a4 4 0 11-8 0 4 4 0 018 0zm-.464 4.95l.707.707a1 1 0 001.414-1.414l-.707-.707a1 1 0 00-1.414 1.414zm2.12-10.607a1 1 0 010 1.414l-.706.707a1 1 0 11-1.414-1.414l.707-.707a1 1 0 011.414 0zM17 11a1 1 0 100-2h-1a1 1 0 100 2h1zm-7 4a1 1 0 011 1v1a1 1 0 11-2 0v-1a1 1 0 011-1zM5.05 6.464A1 1 0 106.465 5.05l-.708-.707a1 1 0 00-1.414 1.414l.707.707zm1.414 8.486l-.707.707a1 1 0 01-1.414-1.414l.707-.707a1 1 0 011.414 1.414zM4 11a1 1 0 100-2H3a1 1 0 000 2h1z" fill-rule="evenodd"></path></svg>
@@ -173,28 +173,28 @@
 <div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600"><div class="text-xl font-bold text-amber-400">Practice</div><div class="text-xs text-neutral-400">Type</div></div>
 </div>
 <div class="mt-6 max-w-2xl">
-<div aria-label="Module 4.2 progress" aria-valuemax="100" aria-valuemin="0" class="inema-meter flex items-center gap-3" data-inema-meter="modulo:4-2" role="progressbar">
+<div aria-label="Module 4.2 progress" aria-valuemax="100" aria-valuemin="0" class="ARCKHÉ-meter flex items-center gap-3" data-ARCKHÉ-meter="modulo:4-2" role="progressbar">
 <span class="text-sm text-neutral-400">Progress:</span>
-<span class="inema-meter-pct text-amber-400 font-bold text-sm">0%</span>
-<span class="inema-meter-count text-xs text-neutral-500">0 of 6</span>
+<span class="ARCKHÉ-meter-pct text-amber-400 font-bold text-sm">0%</span>
+<span class="ARCKHÉ-meter-count text-xs text-neutral-500">0 of 6</span>
 </div>
 </div>
 </div>
 </header>
 <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
 <div class="lg:grid lg:grid-cols-[230px_1fr] lg:gap-10">
-<nav aria-label="Page index" class="hidden lg:block sticky top-24 self-start" data-inema-toc="">
-<p class="text-sm text-neutral-400 mb-3">Section <span class="inema-toc-pos">1</span> of <span class="inema-toc-total">6</span></p>
+<nav aria-label="Page index" class="hidden lg:block sticky top-24 self-start" data-ARCKHÉ-toc="">
+<p class="text-sm text-neutral-400 mb-3">Section <span class="ARCKHÉ-toc-pos">1</span> of <span class="ARCKHÉ-toc-total">6</span></p>
 <ul class="space-y-1 text-sm">
-<li><a class="inema-toc-link block px-3 py-1.5 rounded-lg text-neutral-400 hover:text-amber-400 hover:bg-amber-500/10" href="#topico-1">1. Why parallelize</a></li>
-<li><a class="inema-toc-link block px-3 py-1.5 rounded-lg text-neutral-400 hover:text-amber-400 hover:bg-amber-500/10" href="#topico-2">2. The risk of running without a sandbox</a></li>
-<li><a class="inema-toc-link block px-3 py-1.5 rounded-lg text-neutral-400 hover:text-amber-400 hover:bg-amber-500/10" href="#topico-3">3. Sand Castle</a></li>
-<li><a class="inema-toc-link block px-3 py-1.5 rounded-lg text-neutral-400 hover:text-amber-400 hover:bg-amber-500/10" href="#topico-4">4. Docker / Podman</a></li>
-<li><a class="inema-toc-link block px-3 py-1.5 rounded-lg text-neutral-400 hover:text-amber-400 hover:bg-amber-500/10" href="#topico-5">5. Vercel Sandboxes</a></li>
-<li><a class="inema-toc-link block px-3 py-1.5 rounded-lg text-neutral-400 hover:text-amber-400 hover:bg-amber-500/10" href="#topico-6">6. Parallel Fleet</a></li>
+<li><a class="ARCKHÉ-toc-link block px-3 py-1.5 rounded-lg text-neutral-400 hover:text-amber-400 hover:bg-amber-500/10" href="#topico-1">1. Why parallelize</a></li>
+<li><a class="ARCKHÉ-toc-link block px-3 py-1.5 rounded-lg text-neutral-400 hover:text-amber-400 hover:bg-amber-500/10" href="#topico-2">2. The risk of running without a sandbox</a></li>
+<li><a class="ARCKHÉ-toc-link block px-3 py-1.5 rounded-lg text-neutral-400 hover:text-amber-400 hover:bg-amber-500/10" href="#topico-3">3. Sand Castle</a></li>
+<li><a class="ARCKHÉ-toc-link block px-3 py-1.5 rounded-lg text-neutral-400 hover:text-amber-400 hover:bg-amber-500/10" href="#topico-4">4. Docker / Podman</a></li>
+<li><a class="ARCKHÉ-toc-link block px-3 py-1.5 rounded-lg text-neutral-400 hover:text-amber-400 hover:bg-amber-500/10" href="#topico-5">5. Vercel Sandboxes</a></li>
+<li><a class="ARCKHÉ-toc-link block px-3 py-1.5 rounded-lg text-neutral-400 hover:text-amber-400 hover:bg-amber-500/10" href="#topico-6">6. Parallel Fleet</a></li>
 </ul>
 </nav>
-<main class="inema-prose min-w-0" id="conteudo">
+<main class="ARCKHÉ-prose min-w-0" id="conteudo">
 <!-- GLOSSÁRIO VIVO -->
 <div class="bg-dark-800 border border-amber-500/30 rounded-xl p-6 mb-12">
 <h2 class="text-lg font-bold text-amber-400 mb-2 flex items-center"><span class="mr-2">📖</span> Living glossary (read first — come back whenever you need to)</h2>
@@ -211,16 +211,16 @@
 </div>
 </div>
 <!-- TÓPICO 1 -->
-<section class="mb-16" data-inema-topic="modulo-4-2#topico-1" id="topico-1">
+<section class="mb-16" data-ARCKHÉ-topic="modulo-4-2#topico-1" id="topico-1">
 <div class="flex items-center justify-between gap-4 mb-6">
 <div class="flex items-center space-x-4"><span class="flex items-center justify-center w-12 h-12 rounded-full bg-amber-500/20 text-amber-400 font-bold text-xl flex-shrink-0">1</span><h2 class="text-2xl font-bold">⚡ Why parallelize</h2></div>
-<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm flex-shrink-0" data-inema-doubt-toggle="" title="Mark this topic as a question" type="button"><span aria-hidden="true">?</span><span class="hidden sm:inline">I have a question</span></button>
+<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm flex-shrink-0" data-ARCKHÉ-doubt-toggle="" title="Mark this topic as a question" type="button"><span aria-hidden="true">?</span><span class="hidden sm:inline">I have a question</span></button>
 </div>
 <div class="bg-primary/10 border border-primary/30 rounded-xl p-5 mb-6">
 <p class="text-neutral-200"><strong class="text-primary">🧠 Imagine it this way:</strong> you’re the head chef of a kitchen. You can cook one dish at a time, by yourself — or have five cooks, each at a station, making five dishes at once. You just pass along the orders and taste the results. The same evening produces five times as much.</p>
 </div>
-<p class="text-neutral-300 mb-4 leading-relaxed" data-inema-block="m4-2-t1-p1">In module 4.1, you learned about the <span class="termo" title="Away From Keyboard—you launch the agent and it works on its own, without you approving every step.">AFK</span> (away from keyboard): instead of approving every step, you launch the agent and let it run. Pocock describes this as the moment when he "really got into" programming with AI, because it "removes you from the equation" and opens a new door: if the agent doesn't need you beside it, you don't need to run <strong>a</strong> agent — you can run it <strong>several</strong>. It’s called <span class="termo" title="Run multiple agents at the same time, each on its own task.">parallelize</span>.</p>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m4-2-t1-p2">The image he uses is literal: "two, three, four, five of me"—two, three, four, five copies of you, each handling a different task. While one agent refactors a module, another writes tests, and a third fixes a bug. The bottleneck stops being "how much code can I write" and becomes "how many well-scoped tasks can I dispatch". The <strong>reason</strong> is straightforward: agent time is cheap and abundant; yours is expensive and scarce. Parallelizing trades the scarce resource (you) for the abundant one (agents). The <strong>common mistake</strong> the trap is trying to parallelize vague tasks or tasks that depend on each other—the agents end up getting in each other’s way. Parallelize only independent tasks with a clear scope (you practiced this in Track 2, "delegation").</p>
+<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHÉ-block="m4-2-t1-p1">In module 4.1, you learned about the <span class="termo" title="Away From Keyboard—you launch the agent and it works on its own, without you approving every step.">AFK</span> (away from keyboard): instead of approving every step, you launch the agent and let it run. Pocock describes this as the moment when he "really got into" programming with AI, because it "removes you from the equation" and opens a new door: if the agent doesn't need you beside it, you don't need to run <strong>a</strong> agent — you can run it <strong>several</strong>. It’s called <span class="termo" title="Run multiple agents at the same time, each on its own task.">parallelize</span>.</p>
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m4-2-t1-p2">The image he uses is literal: "two, three, four, five of me"—two, three, four, five copies of you, each handling a different task. While one agent refactors a module, another writes tests, and a third fixes a bug. The bottleneck stops being "how much code can I write" and becomes "how many well-scoped tasks can I dispatch". The <strong>reason</strong> is straightforward: agent time is cheap and abundant; yours is expensive and scarce. Parallelizing trades the scarce resource (you) for the abundant one (agents). The <strong>common mistake</strong> the trap is trying to parallelize vague tasks or tasks that depend on each other—the agents end up getting in each other’s way. Parallelize only independent tasks with a clear scope (you practiced this in Track 2, "delegation").</p>
 <div class="rounded-2xl border border-amber-500/30 bg-dark-900/40 p-3 sm:p-4 mb-6 overflow-hidden">
 <svg aria-label="Comparison: serial (one agent doing four tasks in a queue) versus parallel (four agents doing four tasks at the same time)" class="w-full h-auto" role="img" viewbox="0 0 1000 250">
 <defs>
@@ -254,20 +254,20 @@
 <p class="text-sm text-neutral-300"><strong class="text-amber-400">In one sentence:</strong> if the agent works alone (AFK), you don’t run one—you run a fleet, and your time stops being the bottleneck.</p>
 </div>
 <div class="flex justify-start mt-6">
-<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-amber-500/20 border border-amber-500/30 text-amber-400 hover:bg-amber-500/30 transition-colors" data-inema-read-toggle="" type="button"><span aria-hidden="true" class="inema-read-icon">○</span><span class="inema-read-label">Mark as read</span></button>
+<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-amber-500/20 border border-amber-500/30 text-amber-400 hover:bg-amber-500/30 transition-colors" data-ARCKHÉ-read-toggle="" type="button"><span aria-hidden="true" class="ARCKHÉ-read-icon">○</span><span class="ARCKHÉ-read-label">Mark as read</span></button>
 </div>
 </section>
 <!-- TÓPICO 2 -->
-<section class="mb-16" data-inema-topic="modulo-4-2#topico-2" id="topico-2">
+<section class="mb-16" data-ARCKHÉ-topic="modulo-4-2#topico-2" id="topico-2">
 <div class="flex items-center justify-between gap-4 mb-6">
 <div class="flex items-center space-x-4"><span class="flex items-center justify-center w-12 h-12 rounded-full bg-amber-500/20 text-amber-400 font-bold text-xl flex-shrink-0">2</span><h2 class="text-2xl font-bold">☢️ The risk of running without a sandbox</h2></div>
-<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm flex-shrink-0" data-inema-doubt-toggle="" title="Mark this topic as a question" type="button"><span aria-hidden="true">?</span><span class="hidden sm:inline">I have a question</span></button>
+<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm flex-shrink-0" data-ARCKHÉ-doubt-toggle="" title="Mark this topic as a question" type="button"><span aria-hidden="true">?</span><span class="hidden sm:inline">I have a question</span></button>
 </div>
 <div class="bg-primary/10 border border-primary/30 rounded-xl p-5 mb-6">
 <p class="text-neutral-200"><strong class="text-primary">🧠 Imagine it this way:</strong> you give the key to your entire house to a very fast, very confident intern — and leave. Most of the time, he gets the job done. But if he misunderstands "clean up the mess," he might throw away things you can never get back. Worse, he might write down the safe’s combination and take it with him.</p>
 </div>
-<p class="text-neutral-300 mb-4 leading-relaxed" data-inema-block="m4-2-t2-p1">Here's the reason for everything that follows. When the agent works AFK, nobody is watching while it runs commands. If it runs directly on your machine, it has <strong>your</strong> power: it can delete files, install things, read secrets. Pocock is explicit about what can go wrong without isolation: the agent can <em>"delete your home directory"</em> (delete your home folder — the famous <code class="text-amber-400">rm -rf</code> that clears everything) or <em>"exfiltrate env vars"</em> — do <span class="termo" title="Steal secret data and send it outside.">exfiltration</span> of your <span class="termo" title="Environment variables: API keys, passwords, tokens stored in the environment.">env vars</span> (your API keys and passwords).</p>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m4-2-t2-p2">It’s not that the model is “evil.” The problem is probability: an agent that runs thousands of commands without supervision will eventually misinterpret an instruction, follow a dangerous command copied from a README, or fall into a <span class="termo" title="Malicious text hidden in data the agent reads, instructing it to do something dangerous.">prompt injection</span> hidden in a file. The more you parallelize (topic 1), the more commands run without anyone watching — so the risk <em>grows together</em> with productivity. The <strong>common mistake</strong> is thinking “it’s never happened to me, so it’s safe.” The golden rule of AFK is: <strong>never</strong> give an unsupervised agent power you wouldn’t be willing to lose. The answer to that is topic 3: the sandbox.</p>
+<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHÉ-block="m4-2-t2-p1">Here's the reason for everything that follows. When the agent works AFK, nobody is watching while it runs commands. If it runs directly on your machine, it has <strong>your</strong> power: it can delete files, install things, read secrets. Pocock is explicit about what can go wrong without isolation: the agent can <em>"delete your home directory"</em> (delete your home folder — the famous <code class="text-amber-400">rm -rf</code> that clears everything) or <em>"exfiltrate env vars"</em> — do <span class="termo" title="Steal secret data and send it outside.">exfiltration</span> of your <span class="termo" title="Environment variables: API keys, passwords, tokens stored in the environment.">env vars</span> (your API keys and passwords).</p>
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m4-2-t2-p2">It’s not that the model is “evil.” The problem is probability: an agent that runs thousands of commands without supervision will eventually misinterpret an instruction, follow a dangerous command copied from a README, or fall into a <span class="termo" title="Malicious text hidden in data the agent reads, instructing it to do something dangerous.">prompt injection</span> hidden in a file. The more you parallelize (topic 1), the more commands run without anyone watching — so the risk <em>grows together</em> with productivity. The <strong>common mistake</strong> is thinking “it’s never happened to me, so it’s safe.” The golden rule of AFK is: <strong>never</strong> give an unsupervised agent power you wouldn’t be willing to lose. The answer to that is topic 3: the sandbox.</p>
 <div class="rounded-2xl border border-amber-500/30 bg-dark-900/40 p-3 sm:p-4 mb-6 overflow-hidden">
 <svg aria-label="Without a sandbox: the agent can directly access your machine and may delete your home folder and leak API keys" class="w-full h-auto" role="img" viewbox="0 0 1000 240">
 <defs>
@@ -299,20 +299,20 @@
 <p class="text-sm text-neutral-300"><strong class="text-amber-400">In one sentence:</strong> an AFK agent on your bare machine can delete your personal folder or leak your keys — the risk is real, not theoretical.</p>
 </div>
 <div class="flex justify-start mt-6">
-<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-amber-500/20 border border-amber-500/30 text-amber-400 hover:bg-amber-500/30 transition-colors" data-inema-read-toggle="" type="button"><span aria-hidden="true" class="inema-read-icon">○</span><span class="inema-read-label">Mark as read</span></button>
+<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-amber-500/20 border border-amber-500/30 text-amber-400 hover:bg-amber-500/30 transition-colors" data-ARCKHÉ-read-toggle="" type="button"><span aria-hidden="true" class="ARCKHÉ-read-icon">○</span><span class="ARCKHÉ-read-label">Mark as read</span></button>
 </div>
 </section>
 <!-- TÓPICO 3 -->
-<section class="mb-16" data-inema-topic="modulo-4-2#topico-3" id="topico-3">
+<section class="mb-16" data-ARCKHÉ-topic="modulo-4-2#topico-3" id="topico-3">
 <div class="flex items-center justify-between gap-4 mb-6">
 <div class="flex items-center space-x-4"><span class="flex items-center justify-center w-12 h-12 rounded-full bg-amber-500/20 text-amber-400 font-bold text-xl flex-shrink-0">3</span><h2 class="text-2xl font-bold">🏰 Sand Castle</h2></div>
-<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm flex-shrink-0" data-inema-doubt-toggle="" title="Mark this topic as a question" type="button"><span aria-hidden="true">?</span><span class="hidden sm:inline">I have a question</span></button>
+<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm flex-shrink-0" data-ARCKHÉ-doubt-toggle="" title="Mark this topic as a question" type="button"><span aria-hidden="true">?</span><span class="hidden sm:inline">I have a question</span></button>
 </div>
 <div class="bg-primary/10 border border-primary/30 rounded-xl p-5 mb-6">
 <p class="text-neutral-200"><strong class="text-primary">🧠 Imagine it this way:</strong> a sandcastle on the beach. The kids build, knock it down, rebuild — and none of it affects your house. If a wave washes it all away, nobody cares: it was meant to be disposable. The <span class="termo" title="Isolated, disposable environment where the agent runs safely.">sandbox</span> is exactly that for the agent.</p>
 </div>
-<p class="text-neutral-300 mb-4 leading-relaxed" data-inema-block="m4-2-t3-p1">The solution to topic 2 is to give the agent a <strong class="text-amber-400">sandbox</strong> — an isolated sandbox where it can do whatever it wants without touching your machine. The tool Pocock uses for this is called <strong class="text-amber-400">Sand Castle</strong> (sand castle): it "runs agents in sandboxes" and orchestrates them. It's the heart of his AFK setup — "most of my work is AFK," and that work happens inside the Sand Castle, not on the bare machine. The central idea: each agent gets its own isolated, disposable environment.</p>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m4-2-t3-p2">Why does this unlock everything? Because it solves both problems at once. (1) <strong>Security</strong>: if the agent tries to <code class="text-amber-400">rm -rf</code> or read your env vars, it can only access what's <em>inside the box</em> — your personal folder and actual keys stay out. (2) <strong>Parallelism</strong>: since each box is independent, you can open ten of them without one agent getting in another’s way. Pocock combines Sand Castle with GitHub Actions (you’ll see this in module 4.3) and says it’s <em>"unreasonably effective"</em> — absurdly effective—because you can “parallelize as much as you want without worrying about local resources.” The <strong>common mistake</strong>: treat the sandbox as optional (“I’ll configure it later”). It’s a prerequisite for parallel AFK, not a luxury.</p>
+<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHÉ-block="m4-2-t3-p1">The solution to topic 2 is to give the agent a <strong class="text-amber-400">sandbox</strong> — an isolated sandbox where it can do whatever it wants without touching your machine. The tool Pocock uses for this is called <strong class="text-amber-400">Sand Castle</strong> (sand castle): it "runs agents in sandboxes" and orchestrates them. It's the heart of his AFK setup — "most of my work is AFK," and that work happens inside the Sand Castle, not on the bare machine. The central idea: each agent gets its own isolated, disposable environment.</p>
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m4-2-t3-p2">Why does this unlock everything? Because it solves both problems at once. (1) <strong>Security</strong>: if the agent tries to <code class="text-amber-400">rm -rf</code> or read your env vars, it can only access what's <em>inside the box</em> — your personal folder and actual keys stay out. (2) <strong>Parallelism</strong>: since each box is independent, you can open ten of them without one agent getting in another’s way. Pocock combines Sand Castle with GitHub Actions (you’ll see this in module 4.3) and says it’s <em>"unreasonably effective"</em> — absurdly effective—because you can “parallelize as much as you want without worrying about local resources.” The <strong>common mistake</strong>: treat the sandbox as optional (“I’ll configure it later”). It’s a prerequisite for parallel AFK, not a luxury.</p>
 <div class="rounded-2xl border border-amber-500/30 bg-dark-900/40 p-3 sm:p-4 mb-6 overflow-hidden">
 <svg aria-label="With Sand Castle: the agent runs inside an isolated box; any damage stays in the box, and the real machine remains protected" class="w-full h-auto" role="img" viewbox="0 0 1000 250">
 <defs>
@@ -356,20 +356,20 @@
 <p class="text-sm text-neutral-300"><strong class="text-amber-400">In one sentence:</strong> Sand Castle gives each agent its own sand castle—it can tear everything down inside without ever touching your home.</p>
 </div>
 <div class="flex justify-start mt-6">
-<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-amber-500/20 border border-amber-500/30 text-amber-400 hover:bg-amber-500/30 transition-colors" data-inema-read-toggle="" type="button"><span aria-hidden="true" class="inema-read-icon">○</span><span class="inema-read-label">Mark as read</span></button>
+<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-amber-500/20 border border-amber-500/30 text-amber-400 hover:bg-amber-500/30 transition-colors" data-ARCKHÉ-read-toggle="" type="button"><span aria-hidden="true" class="ARCKHÉ-read-icon">○</span><span class="ARCKHÉ-read-label">Mark as read</span></button>
 </div>
 </section>
 <!-- TÓPICO 4 -->
-<section class="mb-16" data-inema-topic="modulo-4-2#topico-4" id="topico-4">
+<section class="mb-16" data-ARCKHÉ-topic="modulo-4-2#topico-4" id="topico-4">
 <div class="flex items-center justify-between gap-4 mb-6">
 <div class="flex items-center space-x-4"><span class="flex items-center justify-center w-12 h-12 rounded-full bg-amber-500/20 text-amber-400 font-bold text-xl flex-shrink-0">4</span><h2 class="text-2xl font-bold">🐳 Docker / Podman</h2></div>
-<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm flex-shrink-0" data-inema-doubt-toggle="" title="Mark this topic as a question" type="button"><span aria-hidden="true">?</span><span class="hidden sm:inline">I have a question</span></button>
+<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm flex-shrink-0" data-ARCKHÉ-doubt-toggle="" title="Mark this topic as a question" type="button"><span aria-hidden="true">?</span><span class="hidden sm:inline">I have a question</span></button>
 </div>
 <div class="bg-primary/10 border border-primary/30 rounded-xl p-5 mb-6">
 <p class="text-neutral-200"><strong class="text-primary">🧠 Imagine it this way:</strong> a shipping container. It doesn't matter what's inside — electronics, fruit, furniture — the box has the same shape, closes the same way, and is sealed. You can stack as many as you want, and what's in one doesn't leak into another. <span class="termo" title="An isolated software box with everything a program needs to run.">Containers</span> software are the same idea.</p>
 </div>
-<p class="text-neutral-300 mb-4 leading-relaxed" data-inema-block="m4-2-t4-p1">Under the hood, the sandbox is usually a <span class="termo" title="An isolated software box with a system, libraries, and code, separated from the rest of the machine.">container</span>. The two most common tools for creating containers on your own machine are <strong class="text-amber-400">Docker</strong> e <strong class="text-amber-400">Podman</strong> — Pocock cites these exact tools as the basis for local sandboxes. You describe the box in a recipe file (which system, which libraries, which code goes in), and the tool builds an isolated environment from it. The agent runs inside with access only to what you put in the box—nothing else on the machine.</p>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m4-2-t4-p2">The practical difference between the two is small for our use: <strong>Docker</strong> is the most popular and has a “daemon” (a service running all the time) with elevated privileges; <strong>Podman</strong> does almost the same thing, but without a daemon and with the option to run “rootless” (without administrator privileges), which many people prefer for security. For the agent, both deliver what matters: <strong>isolation</strong> (what happens in the box stays in the box) and <strong>disposability</strong> (once it's done or something goes wrong, you delete the container and open a clean one in seconds). The <strong>common mistake</strong> is confusing a container with a virtual machine: a container is much lighter and faster to start, so you can open dozens to parallelize—something that’s impractical with heavy VMs.</p>
+<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHÉ-block="m4-2-t4-p1">Under the hood, the sandbox is usually a <span class="termo" title="An isolated software box with a system, libraries, and code, separated from the rest of the machine.">container</span>. The two most common tools for creating containers on your own machine are <strong class="text-amber-400">Docker</strong> e <strong class="text-amber-400">Podman</strong> — Pocock cites these exact tools as the basis for local sandboxes. You describe the box in a recipe file (which system, which libraries, which code goes in), and the tool builds an isolated environment from it. The agent runs inside with access only to what you put in the box—nothing else on the machine.</p>
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m4-2-t4-p2">The practical difference between the two is small for our use: <strong>Docker</strong> is the most popular and has a “daemon” (a service running all the time) with elevated privileges; <strong>Podman</strong> does almost the same thing, but without a daemon and with the option to run “rootless” (without administrator privileges), which many people prefer for security. For the agent, both deliver what matters: <strong>isolation</strong> (what happens in the box stays in the box) and <strong>disposability</strong> (once it's done or something goes wrong, you delete the container and open a clean one in seconds). The <strong>common mistake</strong> is confusing a container with a virtual machine: a container is much lighter and faster to start, so you can open dozens to parallelize—something that’s impractical with heavy VMs.</p>
 <div class="rounded-2xl border border-amber-500/30 bg-dark-900/40 p-3 sm:p-4 mb-6 overflow-hidden">
 <svg aria-label="A host machine with several isolated containers stacked on top, each running an agent" class="w-full h-auto" role="img" viewbox="0 0 1000 230">
 <defs>
@@ -428,20 +428,20 @@ done
 <p class="text-sm text-neutral-300"><strong class="text-amber-400">In one sentence:</strong> Docker and Podman create lightweight, disposable containers on your machine—the local way to give each agent an isolated box.</p>
 </div>
 <div class="flex justify-start mt-6">
-<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-amber-500/20 border border-amber-500/30 text-amber-400 hover:bg-amber-500/30 transition-colors" data-inema-read-toggle="" type="button"><span aria-hidden="true" class="inema-read-icon">○</span><span class="inema-read-label">Mark as read</span></button>
+<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-amber-500/20 border border-amber-500/30 text-amber-400 hover:bg-amber-500/30 transition-colors" data-ARCKHÉ-read-toggle="" type="button"><span aria-hidden="true" class="ARCKHÉ-read-icon">○</span><span class="ARCKHÉ-read-label">Mark as read</span></button>
 </div>
 </section>
 <!-- TÓPICO 5 -->
-<section class="mb-16" data-inema-topic="modulo-4-2#topico-5" id="topico-5">
+<section class="mb-16" data-ARCKHÉ-topic="modulo-4-2#topico-5" id="topico-5">
 <div class="flex items-center justify-between gap-4 mb-6">
 <div class="flex items-center space-x-4"><span class="flex items-center justify-center w-12 h-12 rounded-full bg-amber-500/20 text-amber-400 font-bold text-xl flex-shrink-0">5</span><h2 class="text-2xl font-bold">☁️ Vercel sandboxes</h2></div>
-<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm flex-shrink-0" data-inema-doubt-toggle="" title="Mark this topic as a question" type="button"><span aria-hidden="true">?</span><span class="hidden sm:inline">I have a question</span></button>
+<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm flex-shrink-0" data-ARCKHÉ-doubt-toggle="" title="Mark this topic as a question" type="button"><span aria-hidden="true">?</span><span class="hidden sm:inline">I have a question</span></button>
 </div>
 <div class="bg-primary/10 border border-primary/30 rounded-xl p-5 mb-6">
 <p class="text-neutral-200"><strong class="text-primary">🧠 Imagine it this way:</strong> instead of cooking everything in your own kitchen (which gets hot, messy, and has limited space), you rent commercial kitchens by the hour around town. Each cook uses one; when they’re done, they return it. Your home is never used—and you can rent ten at once.</p>
 </div>
-<p class="text-neutral-300 mb-4 leading-relaxed" data-inema-block="m4-2-t5-p1">Local containers (topic 4) use the resources of the <em>yours</em> machine: CPU, memory, disk. If you open ten heavy agents, your laptop heats up. The alternative Pocock mentions is <strong class="text-amber-400">Vercel sandboxes</strong> — sandboxes that run <span class="termo" title="On remote servers, not on your computer.">in the cloud</span>, in Vercel’s infrastructure. The isolation is the same (each agent in its own box), but their computer takes the hit, not yours.</p>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m4-2-t5-p2">That’s exactly what he sums up when combining everything with GitHub Actions: you “parallelize as much as you want, <em>without worrying about local resources</em>". That’s the main benefit of a cloud sandbox—you decouple agent scale from your hardware’s power. Want to run 1 or 50 agents? Your laptop stays cool and free for you to work. The <strong>trade-off</strong> (e o <strong>common mistake</strong> of ignoring it): the cloud costs money for execution time, and secrets pass through third-party servers—so you still configure which env vars go into the box and follow the principle from topic 2 (give it only what's necessary). Local (Docker/Podman) is free and private, but limited by your hardware; cloud (Vercel) scales without limits, but charges you and requires care with secrets.</p>
+<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHÉ-block="m4-2-t5-p1">Local containers (topic 4) use the resources of the <em>yours</em> machine: CPU, memory, disk. If you open ten heavy agents, your laptop heats up. The alternative Pocock mentions is <strong class="text-amber-400">Vercel sandboxes</strong> — sandboxes that run <span class="termo" title="On remote servers, not on your computer.">in the cloud</span>, in Vercel’s infrastructure. The isolation is the same (each agent in its own box), but their computer takes the hit, not yours.</p>
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m4-2-t5-p2">That’s exactly what he sums up when combining everything with GitHub Actions: you “parallelize as much as you want, <em>without worrying about local resources</em>". That’s the main benefit of a cloud sandbox—you decouple agent scale from your hardware’s power. Want to run 1 or 50 agents? Your laptop stays cool and free for you to work. The <strong>trade-off</strong> (e o <strong>common mistake</strong> of ignoring it): the cloud costs money for execution time, and secrets pass through third-party servers—so you still configure which env vars go into the box and follow the principle from topic 2 (give it only what's necessary). Local (Docker/Podman) is free and private, but limited by your hardware; cloud (Vercel) scales without limits, but charges you and requires care with secrets.</p>
 <div class="rounded-2xl border border-amber-500/30 bg-dark-900/40 p-3 sm:p-4 mb-6 overflow-hidden">
 <svg aria-label="Comparison of a local sandbox on your machine and a Vercel cloud sandbox, with the pros and cons of each" class="w-full h-auto" role="img" viewbox="0 0 1000 230">
 <defs>
@@ -464,32 +464,32 @@ done
 <text fill="#fca5a5" font-family="Inter,sans-serif" font-size="13" x="560" y="182">✗ secrets pass through third parties</text>
 </svg>
 </div>
-<div class="inema-check mb-6 bg-dark-800 border border-dark-600 rounded-xl p-6" data-inema-check="modulo-4-2#q1">
+<div class="ARCKHÉ-check mb-6 bg-dark-800 border border-dark-600 rounded-xl p-6" data-ARCKHÉ-check="modulo-4-2#q1">
 <p class="font-medium mb-4">Quick retrieval: what is the main advantage of a cloud sandbox (Vercel) over a local one (Docker)?</p>
-<div class="inema-check-options space-y-2">
-<button class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm" data-inema-check-option="0" type="button">It's safer because the agent stays "well-behaved" in the cloud.</button>
-<button class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm" data-inema-check-option="1" type="button">You parallelize without using your local machine’s resources.</button>
-<button class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm" data-inema-check-option="2" type="button">It skips the sandbox — it runs directly on the real machine.</button>
+<div class="ARCKHÉ-check-options space-y-2">
+<button class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm" data-ARCKHÉ-check-option="0" type="button">It's safer because the agent stays "well-behaved" in the cloud.</button>
+<button class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm" data-ARCKHÉ-check-option="1" type="button">You parallelize without using your local machine’s resources.</button>
+<button class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm" data-ARCKHÉ-check-option="2" type="button">It skips the sandbox — it runs directly on the real machine.</button>
 </div>
-<div aria-live="polite" class="mt-4 text-sm" data-inema-check-feedback="" role="status"></div>
+<div aria-live="polite" class="mt-4 text-sm" data-ARCKHÉ-check-feedback="" role="status"></div>
 </div>
 <div class="bg-dark-800/60 border-l-4 border-amber-500 rounded-r-lg p-4 mb-6">
 <p class="text-sm text-neutral-300"><strong class="text-amber-400">In one sentence:</strong> Vercel sandboxes move the boxes to the cloud—you scale the fleet without frying (or tying up) your own computer.</p>
 </div>
 <div class="flex justify-start mt-6">
-<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-amber-500/20 border border-amber-500/30 text-amber-400 hover:bg-amber-500/30 transition-colors" data-inema-read-toggle="" type="button"><span aria-hidden="true" class="inema-read-icon">○</span><span class="inema-read-label">Mark as read</span></button>
+<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-amber-500/20 border border-amber-500/30 text-amber-400 hover:bg-amber-500/30 transition-colors" data-ARCKHÉ-read-toggle="" type="button"><span aria-hidden="true" class="ARCKHÉ-read-icon">○</span><span class="ARCKHÉ-read-label">Mark as read</span></button>
 </div>
 </section>
 <!-- TÓPICO 6 -->
-<section class="mb-16" data-inema-topic="modulo-4-2#topico-6" id="topico-6">
+<section class="mb-16" data-ARCKHÉ-topic="modulo-4-2#topico-6" id="topico-6">
 <div class="flex items-center justify-between gap-4 mb-6">
 <div class="flex items-center space-x-4"><span class="flex items-center justify-center w-12 h-12 rounded-full bg-amber-500/20 text-amber-400 font-bold text-xl flex-shrink-0">6</span><h2 class="text-2xl font-bold">🛰️ Parallel fleet</h2></div>
-<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm flex-shrink-0" data-inema-doubt-toggle="" title="Mark this topic as a question" type="button"><span aria-hidden="true">?</span><span class="hidden sm:inline">I have a question</span></button>
+<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm flex-shrink-0" data-ARCKHÉ-doubt-toggle="" title="Mark this topic as a question" type="button"><span aria-hidden="true">?</span><span class="hidden sm:inline">I have a question</span></button>
 </div>
 <div class="bg-primary/10 border border-primary/30 rounded-xl p-5 mb-6">
 <p class="text-neutral-200"><strong class="text-primary">🧠 Imagine it this way:</strong> an air traffic controller. They don't fly any planes — they dispatch several, each on its own route and at its own altitude, and intervene only when a decision is needed. The more organized the airspace, the more planes can fly at the same time, safely.</p>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m4-2-t6-p1">Putting it all together: <strong>sandbox</strong> (isolation) + <strong>parallelize</strong> (multiple agents) = one <strong class="text-amber-400">fleet</strong> that works for you. The mental model is a ladder: (1) you kick off AFK instead of approving each step; (2) each agent goes into its own sandbox (Sand Castle, built on Docker/Podman or Vercel), so none of them can delete your home folder or leak your keys; (3) because the boxes are isolated, you can open as many as you want. Pocock calls this <em>"unreasonably effective"</em>: combined with GitHub Actions (module 4.3), you “parallelize as much as you want without worrying about local resources.” Your role changes—from someone who types code to someone who <strong>delegates and reviews</strong> A fleet. Before sending out the fleet, run this checklist:</p>
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m4-2-t6-p1">Putting it all together: <strong>sandbox</strong> (isolation) + <strong>parallelize</strong> (multiple agents) = one <strong class="text-amber-400">fleet</strong> that works for you. The mental model is a ladder: (1) you kick off AFK instead of approving each step; (2) each agent goes into its own sandbox (Sand Castle, built on Docker/Podman or Vercel), so none of them can delete your home folder or leak your keys; (3) because the boxes are isolated, you can open as many as you want. Pocock calls this <em>"unreasonably effective"</em>: combined with GitHub Actions (module 4.3), you “parallelize as much as you want without worrying about local resources.” Your role changes—from someone who types code to someone who <strong>delegates and reviews</strong> A fleet. Before sending out the fleet, run this checklist:</p>
 <div class="copybox bg-dark-900 border border-amber-500/30 rounded-xl overflow-hidden mb-6">
 <div class="flex items-center justify-between px-4 py-2 bg-dark-800 border-b border-dark-600">
 <span class="text-xs text-amber-400 font-mono">checklist-frota-segura.txt</span>
@@ -526,20 +526,20 @@ Se algum falhar: NÃO paralelize ainda. Conserte o harness primeiro.</pre>
 <g fill="none" opacity="0.6" stroke="#34d399" stroke-width="1.8"><path d="M620,40 C680,40 700,90 698,98" marker-end="url(#v42f-ag)"></path><path d="M620,100 L696,100" marker-end="url(#v42f-ag)"></path><path d="M620,160 C680,160 700,110 698,104" marker-end="url(#v42f-ag)"></path></g>
 </svg>
 </div>
-<div class="inema-check mb-6 bg-dark-800 border border-dark-600 rounded-xl p-6" data-inema-check="modulo-4-2#q2">
+<div class="ARCKHÉ-check mb-6 bg-dark-800 border border-dark-600 rounded-xl p-6" data-ARCKHÉ-check="modulo-4-2#q2">
 <p class="font-medium mb-4">Quick recall: why is the sandbox what <em>unblocks</em> run many agents in parallel?</p>
-<div class="inema-check-options space-y-2">
-<button class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm" data-inema-check-option="0" type="button">Because the sandbox makes the model smarter.</button>
-<button class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm" data-inema-check-option="1" type="button">Because each agent is isolated in a disposable box—so one can’t damage the machine or get in the other’s way.</button>
-<button class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm" data-inema-check-option="2" type="button">Because it eliminates the need to review the agents’ output.</button>
+<div class="ARCKHÉ-check-options space-y-2">
+<button class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm" data-ARCKHÉ-check-option="0" type="button">Because the sandbox makes the model smarter.</button>
+<button class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm" data-ARCKHÉ-check-option="1" type="button">Because each agent is isolated in a disposable box—so one can’t damage the machine or get in the other’s way.</button>
+<button class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm" data-ARCKHÉ-check-option="2" type="button">Because it eliminates the need to review the agents’ output.</button>
 </div>
-<div aria-live="polite" class="mt-4 text-sm" data-inema-check-feedback="" role="status"></div>
+<div aria-live="polite" class="mt-4 text-sm" data-ARCKHÉ-check-feedback="" role="status"></div>
 </div>
 <div class="bg-dark-800/60 border-l-4 border-amber-500 rounded-r-lg p-4 mb-6">
 <p class="text-sm text-neutral-300"><strong class="text-amber-400">In one sentence:</strong> sandbox isolates risk, and isolation enables scale—that’s what turns “one agent” into a fleet you just dispatch and review.</p>
 </div>
 <div class="flex justify-start mt-6">
-<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-amber-500/20 border border-amber-500/30 text-amber-400 hover:bg-amber-500/30 transition-colors" data-inema-read-toggle="" type="button"><span aria-hidden="true" class="inema-read-icon">○</span><span class="inema-read-label">Mark as read</span></button>
+<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-amber-500/20 border border-amber-500/30 text-amber-400 hover:bg-amber-500/30 transition-colors" data-ARCKHÉ-read-toggle="" type="button"><span aria-hidden="true" class="ARCKHÉ-read-icon">○</span><span class="ARCKHÉ-read-label">Mark as read</span></button>
 </div>
 </section>
 <!-- RESUMO -->
@@ -559,10 +559,10 @@ Se algum falhar: NÃO paralelize ainda. Conserte o harness primeiro.</pre>
 </main>
 </div>
 </div>
-<footer class="border-t border-dark-600 py-8 mt-16"><div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 text-center text-neutral-500 text-sm"><p>HARNESS — Agentic Engineering · the Matt Pocock method · <a class="text-sky-400 hover:text-sky-300" href="https://inema.club" target="_blank">INEMA.CLUB</a></p></div></footer>
+<footer class="border-t border-dark-600 py-8 mt-16"><div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 text-center text-neutral-500 text-sm"><p>HARNESS — Agentic Engineering · the Matt Pocock method · <a class="text-sky-400 hover:text-sky-300" href="https://ARCKHÉ AI" target="_blank">ARCKHÉ AI</a></p></div></footer>
 <script>
     function toggleTopic(button){ const ti=button.closest('.topic-item'); if(!ti)return; const e=ti.querySelector('.topic-explanation'); if(e){e.classList.toggle('active'); button.setAttribute('aria-expanded', e.classList.contains('active'));} }
-    (function(){ const tt=document.getElementById('theme-toggle'),di=document.getElementById('theme-toggle-dark-icon'),li=document.getElementById('theme-toggle-light-icon'),h=document.documentElement; function s(){ if(h.classList.contains('dark')){li.classList.remove('hidden');di.classList.add('hidden');}else{di.classList.remove('hidden');li.classList.add('hidden');} } s(); tt&&tt.addEventListener('click',function(){h.classList.toggle('dark');var d=h.classList.contains('dark');h.style.colorScheme=d?'dark':'light';try{var p=JSON.parse(localStorage.getItem('inema.prefs')||'{}');p.theme=d?'inema-dark':'claro';localStorage.setItem('inema.prefs',JSON.stringify(p));localStorage.setItem('theme',d?'dark':'light');}catch(e){}s();}); })();
+    (function(){ const tt=document.getElementById('theme-toggle'),di=document.getElementById('theme-toggle-dark-icon'),li=document.getElementById('theme-toggle-light-icon'),h=document.documentElement; function s(){ if(h.classList.contains('dark')){li.classList.remove('hidden');di.classList.add('hidden');}else{di.classList.remove('hidden');li.classList.add('hidden');} } s(); tt&&tt.addEventListener('click',function(){h.classList.toggle('dark');var d=h.classList.contains('dark');h.style.colorScheme=d?'dark':'light';try{var p=JSON.parse(localStorage.getItem('ARCKHÉ.prefs')||'{}');p.theme=d?'ARCKHÉ-dark':'claro';localStorage.setItem('ARCKHÉ.prefs',JSON.stringify(p));localStorage.setItem('theme',d?'dark':'light');}catch(e){}s();}); })();
     function openModal(id){var m=document.getElementById(id);if(m){m.classList.remove('hidden');document.body.style.overflow='hidden';}}
     function closeModal(){document.querySelectorAll('.modal').forEach(function(m){m.classList.add('hidden');});document.body.style.overflow='auto';}
     document.addEventListener('keydown',function(e){if(e.key==='Escape')closeModal();});
@@ -571,10 +571,10 @@ Se algum falhar: NÃO paralelize ainda. Conserte o harness primeiro.</pre>
 <script src="../../../assets/learn.js"></script>
 <script>
     document.addEventListener('DOMContentLoaded', function () {
-      if (window.INEMA && typeof INEMA.init === 'function') INEMA.init();
-      if (window.INEMA && INEMA.registerCheck) {
-        INEMA.registerCheck('modulo-4-2#q1', { answer: 1, explain: { 0: 'Não — "bonzinho" não tem a ver; a sandbox isola em qualquer lugar.', 1: 'Isso! Na nuvem você escala a frota sem gastar CPU/memória/disco do seu computador.', 2: 'Ao contrário — a Vercel sandbox É uma sandbox; ela não roda na sua máquina real.' } });
-        INEMA.registerCheck('modulo-4-2#q2', { answer: 1, explain: { 0: 'A sandbox isola — não muda a inteligência do modelo.', 1: 'Exato! Isolamento descartável = um agente não danifica a máquina nem atrapalha o outro, então dá pra abrir muitas caixas.', 2: 'Não — você ainda revisa a saída (PRs); a sandbox não dispensa o review.' } });
+      if (window.ARCKHÉ && typeof ARCKHÉ.init === 'function') ARCKHÉ.init();
+      if (window.ARCKHÉ && ARCKHÉ.registerCheck) {
+        ARCKHÉ.registerCheck('modulo-4-2#q1', { answer: 1, explain: { 0: 'Não — "bonzinho" não tem a ver; a sandbox isola em qualquer lugar.', 1: 'Isso! Na nuvem você escala a frota sem gastar CPU/memória/disco do seu computador.', 2: 'Ao contrário — a Vercel sandbox É uma sandbox; ela não roda na sua máquina real.' } });
+        ARCKHÉ.registerCheck('modulo-4-2#q2', { answer: 1, explain: { 0: 'A sandbox isola — não muda a inteligência do modelo.', 1: 'Exato! Isolamento descartável = um agente não danifica a máquina nem atrapalha o outro, então dá pra abrir muitas caixas.', 2: 'Não — você ainda revisa a saída (PRs); a sandbox não dispensa o review.' } });
       }
     });
   </script>

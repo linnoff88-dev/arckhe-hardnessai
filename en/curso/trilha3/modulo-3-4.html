@@ -4,28 +4,28 @@
 <head>
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
-<meta content="harness" name="inema-course"/>
+<meta content="harness" name="ARCKHÉ-course"/>
 <title>3.4 Teaching that sticks | HARNESS</title>
 <script>
   (function () {
     try {
       var html = document.documentElement;
-      var DEF = { theme: 'inema-dark', font: 'inter', fontScale: 100, lineWidth: 68, leading: 1.7, accent: 'purple' };
+      var DEF = { theme: 'ARCKHÉ-dark', font: 'inter', fontScale: 100, lineWidth: 68, leading: 1.7, accent: 'purple' };
       function clone(o){var r={};for(var x in o)r[x]=o[x];return r;}
       var p = clone(DEF);
       try {
-        var raw = localStorage.getItem('inema.prefs');
+        var raw = localStorage.getItem('ARCKHÉ.prefs');
         if (raw) { var parsed = JSON.parse(raw); if (parsed && typeof parsed==='object'){ for (var k in DEF) if (parsed[k]!=null) p[k]=parsed[k]; } }
-        else { var legacy = localStorage.getItem('theme'); if (legacy==='light') p.theme='claro'; else if (legacy==='dark') p.theme='inema-dark'; }
+        else { var legacy = localStorage.getItem('theme'); if (legacy==='light') p.theme='claro'; else if (legacy==='dark') p.theme='ARCKHÉ-dark'; }
       } catch (e) { p = clone(DEF); }
-      var THEMES = { 'inema-dark':{dark:true,attr:null,cs:'dark'},'claro':{dark:false,attr:null,cs:'light'},'sepia':{dark:false,attr:'sepia',cs:'light'},'foco':{dark:null,attr:'foco',cs:null},'contraste':{dark:true,attr:'contraste',cs:'dark'} };
-      var t = THEMES[p.theme] || THEMES['inema-dark'];
+      var THEMES = { 'ARCKHÉ-dark':{dark:true,attr:null,cs:'dark'},'claro':{dark:false,attr:null,cs:'light'},'sepia':{dark:false,attr:'sepia',cs:'light'},'foco':{dark:null,attr:'foco',cs:null},'contraste':{dark:true,attr:'contraste',cs:'dark'} };
+      var t = THEMES[p.theme] || THEMES['ARCKHÉ-dark'];
       if (t.dark===true) html.classList.add('dark'); else if (t.dark===false) html.classList.remove('dark');
       if (t.attr) html.setAttribute('data-theme', t.attr); else html.removeAttribute('data-theme');
       html.style.colorScheme = (t.cs ? t.cs : (html.classList.contains('dark')?'dark':'light'));
       html.setAttribute('data-font', p.font||'inter'); html.setAttribute('data-accent', p.accent||'purple');
       var s = html.style, scale=(+p.fontScale||100);
-      s.setProperty('--inema-font-scale',(scale/100).toString()); s.setProperty('font-size',scale+'%');
+      s.setProperty('--ARCKHÉ-font-scale',(scale/100).toString()); s.setProperty('font-size',scale+'%');
       s.setProperty('--measure',(+p.lineWidth||68)+'ch'); s.setProperty('--lh-body',(+p.leading||1.7).toString());
     } catch (err) { try { document.documentElement.classList.add('dark'); document.documentElement.style.colorScheme='dark'; } catch(e){} }
   })();
@@ -36,7 +36,7 @@
   </script>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
 <link href="../../../assets/learn.css" rel="stylesheet"/>
-<script data-inema-manifest="" type="application/json">
+<script data-ARCKHÉ-manifest="" type="application/json">
 {
   "course": "harness",
   "tracks": [
@@ -128,8 +128,8 @@
     .dark .divide-dark-600 > :not([hidden]) ~ :not([hidden]) { border-color: #374151; }
     html:not(.dark) svg[role="img"] { filter: saturate(0.82) brightness(0.96); }
   </style>
-<link href="https://inematds.github.io/hardnessai/curso/trilha3/modulo-3-4.html" hreflang="pt-BR" rel="alternate"/><link href="https://inematds.github.io/hardnessai/en/curso/trilha3/modulo-3-4.html" hreflang="en" rel="alternate"/><link href="https://inematds.github.io/hardnessai/es/curso/trilha3/modulo-3-4.html" hreflang="es" rel="alternate"/></head>
-<body class="bg-dark-900 text-neutral-100 min-h-screen"><div class="inema-lang" style="position:fixed;right:14px;bottom:14px;z-index:9999;display:flex;gap:2px;padding:4px;border-radius:10px;background:rgba(12,12,16,.82);border:1px solid rgba(226,162,59,.45);font:600 12px/1 Sora,Inter,system-ui,sans-serif;backdrop-filter:blur(8px)" translate="no"><a href="../../../curso/trilha3/modulo-3-4.html" hreflang="pt-BR" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">PT</a><a href="modulo-3-4.html" hreflang="en" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#1a1206;background:#E2A23B">EN</a><a href="../../../es/curso/trilha3/modulo-3-4.html" hreflang="es" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">ES</a></div>
+<link href="https://linnoff88-dev.github.io/ hreflang="pt-BR" rel="alternate"/><link href="https://linnoff88-dev.github.io/ hreflang="en" rel="alternate"/><link href="https://linnoff88-dev.github.io/ hreflang="es" rel="alternate"/></head>
+<body class="bg-dark-900 text-neutral-100 min-h-screen"><div class="ARCKHÉ-lang" style="position:fixed;right:14px;bottom:14px;z-index:9999;display:flex;gap:2px;padding:4px;border-radius:10px;background:rgba(12,12,16,.82);border:1px solid rgba(226,162,59,.45);font:600 12px/1 Sora,Inter,system-ui,sans-serif;backdrop-filter:blur(8px)" translate="no"><a href="../../../curso/trilha3/modulo-3-4.html" hreflang="pt-BR" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">PT</a><a href="modulo-3-4.html" hreflang="en" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#1a1206;background:#E2A23B">EN</a><a href="../../../es/curso/trilha3/modulo-3-4.html" hreflang="es" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">ES</a></div>
 <a class="sr-only focus:not-sr-only focus:absolute focus:z-50 focus:top-2 focus:left-2 focus:px-4 focus:py-2 focus:bg-dark-800 focus:text-purple-400 focus:rounded-lg" href="#conteudo">Skip to content</a>
 <nav class="sticky top-0 z-50 bg-dark-900/95 backdrop-blur-sm border-b border-dark-600">
 <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -137,7 +137,7 @@
 <div class="flex items-center space-x-4">
 <a class="flex items-center space-x-2 text-yellow-400 hover:text-yellow-300" href="../../index.html"><span class="text-2xl">🏎️</span><span class="font-bold text-lg hidden sm:inline">HARNESS</span></a>
 <span class="text-neutral-600">|</span>
-<a class="text-sky-400 hover:text-sky-300 text-sm font-medium" href="https://inema.club" target="_blank">INEMA.CLUB</a>
+<a class="text-sky-400 hover:text-sky-300 text-sm font-medium" href="https://ARCKHÉ AI" target="_blank">ARCKHÉ AI</a>
 </div>
 <div class="flex items-center space-x-1 sm:space-x-2">
 <a class="px-3 py-1.5 rounded-lg text-sm font-semibold text-neutral-400 hover:text-emerald-400 hover:bg-emerald-500/10 transition-colors" href="../trilha1/index.html"><span class="sm:hidden">T1</span><span class="hidden sm:inline">Harness</span></a>
@@ -145,7 +145,7 @@
 <a class="px-3 py-1.5 rounded-lg text-sm font-semibold text-purple-400 bg-purple-500/10" href="index.html"><span class="sm:hidden">T3</span><span class="hidden sm:inline">Skills</span></a>
 <a class="px-3 py-1.5 rounded-lg text-sm font-semibold text-neutral-400 hover:text-amber-400 hover:bg-amber-500/10 transition-colors" href="../trilha4/index.html"><span class="sm:hidden">T4</span><span class="hidden sm:inline">Advanced</span></a>
 <a class="px-3 py-1.5 rounded-lg text-sm font-semibold text-neutral-400 hover:text-teal-400 hover:bg-teal-500/10 transition-colors" href="../trilha5/index.html"><span class="sm:hidden">T5</span><span class="hidden sm:inline">Solutions</span></a>
-<button class="hidden sm:inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg text-sm text-neutral-300 hover:text-neutral-100 hover:bg-dark-700 transition-colors ml-1" data-inema-journey-open="" type="button"><span aria-hidden="true">◷</span><span>My journey</span><span aria-hidden="true" class="inema-journey-badge hidden"></span></button>
+<button class="hidden sm:inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg text-sm text-neutral-300 hover:text-neutral-100 hover:bg-dark-700 transition-colors ml-1" data-ARCKHÉ-journey-open="" type="button"><span aria-hidden="true">◷</span><span>My journey</span><span aria-hidden="true" class="ARCKHÉ-journey-badge hidden"></span></button>
 <button aria-label="Switch theme" class="p-2 rounded-lg bg-dark-700 hover:bg-dark-600 transition-colors ml-1" id="theme-toggle">
 <svg class="hidden w-5 h-5 text-neutral-300" fill="currentColor" id="theme-toggle-dark-icon" viewbox="0 0 20 20"><path d="M17.293 13.293A8 8 0 016.707 2.707a8.001 8.001 0 1010.586 10.586z"></path></svg>
 <svg class="hidden w-5 h-5 text-neutral-300" fill="currentColor" id="theme-toggle-light-icon" viewbox="0 0 20 20"><path clip-rule="evenodd" d="M10 2a1 1 0 011 1v1a1 1 0 11-2 0V3a1 1 0 011-1zm4 8a4 4 0 11-8 0 4 4 0 018 0zm-.464 4.95l.707.707a1 1 0 001.414-1.414l-.707-.707a1 1 0 00-1.414 1.414zm2.12-10.607a1 1 0 010 1.414l-.706.707a1 1 0 11-1.414-1.414l.707-.707a1 1 0 011.414 0zM17 11a1 1 0 100-2h-1a1 1 0 100 2h1zm-7 4a1 1 0 011 1v1a1 1 0 11-2 0v-1a1 1 0 011-1zM5.05 6.464A1 1 0 106.465 5.05l-.708-.707a1 1 0 00-1.414 1.414l.707.707zm1.414 8.486l-.707.707a1 1 0 01-1.414-1.414l.707-.707a1 1 0 011.414 1.414zM4 11a1 1 0 100-2H3a1 1 0 000 2h1z" fill-rule="evenodd"></path></svg>
@@ -173,28 +173,28 @@
 <div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600"><div class="text-xl font-bold text-purple-400">Theory</div><div class="text-xs text-neutral-400">Type</div></div>
 </div>
 <div class="mt-6 max-w-2xl">
-<div aria-label="Module 3.4 progress" aria-valuemax="100" aria-valuemin="0" class="inema-meter flex items-center gap-3" data-inema-meter="modulo:3-4" role="progressbar">
+<div aria-label="Module 3.4 progress" aria-valuemax="100" aria-valuemin="0" class="ARCKHÉ-meter flex items-center gap-3" data-ARCKHÉ-meter="modulo:3-4" role="progressbar">
 <span class="text-sm text-neutral-400">Progress:</span>
-<span class="inema-meter-pct text-purple-400 font-bold text-sm">0%</span>
-<span class="inema-meter-count text-xs text-neutral-500">0 of 6</span>
+<span class="ARCKHÉ-meter-pct text-purple-400 font-bold text-sm">0%</span>
+<span class="ARCKHÉ-meter-count text-xs text-neutral-500">0 of 6</span>
 </div>
 </div>
 </div>
 </header>
 <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
 <div class="lg:grid lg:grid-cols-[230px_1fr] lg:gap-10">
-<nav aria-label="Page index" class="hidden lg:block sticky top-24 self-start" data-inema-toc="">
-<p class="text-sm text-neutral-400 mb-3">Section <span class="inema-toc-pos">1</span> of <span class="inema-toc-total">6</span></p>
+<nav aria-label="Page index" class="hidden lg:block sticky top-24 self-start" data-ARCKHÉ-toc="">
+<p class="text-sm text-neutral-400 mb-3">Section <span class="ARCKHÉ-toc-pos">1</span> of <span class="ARCKHÉ-toc-total">6</span></p>
 <ul class="space-y-1 text-sm">
-<li><a class="inema-toc-link block px-3 py-1.5 rounded-lg text-neutral-400 hover:text-purple-400 hover:bg-purple-500/10" href="#topico-1">1. Zone of proximal development</a></li>
-<li><a class="inema-toc-link block px-3 py-1.5 rounded-lg text-neutral-400 hover:text-purple-400 hover:bg-purple-500/10" href="#topico-2">2. Knowledge as a graph</a></li>
-<li><a class="inema-toc-link block px-3 py-1.5 rounded-lg text-neutral-400 hover:text-purple-400 hover:bg-purple-500/10" href="#topico-3">3. Linear path in the graph</a></li>
-<li><a class="inema-toc-link block px-3 py-1.5 rounded-lg text-neutral-400 hover:text-purple-400 hover:bg-purple-500/10" href="#topico-4">4. Quizzes and recall</a></li>
-<li><a class="inema-toc-link block px-3 py-1.5 rounded-lg text-neutral-400 hover:text-purple-400 hover:bg-purple-500/10" href="#topico-5">5. Spaced repetition</a></li>
-<li><a class="inema-toc-link block px-3 py-1.5 rounded-lg text-neutral-400 hover:text-purple-400 hover:bg-purple-500/10" href="#topico-6">6. Personalization</a></li>
+<li><a class="ARCKHÉ-toc-link block px-3 py-1.5 rounded-lg text-neutral-400 hover:text-purple-400 hover:bg-purple-500/10" href="#topico-1">1. Zone of proximal development</a></li>
+<li><a class="ARCKHÉ-toc-link block px-3 py-1.5 rounded-lg text-neutral-400 hover:text-purple-400 hover:bg-purple-500/10" href="#topico-2">2. Knowledge as a graph</a></li>
+<li><a class="ARCKHÉ-toc-link block px-3 py-1.5 rounded-lg text-neutral-400 hover:text-purple-400 hover:bg-purple-500/10" href="#topico-3">3. Linear path in the graph</a></li>
+<li><a class="ARCKHÉ-toc-link block px-3 py-1.5 rounded-lg text-neutral-400 hover:text-purple-400 hover:bg-purple-500/10" href="#topico-4">4. Quizzes and recall</a></li>
+<li><a class="ARCKHÉ-toc-link block px-3 py-1.5 rounded-lg text-neutral-400 hover:text-purple-400 hover:bg-purple-500/10" href="#topico-5">5. Spaced repetition</a></li>
+<li><a class="ARCKHÉ-toc-link block px-3 py-1.5 rounded-lg text-neutral-400 hover:text-purple-400 hover:bg-purple-500/10" href="#topico-6">6. Personalization</a></li>
 </ul>
 </nav>
-<main class="inema-prose min-w-0" id="conteudo">
+<main class="ARCKHÉ-prose min-w-0" id="conteudo">
 <!-- GLOSSÁRIO VIVO -->
 <div class="bg-dark-800 border border-purple-500/30 rounded-xl p-6 mb-12">
 <h2 class="text-lg font-bold text-purple-400 mb-2 flex items-center"><span class="mr-2">📖</span> Living glossary (read first — come back whenever you need to)</h2>
@@ -211,16 +211,16 @@
 </div>
 </div>
 <!-- TÓPICO 1 -->
-<section class="mb-16" data-inema-topic="modulo-3-4#topico-1" id="topico-1">
+<section class="mb-16" data-ARCKHÉ-topic="modulo-3-4#topico-1" id="topico-1">
 <div class="flex items-center justify-between gap-4 mb-6">
 <div class="flex items-center space-x-4"><span class="flex items-center justify-center w-12 h-12 rounded-full bg-purple-500/20 text-purple-400 font-bold text-xl flex-shrink-0">1</span><h2 class="text-2xl font-bold">🎯 Zone of proximal development</h2></div>
-<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm flex-shrink-0" data-inema-doubt-toggle="" title="Mark this topic as a question" type="button"><span aria-hidden="true">?</span><span class="hidden sm:inline">I have a question</span></button>
+<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm flex-shrink-0" data-ARCKHÉ-doubt-toggle="" title="Mark this topic as a question" type="button"><span aria-hidden="true">?</span><span class="hidden sm:inline">I have a question</span></button>
 </div>
 <div class="bg-primary/10 border border-primary/30 rounded-xl p-5 mb-6">
 <p class="text-neutral-200"><strong class="text-primary">🧠 Imagine it this way:</strong> A well-made video game. If the level is too easy, you get bored and quit. If it’s impossible, you break the controller. The game keeps you engaged when each level is <em>just one step</em> above what you already know — challenging, but achievable with a little effort. This step is exactly where you grow.</p>
 </div>
-<p class="text-neutral-300 mb-4 leading-relaxed" data-inema-block="m3-4-t1-p1">The first thing the <span class="termo" title="Matt Pocock’s teaching skill; creates a course on any topic on the spot.">Teach skill</span> has “encoded” (embedded in the instructions) is a classic concept in pedagogy: the <span class="termo" title="Zone of proximal development — the range between what you can do on your own and what you can do with help.">zone of proximal development</span> (ZDP). The idea, developed by psychologist Vygotsky, divides any subject into three zones: what you <strong>can already do it on its own</strong>, what you <strong>can with help</strong> (the ZDP), and what is <strong>too far</strong> for now. Teaching well means aiming for the middle range—neither repeating the obvious nor dumping something you don't yet have the foundation to handle.</p>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m3-4-t1-p2">Why does this matter for an AI skill? Because an agent’s default mistake without this instruction is to throw a <em>data dump</em>: it dumps everything it knows about the topic all at once. You read it, think it’s great, and forget it in 10 minutes—nothing stayed in the ZPD; it just passed right over you. Pocock sums up the goal: <em>"teaching is not getting info into your head but orienting you in the world"</em> — teaching isn't stuffing information into your head; it's guiding you through the world. That's why the skill first finds out <strong>where you are</strong> (your starting point) for calibrating the next step within your ZPD. <strong>Common mistake:</strong> thinking that "a good lesson = a complete lesson." A good lesson is a lesson <em>on the right rung</em>; completeness becomes noise when it goes beyond your zone.</p>
+<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHÉ-block="m3-4-t1-p1">The first thing the <span class="termo" title="Matt Pocock’s teaching skill; creates a course on any topic on the spot.">Teach skill</span> has “encoded” (embedded in the instructions) is a classic concept in pedagogy: the <span class="termo" title="Zone of proximal development — the range between what you can do on your own and what you can do with help.">zone of proximal development</span> (ZDP). The idea, developed by psychologist Vygotsky, divides any subject into three zones: what you <strong>can already do it on its own</strong>, what you <strong>can with help</strong> (the ZDP), and what is <strong>too far</strong> for now. Teaching well means aiming for the middle range—neither repeating the obvious nor dumping something you don't yet have the foundation to handle.</p>
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m3-4-t1-p2">Why does this matter for an AI skill? Because an agent’s default mistake without this instruction is to throw a <em>data dump</em>: it dumps everything it knows about the topic all at once. You read it, think it’s great, and forget it in 10 minutes—nothing stayed in the ZPD; it just passed right over you. Pocock sums up the goal: <em>"teaching is not getting info into your head but orienting you in the world"</em> — teaching isn't stuffing information into your head; it's guiding you through the world. That's why the skill first finds out <strong>where you are</strong> (your starting point) for calibrating the next step within your ZPD. <strong>Common mistake:</strong> thinking that "a good lesson = a complete lesson." A good lesson is a lesson <em>on the right rung</em>; completeness becomes noise when it goes beyond your zone.</p>
 <div class="rounded-2xl border border-purple-500/30 bg-dark-900/40 p-3 sm:p-4 mb-6 overflow-hidden">
 <svg aria-label="Three concentric rings: the center is what you already know, the glowing middle ring is the zone of proximal development, and the outer ring is too far away" class="w-full h-auto" role="img" viewbox="0 0 1000 240">
 <defs>
@@ -257,20 +257,20 @@
 <p class="text-sm text-neutral-300 mt-3">The term comes from Soviet psychologist Lev Vygotsky (1930s). He observed that children can solve problems with an adult’s help that they can’t yet solve on their own—and that learning takes hold precisely in this “assisted” range. Decades later, this became the basis for the concept of <em>scaffolding</em> (scaffolding): provide just enough support, then gradually remove it as the person grows. The Teach skill is, at its core, automatic scaffolding.</p>
 </details>
 <div class="flex justify-start mt-6">
-<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-purple-500/20 border border-purple-500/30 text-purple-400 hover:bg-purple-500/30 transition-colors" data-inema-read-toggle="" type="button"><span aria-hidden="true" class="inema-read-icon">○</span><span class="inema-read-label">Mark as read</span></button>
+<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-purple-500/20 border border-purple-500/30 text-purple-400 hover:bg-purple-500/30 transition-colors" data-ARCKHÉ-read-toggle="" type="button"><span aria-hidden="true" class="ARCKHÉ-read-icon">○</span><span class="ARCKHÉ-read-label">Mark as read</span></button>
 </div>
 </section>
 <!-- TÓPICO 2 -->
-<section class="mb-16" data-inema-topic="modulo-3-4#topico-2" id="topico-2">
+<section class="mb-16" data-ARCKHÉ-topic="modulo-3-4#topico-2" id="topico-2">
 <div class="flex items-center justify-between gap-4 mb-6">
 <div class="flex items-center space-x-4"><span class="flex items-center justify-center w-12 h-12 rounded-full bg-purple-500/20 text-purple-400 font-bold text-xl flex-shrink-0">2</span><h2 class="text-2xl font-bold">🌐 Knowledge as a graph</h2></div>
-<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm flex-shrink-0" data-inema-doubt-toggle="" title="Mark this topic as a question" type="button"><span aria-hidden="true">?</span><span class="hidden sm:inline">I have a question</span></button>
+<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm flex-shrink-0" data-ARCKHÉ-doubt-toggle="" title="Mark this topic as a question" type="button"><span aria-hidden="true">?</span><span class="hidden sm:inline">I have a question</span></button>
 </div>
 <div class="bg-primary/10 border border-primary/30 rounded-xl p-5 mb-6">
 <p class="text-neutral-200"><strong class="text-primary">🧠 Imagine it this way:</strong> A forest seen from above. The trees are the concepts; the trails connecting them are the dependencies (“to reach this clearing, pass through that one first”). You can’t “read a forest from left to right” as if it were a list — it has branches, shortcuts, and dead ends.</p>
 </div>
-<p class="text-neutral-300 mb-4 leading-relaxed" data-inema-block="m3-4-t2-p1">Pocock explicitly describes the knowledge as a <span class="termo" title="A structure of nodes (concepts) connected by edges (dependencies).">graph</span> — or a <strong>forest</strong>. A graph is just this: <strong>nodes</strong> (each concept) connected by <strong>edges</strong> (each relation: "to understand A, you need B"). Learning Git, for example: "commit" depends on understanding "file" and "change"; "branch" depends on "commit"; "merge" depends on "branch." It's not a straight line — it's a network where everything builds on something that came before.</p>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m3-4-t2-p2">Why is this view powerful? Because it explains <em>why</em> so many explanations fail: they try to teach you a node without you having its parent nodes. It's like reading chapter 7 without having read 1 through 6 — the words go by, but they don't <em>stick</em>, because they have nothing to anchor to. The graph also shows that there are many possible paths to the same destination, and that some are dead ends for <em>you</em> (depend on things you don't have yet). <strong>Common mistake:</strong> treating a subject as a "list of topics" and studying out of order. Without respecting the graph's edges, you keep jumping between disconnected nodes and nothing connects.</p>
+<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHÉ-block="m3-4-t2-p1">Pocock explicitly describes the knowledge as a <span class="termo" title="A structure of nodes (concepts) connected by edges (dependencies).">graph</span> — or a <strong>forest</strong>. A graph is just this: <strong>nodes</strong> (each concept) connected by <strong>edges</strong> (each relation: "to understand A, you need B"). Learning Git, for example: "commit" depends on understanding "file" and "change"; "branch" depends on "commit"; "merge" depends on "branch." It's not a straight line — it's a network where everything builds on something that came before.</p>
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m3-4-t2-p2">Why is this view powerful? Because it explains <em>why</em> so many explanations fail: they try to teach you a node without you having its parent nodes. It's like reading chapter 7 without having read 1 through 6 — the words go by, but they don't <em>stick</em>, because they have nothing to anchor to. The graph also shows that there are many possible paths to the same destination, and that some are dead ends for <em>you</em> (depend on things you don't have yet). <strong>Common mistake:</strong> treating a subject as a "list of topics" and studying out of order. Without respecting the graph's edges, you keep jumping between disconnected nodes and nothing connects.</p>
 <div class="rounded-2xl border border-purple-500/30 bg-dark-900/40 p-3 sm:p-4 mb-6 overflow-hidden">
 <svg aria-label="A graph of concepts: nodes connected by edges showing dependencies, forming a branching network like a forest" class="w-full h-auto" role="img" viewbox="0 0 1000 280">
 <defs>
@@ -298,18 +298,18 @@
 <img alt="Illustration: a bird's-eye view of a forest of knowledge, with concepts like trees connected by glowing paths" class="w-full h-auto rounded-xl mb-6" loading="lazy" src="../../../curso/trilha3/assets/img/m3-4-2.png"/>
 <div class="bg-dark-800/60 border-l-4 border-purple-500 rounded-r-lg p-4 mb-6"><p class="text-sm text-neutral-300"><strong class="text-purple-400">In one sentence:</strong> knowledge is a forest of connected concepts, not a list — each node builds on the ones before it.</p></div>
 <div class="flex justify-start mt-6">
-<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-purple-500/20 border border-purple-500/30 text-purple-400 hover:bg-purple-500/30 transition-colors" data-inema-read-toggle="" type="button"><span aria-hidden="true" class="inema-read-icon">○</span><span class="inema-read-label">Mark as read</span></button>
+<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-purple-500/20 border border-purple-500/30 text-purple-400 hover:bg-purple-500/30 transition-colors" data-ARCKHÉ-read-toggle="" type="button"><span aria-hidden="true" class="ARCKHÉ-read-icon">○</span><span class="ARCKHÉ-read-label">Mark as read</span></button>
 </div>
 </section>
 <!-- TÓPICO 3 -->
-<section class="mb-16" data-inema-topic="modulo-3-4#topico-3" id="topico-3">
+<section class="mb-16" data-ARCKHÉ-topic="modulo-3-4#topico-3" id="topico-3">
 <div class="flex items-center justify-between gap-4 mb-6">
 <div class="flex items-center space-x-4"><span class="flex items-center justify-center w-12 h-12 rounded-full bg-purple-500/20 text-purple-400 font-bold text-xl flex-shrink-0">3</span><h2 class="text-2xl font-bold">🛤️ Linear path through the graph</h2></div>
-<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm flex-shrink-0" data-inema-doubt-toggle="" title="Mark this topic as a question" type="button"><span aria-hidden="true">?</span><span class="hidden sm:inline">I have a question</span></button>
+<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm flex-shrink-0" data-ARCKHÉ-doubt-toggle="" title="Mark this topic as a question" type="button"><span aria-hidden="true">?</span><span class="hidden sm:inline">I have a question</span></button>
 </div>
 <div class="bg-primary/10 border border-primary/30 rounded-xl p-5 mb-6"><p class="text-neutral-200"><strong class="text-primary">🧠 Imagine it this way:</strong> A trail guide in a huge forest. The forest has a thousand paths, but the guide takes you <em>a</em> route: clearing by clearing, in the order that makes sense, without getting lost. You don’t need to see the whole forest — just the next step, and the guide that knows the map.</p></div>
-<p class="text-neutral-300 mb-4 leading-relaxed" data-inema-block="m3-4-t3-p1">Here's the Teach skill's trick. Knowledge is a graph (topic 2), but <strong>you can’t learn a graph</strong> — your attention is linear, one concept at a time. So the skill does the translation: it traces a <span class="termo" title="A single-file route that traverses the graph in the right order, one concept at a time.">linear path</span> <em>by the</em> graph. In Pocock’s words, the skill sees knowledge as a forest and “creates a linear path through the graph.” It chooses which edge to follow now, respecting your dependencies and your ZPD—and postpones the rest.</p>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m3-4-t3-p2">In the video demo, it does this for one <span class="termo" title="Someone who builds apps with AI without mastering the fundamentals of programming.">vibe coder</span> that wants to fill in gaps: the path starts with <strong>git</strong> (the “undo button”), then reading error messages, then debugging, then how software is delivered, then testing—a deliberate order, with each step building on the previous one. The skill also maintains the <span class="termo" title="File with the mission, starting point, decisions, and estimates.">learning record</span> to remember where you are along the way, and tells you to read the <strong>primary source</strong> (in the case of Git, the Pro Git book) instead of just trusting its summary. <strong>Common mistake:</strong> wanting to “see the whole map” before starting. The linear path exists precisely so you don’t get stuck in the vastness of the graph — trust the next step.</p>
+<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHÉ-block="m3-4-t3-p1">Here's the Teach skill's trick. Knowledge is a graph (topic 2), but <strong>you can’t learn a graph</strong> — your attention is linear, one concept at a time. So the skill does the translation: it traces a <span class="termo" title="A single-file route that traverses the graph in the right order, one concept at a time.">linear path</span> <em>by the</em> graph. In Pocock’s words, the skill sees knowledge as a forest and “creates a linear path through the graph.” It chooses which edge to follow now, respecting your dependencies and your ZPD—and postpones the rest.</p>
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m3-4-t3-p2">In the video demo, it does this for one <span class="termo" title="Someone who builds apps with AI without mastering the fundamentals of programming.">vibe coder</span> that wants to fill in gaps: the path starts with <strong>git</strong> (the “undo button”), then reading error messages, then debugging, then how software is delivered, then testing—a deliberate order, with each step building on the previous one. The skill also maintains the <span class="termo" title="File with the mission, starting point, decisions, and estimates.">learning record</span> to remember where you are along the way, and tells you to read the <strong>primary source</strong> (in the case of Git, the Pro Git book) instead of just trusting its summary. <strong>Common mistake:</strong> wanting to “see the whole map” before starting. The linear path exists precisely so you don’t get stuck in the vastness of the graph — trust the next step.</p>
 <div class="rounded-2xl border border-purple-500/30 bg-dark-900/40 p-3 sm:p-4 mb-6 overflow-hidden">
 <svg aria-label="The same concept graph, but now with a lit path running through a sequence of nodes in order, from the start to the goal" class="w-full h-auto" role="img" viewbox="0 0 1000 280">
 <defs>
@@ -367,18 +367,18 @@
 </div>
 <div class="bg-dark-800/60 border-l-4 border-purple-500 rounded-r-lg p-4 mb-6"><p class="text-sm text-neutral-300"><strong class="text-purple-400">In one sentence:</strong> the skill turns the forest (graph) into a trail (linear path) you can actually walk.</p></div>
 <div class="flex justify-start mt-6">
-<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-purple-500/20 border border-purple-500/30 text-purple-400 hover:bg-purple-500/30 transition-colors" data-inema-read-toggle="" type="button"><span aria-hidden="true" class="inema-read-icon">○</span><span class="inema-read-label">Mark as read</span></button>
+<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-purple-500/20 border border-purple-500/30 text-purple-400 hover:bg-purple-500/30 transition-colors" data-ARCKHÉ-read-toggle="" type="button"><span aria-hidden="true" class="ARCKHÉ-read-icon">○</span><span class="ARCKHÉ-read-label">Mark as read</span></button>
 </div>
 </section>
 <!-- TÓPICO 4 -->
-<section class="mb-16" data-inema-topic="modulo-3-4#topico-4" id="topico-4">
+<section class="mb-16" data-ARCKHÉ-topic="modulo-3-4#topico-4" id="topico-4">
 <div class="flex items-center justify-between gap-4 mb-6">
 <div class="flex items-center space-x-4"><span class="flex items-center justify-center w-12 h-12 rounded-full bg-purple-500/20 text-purple-400 font-bold text-xl flex-shrink-0">4</span><h2 class="text-2xl font-bold">🧠 Quizzes and recall</h2></div>
-<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm flex-shrink-0" data-inema-doubt-toggle="" title="Mark this topic as a question" type="button"><span aria-hidden="true">?</span><span class="hidden sm:inline">I have a question</span></button>
+<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm flex-shrink-0" data-ARCKHÉ-doubt-toggle="" title="Mark this topic as a question" type="button"><span aria-hidden="true">?</span><span class="hidden sm:inline">I have a question</span></button>
 </div>
 <div class="bg-primary/10 border border-primary/30 rounded-xl p-5 mb-6"><p class="text-neutral-200"><strong class="text-primary">🧠 Imagine it this way:</strong> reading a map a hundred times won't make you remember the way. But trying to walk the path <em>with your eyes closed</em> once—and making mistakes and correcting them—imprints the route. Rereading is recognizing; trying to remember is encoding.</p></div>
-<p class="text-neutral-300 mb-4 leading-relaxed" data-inema-block="m3-4-t4-p1">This is the part that most distinguishes the Teach skill from a "polished summary." It uses <span class="termo" title="Questions that force you to retrieve the answer from memory.">quizzes</span> on purpose—and Pocock is emphatic: <em>"quizzes are unreasonably effective"</em> (quizzes are incredibly effective). The reason has a name in learning science: <span class="termo" title="Recall an answer from memory without looking—the opposite of rereading.">recall</span> (active recall). Every time you <em>pulls</em> an answer from memory instead of just rereading strengthens the neural pathway for that knowledge.</p>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m3-4-t4-p2">The technical effect: the quiz increases the <span class="termo" title="How deeply and durably knowledge has been stored in memory.">storage strength</span> (retrieval strength) — exactly what Pocock says the skill aims for: “uses quizzes to increase retrieval strength.” Rereading gives you a <em>illusion</em> of familiarity (you recognize the text and think you know it), but recognizing ≠ recalling. That's why the skill's lessons come with <strong>real exercises in the terminal</strong>, not just multiple-choice questions: the exercise is the strongest form of recall there is—you produce the answer in the real environment. <strong>Common mistake:</strong> "studying" by rereading. Rereading is comfortable and almost useless for retention; the discomfort of trying to remember is exactly the sign that it's working.</p>
+<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHÉ-block="m3-4-t4-p1">This is the part that most distinguishes the Teach skill from a "polished summary." It uses <span class="termo" title="Questions that force you to retrieve the answer from memory.">quizzes</span> on purpose—and Pocock is emphatic: <em>"quizzes are unreasonably effective"</em> (quizzes are incredibly effective). The reason has a name in learning science: <span class="termo" title="Recall an answer from memory without looking—the opposite of rereading.">recall</span> (active recall). Every time you <em>pulls</em> an answer from memory instead of just rereading strengthens the neural pathway for that knowledge.</p>
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m3-4-t4-p2">The technical effect: the quiz increases the <span class="termo" title="How deeply and durably knowledge has been stored in memory.">storage strength</span> (retrieval strength) — exactly what Pocock says the skill aims for: “uses quizzes to increase retrieval strength.” Rereading gives you a <em>illusion</em> of familiarity (you recognize the text and think you know it), but recognizing ≠ recalling. That's why the skill's lessons come with <strong>real exercises in the terminal</strong>, not just multiple-choice questions: the exercise is the strongest form of recall there is—you produce the answer in the real environment. <strong>Common mistake:</strong> "studying" by rereading. Rereading is comfortable and almost useless for retention; the discomfort of trying to remember is exactly the sign that it's working.</p>
 <div class="rounded-2xl border border-purple-500/30 bg-dark-900/40 p-3 sm:p-4 mb-6 overflow-hidden">
 <svg aria-label="Comparison: rereading leaves memory weak; taking a quiz strengthens retention, shown by a fuller, brighter bar" class="w-full h-auto" role="img" viewbox="0 0 1000 220">
 <defs>
@@ -400,29 +400,29 @@
 <text fill="#c084fc" font-family="Inter,sans-serif" font-size="12" text-anchor="middle" x="490" y="100">"quizzes are unreasonably effective"</text>
 </svg>
 </div>
-<div class="inema-check mb-6 bg-dark-800 border border-dark-600 rounded-xl p-6" data-inema-check="modulo-3-4#q1">
+<div class="ARCKHÉ-check mb-6 bg-dark-800 border border-dark-600 rounded-xl p-6" data-ARCKHÉ-check="modulo-3-4#q1">
 <p class="font-medium mb-4">Quick recall: why does the Teach skill prefer quizzes to just rereading?</p>
-<div class="inema-check-options space-y-2">
-<button class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm" data-inema-check-option="0" type="button">Because rereading is faster, and the quiz is only for grading.</button>
-<button class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm" data-inema-check-option="1" type="button">Because recalling from memory (recall) increases storage strength—rereading only creates the illusion of mastery.</button>
-<button class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm" data-inema-check-option="2" type="button">Because the model can’t generate enough text to reread.</button>
+<div class="ARCKHÉ-check-options space-y-2">
+<button class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm" data-ARCKHÉ-check-option="0" type="button">Because rereading is faster, and the quiz is only for grading.</button>
+<button class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm" data-ARCKHÉ-check-option="1" type="button">Because recalling from memory (recall) increases storage strength—rereading only creates the illusion of mastery.</button>
+<button class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm" data-ARCKHÉ-check-option="2" type="button">Because the model can’t generate enough text to reread.</button>
 </div>
-<div aria-live="polite" class="mt-4 text-sm" data-inema-check-feedback="" role="status"></div>
+<div aria-live="polite" class="mt-4 text-sm" data-ARCKHÉ-check-feedback="" role="status"></div>
 </div>
 <div class="bg-dark-800/60 border-l-4 border-purple-500 rounded-r-lg p-4 mb-6"><p class="text-sm text-neutral-300"><strong class="text-purple-400">In one sentence:</strong> retrieving the answer from memory (recall) builds retention; rereading only provides recognition — hence the quizzes.</p></div>
 <div class="flex justify-start mt-6">
-<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-purple-500/20 border border-purple-500/30 text-purple-400 hover:bg-purple-500/30 transition-colors" data-inema-read-toggle="" type="button"><span aria-hidden="true" class="inema-read-icon">○</span><span class="inema-read-label">Mark as read</span></button>
+<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-purple-500/20 border border-purple-500/30 text-purple-400 hover:bg-purple-500/30 transition-colors" data-ARCKHÉ-read-toggle="" type="button"><span aria-hidden="true" class="ARCKHÉ-read-icon">○</span><span class="ARCKHÉ-read-label">Mark as read</span></button>
 </div>
 </section>
 <!-- TÓPICO 5 -->
-<section class="mb-16" data-inema-topic="modulo-3-4#topico-5" id="topico-5">
+<section class="mb-16" data-ARCKHÉ-topic="modulo-3-4#topico-5" id="topico-5">
 <div class="flex items-center justify-between gap-4 mb-6">
 <div class="flex items-center space-x-4"><span class="flex items-center justify-center w-12 h-12 rounded-full bg-purple-500/20 text-purple-400 font-bold text-xl flex-shrink-0">5</span><h2 class="text-2xl font-bold">⏳ Spaced repetition</h2></div>
-<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm flex-shrink-0" data-inema-doubt-toggle="" title="Mark this topic as a question" type="button"><span aria-hidden="true">?</span><span class="hidden sm:inline">I have a question</span></button>
+<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm flex-shrink-0" data-ARCKHÉ-doubt-toggle="" title="Mark this topic as a question" type="button"><span aria-hidden="true">?</span><span class="hidden sm:inline">I have a question</span></button>
 </div>
 <div class="bg-primary/10 border border-primary/30 rounded-xl p-5 mb-6"><p class="text-neutral-200"><strong class="text-primary">🧠 Imagine it this way:</strong> watering a plant. A whole bucket of water at once drowns the roots and runs off. A little water at the right intervals helps the plant grow strong. Memory works the same way: spaced-out drops beat cramming everything into one review.</p></div>
-<p class="text-neutral-300 mb-4 leading-relaxed" data-inema-block="m3-4-t5-p1">Quizzes reinforce learning (topic 4), but memory <strong>leaks over time</strong> — is the “forgetting curve.” The antidote is <span class="termo" title="Review at increasing intervals instead of all at once.">spaced repetition</span> (spaced repetition): review the same concept again just before you forget it, at intervals that <em>growing</em> (1 day, 3 days, 1 week, 1 month). Each successful review lengthens the next interval. It's the opposite of "staying up all night studying": the <span class="termo" title="Study everything at once, the night before — it fills your head and empties quickly.">cramming</span> fills your head for hours and empties it in days.</p>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m3-4-t5-p2">Where does this fit into the Teach skill? This is where the fact that it’s a <span class="termo" title="A skill that preserves state between sessions — remembers what you did.">stateful skill</span> (we saw in 3.3) makes a difference. Since it keeps the <strong>learning record</strong>, it knows what you’ve already seen and <em>when</em> — so it can bring you back to old concepts at the right moment, instead of just pushing new content. The structure itself—“finish the lesson, ask for the next one, revisit the primary source”—builds spaced repetition into the routine. <strong>Common mistake:</strong> learn it once and never revisit it. Without spacing, even strong recall fades—real retention requires revisiting, not just visiting.</p>
+<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHÉ-block="m3-4-t5-p1">Quizzes reinforce learning (topic 4), but memory <strong>leaks over time</strong> — is the “forgetting curve.” The antidote is <span class="termo" title="Review at increasing intervals instead of all at once.">spaced repetition</span> (spaced repetition): review the same concept again just before you forget it, at intervals that <em>growing</em> (1 day, 3 days, 1 week, 1 month). Each successful review lengthens the next interval. It's the opposite of "staying up all night studying": the <span class="termo" title="Study everything at once, the night before — it fills your head and empties quickly.">cramming</span> fills your head for hours and empties it in days.</p>
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m3-4-t5-p2">Where does this fit into the Teach skill? This is where the fact that it’s a <span class="termo" title="A skill that preserves state between sessions — remembers what you did.">stateful skill</span> (we saw in 3.3) makes a difference. Since it keeps the <strong>learning record</strong>, it knows what you’ve already seen and <em>when</em> — so it can bring you back to old concepts at the right moment, instead of just pushing new content. The structure itself—“finish the lesson, ask for the next one, revisit the primary source”—builds spaced repetition into the routine. <strong>Common mistake:</strong> learn it once and never revisit it. Without spacing, even strong recall fades—real retention requires revisiting, not just visiting.</p>
 <div class="rounded-2xl border border-purple-500/30 bg-dark-900/40 p-3 sm:p-4 mb-6 overflow-hidden">
 <svg aria-label="The forgetting curve declining, with spaced reviews (1, 3, 7 days) that rebuild memory higher each time and make it last longer" class="w-full h-auto" role="img" viewbox="0 0 1000 240">
 <defs>
@@ -458,18 +458,18 @@
 <img alt="Illustration: drops of light watering a knowledge plant at intervals, symbolizing spaced repetition" class="w-full h-auto rounded-xl mb-6" loading="lazy" src="../../../curso/trilha3/assets/img/m3-4-3.png"/>
 <div class="bg-dark-800/60 border-l-4 border-purple-500 rounded-r-lg p-4 mb-6"><p class="text-sm text-neutral-300"><strong class="text-purple-400">In one sentence:</strong> reviewing at increasing intervals (drops, not buckets) beats the forgetting curve.</p></div>
 <div class="flex justify-start mt-6">
-<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-purple-500/20 border border-purple-500/30 text-purple-400 hover:bg-purple-500/30 transition-colors" data-inema-read-toggle="" type="button"><span aria-hidden="true" class="inema-read-icon">○</span><span class="inema-read-label">Mark as read</span></button>
+<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-purple-500/20 border border-purple-500/30 text-purple-400 hover:bg-purple-500/30 transition-colors" data-ARCKHÉ-read-toggle="" type="button"><span aria-hidden="true" class="ARCKHÉ-read-icon">○</span><span class="ARCKHÉ-read-label">Mark as read</span></button>
 </div>
 </section>
 <!-- TÓPICO 6 -->
-<section class="mb-16" data-inema-topic="modulo-3-4#topico-6" id="topico-6">
+<section class="mb-16" data-ARCKHÉ-topic="modulo-3-4#topico-6" id="topico-6">
 <div class="flex items-center justify-between gap-4 mb-6">
 <div class="flex items-center space-x-4"><span class="flex items-center justify-center w-12 h-12 rounded-full bg-purple-500/20 text-purple-400 font-bold text-xl flex-shrink-0">6</span><h2 class="text-2xl font-bold">🎚️ Customization</h2></div>
-<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm flex-shrink-0" data-inema-doubt-toggle="" title="Mark this topic as a question" type="button"><span aria-hidden="true">?</span><span class="hidden sm:inline">I have a question</span></button>
+<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm flex-shrink-0" data-ARCKHÉ-doubt-toggle="" title="Mark this topic as a question" type="button"><span aria-hidden="true">?</span><span class="hidden sm:inline">I have a question</span></button>
 </div>
 <div class="bg-primary/10 border border-primary/30 rounded-xl p-5 mb-6"><p class="text-neutral-200"><strong class="text-primary">🧠 Imagine it this way:</strong> A private tutor who already knows your desk, your tools, and your goal — and therefore never teaches you what you already know or what isn’t useful to you. It’s the opposite of a generic workbook that’s the same for everyone.</p></div>
-<p class="text-neutral-300 mb-4 leading-relaxed" data-inema-block="m3-4-t6-p1">Everything we’ve seen — ZPD, graph, linear path, recall, spaced repetition — works only because the skill <strong>knows you</strong>. It starts from your <span class="termo" title="What you want to achieve—not the abstract topic.">mission</span> ("talking to a teacher; the agent is my teacher", says Pocock), checks your machine setup (git installed? which project?), and saves everything in the learning record. That's why the 1st lesson is already tailored: the cheat sheet is for <em>your</em> case, the exercises run in the <em>your</em> terminal.</p>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m3-4-t6-p2">It’s this combination — real learning principles + personal state — that makes Pocock call the Teach skill <em>"extremely effective"</em> and tell them that <strong>learned the Rubik’s Cube with her and can solve it from memory</strong>. The bigger lesson for you as a skill builder: teaching that sticks isn't "explaining well"; it's <em>orchestrate</em> (target the ZPD, walk the graph in a line, force recall, space out reviews) based on who the person is. <strong>Common mistake:</strong> asking “teach me X” in general. State the mission and starting point — that’s what enables personalization. Use the prompt below as a starting point:</p>
+<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHÉ-block="m3-4-t6-p1">Everything we’ve seen — ZPD, graph, linear path, recall, spaced repetition — works only because the skill <strong>knows you</strong>. It starts from your <span class="termo" title="What you want to achieve—not the abstract topic.">mission</span> ("talking to a teacher; the agent is my teacher", says Pocock), checks your machine setup (git installed? which project?), and saves everything in the learning record. That's why the 1st lesson is already tailored: the cheat sheet is for <em>your</em> case, the exercises run in the <em>your</em> terminal.</p>
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m3-4-t6-p2">It’s this combination — real learning principles + personal state — that makes Pocock call the Teach skill <em>"extremely effective"</em> and tell them that <strong>learned the Rubik’s Cube with her and can solve it from memory</strong>. The bigger lesson for you as a skill builder: teaching that sticks isn't "explaining well"; it's <em>orchestrate</em> (target the ZPD, walk the graph in a line, force recall, space out reviews) based on who the person is. <strong>Common mistake:</strong> asking “teach me X” in general. State the mission and starting point — that’s what enables personalization. Use the prompt below as a starting point:</p>
 <div class="copybox bg-dark-900 border border-purple-500/30 rounded-xl overflow-hidden mb-6">
 <div class="flex items-center justify-between px-4 py-2 bg-dark-800 border-b border-dark-600">
 <span class="text-xs text-purple-400 font-mono">acionar-a-teach-skill.txt</span>
@@ -507,18 +507,18 @@ Antes de ensinar:
 <text fill="#c084fc" font-family="Inter,sans-serif" font-size="12" text-anchor="middle" x="790" y="118">calibrated to your ZPD</text>
 </svg>
 </div>
-<div class="inema-check mb-6 bg-dark-800 border border-dark-600 rounded-xl p-6" data-inema-check="modulo-3-4#q2">
+<div class="ARCKHÉ-check mb-6 bg-dark-800 border border-dark-600 rounded-xl p-6" data-ARCKHÉ-check="modulo-3-4#q2">
 <p class="font-medium mb-4">Quick recall: when activating the Teach skill, what should you talk about first?</p>
-<div class="inema-check-options space-y-2">
-<button class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm" data-inema-check-option="0" type="button">From the abstract topic (“teach me everything about git”).</button>
-<button class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm" data-inema-check-option="1" type="button">From your mission and starting point—that’s what connects personalization and calibrates the ZPD.</button>
-<button class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm" data-inema-check-option="2" type="button">From the model you want to use (Opus, Fable…).</button>
+<div class="ARCKHÉ-check-options space-y-2">
+<button class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm" data-ARCKHÉ-check-option="0" type="button">From the abstract topic (“teach me everything about git”).</button>
+<button class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm" data-ARCKHÉ-check-option="1" type="button">From your mission and starting point—that’s what connects personalization and calibrates the ZPD.</button>
+<button class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm" data-ARCKHÉ-check-option="2" type="button">From the model you want to use (Opus, Fable…).</button>
 </div>
-<div aria-live="polite" class="mt-4 text-sm" data-inema-check-feedback="" role="status"></div>
+<div aria-live="polite" class="mt-4 text-sm" data-ARCKHÉ-check-feedback="" role="status"></div>
 </div>
 <div class="bg-dark-800/60 border-l-4 border-purple-500 rounded-r-lg p-4 mb-6"><p class="text-sm text-neutral-300"><strong class="text-purple-400">In one sentence:</strong> teaching that sticks is orchestration (ZPD + graph + recall + spacing) on top of whoever <em>you</em> é.</p></div>
 <div class="flex justify-start mt-6">
-<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-purple-500/20 border border-purple-500/30 text-purple-400 hover:bg-purple-500/30 transition-colors" data-inema-read-toggle="" type="button"><span aria-hidden="true" class="inema-read-icon">○</span><span class="inema-read-label">Mark as read</span></button>
+<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-purple-500/20 border border-purple-500/30 text-purple-400 hover:bg-purple-500/30 transition-colors" data-ARCKHÉ-read-toggle="" type="button"><span aria-hidden="true" class="ARCKHÉ-read-icon">○</span><span class="ARCKHÉ-read-label">Mark as read</span></button>
 </div>
 </section>
 <!-- RESUMO -->
@@ -538,10 +538,10 @@ Antes de ensinar:
 </main>
 </div>
 </div>
-<footer class="border-t border-dark-600 py-8 mt-16"><div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 text-center text-neutral-500 text-sm"><p>HARNESS — Agentic Engineering · the Matt Pocock method · <a class="text-sky-400 hover:text-sky-300" href="https://inema.club" target="_blank">INEMA.CLUB</a></p></div></footer>
+<footer class="border-t border-dark-600 py-8 mt-16"><div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 text-center text-neutral-500 text-sm"><p>HARNESS — Agentic Engineering · the Matt Pocock method · <a class="text-sky-400 hover:text-sky-300" href="https://ARCKHÉ AI" target="_blank">ARCKHÉ AI</a></p></div></footer>
 <script>
     function toggleTopic(button){ const ti=button.closest('.topic-item'); if(!ti)return; const e=ti.querySelector('.topic-explanation'); if(e){e.classList.toggle('active'); button.setAttribute('aria-expanded', e.classList.contains('active'));} }
-    (function(){ const tt=document.getElementById('theme-toggle'),di=document.getElementById('theme-toggle-dark-icon'),li=document.getElementById('theme-toggle-light-icon'),h=document.documentElement; function s(){ if(h.classList.contains('dark')){li.classList.remove('hidden');di.classList.add('hidden');}else{di.classList.remove('hidden');li.classList.add('hidden');} } s(); tt&&tt.addEventListener('click',function(){h.classList.toggle('dark');var d=h.classList.contains('dark');h.style.colorScheme=d?'dark':'light';try{var p=JSON.parse(localStorage.getItem('inema.prefs')||'{}');p.theme=d?'inema-dark':'claro';localStorage.setItem('inema.prefs',JSON.stringify(p));localStorage.setItem('theme',d?'dark':'light');}catch(e){}s();}); })();
+    (function(){ const tt=document.getElementById('theme-toggle'),di=document.getElementById('theme-toggle-dark-icon'),li=document.getElementById('theme-toggle-light-icon'),h=document.documentElement; function s(){ if(h.classList.contains('dark')){li.classList.remove('hidden');di.classList.add('hidden');}else{di.classList.remove('hidden');li.classList.add('hidden');} } s(); tt&&tt.addEventListener('click',function(){h.classList.toggle('dark');var d=h.classList.contains('dark');h.style.colorScheme=d?'dark':'light';try{var p=JSON.parse(localStorage.getItem('ARCKHÉ.prefs')||'{}');p.theme=d?'ARCKHÉ-dark':'claro';localStorage.setItem('ARCKHÉ.prefs',JSON.stringify(p));localStorage.setItem('theme',d?'dark':'light');}catch(e){}s();}); })();
     function openModal(id){var m=document.getElementById(id);if(m){m.classList.remove('hidden');document.body.style.overflow='hidden';}}
     function closeModal(){document.querySelectorAll('.modal').forEach(function(m){m.classList.add('hidden');});document.body.style.overflow='auto';}
     document.addEventListener('keydown',function(e){if(e.key==='Escape')closeModal();});
@@ -550,10 +550,10 @@ Antes de ensinar:
 <script src="../../../assets/learn.js"></script>
 <script>
     document.addEventListener('DOMContentLoaded', function () {
-      if (window.INEMA && typeof INEMA.init === 'function') INEMA.init();
-      if (window.INEMA && INEMA.registerCheck) {
-        INEMA.registerCheck('modulo-3-4#q1', { answer: 1, explain: { 0: 'Não — o quiz não é só nota; o ponto é o recall.', 1: 'Isso! Recall aumenta a storage strength; reler só dá ilusão de domínio.', 2: 'Nada a ver com tamanho de geração — é sobre como a memória fixa.' } });
-        INEMA.registerCheck('modulo-3-4#q2', { answer: 1, explain: { 0: 'Não — falar do assunto abstrato impede a calibragem na ZDP.', 1: 'Exato! Missão + ponto de partida é o que personaliza e mira a ZDP.', 2: 'O modelo é detalhe; o que liga o ensino é sua missão.' } });
+      if (window.ARCKHÉ && typeof ARCKHÉ.init === 'function') ARCKHÉ.init();
+      if (window.ARCKHÉ && ARCKHÉ.registerCheck) {
+        ARCKHÉ.registerCheck('modulo-3-4#q1', { answer: 1, explain: { 0: 'Não — o quiz não é só nota; o ponto é o recall.', 1: 'Isso! Recall aumenta a storage strength; reler só dá ilusão de domínio.', 2: 'Nada a ver com tamanho de geração — é sobre como a memória fixa.' } });
+        ARCKHÉ.registerCheck('modulo-3-4#q2', { answer: 1, explain: { 0: 'Não — falar do assunto abstrato impede a calibragem na ZDP.', 1: 'Exato! Missão + ponto de partida é o que personaliza e mira a ZDP.', 2: 'O modelo é detalhe; o que liga o ensino é sua missão.' } });
       }
     });
   </script>

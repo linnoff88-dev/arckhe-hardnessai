@@ -4,28 +4,28 @@
 <head>
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
-<meta content="harness" name="inema-course"/>
+<meta content="harness" name="ARCKHÉ-course"/>
 <title>4.4 Loops × Queues | HARNESS</title>
 <script>
   (function () {
     try {
       var html = document.documentElement;
-      var DEF = { theme: 'inema-dark', font: 'inter', fontScale: 100, lineWidth: 68, leading: 1.7, accent: 'amber' };
+      var DEF = { theme: 'ARCKHÉ-dark', font: 'inter', fontScale: 100, lineWidth: 68, leading: 1.7, accent: 'amber' };
       function clone(o){var r={};for(var x in o)r[x]=o[x];return r;}
       var p = clone(DEF);
       try {
-        var raw = localStorage.getItem('inema.prefs');
+        var raw = localStorage.getItem('ARCKHÉ.prefs');
         if (raw) { var parsed = JSON.parse(raw); if (parsed && typeof parsed==='object'){ for (var k in DEF) if (parsed[k]!=null) p[k]=parsed[k]; } }
-        else { var legacy = localStorage.getItem('theme'); if (legacy==='light') p.theme='claro'; else if (legacy==='dark') p.theme='inema-dark'; }
+        else { var legacy = localStorage.getItem('theme'); if (legacy==='light') p.theme='claro'; else if (legacy==='dark') p.theme='ARCKHÉ-dark'; }
       } catch (e) { p = clone(DEF); }
-      var THEMES = { 'inema-dark':{dark:true,attr:null,cs:'dark'},'claro':{dark:false,attr:null,cs:'light'},'sepia':{dark:false,attr:'sepia',cs:'light'},'foco':{dark:null,attr:'foco',cs:null},'contraste':{dark:true,attr:'contraste',cs:'dark'} };
-      var t = THEMES[p.theme] || THEMES['inema-dark'];
+      var THEMES = { 'ARCKHÉ-dark':{dark:true,attr:null,cs:'dark'},'claro':{dark:false,attr:null,cs:'light'},'sepia':{dark:false,attr:'sepia',cs:'light'},'foco':{dark:null,attr:'foco',cs:null},'contraste':{dark:true,attr:'contraste',cs:'dark'} };
+      var t = THEMES[p.theme] || THEMES['ARCKHÉ-dark'];
       if (t.dark===true) html.classList.add('dark'); else if (t.dark===false) html.classList.remove('dark');
       if (t.attr) html.setAttribute('data-theme', t.attr); else html.removeAttribute('data-theme');
       html.style.colorScheme = (t.cs ? t.cs : (html.classList.contains('dark')?'dark':'light'));
       html.setAttribute('data-font', p.font||'inter'); html.setAttribute('data-accent', p.accent||'amber');
       var s = html.style, scale=(+p.fontScale||100);
-      s.setProperty('--inema-font-scale',(scale/100).toString()); s.setProperty('font-size',scale+'%');
+      s.setProperty('--ARCKHÉ-font-scale',(scale/100).toString()); s.setProperty('font-size',scale+'%');
       s.setProperty('--measure',(+p.lineWidth||68)+'ch'); s.setProperty('--lh-body',(+p.leading||1.7).toString());
     } catch (err) { try { document.documentElement.classList.add('dark'); document.documentElement.style.colorScheme='dark'; } catch(e){} }
   })();
@@ -36,7 +36,7 @@
   </script>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
 <link href="../../../assets/learn.css" rel="stylesheet"/>
-<script data-inema-manifest="" type="application/json">
+<script data-ARCKHÉ-manifest="" type="application/json">
 {
   "course": "harness",
   "tracks": [
@@ -128,8 +128,8 @@
     .dark .divide-dark-600 > :not([hidden]) ~ :not([hidden]) { border-color: #374151; }
     html:not(.dark) svg[role="img"] { filter: saturate(0.82) brightness(0.96); }
   </style>
-<link href="https://inematds.github.io/hardnessai/curso/trilha4/modulo-4-4.html" hreflang="pt-BR" rel="alternate"/><link href="https://inematds.github.io/hardnessai/en/curso/trilha4/modulo-4-4.html" hreflang="en" rel="alternate"/><link href="https://inematds.github.io/hardnessai/es/curso/trilha4/modulo-4-4.html" hreflang="es" rel="alternate"/></head>
-<body class="bg-dark-900 text-neutral-100 min-h-screen"><div class="inema-lang" style="position:fixed;right:14px;bottom:14px;z-index:9999;display:flex;gap:2px;padding:4px;border-radius:10px;background:rgba(12,12,16,.82);border:1px solid rgba(226,162,59,.45);font:600 12px/1 Sora,Inter,system-ui,sans-serif;backdrop-filter:blur(8px)" translate="no"><a href="../../../curso/trilha4/modulo-4-4.html" hreflang="pt-BR" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">PT</a><a href="modulo-4-4.html" hreflang="en" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#1a1206;background:#E2A23B">EN</a><a href="../../../es/curso/trilha4/modulo-4-4.html" hreflang="es" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">ES</a></div>
+<link href="https://linnoff88-dev.github.io/ hreflang="pt-BR" rel="alternate"/><link href="https://linnoff88-dev.github.io/ hreflang="en" rel="alternate"/><link href="https://linnoff88-dev.github.io/ hreflang="es" rel="alternate"/></head>
+<body class="bg-dark-900 text-neutral-100 min-h-screen"><div class="ARCKHÉ-lang" style="position:fixed;right:14px;bottom:14px;z-index:9999;display:flex;gap:2px;padding:4px;border-radius:10px;background:rgba(12,12,16,.82);border:1px solid rgba(226,162,59,.45);font:600 12px/1 Sora,Inter,system-ui,sans-serif;backdrop-filter:blur(8px)" translate="no"><a href="../../../curso/trilha4/modulo-4-4.html" hreflang="pt-BR" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">PT</a><a href="modulo-4-4.html" hreflang="en" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#1a1206;background:#E2A23B">EN</a><a href="../../../es/curso/trilha4/modulo-4-4.html" hreflang="es" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">ES</a></div>
 <a class="sr-only focus:not-sr-only focus:absolute focus:z-50 focus:top-2 focus:left-2 focus:px-4 focus:py-2 focus:bg-dark-800 focus:text-amber-400 focus:rounded-lg" href="#conteudo">Skip to content</a>
 <nav class="sticky top-0 z-50 bg-dark-900/95 backdrop-blur-sm border-b border-dark-600">
 <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -137,7 +137,7 @@
 <div class="flex items-center space-x-4">
 <a class="flex items-center space-x-2 text-yellow-400 hover:text-yellow-300" href="../../index.html"><span class="text-2xl">🏎️</span><span class="font-bold text-lg hidden sm:inline">HARNESS</span></a>
 <span class="text-neutral-600">|</span>
-<a class="text-sky-400 hover:text-sky-300 text-sm font-medium" href="https://inema.club" target="_blank">INEMA.CLUB</a>
+<a class="text-sky-400 hover:text-sky-300 text-sm font-medium" href="https://ARCKHÉ AI" target="_blank">ARCKHÉ AI</a>
 </div>
 <div class="flex items-center space-x-1 sm:space-x-2">
 <a class="px-3 py-1.5 rounded-lg text-sm font-semibold text-neutral-400 hover:text-emerald-400 hover:bg-emerald-500/10 transition-colors" href="../trilha1/index.html"><span class="sm:hidden">T1</span><span class="hidden sm:inline">Harness</span></a>
@@ -145,7 +145,7 @@
 <a class="px-3 py-1.5 rounded-lg text-sm font-semibold text-neutral-400 hover:text-purple-400 hover:bg-purple-500/10 transition-colors" href="../trilha3/index.html"><span class="sm:hidden">T3</span><span class="hidden sm:inline">Skills</span></a>
 <a class="px-3 py-1.5 rounded-lg text-sm font-semibold text-amber-400 bg-amber-500/10" href="index.html"><span class="sm:hidden">T4</span><span class="hidden sm:inline">Advanced</span></a>
 <a class="px-3 py-1.5 rounded-lg text-sm font-semibold text-neutral-400 hover:text-teal-400 hover:bg-teal-500/10 transition-colors" href="../trilha5/index.html"><span class="sm:hidden">T5</span><span class="hidden sm:inline">Solutions</span></a>
-<button class="hidden sm:inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg text-sm text-neutral-300 hover:text-neutral-100 hover:bg-dark-700 transition-colors ml-1" data-inema-journey-open="" type="button"><span aria-hidden="true">◷</span><span>My journey</span><span aria-hidden="true" class="inema-journey-badge hidden"></span></button>
+<button class="hidden sm:inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg text-sm text-neutral-300 hover:text-neutral-100 hover:bg-dark-700 transition-colors ml-1" data-ARCKHÉ-journey-open="" type="button"><span aria-hidden="true">◷</span><span>My journey</span><span aria-hidden="true" class="ARCKHÉ-journey-badge hidden"></span></button>
 <button aria-label="Switch theme" class="p-2 rounded-lg bg-dark-700 hover:bg-dark-600 transition-colors ml-1" id="theme-toggle">
 <svg class="hidden w-5 h-5 text-neutral-300" fill="currentColor" id="theme-toggle-dark-icon" viewbox="0 0 20 20"><path d="M17.293 13.293A8 8 0 016.707 2.707a8.001 8.001 0 1010.586 10.586z"></path></svg>
 <svg class="hidden w-5 h-5 text-neutral-300" fill="currentColor" id="theme-toggle-light-icon" viewbox="0 0 20 20"><path clip-rule="evenodd" d="M10 2a1 1 0 011 1v1a1 1 0 11-2 0V3a1 1 0 011-1zm4 8a4 4 0 11-8 0 4 4 0 018 0zm-.464 4.95l.707.707a1 1 0 001.414-1.414l-.707-.707a1 1 0 00-1.414 1.414zm2.12-10.607a1 1 0 010 1.414l-.706.707a1 1 0 11-1.414-1.414l.707-.707a1 1 0 011.414 0zM17 11a1 1 0 100-2h-1a1 1 0 100 2h1zm-7 4a1 1 0 011 1v1a1 1 0 11-2 0v-1a1 1 0 011-1zM5.05 6.464A1 1 0 106.465 5.05l-.708-.707a1 1 0 00-1.414 1.414l.707.707zm1.414 8.486l-.707.707a1 1 0 01-1.414-1.414l.707-.707a1 1 0 011.414 1.414zM4 11a1 1 0 100-2H3a1 1 0 000 2h1z" fill-rule="evenodd"></path></svg>
@@ -173,28 +173,28 @@
 <div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600"><div class="text-xl font-bold text-amber-400">Practice</div><div class="text-xs text-neutral-400">Type</div></div>
 </div>
 <div class="mt-6 max-w-2xl">
-<div aria-label="Module 4.4 progress" aria-valuemax="100" aria-valuemin="0" class="inema-meter flex items-center gap-3" data-inema-meter="modulo:4-4" role="progressbar">
+<div aria-label="Module 4.4 progress" aria-valuemax="100" aria-valuemin="0" class="ARCKHÉ-meter flex items-center gap-3" data-ARCKHÉ-meter="modulo:4-4" role="progressbar">
 <span class="text-sm text-neutral-400">Progress:</span>
-<span class="inema-meter-pct text-amber-400 font-bold text-sm">0%</span>
-<span class="inema-meter-count text-xs text-neutral-500">0 of 6</span>
+<span class="ARCKHÉ-meter-pct text-amber-400 font-bold text-sm">0%</span>
+<span class="ARCKHÉ-meter-count text-xs text-neutral-500">0 of 6</span>
 </div>
 </div>
 </div>
 </header>
 <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
 <div class="lg:grid lg:grid-cols-[230px_1fr] lg:gap-10">
-<nav aria-label="Page index" class="hidden lg:block sticky top-24 self-start" data-inema-toc="">
-<p class="text-sm text-neutral-400 mb-3">Section <span class="inema-toc-pos">1</span> of <span class="inema-toc-total">6</span></p>
+<nav aria-label="Page index" class="hidden lg:block sticky top-24 self-start" data-ARCKHÉ-toc="">
+<p class="text-sm text-neutral-400 mb-3">Section <span class="ARCKHÉ-toc-pos">1</span> of <span class="ARCKHÉ-toc-total">6</span></p>
 <ul class="space-y-1 text-sm">
-<li><a class="inema-toc-link block px-3 py-1.5 rounded-lg text-neutral-400 hover:text-amber-400 hover:bg-amber-500/10" href="#topico-1">1. The Ralph loop (Huntley)</a></li>
-<li><a class="inema-toc-link block px-3 py-1.5 rounded-lg text-neutral-400 hover:text-amber-400 hover:bg-amber-500/10" href="#topico-2">2. Why a loop ≠ an answer</a></li>
-<li><a class="inema-toc-link block px-3 py-1.5 rounded-lg text-neutral-400 hover:text-amber-400 hover:bg-amber-500/10" href="#topico-3">3. The task queue</a></li>
-<li><a class="inema-toc-link block px-3 py-1.5 rounded-lg text-neutral-400 hover:text-amber-400 hover:bg-amber-500/10" href="#topico-4">4. Triage and scope</a></li>
-<li><a class="inema-toc-link block px-3 py-1.5 rounded-lg text-neutral-400 hover:text-amber-400 hover:bg-amber-500/10" href="#topico-5">5. The medieval king</a></li>
-<li><a class="inema-toc-link block px-3 py-1.5 rounded-lg text-neutral-400 hover:text-amber-400 hover:bg-amber-500/10" href="#topico-6">6. Multiple Nodes in the Queue</a></li>
+<li><a class="ARCKHÉ-toc-link block px-3 py-1.5 rounded-lg text-neutral-400 hover:text-amber-400 hover:bg-amber-500/10" href="#topico-1">1. The Ralph loop (Huntley)</a></li>
+<li><a class="ARCKHÉ-toc-link block px-3 py-1.5 rounded-lg text-neutral-400 hover:text-amber-400 hover:bg-amber-500/10" href="#topico-2">2. Why a loop ≠ an answer</a></li>
+<li><a class="ARCKHÉ-toc-link block px-3 py-1.5 rounded-lg text-neutral-400 hover:text-amber-400 hover:bg-amber-500/10" href="#topico-3">3. The task queue</a></li>
+<li><a class="ARCKHÉ-toc-link block px-3 py-1.5 rounded-lg text-neutral-400 hover:text-amber-400 hover:bg-amber-500/10" href="#topico-4">4. Triage and scope</a></li>
+<li><a class="ARCKHÉ-toc-link block px-3 py-1.5 rounded-lg text-neutral-400 hover:text-amber-400 hover:bg-amber-500/10" href="#topico-5">5. The medieval king</a></li>
+<li><a class="ARCKHÉ-toc-link block px-3 py-1.5 rounded-lg text-neutral-400 hover:text-amber-400 hover:bg-amber-500/10" href="#topico-6">6. Multiple Nodes in the Queue</a></li>
 </ul>
 </nav>
-<main class="inema-prose min-w-0" id="conteudo">
+<main class="ARCKHÉ-prose min-w-0" id="conteudo">
 <!-- GLOSSÁRIO VIVO -->
 <div class="bg-dark-800 border border-amber-500/30 rounded-xl p-6 mb-12">
 <h2 class="text-lg font-bold text-amber-400 mb-2 flex items-center"><span class="mr-2">📖</span> Living glossary (the new terms in this module)</h2>
@@ -211,16 +211,16 @@
 </div>
 </div>
 <!-- TÓPICO 1 -->
-<section class="mb-16" data-inema-topic="modulo-4-4#topico-1" id="topico-1">
+<section class="mb-16" data-ARCKHÉ-topic="modulo-4-4#topico-1" id="topico-1">
 <div class="flex items-center justify-between gap-4 mb-6">
 <div class="flex items-center space-x-4"><span class="flex items-center justify-center w-12 h-12 rounded-full bg-amber-500/20 text-amber-400 font-bold text-xl flex-shrink-0">1</span><h2 class="text-2xl font-bold">🔁 The Ralph loop (Huntley)</h2></div>
-<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm flex-shrink-0" data-inema-doubt-toggle="" title="Mark this topic as a question" type="button"><span aria-hidden="true">?</span><span class="hidden sm:inline">I have a question</span></button>
+<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm flex-shrink-0" data-ARCKHÉ-doubt-toggle="" title="Mark this topic as a question" type="button"><span aria-hidden="true">?</span><span class="hidden sm:inline">I have a question</span></button>
 </div>
 <div class="bg-primary/10 border border-primary/30 rounded-xl p-5 mb-6">
 <p class="text-neutral-200"><strong class="text-primary">🧠 Imagine it this way:</strong> a washing machine on the spin cycle—spinning, spinning, spinning nonstop until someone presses the button. The Ralph loop is that with AI: you “turn on the spin cycle,” and the agent runs the same instruction in circles on its own all night.</p>
 </div>
-<p class="text-neutral-300 mb-4 leading-relaxed" data-inema-block="m4-4-t1-p1">In July, the engineer <strong>Geoffrey Huntley</strong> published an article (14/jul) that went viral in the community: the <span class="termo" title="A bash while loop that calls Claude Code with the same prompt repeatedly.">Ralph loop</span>. The idea is delightfully simple — you write a <span class="termo" title="Loop: repeats the action while the condition is true.">loop</span> <code class="text-amber-400">while</code> in <span class="termo" title="The Linux/Mac terminal command language.">bash</span> that calls the <span class="termo" title="Anthropic’s coding agent, running in the terminal.">Claude Code</span> passing the <em>same prompt</em> again and again. The agent finishes one pass, the loop restarts, and it receives the instruction again. It runs like this, in <span class="termo" title="Away From Keyboard—you step away and the agent keeps working.">AFK</span>, without you at the keyboard.</p>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m4-4-t1-p2">The name "Ralph" is an inside joke (a reference to the character Ralph Wiggum from The Simpsons, who does simple things without thinking too much) — and part of the fun is precisely that: <em>brutally simple, yet effective</em>. Why does it work? Because each new agent run starts with fresh context and rereads the state of the <span class="termo" title="Your project files—the code.">codebase</span> and takes it one step further. It’s the rawest way to take you out of the equation. The common mistake here is thinking “loop = autonomous magic”: the loop only repeats; the agent still does the work, and it depends on the prompt and the harness behind it.</p>
+<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHÉ-block="m4-4-t1-p1">In July, the engineer <strong>Geoffrey Huntley</strong> published an article (14/jul) that went viral in the community: the <span class="termo" title="A bash while loop that calls Claude Code with the same prompt repeatedly.">Ralph loop</span>. The idea is delightfully simple — you write a <span class="termo" title="Loop: repeats the action while the condition is true.">loop</span> <code class="text-amber-400">while</code> in <span class="termo" title="The Linux/Mac terminal command language.">bash</span> that calls the <span class="termo" title="Anthropic’s coding agent, running in the terminal.">Claude Code</span> passing the <em>same prompt</em> again and again. The agent finishes one pass, the loop restarts, and it receives the instruction again. It runs like this, in <span class="termo" title="Away From Keyboard—you step away and the agent keeps working.">AFK</span>, without you at the keyboard.</p>
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m4-4-t1-p2">The name "Ralph" is an inside joke (a reference to the character Ralph Wiggum from The Simpsons, who does simple things without thinking too much) — and part of the fun is precisely that: <em>brutally simple, yet effective</em>. Why does it work? Because each new agent run starts with fresh context and rereads the state of the <span class="termo" title="Your project files—the code.">codebase</span> and takes it one step further. It’s the rawest way to take you out of the equation. The common mistake here is thinking “loop = autonomous magic”: the loop only repeats; the agent still does the work, and it depends on the prompt and the harness behind it.</p>
 <div class="rounded-2xl border border-amber-500/30 bg-dark-900/40 p-3 sm:p-4 mb-6 overflow-hidden">
 <svg aria-label="Ralph loop diagram: the same prompt goes into the agent, which executes and returns to the start of the loop repeatedly" class="w-full h-auto" role="img" viewbox="0 0 1000 240">
 <defs>
@@ -253,20 +253,20 @@
 <p class="text-sm text-neutral-300 mt-3">Huntley gave the technique the playful name "Ralph": the approach is as direct and naive as the character who simply does the obvious task in a loop, without a sophisticated strategy. The article’s insight is that, counterintuitively, this brute simplicity sometimes beats elaborate techniques—as long as the prompt and environment are good. It’s the "brute force" version of agentic automation.</p>
 </details>
 <div class="flex justify-start mt-6">
-<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-amber-500/20 border border-amber-500/30 text-amber-400 hover:bg-amber-500/30 transition-colors" data-inema-read-toggle="" type="button"><span aria-hidden="true" class="inema-read-icon">○</span><span class="inema-read-label">Mark as read</span></button>
+<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-amber-500/20 border border-amber-500/30 text-amber-400 hover:bg-amber-500/30 transition-colors" data-ARCKHÉ-read-toggle="" type="button"><span aria-hidden="true" class="ARCKHÉ-read-icon">○</span><span class="ARCKHÉ-read-label">Mark as read</span></button>
 </div>
 </section>
 <!-- TÓPICO 2 -->
-<section class="mb-16" data-inema-topic="modulo-4-4#topico-2" id="topico-2">
+<section class="mb-16" data-ARCKHÉ-topic="modulo-4-4#topico-2" id="topico-2">
 <div class="flex items-center justify-between gap-4 mb-6">
 <div class="flex items-center space-x-4"><span class="flex items-center justify-center w-12 h-12 rounded-full bg-amber-500/20 text-amber-400 font-bold text-xl flex-shrink-0">2</span><h2 class="text-2xl font-bold">🎯 Why a loop ≠ an answer</h2></div>
-<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm flex-shrink-0" data-inema-doubt-toggle="" title="Mark this topic as a question" type="button"><span aria-hidden="true">?</span><span class="hidden sm:inline">I have a question</span></button>
+<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm flex-shrink-0" data-ARCKHÉ-doubt-toggle="" title="Mark this topic as a question" type="button"><span aria-hidden="true">?</span><span class="hidden sm:inline">I have a question</span></button>
 </div>
 <div class="bg-primary/10 border border-primary/30 rounded-xl p-5 mb-6">
 <p class="text-neutral-200"><strong class="text-primary">🧠 Imagine it this way:</strong> you want someone to paint a wall. You can (a) tell them to "paint walls forever" and hope they get yours right, or (b) give them a specific task: "paint this wall blue." Option (b) is almost always better. Loop ≠ task.</p>
 </div>
-<p class="text-neutral-300 mb-4 leading-relaxed" data-inema-block="m4-4-t2-p1">Here comes Pocock's position—and it's an important turning point. He recognizes that the Ralph loop is ingenious, but says in no uncertain terms: <em>"I don't need to run it as a loop — I just need the AFK agent to pick up a specific task and do it."</em> In other words, what really unlocks it isn’t the <strong>infinite repetition</strong>; é o <strong>AFK</strong> (the agent working without you present). The loop is just one way—and not the best—to achieve that.</p>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m4-4-t2-p2">Why? Because a single loop that tries to “do everything” doesn’t match how real teams work. A team doesn’t have a robot spinning forever; it has a <strong>backlog</strong> clear tasks, each with a beginning, middle, and end. Blind repetition wastes tokens, loses focus, and makes it harder to say “this is done.” According to Pocock, the right answer is to change the verb: instead of <em>"loop"</em>, think about <em>"pick up the next task from the queue"</em>. Same autonomy, much more control and clarity. A common mistake is confusing “running on its own” (good: AFK) with “running in circles” (rarely what you want).</p>
+<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHÉ-block="m4-4-t2-p1">Here comes Pocock's position—and it's an important turning point. He recognizes that the Ralph loop is ingenious, but says in no uncertain terms: <em>"I don't need to run it as a loop — I just need the AFK agent to pick up a specific task and do it."</em> In other words, what really unlocks it isn’t the <strong>infinite repetition</strong>; é o <strong>AFK</strong> (the agent working without you present). The loop is just one way—and not the best—to achieve that.</p>
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m4-4-t2-p2">Why? Because a single loop that tries to “do everything” doesn’t match how real teams work. A team doesn’t have a robot spinning forever; it has a <strong>backlog</strong> clear tasks, each with a beginning, middle, and end. Blind repetition wastes tokens, loses focus, and makes it harder to say “this is done.” According to Pocock, the right answer is to change the verb: instead of <em>"loop"</em>, think about <em>"pick up the next task from the queue"</em>. Same autonomy, much more control and clarity. A common mistake is confusing “running on its own” (good: AFK) with “running in circles” (rarely what you want).</p>
 <div class="rounded-2xl border border-amber-500/30 bg-dark-900/40 p-3 sm:p-4 mb-6 overflow-hidden">
 <svg aria-label="Comparison: a vague circular loop on the left; a single well-defined task with a start and finish on the right" class="w-full h-auto" role="img" viewbox="0 0 1000 220">
 <defs>
@@ -287,31 +287,31 @@
 <text fill="#9fd9c8" font-family="Inter,sans-serif" font-size="12.5" text-anchor="middle" x="750" y="160">"pick up a specific task and do it" — Pocock</text>
 </svg>
 </div>
-<div class="inema-check mb-6 bg-dark-800 border border-dark-600 rounded-xl p-6" data-inema-check="modulo-4-4#q1">
+<div class="ARCKHÉ-check mb-6 bg-dark-800 border border-dark-600 rounded-xl p-6" data-ARCKHÉ-check="modulo-4-4#q1">
 <p class="font-medium mb-4">Quick recall: for Pocock, what really unlocks autonomous work?</p>
-<div class="inema-check-options space-y-2">
-<button class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm" data-inema-check-option="0" type="button">Run a <code>while</code> forever repeating the same prompt.</button>
-<button class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm" data-inema-check-option="1" type="button">AFK: having the agent take a specific task and do it while you’re away from the keyboard.</button>
-<button class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm" data-inema-check-option="2" type="button">Switch to the most expensive model available.</button>
+<div class="ARCKHÉ-check-options space-y-2">
+<button class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm" data-ARCKHÉ-check-option="0" type="button">Run a <code>while</code> forever repeating the same prompt.</button>
+<button class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm" data-ARCKHÉ-check-option="1" type="button">AFK: having the agent take a specific task and do it while you’re away from the keyboard.</button>
+<button class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm" data-ARCKHÉ-check-option="2" type="button">Switch to the most expensive model available.</button>
 </div>
-<div aria-live="polite" class="mt-4 text-sm" data-inema-check-feedback="" role="status"></div>
+<div aria-live="polite" class="mt-4 text-sm" data-ARCKHÉ-check-feedback="" role="status"></div>
 </div>
 <div class="bg-dark-800/60 border-l-4 border-amber-500 rounded-r-lg p-4 mb-6"><p class="text-sm text-neutral-300"><strong class="text-amber-400">In one sentence:</strong> what unblocks you is AFK (a specific task done on its own), not repeating the loop endlessly.</p></div>
 <div class="flex justify-start mt-6">
-<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-amber-500/20 border border-amber-500/30 text-amber-400 hover:bg-amber-500/30 transition-colors" data-inema-read-toggle="" type="button"><span aria-hidden="true" class="inema-read-icon">○</span><span class="inema-read-label">Mark as read</span></button>
+<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-amber-500/20 border border-amber-500/30 text-amber-400 hover:bg-amber-500/30 transition-colors" data-ARCKHÉ-read-toggle="" type="button"><span aria-hidden="true" class="ARCKHÉ-read-icon">○</span><span class="ARCKHÉ-read-label">Mark as read</span></button>
 </div>
 </section>
 <!-- TÓPICO 3 -->
-<section class="mb-16" data-inema-topic="modulo-4-4#topico-3" id="topico-3">
+<section class="mb-16" data-ARCKHÉ-topic="modulo-4-4#topico-3" id="topico-3">
 <div class="flex items-center justify-between gap-4 mb-6">
 <div class="flex items-center space-x-4"><span class="flex items-center justify-center w-12 h-12 rounded-full bg-amber-500/20 text-amber-400 font-bold text-xl flex-shrink-0">3</span><h2 class="text-2xl font-bold">📋 The task queue</h2></div>
-<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm flex-shrink-0" data-inema-doubt-toggle="" title="Mark this topic as a question" type="button"><span aria-hidden="true">?</span><span class="hidden sm:inline">I have a question</span></button>
+<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm flex-shrink-0" data-ARCKHÉ-doubt-toggle="" title="Mark this topic as a question" type="button"><span aria-hidden="true">?</span><span class="hidden sm:inline">I have a question</span></button>
 </div>
 <div class="bg-primary/10 border border-primary/30 rounded-xl p-5 mb-6">
 <p class="text-neutral-200"><strong class="text-primary">🧠 Imagine it this way:</strong> the grocery store checkout line. People (tasks) arrive and get in line. Each cashier (node) calls the next person, serves them, finishes, and calls the next. Nobody stays "serving forever in circles" — one customer is served at a time until the line is empty.</p>
 </div>
-<p class="text-neutral-300 mb-4 leading-relaxed" data-inema-block="m4-4-t3-p1">Pocock’s central point is: <em>"I think of this mainly as <strong>queues</strong>, not loops."</em> A <span class="termo" title="Ordered list of tasks waiting to be done — the backlog.">queue</span> is simply your <span class="termo" title="A stockpile of tasks/bugs/ideas that haven’t been done yet.">backlog</span> tasks. And he gives the concrete example of <strong>Sand Castle</strong> (his tool): it looks at <span class="termo" title="Tasks/bugs logged in GitHub — each one is a work item.">issues</span>, triages it (is it trivial? is it possible?), adds the <span class="termo" title="A label on an issue that marks its status and triggers automation.">label</span> <code class="text-amber-400">agent:implement</code> and the agent implements it via GitHub Actions (covered in module 4.3).</p>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m4-4-t3-p2">And then comes the definition that organizes everything: <em>"all development is just a" <strong>task queue</strong>: PMs add tasks to the queue; you complete them; <strong>multiple nodes (devs) pick items from the queue</strong>."</em> Notice how this describes any software team in the world — without any AI involved. The <span class="termo" title="Product Manager — the person who defines what needs to be done.">PM</span> feeds the queue, developers consume. Pocock’s insight is that the “nodes” can now be <strong>agents</strong> instead of (or alongside) humans. You don’t change the team’s mental model—you just change who picks up the items. That’s why the queue fits naturally, and the one loop that “does everything” doesn’t match how teams work.</p>
+<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHÉ-block="m4-4-t3-p1">Pocock’s central point is: <em>"I think of this mainly as <strong>queues</strong>, not loops."</em> A <span class="termo" title="Ordered list of tasks waiting to be done — the backlog.">queue</span> is simply your <span class="termo" title="A stockpile of tasks/bugs/ideas that haven’t been done yet.">backlog</span> tasks. And he gives the concrete example of <strong>Sand Castle</strong> (his tool): it looks at <span class="termo" title="Tasks/bugs logged in GitHub — each one is a work item.">issues</span>, triages it (is it trivial? is it possible?), adds the <span class="termo" title="A label on an issue that marks its status and triggers automation.">label</span> <code class="text-amber-400">agent:implement</code> and the agent implements it via GitHub Actions (covered in module 4.3).</p>
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m4-4-t3-p2">And then comes the definition that organizes everything: <em>"all development is just a" <strong>task queue</strong>: PMs add tasks to the queue; you complete them; <strong>multiple nodes (devs) pick items from the queue</strong>."</em> Notice how this describes any software team in the world — without any AI involved. The <span class="termo" title="Product Manager — the person who defines what needs to be done.">PM</span> feeds the queue, developers consume. Pocock’s insight is that the “nodes” can now be <strong>agents</strong> instead of (or alongside) humans. You don’t change the team’s mental model—you just change who picks up the items. That’s why the queue fits naturally, and the one loop that “does everything” doesn’t match how teams work.</p>
 <div class="rounded-2xl border border-amber-500/30 bg-dark-900/40 p-3 sm:p-4 mb-6 overflow-hidden">
 <svg aria-label="A task queue: PMs add items on the left, several nodes (devs/agents) pull items from the right" class="w-full h-auto" role="img" viewbox="0 0 1000 230">
 <defs>
@@ -347,20 +347,20 @@
 <img alt="Illustration: a task conveyor feeding several workers (humans and AI agents) who pull items from the queue" class="w-full h-auto rounded-xl mb-6" loading="lazy" src="../../../curso/trilha4/assets/img/m4-4-2.png"/>
 <div class="bg-dark-800/60 border-l-4 border-amber-500 rounded-r-lg p-4 mb-6"><p class="text-sm text-neutral-300"><strong class="text-amber-400">In one sentence:</strong> all development is a queue — PMs add items, and we (developers or agents) pick them up and complete them.</p></div>
 <div class="flex justify-start mt-6">
-<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-amber-500/20 border border-amber-500/30 text-amber-400 hover:bg-amber-500/30 transition-colors" data-inema-read-toggle="" type="button"><span aria-hidden="true" class="inema-read-icon">○</span><span class="inema-read-label">Mark as read</span></button>
+<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-amber-500/20 border border-amber-500/30 text-amber-400 hover:bg-amber-500/30 transition-colors" data-ARCKHÉ-read-toggle="" type="button"><span aria-hidden="true" class="ARCKHÉ-read-icon">○</span><span class="ARCKHÉ-read-label">Mark as read</span></button>
 </div>
 </section>
 <!-- TÓPICO 4 -->
-<section class="mb-16" data-inema-topic="modulo-4-4#topico-4" id="topico-4">
+<section class="mb-16" data-ARCKHÉ-topic="modulo-4-4#topico-4" id="topico-4">
 <div class="flex items-center justify-between gap-4 mb-6">
 <div class="flex items-center space-x-4"><span class="flex items-center justify-center w-12 h-12 rounded-full bg-amber-500/20 text-amber-400 font-bold text-xl flex-shrink-0">4</span><h2 class="text-2xl font-bold">🔎 Triage and scope</h2></div>
-<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm flex-shrink-0" data-inema-doubt-toggle="" title="Mark this topic as a question" type="button"><span aria-hidden="true">?</span><span class="hidden sm:inline">I have a question</span></button>
+<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm flex-shrink-0" data-ARCKHÉ-doubt-toggle="" title="Mark this topic as a question" type="button"><span aria-hidden="true">?</span><span class="hidden sm:inline">I have a question</span></button>
 </div>
 <div class="bg-primary/10 border border-primary/30 rounded-xl p-5 mb-6">
 <p class="text-neutral-200"><strong class="text-primary">🧠 Imagine it this way:</strong> a hospital emergency room. When the patient arrives, the nurse <em>triage</em> doesn't handle them right away — it classifies them: minor, urgent, or critical. Only then does each case go to the right place. The task queue works the same way: classifying before handling prevents waste and chaos.</p>
 </div>
-<p class="text-neutral-300 mb-4 leading-relaxed" data-inema-block="m4-4-t4-p1">Before an item becomes work, it goes through <span class="termo" title="Classify a task: trivial? possible? priority?">triage</span>. In the Sand Castle workflow, Pocock looks at each issue and answers two questions: <em>is it trivial?</em> e <em>is it possible?</em> — and this can already be done in <span class="termo" title="Away From Keyboard: the agent works on its own.">AFK</span>. There’s a <span class="termo" title="Real issue shown in the video.">real issue</span> (#795 in his example) that keeps changing its label: <code class="text-amber-400">agent:explore</code> → <code class="text-amber-400">agent:in-progress</code>, while the bot <code class="text-amber-400">github-actions</code> post a comment of <strong>"Triage"</strong> with a <span class="termo" title="Too Long; Didn't Read — a very short summary.">TL;DR</span> and an estimate of <strong>Difficulty</strong> (difficulty).</p>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m4-4-t4-p2">Why does this matter? Because triage gives you <strong>scope</strong> — and scope is what separates a “pick-up-able” task from a vague request. When the agent gets “implement issue #795, medium difficulty, TL;DR: such-and-such,” it has a clear target. Compare that with “fix the bugs” tossed into a loop: there’s no place to start and no way to know when it’s done. Triage also filters out what <em>no</em> should go to the agent alone (things that require human judgment). The common mistake is to skip triage and dump everything raw into the queue — then the agent works hard on the wrong item or stumbles on an impossible one.</p>
+<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHÉ-block="m4-4-t4-p1">Before an item becomes work, it goes through <span class="termo" title="Classify a task: trivial? possible? priority?">triage</span>. In the Sand Castle workflow, Pocock looks at each issue and answers two questions: <em>is it trivial?</em> e <em>is it possible?</em> — and this can already be done in <span class="termo" title="Away From Keyboard: the agent works on its own.">AFK</span>. There’s a <span class="termo" title="Real issue shown in the video.">real issue</span> (#795 in his example) that keeps changing its label: <code class="text-amber-400">agent:explore</code> → <code class="text-amber-400">agent:in-progress</code>, while the bot <code class="text-amber-400">github-actions</code> post a comment of <strong>"Triage"</strong> with a <span class="termo" title="Too Long; Didn't Read — a very short summary.">TL;DR</span> and an estimate of <strong>Difficulty</strong> (difficulty).</p>
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m4-4-t4-p2">Why does this matter? Because triage gives you <strong>scope</strong> — and scope is what separates a “pick-up-able” task from a vague request. When the agent gets “implement issue #795, medium difficulty, TL;DR: such-and-such,” it has a clear target. Compare that with “fix the bugs” tossed into a loop: there’s no place to start and no way to know when it’s done. Triage also filters out what <em>no</em> should go to the agent alone (things that require human judgment). The common mistake is to skip triage and dump everything raw into the queue — then the agent works hard on the wrong item or stumbles on an impossible one.</p>
 <div class="rounded-2xl border border-amber-500/30 bg-dark-900/40 p-3 sm:p-4 mb-6 overflow-hidden">
 <svg aria-label="Triage funnel: raw issues come in, pass through the questions trivial? and possible?, and come out classified as agent:implement, a human decision, or discarded" class="w-full h-auto" role="img" viewbox="0 0 1000 250">
 <defs>
@@ -398,20 +398,20 @@
 </div>
 <div class="bg-dark-800/60 border-l-4 border-amber-500 rounded-r-lg p-4 mb-6"><p class="text-sm text-neutral-300"><strong class="text-amber-400">In one sentence:</strong> triage (trivial? possible?) gives you a clear scope — without it, the agent works on the wrong item.</p></div>
 <div class="flex justify-start mt-6">
-<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-amber-500/20 border border-amber-500/30 text-amber-400 hover:bg-amber-500/30 transition-colors" data-inema-read-toggle="" type="button"><span aria-hidden="true" class="inema-read-icon">○</span><span class="inema-read-label">Mark as read</span></button>
+<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-amber-500/20 border border-amber-500/30 text-amber-400 hover:bg-amber-500/30 transition-colors" data-ARCKHÉ-read-toggle="" type="button"><span aria-hidden="true" class="ARCKHÉ-read-icon">○</span><span class="ARCKHÉ-read-label">Mark as read</span></button>
 </div>
 </section>
 <!-- TÓPICO 5 -->
-<section class="mb-16" data-inema-topic="modulo-4-4#topico-5" id="topico-5">
+<section class="mb-16" data-ARCKHÉ-topic="modulo-4-4#topico-5" id="topico-5">
 <div class="flex items-center justify-between gap-4 mb-6">
 <div class="flex items-center space-x-4"><span class="flex items-center justify-center w-12 h-12 rounded-full bg-amber-500/20 text-amber-400 font-bold text-xl flex-shrink-0">5</span><h2 class="text-2xl font-bold">👑 The medieval king</h2></div>
-<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm flex-shrink-0" data-inema-doubt-toggle="" title="Mark this topic as a question" type="button"><span aria-hidden="true">?</span><span class="hidden sm:inline">I have a question</span></button>
+<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm flex-shrink-0" data-ARCKHÉ-doubt-toggle="" title="Mark this topic as a question" type="button"><span aria-hidden="true">?</span><span class="hidden sm:inline">I have a question</span></button>
 </div>
 <div class="bg-primary/10 border border-primary/30 rounded-xl p-5 mb-6">
 <p class="text-neutral-200"><strong class="text-primary">🧠 Imagine it this way:</strong> A king in a throne room. Problems arrive at the door all day — an invasion at the border, a failed harvest, an alliance proposal. The king doesn’t run to each one; they <em>receives, evaluates, and prioritizes</em>. It’s exactly the mindset of someone managing a queue.</p>
 </div>
-<p class="text-neutral-300 mb-4 leading-relaxed" data-inema-block="m4-4-t5-p1">David (the interviewer) offered an analogy that crystallizes the difference between a loop and a queue: the <strong>medieval king</strong>. Think of a <strong>minister in a distant region running in a loop</strong> on its own—it can go well, or it can go very wrong, and the king only finds out once the damage is done. That's the "loop" approach: blind autonomy, with no central prioritization. The sensible king doesn't want that.</p>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m4-4-t5-p2">The king wants the <strong>queue-based approach</strong>: the problems <em>reach him</em> (an invasion, a hunger, a proposal for <em>brand deal</em> — where it checks reputation first before accepting), and it <strong>prioritizes</strong>. Out of 50 bugs that come in, maybe only 3 are critical — and it decides which ones to tackle now. The point, in the conversation’s words: you keep <strong>in the command</strong>. The queue doesn't take away your decision-making power; it focuses it on what matters. The loop hands the kingdom to a distant minister; the queue keeps the crown on your head. Common mistake: delegating autonomy <em>without</em> keep the prioritization point — then you become an absent king, and the kingdom does whatever it wants.</p>
+<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHÉ-block="m4-4-t5-p1">David (the interviewer) offered an analogy that crystallizes the difference between a loop and a queue: the <strong>medieval king</strong>. Think of a <strong>minister in a distant region running in a loop</strong> on its own—it can go well, or it can go very wrong, and the king only finds out once the damage is done. That's the "loop" approach: blind autonomy, with no central prioritization. The sensible king doesn't want that.</p>
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m4-4-t5-p2">The king wants the <strong>queue-based approach</strong>: the problems <em>reach him</em> (an invasion, a hunger, a proposal for <em>brand deal</em> — where it checks reputation first before accepting), and it <strong>prioritizes</strong>. Out of 50 bugs that come in, maybe only 3 are critical — and it decides which ones to tackle now. The point, in the conversation’s words: you keep <strong>in the command</strong>. The queue doesn't take away your decision-making power; it focuses it on what matters. The loop hands the kingdom to a distant minister; the queue keeps the crown on your head. Common mistake: delegating autonomy <em>without</em> keep the prioritization point — then you become an absent king, and the kingdom does whatever it wants.</p>
 <div class="rounded-2xl border border-amber-500/30 bg-dark-900/40 p-3 sm:p-4 mb-6 overflow-hidden">
 <svg aria-label="The king at the center receives incoming problems (invasion, famine, brand deal) and prioritizes them instead of delegating to a distant minister in a loop" class="w-full h-auto" role="img" viewbox="0 0 1000 240">
 <defs>
@@ -443,19 +443,19 @@
 </div>
 <div class="bg-dark-800/60 border-l-4 border-amber-500 rounded-r-lg p-4 mb-6"><p class="text-sm text-neutral-300"><strong class="text-amber-400">In one sentence:</strong> be the king who receives and prioritizes the queue—not the one who hands the kingdom over to a minister in a loop.</p></div>
 <div class="flex justify-start mt-6">
-<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-amber-500/20 border border-amber-500/30 text-amber-400 hover:bg-amber-500/30 transition-colors" data-inema-read-toggle="" type="button"><span aria-hidden="true" class="inema-read-icon">○</span><span class="inema-read-label">Mark as read</span></button>
+<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-amber-500/20 border border-amber-500/30 text-amber-400 hover:bg-amber-500/30 transition-colors" data-ARCKHÉ-read-toggle="" type="button"><span aria-hidden="true" class="ARCKHÉ-read-icon">○</span><span class="ARCKHÉ-read-label">Mark as read</span></button>
 </div>
 </section>
 <!-- TÓPICO 6 -->
-<section class="mb-16" data-inema-topic="modulo-4-4#topico-6" id="topico-6">
+<section class="mb-16" data-ARCKHÉ-topic="modulo-4-4#topico-6" id="topico-6">
 <div class="flex items-center justify-between gap-4 mb-6">
 <div class="flex items-center space-x-4"><span class="flex items-center justify-center w-12 h-12 rounded-full bg-amber-500/20 text-amber-400 font-bold text-xl flex-shrink-0">6</span><h2 class="text-2xl font-bold">🕸️ Multiple nodes in the queue</h2></div>
-<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm flex-shrink-0" data-inema-doubt-toggle="" title="Mark this topic as a question" type="button"><span aria-hidden="true">?</span><span class="hidden sm:inline">I have a question</span></button>
+<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm flex-shrink-0" data-ARCKHÉ-doubt-toggle="" title="Mark this topic as a question" type="button"><span aria-hidden="true">?</span><span class="hidden sm:inline">I have a question</span></button>
 </div>
 <div class="bg-primary/10 border border-primary/30 rounded-xl p-5 mb-6">
 <p class="text-neutral-200"><strong class="text-primary">🧠 Imagine it this way:</strong> A busy restaurant kitchen. There’s a single order queue (the ticket rail), but several cooks. Each one takes the next order, prepares it, and sends it back. More cooks = the same queue clears faster — without anyone getting in another’s way.</p>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m4-4-t6-p1">Wrapping up the module: the biggest advantage of thinking in terms of a queue is that it scales with <strong>multiple nodes</strong>. Remember Pocock’s line: <em>"multiple nodes (devs) pick up items from the queue."</em> Each <span class="termo" title="Each worker that pulls an item from the queue — human or agent.">node</span> could be you, a colleague, or an agent running in <span class="termo" title="GitHub Actions: cloud agents that don't slow down your machine.">GitHub Actions</span> (module 4.3). Since each task has a clear scope (thanks to triage), two or three agents can work <strong>in parallel</strong> on different tasks without getting in each other’s way—exactly what you saw in module 4.2 about parallelizing with sandboxes. The single loop doesn’t scale that way: it’s just one worker, spinning. The queue is an architecture—it makes room for “two, three, four of you,” as Pocock describes AFK. Use the skeleton below to try the Ralph loop and experience for yourself why, in the end, you’ll want to move from it to a queue with triage:</p>
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m4-4-t6-p1">Wrapping up the module: the biggest advantage of thinking in terms of a queue is that it scales with <strong>multiple nodes</strong>. Remember Pocock’s line: <em>"multiple nodes (devs) pick up items from the queue."</em> Each <span class="termo" title="Each worker that pulls an item from the queue — human or agent.">node</span> could be you, a colleague, or an agent running in <span class="termo" title="GitHub Actions: cloud agents that don't slow down your machine.">GitHub Actions</span> (module 4.3). Since each task has a clear scope (thanks to triage), two or three agents can work <strong>in parallel</strong> on different tasks without getting in each other’s way—exactly what you saw in module 4.2 about parallelizing with sandboxes. The single loop doesn’t scale that way: it’s just one worker, spinning. The queue is an architecture—it makes room for “two, three, four of you,” as Pocock describes AFK. Use the skeleton below to try the Ralph loop and experience for yourself why, in the end, you’ll want to move from it to a queue with triage:</p>
 <div class="copybox bg-dark-900 border border-amber-500/30 rounded-xl overflow-hidden mb-6">
 <div class="flex items-center justify-between px-4 py-2 bg-dark-800 border-b border-dark-600">
 <span class="text-xs text-amber-400 font-mono">ralph-loop.sh — Geoffrey Huntley’s loop skeleton</span>
@@ -485,18 +485,18 @@ done
 # Prefira virar isto numa FILA: triagem -&gt; label agent:implement -&gt;
 # vários nós (agentes em GitHub Actions) puxam itens em paralelo. Você, o rei, prioriza.</pre>
 </div>
-<div class="inema-check mb-6 bg-dark-800 border border-dark-600 rounded-xl p-6" data-inema-check="modulo-4-4#q2">
+<div class="ARCKHÉ-check mb-6 bg-dark-800 border border-dark-600 rounded-xl p-6" data-ARCKHÉ-check="modulo-4-4#q2">
 <p class="font-medium mb-4">Quick recall: what's the biggest advantage of the queue over the single loop?</p>
-<div class="inema-check-options space-y-2">
-<button class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm" data-inema-check-option="0" type="button">Use fewer lines of Bash code.</button>
-<button class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm" data-inema-check-option="1" type="button">Scales with multiple nodes (developers/agents) picking up clearly scoped tasks in parallel.</button>
-<button class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm" data-inema-check-option="2" type="button">Does away with any human review.</button>
+<div class="ARCKHÉ-check-options space-y-2">
+<button class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm" data-ARCKHÉ-check-option="0" type="button">Use fewer lines of Bash code.</button>
+<button class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm" data-ARCKHÉ-check-option="1" type="button">Scales with multiple nodes (developers/agents) picking up clearly scoped tasks in parallel.</button>
+<button class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm" data-ARCKHÉ-check-option="2" type="button">Does away with any human review.</button>
 </div>
-<div aria-live="polite" class="mt-4 text-sm" data-inema-check-feedback="" role="status"></div>
+<div aria-live="polite" class="mt-4 text-sm" data-ARCKHÉ-check-feedback="" role="status"></div>
 </div>
 <div class="bg-dark-800/60 border-l-4 border-amber-500 rounded-r-lg p-4 mb-6"><p class="text-sm text-neutral-300"><strong class="text-amber-400">In one sentence:</strong> the queue is an architecture that scales — several nodes pull clear tasks in parallel; the loop is just one worker spinning.</p></div>
 <div class="flex justify-start mt-6">
-<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-amber-500/20 border border-amber-500/30 text-amber-400 hover:bg-amber-500/30 transition-colors" data-inema-read-toggle="" type="button"><span aria-hidden="true" class="inema-read-icon">○</span><span class="inema-read-label">Mark as read</span></button>
+<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-amber-500/20 border border-amber-500/30 text-amber-400 hover:bg-amber-500/30 transition-colors" data-ARCKHÉ-read-toggle="" type="button"><span aria-hidden="true" class="ARCKHÉ-read-icon">○</span><span class="ARCKHÉ-read-label">Mark as read</span></button>
 </div>
 </section>
 <!-- RESUMO -->
@@ -517,10 +517,10 @@ done
 </main>
 </div>
 </div>
-<footer class="border-t border-dark-600 py-8 mt-16"><div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 text-center text-neutral-500 text-sm"><p>HARNESS — Agentic Engineering · the Matt Pocock method · <a class="text-sky-400 hover:text-sky-300" href="https://inema.club" target="_blank">INEMA.CLUB</a></p></div></footer>
+<footer class="border-t border-dark-600 py-8 mt-16"><div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 text-center text-neutral-500 text-sm"><p>HARNESS — Agentic Engineering · the Matt Pocock method · <a class="text-sky-400 hover:text-sky-300" href="https://ARCKHÉ AI" target="_blank">ARCKHÉ AI</a></p></div></footer>
 <script>
     function toggleTopic(button){ const ti=button.closest('.topic-item'); if(!ti)return; const e=ti.querySelector('.topic-explanation'); if(e){e.classList.toggle('active'); button.setAttribute('aria-expanded', e.classList.contains('active'));} }
-    (function(){ const tt=document.getElementById('theme-toggle'),di=document.getElementById('theme-toggle-dark-icon'),li=document.getElementById('theme-toggle-light-icon'),h=document.documentElement; function s(){ if(h.classList.contains('dark')){li.classList.remove('hidden');di.classList.add('hidden');}else{di.classList.remove('hidden');li.classList.add('hidden');} } s(); tt&&tt.addEventListener('click',function(){h.classList.toggle('dark');var d=h.classList.contains('dark');h.style.colorScheme=d?'dark':'light';try{var p=JSON.parse(localStorage.getItem('inema.prefs')||'{}');p.theme=d?'inema-dark':'claro';localStorage.setItem('inema.prefs',JSON.stringify(p));localStorage.setItem('theme',d?'dark':'light');}catch(e){}s();}); })();
+    (function(){ const tt=document.getElementById('theme-toggle'),di=document.getElementById('theme-toggle-dark-icon'),li=document.getElementById('theme-toggle-light-icon'),h=document.documentElement; function s(){ if(h.classList.contains('dark')){li.classList.remove('hidden');di.classList.add('hidden');}else{di.classList.remove('hidden');li.classList.add('hidden');} } s(); tt&&tt.addEventListener('click',function(){h.classList.toggle('dark');var d=h.classList.contains('dark');h.style.colorScheme=d?'dark':'light';try{var p=JSON.parse(localStorage.getItem('ARCKHÉ.prefs')||'{}');p.theme=d?'ARCKHÉ-dark':'claro';localStorage.setItem('ARCKHÉ.prefs',JSON.stringify(p));localStorage.setItem('theme',d?'dark':'light');}catch(e){}s();}); })();
     function openModal(id){var m=document.getElementById(id);if(m){m.classList.remove('hidden');document.body.style.overflow='hidden';}}
     function closeModal(){document.querySelectorAll('.modal').forEach(function(m){m.classList.add('hidden');});document.body.style.overflow='auto';}
     document.addEventListener('keydown',function(e){if(e.key==='Escape')closeModal();});
@@ -529,10 +529,10 @@ done
 <script src="../../../assets/learn.js"></script>
 <script>
     document.addEventListener('DOMContentLoaded', function () {
-      if (window.INEMA && typeof INEMA.init === 'function') INEMA.init();
-      if (window.INEMA && INEMA.registerCheck) {
-        INEMA.registerCheck('modulo-4-4#q1', { answer: 1, explain: { 0: 'Esse é o Ralph loop — engenhoso, mas não é o que Pocock recomenda como resposta.', 1: 'Isso! O AFK (tarefa específica feita sozinha) é o que destrava — não a repetição infinita.', 2: 'O modelo importa, mas não é o que destrava o trabalho autônomo aqui.' } });
-        INEMA.registerCheck('modulo-4-4#q2', { answer: 1, explain: { 0: 'Tamanho de código não é o ponto — é arquitetura e escala.', 1: 'Exato! A fila escala com múltiplos nós puxando tarefas de escopo claro em paralelo.', 2: 'Pelo contrário — o checkpoint humano de review continua, só é empurrado pro fim.' } });
+      if (window.ARCKHÉ && typeof ARCKHÉ.init === 'function') ARCKHÉ.init();
+      if (window.ARCKHÉ && ARCKHÉ.registerCheck) {
+        ARCKHÉ.registerCheck('modulo-4-4#q1', { answer: 1, explain: { 0: 'Esse é o Ralph loop — engenhoso, mas não é o que Pocock recomenda como resposta.', 1: 'Isso! O AFK (tarefa específica feita sozinha) é o que destrava — não a repetição infinita.', 2: 'O modelo importa, mas não é o que destrava o trabalho autônomo aqui.' } });
+        ARCKHÉ.registerCheck('modulo-4-4#q2', { answer: 1, explain: { 0: 'Tamanho de código não é o ponto — é arquitetura e escala.', 1: 'Exato! A fila escala com múltiplos nós puxando tarefas de escopo claro em paralelo.', 2: 'Pelo contrário — o checkpoint humano de review continua, só é empurrado pro fim.' } });
       }
     });
   </script>

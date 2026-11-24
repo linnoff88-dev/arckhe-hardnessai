@@ -4,28 +4,28 @@
 <head>
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
-<meta content="harness" name="inema-course"/>
+<meta content="harness" name="ARCKHÉ-course"/>
 <title>4.5 Self-improving systems | HARNESS</title>
 <script>
   (function () {
     try {
       var html = document.documentElement;
-      var DEF = { theme: 'inema-dark', font: 'inter', fontScale: 100, lineWidth: 68, leading: 1.7, accent: 'amber' };
+      var DEF = { theme: 'ARCKHÉ-dark', font: 'inter', fontScale: 100, lineWidth: 68, leading: 1.7, accent: 'amber' };
       function clone(o){var r={};for(var x in o)r[x]=o[x];return r;}
       var p = clone(DEF);
       try {
-        var raw = localStorage.getItem('inema.prefs');
+        var raw = localStorage.getItem('ARCKHÉ.prefs');
         if (raw) { var parsed = JSON.parse(raw); if (parsed && typeof parsed==='object'){ for (var k in DEF) if (parsed[k]!=null) p[k]=parsed[k]; } }
-        else { var legacy = localStorage.getItem('theme'); if (legacy==='light') p.theme='claro'; else if (legacy==='dark') p.theme='inema-dark'; }
+        else { var legacy = localStorage.getItem('theme'); if (legacy==='light') p.theme='claro'; else if (legacy==='dark') p.theme='ARCKHÉ-dark'; }
       } catch (e) { p = clone(DEF); }
-      var THEMES = { 'inema-dark':{dark:true,attr:null,cs:'dark'},'claro':{dark:false,attr:null,cs:'light'},'sepia':{dark:false,attr:'sepia',cs:'light'},'foco':{dark:null,attr:'foco',cs:null},'contraste':{dark:true,attr:'contraste',cs:'dark'} };
-      var t = THEMES[p.theme] || THEMES['inema-dark'];
+      var THEMES = { 'ARCKHÉ-dark':{dark:true,attr:null,cs:'dark'},'claro':{dark:false,attr:null,cs:'light'},'sepia':{dark:false,attr:'sepia',cs:'light'},'foco':{dark:null,attr:'foco',cs:null},'contraste':{dark:true,attr:'contraste',cs:'dark'} };
+      var t = THEMES[p.theme] || THEMES['ARCKHÉ-dark'];
       if (t.dark===true) html.classList.add('dark'); else if (t.dark===false) html.classList.remove('dark');
       if (t.attr) html.setAttribute('data-theme', t.attr); else html.removeAttribute('data-theme');
       html.style.colorScheme = (t.cs ? t.cs : (html.classList.contains('dark')?'dark':'light'));
       html.setAttribute('data-font', p.font||'inter'); html.setAttribute('data-accent', p.accent||'amber');
       var s = html.style, scale=(+p.fontScale||100);
-      s.setProperty('--inema-font-scale',(scale/100).toString()); s.setProperty('font-size',scale+'%');
+      s.setProperty('--ARCKHÉ-font-scale',(scale/100).toString()); s.setProperty('font-size',scale+'%');
       s.setProperty('--measure',(+p.lineWidth||68)+'ch'); s.setProperty('--lh-body',(+p.leading||1.7).toString());
     } catch (err) { try { document.documentElement.classList.add('dark'); document.documentElement.style.colorScheme='dark'; } catch(e){} }
   })();
@@ -36,7 +36,7 @@
   </script>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
 <link href="../../../assets/learn.css" rel="stylesheet"/>
-<script data-inema-manifest="" type="application/json">
+<script data-ARCKHÉ-manifest="" type="application/json">
 {
   "course": "harness",
   "tracks": [
@@ -128,8 +128,8 @@
     .dark .divide-dark-600 > :not([hidden]) ~ :not([hidden]) { border-color: #374151; }
     html:not(.dark) svg[role="img"] { filter: saturate(0.82) brightness(0.96); }
   </style>
-<link href="https://inematds.github.io/hardnessai/curso/trilha4/modulo-4-5.html" hreflang="pt-BR" rel="alternate"/><link href="https://inematds.github.io/hardnessai/en/curso/trilha4/modulo-4-5.html" hreflang="en" rel="alternate"/><link href="https://inematds.github.io/hardnessai/es/curso/trilha4/modulo-4-5.html" hreflang="es" rel="alternate"/></head>
-<body class="bg-dark-900 text-neutral-100 min-h-screen"><div class="inema-lang" style="position:fixed;right:14px;bottom:14px;z-index:9999;display:flex;gap:2px;padding:4px;border-radius:10px;background:rgba(12,12,16,.82);border:1px solid rgba(226,162,59,.45);font:600 12px/1 Sora,Inter,system-ui,sans-serif;backdrop-filter:blur(8px)" translate="no"><a href="../../../curso/trilha4/modulo-4-5.html" hreflang="pt-BR" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">PT</a><a href="modulo-4-5.html" hreflang="en" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#1a1206;background:#E2A23B">EN</a><a href="../../../es/curso/trilha4/modulo-4-5.html" hreflang="es" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">ES</a></div>
+<link href="https://linnoff88-dev.github.io/ hreflang="pt-BR" rel="alternate"/><link href="https://linnoff88-dev.github.io/ hreflang="en" rel="alternate"/><link href="https://linnoff88-dev.github.io/ hreflang="es" rel="alternate"/></head>
+<body class="bg-dark-900 text-neutral-100 min-h-screen"><div class="ARCKHÉ-lang" style="position:fixed;right:14px;bottom:14px;z-index:9999;display:flex;gap:2px;padding:4px;border-radius:10px;background:rgba(12,12,16,.82);border:1px solid rgba(226,162,59,.45);font:600 12px/1 Sora,Inter,system-ui,sans-serif;backdrop-filter:blur(8px)" translate="no"><a href="../../../curso/trilha4/modulo-4-5.html" hreflang="pt-BR" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">PT</a><a href="modulo-4-5.html" hreflang="en" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#1a1206;background:#E2A23B">EN</a><a href="../../../es/curso/trilha4/modulo-4-5.html" hreflang="es" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">ES</a></div>
 <a class="sr-only focus:not-sr-only focus:absolute focus:z-50 focus:top-2 focus:left-2 focus:px-4 focus:py-2 focus:bg-dark-800 focus:text-amber-400 focus:rounded-lg" href="#conteudo">Skip to content</a>
 <nav class="sticky top-0 z-50 bg-dark-900/95 backdrop-blur-sm border-b border-dark-600">
 <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -137,7 +137,7 @@
 <div class="flex items-center space-x-4">
 <a class="flex items-center space-x-2 text-yellow-400 hover:text-yellow-300" href="../../index.html"><span class="text-2xl">🏎️</span><span class="font-bold text-lg hidden sm:inline">HARNESS</span></a>
 <span class="text-neutral-600">|</span>
-<a class="text-sky-400 hover:text-sky-300 text-sm font-medium" href="https://inema.club" target="_blank">INEMA.CLUB</a>
+<a class="text-sky-400 hover:text-sky-300 text-sm font-medium" href="https://ARCKHÉ AI" target="_blank">ARCKHÉ AI</a>
 </div>
 <div class="flex items-center space-x-1 sm:space-x-2">
 <a class="px-3 py-1.5 rounded-lg text-sm font-semibold text-neutral-400 hover:text-emerald-400 hover:bg-emerald-500/10 transition-colors" href="../trilha1/index.html"><span class="sm:hidden">T1</span><span class="hidden sm:inline">Harness</span></a>
@@ -145,7 +145,7 @@
 <a class="px-3 py-1.5 rounded-lg text-sm font-semibold text-neutral-400 hover:text-purple-400 hover:bg-purple-500/10 transition-colors" href="../trilha3/index.html"><span class="sm:hidden">T3</span><span class="hidden sm:inline">Skills</span></a>
 <a class="px-3 py-1.5 rounded-lg text-sm font-semibold text-amber-400 bg-amber-500/10" href="index.html"><span class="sm:hidden">T4</span><span class="hidden sm:inline">Advanced</span></a>
 <a class="px-3 py-1.5 rounded-lg text-sm font-semibold text-neutral-400 hover:text-teal-400 hover:bg-teal-500/10 transition-colors" href="../trilha5/index.html"><span class="sm:hidden">T5</span><span class="hidden sm:inline">Solutions</span></a>
-<button class="hidden sm:inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg text-sm text-neutral-300 hover:text-neutral-100 hover:bg-dark-700 transition-colors ml-1" data-inema-journey-open="" type="button"><span aria-hidden="true">◷</span><span>My journey</span><span aria-hidden="true" class="inema-journey-badge hidden"></span></button>
+<button class="hidden sm:inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg text-sm text-neutral-300 hover:text-neutral-100 hover:bg-dark-700 transition-colors ml-1" data-ARCKHÉ-journey-open="" type="button"><span aria-hidden="true">◷</span><span>My journey</span><span aria-hidden="true" class="ARCKHÉ-journey-badge hidden"></span></button>
 <button aria-label="Switch theme" class="p-2 rounded-lg bg-dark-700 hover:bg-dark-600 transition-colors ml-1" id="theme-toggle">
 <svg class="hidden w-5 h-5 text-neutral-300" fill="currentColor" id="theme-toggle-dark-icon" viewbox="0 0 20 20"><path d="M17.293 13.293A8 8 0 016.707 2.707a8.001 8.001 0 1010.586 10.586z"></path></svg>
 <svg class="hidden w-5 h-5 text-neutral-300" fill="currentColor" id="theme-toggle-light-icon" viewbox="0 0 20 20"><path clip-rule="evenodd" d="M10 2a1 1 0 011 1v1a1 1 0 11-2 0V3a1 1 0 011-1zm4 8a4 4 0 11-8 0 4 4 0 018 0zm-.464 4.95l.707.707a1 1 0 001.414-1.414l-.707-.707a1 1 0 00-1.414 1.414zm2.12-10.607a1 1 0 010 1.414l-.706.707a1 1 0 11-1.414-1.414l.707-.707a1 1 0 011.414 0zM17 11a1 1 0 100-2h-1a1 1 0 100 2h1zm-7 4a1 1 0 011 1v1a1 1 0 11-2 0v-1a1 1 0 011-1zM5.05 6.464A1 1 0 106.465 5.05l-.708-.707a1 1 0 00-1.414 1.414l.707.707zm1.414 8.486l-.707.707a1 1 0 01-1.414-1.414l.707-.707a1 1 0 011.414 1.414zM4 11a1 1 0 100-2H3a1 1 0 000 2h1z" fill-rule="evenodd"></path></svg>
@@ -173,28 +173,28 @@
 <div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600"><div class="text-xl font-bold text-amber-400">Practice</div><div class="text-xs text-neutral-400">Type</div></div>
 </div>
 <div class="mt-6 max-w-2xl">
-<div aria-label="Module 4.5 progress" aria-valuemax="100" aria-valuemin="0" class="inema-meter flex items-center gap-3" data-inema-meter="modulo:4-5" role="progressbar">
+<div aria-label="Module 4.5 progress" aria-valuemax="100" aria-valuemin="0" class="ARCKHÉ-meter flex items-center gap-3" data-ARCKHÉ-meter="modulo:4-5" role="progressbar">
 <span class="text-sm text-neutral-400">Progress:</span>
-<span class="inema-meter-pct text-amber-400 font-bold text-sm">0%</span>
-<span class="inema-meter-count text-xs text-neutral-500">0 of 6</span>
+<span class="ARCKHÉ-meter-pct text-amber-400 font-bold text-sm">0%</span>
+<span class="ARCKHÉ-meter-count text-xs text-neutral-500">0 of 6</span>
 </div>
 </div>
 </div>
 </header>
 <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
 <div class="lg:grid lg:grid-cols-[230px_1fr] lg:gap-10">
-<nav aria-label="Page index" class="hidden lg:block sticky top-24 self-start" data-inema-toc="">
-<p class="text-sm text-neutral-400 mb-3">Section <span class="inema-toc-pos">1</span> of <span class="inema-toc-total">6</span></p>
+<nav aria-label="Page index" class="hidden lg:block sticky top-24 self-start" data-ARCKHÉ-toc="">
+<p class="text-sm text-neutral-400 mb-3">Section <span class="ARCKHÉ-toc-pos">1</span> of <span class="ARCKHÉ-toc-total">6</span></p>
 <ul class="space-y-1 text-sm">
-<li><a class="inema-toc-link block px-3 py-1.5 rounded-lg text-neutral-400 hover:text-amber-400 hover:bg-amber-500/10" href="#topico-1">1. You don't need the expensive model</a></li>
-<li><a class="inema-toc-link block px-3 py-1.5 rounded-lg text-neutral-400 hover:text-amber-400 hover:bg-amber-500/10" href="#topico-2">2. Security review cron</a></li>
-<li><a class="inema-toc-link block px-3 py-1.5 rounded-lg text-neutral-400 hover:text-amber-400 hover:bg-amber-500/10" href="#topico-3">3. Telemetry → issue → fix</a></li>
-<li><a class="inema-toc-link block px-3 py-1.5 rounded-lg text-neutral-400 hover:text-amber-400 hover:bg-amber-500/10" href="#topico-4">4. The root cause of the bug</a></li>
-<li><a class="inema-toc-link block px-3 py-1.5 rounded-lg text-neutral-400 hover:text-amber-400 hover:bg-amber-500/10" href="#topico-5">5. Self-improvement loops</a></li>
-<li><a class="inema-toc-link block px-3 py-1.5 rounded-lg text-neutral-400 hover:text-amber-400 hover:bg-amber-500/10" href="#topico-6">6. Review the system</a></li>
+<li><a class="ARCKHÉ-toc-link block px-3 py-1.5 rounded-lg text-neutral-400 hover:text-amber-400 hover:bg-amber-500/10" href="#topico-1">1. You don't need the expensive model</a></li>
+<li><a class="ARCKHÉ-toc-link block px-3 py-1.5 rounded-lg text-neutral-400 hover:text-amber-400 hover:bg-amber-500/10" href="#topico-2">2. Security review cron</a></li>
+<li><a class="ARCKHÉ-toc-link block px-3 py-1.5 rounded-lg text-neutral-400 hover:text-amber-400 hover:bg-amber-500/10" href="#topico-3">3. Telemetry → issue → fix</a></li>
+<li><a class="ARCKHÉ-toc-link block px-3 py-1.5 rounded-lg text-neutral-400 hover:text-amber-400 hover:bg-amber-500/10" href="#topico-4">4. The root cause of the bug</a></li>
+<li><a class="ARCKHÉ-toc-link block px-3 py-1.5 rounded-lg text-neutral-400 hover:text-amber-400 hover:bg-amber-500/10" href="#topico-5">5. Self-improvement loops</a></li>
+<li><a class="ARCKHÉ-toc-link block px-3 py-1.5 rounded-lg text-neutral-400 hover:text-amber-400 hover:bg-amber-500/10" href="#topico-6">6. Review the system</a></li>
 </ul>
 </nav>
-<main class="inema-prose min-w-0" id="conteudo">
+<main class="ARCKHÉ-prose min-w-0" id="conteudo">
 <!-- GLOSSÁRIO VIVO -->
 <div class="bg-dark-800 border border-amber-500/30 rounded-xl p-6 mb-12">
 <h2 class="text-lg font-bold text-amber-400 mb-2 flex items-center"><span class="mr-2">📖</span> Living glossary (read first — come back whenever you need to)</h2>
@@ -211,16 +211,16 @@
 </div>
 </div>
 <!-- TÓPICO 1 -->
-<section class="mb-16" data-inema-topic="modulo-4-5#topico-1" id="topico-1">
+<section class="mb-16" data-ARCKHÉ-topic="modulo-4-5#topico-1" id="topico-1">
 <div class="flex items-center justify-between gap-4 mb-6">
 <div class="flex items-center space-x-4"><span class="flex items-center justify-center w-12 h-12 rounded-full bg-amber-500/20 text-amber-400 font-bold text-xl flex-shrink-0">1</span><h2 class="text-2xl font-bold">💡 You don't need the expensive model</h2></div>
-<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm flex-shrink-0" data-inema-doubt-toggle="" title="Mark this topic as a question" type="button"><span aria-hidden="true">?</span><span class="hidden sm:inline">I have a question</span></button>
+<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm flex-shrink-0" data-ARCKHÉ-doubt-toggle="" title="Mark this topic as a question" type="button"><span aria-hidden="true">?</span><span class="hidden sm:inline">I have a question</span></button>
 </div>
 <div class="bg-primary/10 border border-primary/30 rounded-xl p-5 mb-6">
 <p class="text-neutral-200"><strong class="text-primary">🧠 Imagine it this way:</strong> a mediocre detective in a well-lit neighborhood finds more crimes than a brilliant detective blindfolded in a dark room. It's not just talent — it's <em>being in the right place, with the right flashlight</em>. Finding a deep bug is the same: the place and the light (the harness) matter just as much as the model's "IQ".</p>
 </div>
-<p class="text-neutral-300 mb-4 leading-relaxed" data-inema-block="m4-5-t1-p1">There’s a tempting myth: “if I use the smartest (and most expensive) model, it’ll find those deep bugs that no other model can find.” In the conversation, it was said that one model found <span class="termo" title="Serious bugs, hidden deep in the code, that superficial reviews miss.">deep bugs</span> and failures of <span class="termo" title="Security review: inspect the code for exploitable flaws before they become an incident.">security</span> that other models hadn’t seen. The easy reaction is: “See? You need the top model.” Pocock disagrees at the root. In his words: <em>"you could find these bugs with cheaper models if you looked in the right places and gave it the right prompt/harness"</em>. In other words, what the “other models” lacked wasn’t intelligence — it was <strong>direction</strong>.</p>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m4-5-t1-p2">This connects directly to what you saw in Track 1 (Token Economy): a <strong class="text-amber-400">harness</strong> well, you let a “dumber” model do the same work. Here, the idea is the same, applied to <em>bug discovery</em>. Instead of paying a lot for a genius model to run once, you build a system that puts a simple model in the right place, repeatedly. The <strong>reason</strong> matters: an expensive model is a cost that grows with every call; a well-targeted system is an asset that pays off every day. The <strong>common mistake</strong> is confusing “it found a hard bug” with “I always need the harder model”—when what actually found the bug was <em>where</em> e <em>how</em> you looked.</p>
+<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHÉ-block="m4-5-t1-p1">There’s a tempting myth: “if I use the smartest (and most expensive) model, it’ll find those deep bugs that no other model can find.” In the conversation, it was said that one model found <span class="termo" title="Serious bugs, hidden deep in the code, that superficial reviews miss.">deep bugs</span> and failures of <span class="termo" title="Security review: inspect the code for exploitable flaws before they become an incident.">security</span> that other models hadn’t seen. The easy reaction is: “See? You need the top model.” Pocock disagrees at the root. In his words: <em>"you could find these bugs with cheaper models if you looked in the right places and gave it the right prompt/harness"</em>. In other words, what the “other models” lacked wasn’t intelligence — it was <strong>direction</strong>.</p>
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m4-5-t1-p2">This connects directly to what you saw in Track 1 (Token Economy): a <strong class="text-amber-400">harness</strong> well, you let a “dumber” model do the same work. Here, the idea is the same, applied to <em>bug discovery</em>. Instead of paying a lot for a genius model to run once, you build a system that puts a simple model in the right place, repeatedly. The <strong>reason</strong> matters: an expensive model is a cost that grows with every call; a well-targeted system is an asset that pays off every day. The <strong>common mistake</strong> is confusing “it found a hard bug” with “I always need the harder model”—when what actually found the bug was <em>where</em> e <em>how</em> you looked.</p>
 <div class="rounded-2xl border border-amber-500/30 bg-dark-900/40 p-3 sm:p-4 mb-6 overflow-hidden">
 <svg aria-label="Comparison: an expensive model looking in the dark finds little; a cheap model with a harness and flashlight finds a lot" class="w-full h-auto" role="img" viewbox="0 0 1000 250">
 <defs>
@@ -256,20 +256,20 @@
 <p class="text-sm text-neutral-300 mt-3">Finding a bug doesn't require reasoning about the entire project at once — it requires looking at a small, well-defined piece with a clear question ("does this function validate the input?"). When you narrow the scope and give the right prompt, the problem becomes easy enough for a simple model. An expensive model shines on large, ambiguous tasks; sliced-up review is the opposite — so you save money without losing quality.</p>
 </details>
 <div class="flex justify-start mt-6">
-<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-amber-500/20 border border-amber-500/30 text-amber-400 hover:bg-amber-500/30 transition-colors" data-inema-read-toggle="" type="button"><span aria-hidden="true" class="inema-read-icon">○</span><span class="inema-read-label">Mark as read</span></button>
+<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-amber-500/20 border border-amber-500/30 text-amber-400 hover:bg-amber-500/30 transition-colors" data-ARCKHÉ-read-toggle="" type="button"><span aria-hidden="true" class="ARCKHÉ-read-icon">○</span><span class="ARCKHÉ-read-label">Mark as read</span></button>
 </div>
 </section>
 <!-- TÓPICO 2 -->
-<section class="mb-16" data-inema-topic="modulo-4-5#topico-2" id="topico-2">
+<section class="mb-16" data-ARCKHÉ-topic="modulo-4-5#topico-2" id="topico-2">
 <div class="flex items-center justify-between gap-4 mb-6">
 <div class="flex items-center space-x-4"><span class="flex items-center justify-center w-12 h-12 rounded-full bg-amber-500/20 text-amber-400 font-bold text-xl flex-shrink-0">2</span><h2 class="text-2xl font-bold">⏰ Security review cron</h2></div>
-<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm flex-shrink-0" data-inema-doubt-toggle="" title="Mark this topic as a question" type="button"><span aria-hidden="true">?</span><span class="hidden sm:inline">I have a question</span></button>
+<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm flex-shrink-0" data-ARCKHÉ-doubt-toggle="" title="Mark this topic as a question" type="button"><span aria-hidden="true">?</span><span class="hidden sm:inline">I have a question</span></button>
 </div>
 <div class="bg-primary/10 border border-primary/30 rounded-xl p-5 mb-6">
 <p class="text-neutral-200"><strong class="text-primary">🧠 Imagine it this way:</strong> A guard making the rounds of a building. They don’t check all 30 floors every night — they’d do a poor job. They check <em>one floor per night</em>, calmly, and covered the whole building in a month, several times over. The security review cron is that watchman.</p>
 </div>
-<p class="text-neutral-300 mb-4 leading-relaxed" data-inema-block="m4-5-t2-p1">Pocock’s concrete recipe: run a <span class="termo" title="Scheduler that runs a command at set times, without anyone pressing anything.">cron</span> journal of <span class="termo" title="Automated code security review.">security review</span> that checks, every day, <strong>a new part of the repository</strong>, using a relatively simple model. The keyword is <span class="termo" title="Which changes its target with each run, covering the entire repo over time.">rotating</span>: you don’t try to scan the entire project at once (expensive, shallow, and blowing up the context window). You break it into pieces. Today, the authentication folder; tomorrow, payments; then uploads. In a few weeks, the entire repo has been audited—and the cycle starts again, catching what’s changed.</p>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m4-5-t2-p2">Why <em>scheduled</em> and not “when I remember”? Because the lesson Pocock draws from an incident is direct: <em>"what did you learn? That there are security issues in your code — you should have something that runs and checks for more in the future."</em> Security can’t depend on your memory on a busy day. The <strong>reason</strong> of the simple model: a sliced review is a small, well-scoped task—exactly where a cheap model is enough (topic 1). The <strong>common mistake</strong> is setting up a cron job that reviews the entire repo at once: it gets expensive, creates noise, and nobody reads the huge report. Small, daily, rotating, actionable.</p>
+<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHÉ-block="m4-5-t2-p1">Pocock’s concrete recipe: run a <span class="termo" title="Scheduler that runs a command at set times, without anyone pressing anything.">cron</span> journal of <span class="termo" title="Automated code security review.">security review</span> that checks, every day, <strong>a new part of the repository</strong>, using a relatively simple model. The keyword is <span class="termo" title="Which changes its target with each run, covering the entire repo over time.">rotating</span>: you don’t try to scan the entire project at once (expensive, shallow, and blowing up the context window). You break it into pieces. Today, the authentication folder; tomorrow, payments; then uploads. In a few weeks, the entire repo has been audited—and the cycle starts again, catching what’s changed.</p>
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m4-5-t2-p2">Why <em>scheduled</em> and not “when I remember”? Because the lesson Pocock draws from an incident is direct: <em>"what did you learn? That there are security issues in your code — you should have something that runs and checks for more in the future."</em> Security can’t depend on your memory on a busy day. The <strong>reason</strong> of the simple model: a sliced review is a small, well-scoped task—exactly where a cheap model is enough (topic 1). The <strong>common mistake</strong> is setting up a cron job that reviews the entire repo at once: it gets expensive, creates noise, and nobody reads the huge report. Small, daily, rotating, actionable.</p>
 <div class="rounded-2xl border border-amber-500/30 bg-dark-900/40 p-3 sm:p-4 mb-6 overflow-hidden">
 <svg aria-label="A clock triggers a review of a different slice of the repository every day, covering everything over the course of the week" class="w-full h-auto" role="img" viewbox="0 0 1000 220">
 <defs>
@@ -298,7 +298,7 @@
 <path d="M460,109 C500,109 520,109 560,109" fill="none" marker-end="url(#v45b-ah)" opacity="0.6" stroke="#fbbf24" stroke-width="2"></path>
 </svg>
 </div>
-<p class="text-neutral-300 mb-4 leading-relaxed" data-inema-block="m4-5-t2-p3">Below, the <strong>copyable artifact</strong>: a line of <span class="termo" title="The file that lists scheduled tasks—each line is a time + command.">crontab</span> that runs a headless security review agent every day at 6 a.m., pointed at “the day’s slice.” Add it to your crontab (<code class="text-amber-400">crontab -e</code>) and adjust the repo path:</p>
+<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHÉ-block="m4-5-t2-p3">Below, the <strong>copyable artifact</strong>: a line of <span class="termo" title="The file that lists scheduled tasks—each line is a time + command.">crontab</span> that runs a headless security review agent every day at 6 a.m., pointed at “the day’s slice.” Add it to your crontab (<code class="text-amber-400">crontab -e</code>) and adjust the repo path:</p>
 <div class="copybox bg-dark-900 border border-amber-500/30 rounded-xl overflow-hidden mb-6">
 <div class="flex items-center justify-between px-4 py-2 bg-dark-800 border-b border-dark-600">
 <span class="text-xs text-amber-400 font-mono">crontab · daily-security-review</span>
@@ -308,31 +308,31 @@
 # Roda TODO DIA às 06:00 — checa uma fatia rotativa do repo (dia-do-mês % nº de pastas).
 0 6 * * * cd /caminho/do/repo &amp;&amp; DIRS=(auth payments uploads api db) &amp;&amp; TARGET=${DIRS[$(( $(date +\%d) \% ${#DIRS[@]} ))]} &amp;&amp; claude -p "Faça um SECURITY REVIEW so da pasta ./$TARGET. Liste cada falha (arquivo:linha), severidade (alta/media/baixa) e a correcao sugerida. Se nada grave, responda 'OK'. Saida em markdown." --model claude-haiku-4-5 --allowedTools "Read,Grep,Glob" &gt;&gt; ~/security-reviews/$(date +\%F)-$TARGET.md 2&gt;&amp;1</pre>
 </div>
-<div class="inema-check mb-6 bg-dark-800 border border-dark-600 rounded-xl p-6" data-inema-check="modulo-4-5#q1">
+<div class="ARCKHÉ-check mb-6 bg-dark-800 border border-dark-600 rounded-xl p-6" data-ARCKHÉ-check="modulo-4-5#q1">
 <p class="font-medium mb-4">Quick recall: why does the security review cron check only one slice per day?</p>
-<div class="inema-check-options space-y-2">
-<button class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm" data-inema-check-option="0" type="button">Because the inexpensive model can’t read files.</button>
-<button class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm" data-inema-check-option="1" type="button">Because breaking it into pieces keeps the task small, inexpensive, and actionable—and covers the whole repo in just a few days, taking turns.</button>
-<button class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm" data-inema-check-option="2" type="button">Because GitHub prohibits reviewing more than one folder per day.</button>
+<div class="ARCKHÉ-check-options space-y-2">
+<button class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm" data-ARCKHÉ-check-option="0" type="button">Because the inexpensive model can’t read files.</button>
+<button class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm" data-ARCKHÉ-check-option="1" type="button">Because breaking it into pieces keeps the task small, inexpensive, and actionable—and covers the whole repo in just a few days, taking turns.</button>
+<button class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm" data-ARCKHÉ-check-option="2" type="button">Because GitHub prohibits reviewing more than one folder per day.</button>
 </div>
-<div aria-live="polite" class="mt-4 text-sm" data-inema-check-feedback="" role="status"></div>
+<div aria-live="polite" class="mt-4 text-sm" data-ARCKHÉ-check-feedback="" role="status"></div>
 </div>
 <div class="bg-dark-800/60 border-l-4 border-amber-500 rounded-r-lg p-4 mb-6"><p class="text-sm text-neutral-300"><strong class="text-amber-400">In one sentence:</strong> A scheduled guard who reviews one slice per day covers the entire building without costing a fortune.</p></div>
 <div class="flex justify-start mt-6">
-<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-amber-500/20 border border-amber-500/30 text-amber-400 hover:bg-amber-500/30 transition-colors" data-inema-read-toggle="" type="button"><span aria-hidden="true" class="inema-read-icon">○</span><span class="inema-read-label">Mark as read</span></button>
+<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-amber-500/20 border border-amber-500/30 text-amber-400 hover:bg-amber-500/30 transition-colors" data-ARCKHÉ-read-toggle="" type="button"><span aria-hidden="true" class="ARCKHÉ-read-icon">○</span><span class="ARCKHÉ-read-label">Mark as read</span></button>
 </div>
 </section>
 <!-- TÓPICO 3 -->
-<section class="mb-16" data-inema-topic="modulo-4-5#topico-3" id="topico-3">
+<section class="mb-16" data-ARCKHÉ-topic="modulo-4-5#topico-3" id="topico-3">
 <div class="flex items-center justify-between gap-4 mb-6">
 <div class="flex items-center space-x-4"><span class="flex items-center justify-center w-12 h-12 rounded-full bg-amber-500/20 text-amber-400 font-bold text-xl flex-shrink-0">3</span><h2 class="text-2xl font-bold">📡 Telemetry → issue → fix</h2></div>
-<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm flex-shrink-0" data-inema-doubt-toggle="" title="Mark this topic as a question" type="button"><span aria-hidden="true">?</span><span class="hidden sm:inline">I have a question</span></button>
+<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm flex-shrink-0" data-ARCKHÉ-doubt-toggle="" title="Mark this topic as a question" type="button"><span aria-hidden="true">?</span><span class="hidden sm:inline">I have a question</span></button>
 </div>
 <div class="bg-primary/10 border border-primary/30 rounded-xl p-5 mb-6">
 <p class="text-neutral-200"><strong class="text-primary">🧠 Imagine it this way:</strong> your home’s smoke alarm doesn’t just beep—it automatically calls the fire department, which arrives already knowing which room. Telemetry → issue → fix means setting up this pipeline: a production error triggers a chain that ends (almost) on its own with a fix.</p>
 </div>
-<p class="text-neutral-300 mb-4 leading-relaxed" data-inema-block="m4-5-t3-p1">Here, self-improvement stops being proactive (the cron) and becomes <em>reactive, but automated</em>. Pocock’s example: a bug in <span class="termo" title="Data the application reports about how it’s running in production: errors, slowness, exceptions.">telemetry</span> appears in a tool like the <span class="termo" title="Sentry: a service that captures and groups errors that occur in production.">Sentry</span>. Instead of reading, copying, and manually opening an issue, the system <strong>automatically creates an issue</strong> and the brand with a <em>label</em> (label) like <code class="text-amber-400">agent:explore</code>. That label triggers an agent—the exact queue pattern from module 4.4.</p>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m4-5-t3-p2">The agent then <strong>returns structured data</strong>: can it be fixed now, or does it need a human? If it’s straightforward, it implements the fix and opens the <span class="termo" title="Pull request: a proposed code change that someone reviews before it’s merged.">PR</span>, and the flow moves on to review—eventually with a <em>auto-merge</em> (runs on its own) or a ping for you to decide. Pocock puts it all together in this phrase: <em>"push the human-in-the-loop checkpoints as close as possible to the final result."</em> In other words: the machine handles the whole process; you step in near the finish line, where your attention goes further. The <strong>common mistake</strong> is letting the pipeline <em>auto-merge everything</em> — with no human gate on changes that affect behavior, you trade manual work for silent risk.</p>
+<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHÉ-block="m4-5-t3-p1">Here, self-improvement stops being proactive (the cron) and becomes <em>reactive, but automated</em>. Pocock’s example: a bug in <span class="termo" title="Data the application reports about how it’s running in production: errors, slowness, exceptions.">telemetry</span> appears in a tool like the <span class="termo" title="Sentry: a service that captures and groups errors that occur in production.">Sentry</span>. Instead of reading, copying, and manually opening an issue, the system <strong>automatically creates an issue</strong> and the brand with a <em>label</em> (label) like <code class="text-amber-400">agent:explore</code>. That label triggers an agent—the exact queue pattern from module 4.4.</p>
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m4-5-t3-p2">The agent then <strong>returns structured data</strong>: can it be fixed now, or does it need a human? If it’s straightforward, it implements the fix and opens the <span class="termo" title="Pull request: a proposed code change that someone reviews before it’s merged.">PR</span>, and the flow moves on to review—eventually with a <em>auto-merge</em> (runs on its own) or a ping for you to decide. Pocock puts it all together in this phrase: <em>"push the human-in-the-loop checkpoints as close as possible to the final result."</em> In other words: the machine handles the whole process; you step in near the finish line, where your attention goes further. The <strong>common mistake</strong> is letting the pipeline <em>auto-merge everything</em> — with no human gate on changes that affect behavior, you trade manual work for silent risk.</p>
 <div class="rounded-2xl border border-amber-500/30 bg-dark-900/40 p-3 sm:p-4 mb-6 overflow-hidden">
 <svg aria-label="Conveyor: Sentry telemetry becomes an issue with the explore label, which triggers the agent, which opens a PR, which goes to review or auto-merge" class="w-full h-auto" role="img" viewbox="0 0 1000 200">
 <defs>
@@ -373,20 +373,20 @@
 </div>
 <div class="bg-dark-800/60 border-l-4 border-amber-500 rounded-r-lg p-4 mb-6"><p class="text-sm text-neutral-300"><strong class="text-amber-400">In one sentence:</strong> a production error automatically triggers the issue→agent→fix chain; you only make decisions near the finish line.</p></div>
 <div class="flex justify-start mt-6">
-<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-amber-500/20 border border-amber-500/30 text-amber-400 hover:bg-amber-500/30 transition-colors" data-inema-read-toggle="" type="button"><span aria-hidden="true" class="inema-read-icon">○</span><span class="inema-read-label">Mark as read</span></button>
+<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-amber-500/20 border border-amber-500/30 text-amber-400 hover:bg-amber-500/30 transition-colors" data-ARCKHÉ-read-toggle="" type="button"><span aria-hidden="true" class="ARCKHÉ-read-icon">○</span><span class="ARCKHÉ-read-label">Mark as read</span></button>
 </div>
 </section>
 <!-- TÓPICO 4 -->
-<section class="mb-16" data-inema-topic="modulo-4-5#topico-4" id="topico-4">
+<section class="mb-16" data-ARCKHÉ-topic="modulo-4-5#topico-4" id="topico-4">
 <div class="flex items-center justify-between gap-4 mb-6">
 <div class="flex items-center space-x-4"><span class="flex items-center justify-center w-12 h-12 rounded-full bg-amber-500/20 text-amber-400 font-bold text-xl flex-shrink-0">4</span><h2 class="text-2xl font-bold">🔒 The root cause of the bug</h2></div>
-<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm flex-shrink-0" data-inema-doubt-toggle="" title="Mark this topic as a question" type="button"><span aria-hidden="true">?</span><span class="hidden sm:inline">I have a question</span></button>
+<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm flex-shrink-0" data-ARCKHÉ-doubt-toggle="" title="Mark this topic as a question" type="button"><span aria-hidden="true">?</span><span class="hidden sm:inline">I have a question</span></button>
 </div>
 <div class="bg-primary/10 border border-primary/30 rounded-xl p-5 mb-6">
 <p class="text-neutral-200"><strong class="text-primary">🧠 Imagine it this way:</strong> your bike gets stolen. You buy another bike. It gets stolen again. You buy another. The right question isn’t “which bike to buy” — it’s <em>"why is it stealable? Where's the lock?"</em>. Fixing the bug is buying another bike. Finding the root cause is installing the lock.</p>
 </div>
-<p class="text-neutral-300 mb-4 leading-relaxed" data-inema-block="m4-5-t4-p1">This is the module’s turning point, and Pocock sums it up with an image that sticks: <em>"if someone keeps stealing your bike, maybe get a lock."</em> Fixing the bug that appeared is treating the symptom. The question that truly improves the system is about the <span class="termo" title="The underlying reason for the problem, not the visible symptom.">root cause (root cause)</span>: <strong>why did this bug exist for so long without you noticing?</strong> What was missing from your process — a test, a review, a lint check — that let this slip through until it became an incident?</p>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m4-5-t4-p2">Notice the difference in level. "I found a security bug and fixed it" stops at the bike. "There are security flaws in my code, so I'm going to put together <strong>something that runs and checks for more in the future</strong>" installs the lock—it’s literally Topic 2’s cron job born from an incident. Each bug becomes more than just a fix; it becomes a question: <em>Which system guardrail let this through?</em> The answer becomes a test suite, automated review, or refactor. The <strong>common mistake</strong> is stopping happily at the fix: you close the issue, feel like you solved it — and the same kind of bug comes back through another door, because the lock was never bought.</p>
+<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHÉ-block="m4-5-t4-p1">This is the module’s turning point, and Pocock sums it up with an image that sticks: <em>"if someone keeps stealing your bike, maybe get a lock."</em> Fixing the bug that appeared is treating the symptom. The question that truly improves the system is about the <span class="termo" title="The underlying reason for the problem, not the visible symptom.">root cause (root cause)</span>: <strong>why did this bug exist for so long without you noticing?</strong> What was missing from your process — a test, a review, a lint check — that let this slip through until it became an incident?</p>
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m4-5-t4-p2">Notice the difference in level. "I found a security bug and fixed it" stops at the bike. "There are security flaws in my code, so I'm going to put together <strong>something that runs and checks for more in the future</strong>" installs the lock—it’s literally Topic 2’s cron job born from an incident. Each bug becomes more than just a fix; it becomes a question: <em>Which system guardrail let this through?</em> The answer becomes a test suite, automated review, or refactor. The <strong>common mistake</strong> is stopping happily at the fix: you close the issue, feel like you solved it — and the same kind of bug comes back through another door, because the lock was never bought.</p>
 <div class="rounded-2xl border border-amber-500/30 bg-dark-900/40 p-3 sm:p-4 mb-6 overflow-hidden">
 <svg aria-label="Two paths: repeatedly fixing the bug (buying bikes) versus finding the root cause and installing the lock (a system that prevents it)" class="w-full h-auto" role="img" viewbox="0 0 1000 220">
 <defs>
@@ -415,20 +415,20 @@
 </details>
 <div class="bg-dark-800/60 border-l-4 border-amber-500 rounded-r-lg p-4 mb-6"><p class="text-sm text-neutral-300"><strong class="text-amber-400">In one sentence:</strong> don't buy another bike—ask why it keeps getting stolen and install the lock.</p></div>
 <div class="flex justify-start mt-6">
-<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-amber-500/20 border border-amber-500/30 text-amber-400 hover:bg-amber-500/30 transition-colors" data-inema-read-toggle="" type="button"><span aria-hidden="true" class="inema-read-icon">○</span><span class="inema-read-label">Mark as read</span></button>
+<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-amber-500/20 border border-amber-500/30 text-amber-400 hover:bg-amber-500/30 transition-colors" data-ARCKHÉ-read-toggle="" type="button"><span aria-hidden="true" class="ARCKHÉ-read-icon">○</span><span class="ARCKHÉ-read-label">Mark as read</span></button>
 </div>
 </section>
 <!-- TÓPICO 5 -->
-<section class="mb-16" data-inema-topic="modulo-4-5#topico-5" id="topico-5">
+<section class="mb-16" data-ARCKHÉ-topic="modulo-4-5#topico-5" id="topico-5">
 <div class="flex items-center justify-between gap-4 mb-6">
 <div class="flex items-center space-x-4"><span class="flex items-center justify-center w-12 h-12 rounded-full bg-amber-500/20 text-amber-400 font-bold text-xl flex-shrink-0">5</span><h2 class="text-2xl font-bold">♻️ Self-improvement loops</h2></div>
-<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm flex-shrink-0" data-inema-doubt-toggle="" title="Mark this topic as a question" type="button"><span aria-hidden="true">?</span><span class="hidden sm:inline">I have a question</span></button>
+<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm flex-shrink-0" data-ARCKHÉ-doubt-toggle="" title="Mark this topic as a question" type="button"><span aria-hidden="true">?</span><span class="hidden sm:inline">I have a question</span></button>
 </div>
 <div class="bg-primary/10 border border-primary/30 rounded-xl p-5 mb-6">
 <p class="text-neutral-200"><strong class="text-primary">🧠 Imagine it this way:</strong> A gym where every workout is recorded, and the record adjusts the next workout. You don’t get stronger “for free” — you get stronger because the <em>training system</em> learns from every session. Self-improvement loops are that idea applied to your code.</p>
 </div>
-<p class="text-neutral-300 mb-4 leading-relaxed" data-inema-block="m4-5-t5-p1">Putting it all together: a <span class="termo" title="A recurring setup that discovers, fixes, and prevents problems, improving with each cycle.">self-improving system</span> is made up of <em>several loops</em> that reinforce each other. Pocock names three concrete ingredients: <strong class="text-amber-400">test suites</strong> (that catch regressions before they reach the user), <strong class="text-amber-400">human reviews</strong> (that provide insight into the system, not just the code) and <strong class="text-amber-400">refactor</strong> (which reduces the chance of the next bug appearing). Each incident feeds these loops: it becomes a test, a review checklist, or a cleaner part of the code.</p>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m4-5-t5-p2">The critical detail—and this is where it connects to module 4.4 (Loops × Queues)—is that “self-improving” <strong>no</strong> means "leave an infinite loop running on its own and disappear." It means setting up triggers (cron, telemetry, label) that <em>put tasks in a queue</em>, and feedback loops that make each pass better than the last. You’re still in charge: you prioritize, review the risky parts, and adjust the triggers. The <strong>common mistake</strong> is imagining a 100% autonomous system that fixes itself forever without supervision—that doesn’t exist; what does exist is a system that does the repetitive work and calls you in when it matters.</p>
+<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHÉ-block="m4-5-t5-p1">Putting it all together: a <span class="termo" title="A recurring setup that discovers, fixes, and prevents problems, improving with each cycle.">self-improving system</span> is made up of <em>several loops</em> that reinforce each other. Pocock names three concrete ingredients: <strong class="text-amber-400">test suites</strong> (that catch regressions before they reach the user), <strong class="text-amber-400">human reviews</strong> (that provide insight into the system, not just the code) and <strong class="text-amber-400">refactor</strong> (which reduces the chance of the next bug appearing). Each incident feeds these loops: it becomes a test, a review checklist, or a cleaner part of the code.</p>
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m4-5-t5-p2">The critical detail—and this is where it connects to module 4.4 (Loops × Queues)—is that “self-improving” <strong>no</strong> means "leave an infinite loop running on its own and disappear." It means setting up triggers (cron, telemetry, label) that <em>put tasks in a queue</em>, and feedback loops that make each pass better than the last. You’re still in charge: you prioritize, review the risky parts, and adjust the triggers. The <strong>common mistake</strong> is imagining a 100% autonomous system that fixes itself forever without supervision—that doesn’t exist; what does exist is a system that does the repetitive work and calls you in when it matters.</p>
 <div class="rounded-2xl border border-amber-500/30 bg-dark-900/40 p-3 sm:p-4 mb-6 overflow-hidden">
 <svg aria-label="Self-improvement cycle: detection leads to correction, which leads to prevention, which leads to learning, looping back to better detection" class="w-full h-auto" role="img" viewbox="0 0 1000 230">
 <defs>
@@ -456,20 +456,20 @@
 </div>
 <div class="bg-dark-800/60 border-l-4 border-amber-500 rounded-r-lg p-4 mb-6"><p class="text-sm text-neutral-300"><strong class="text-amber-400">In one sentence:</strong> detect → fix → prevent → learn, and each cycle leaves the system stronger than the last.</p></div>
 <div class="flex justify-start mt-6">
-<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-amber-500/20 border border-amber-500/30 text-amber-400 hover:bg-amber-500/30 transition-colors" data-inema-read-toggle="" type="button"><span aria-hidden="true" class="inema-read-icon">○</span><span class="inema-read-label">Mark as read</span></button>
+<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-amber-500/20 border border-amber-500/30 text-amber-400 hover:bg-amber-500/30 transition-colors" data-ARCKHÉ-read-toggle="" type="button"><span aria-hidden="true" class="ARCKHÉ-read-icon">○</span><span class="ARCKHÉ-read-label">Mark as read</span></button>
 </div>
 </section>
 <!-- TÓPICO 6 -->
-<section class="mb-16" data-inema-topic="modulo-4-5#topico-6" id="topico-6">
+<section class="mb-16" data-ARCKHÉ-topic="modulo-4-5#topico-6" id="topico-6">
 <div class="flex items-center justify-between gap-4 mb-6">
 <div class="flex items-center space-x-4"><span class="flex items-center justify-center w-12 h-12 rounded-full bg-amber-500/20 text-amber-400 font-bold text-xl flex-shrink-0">6</span><h2 class="text-2xl font-bold">🛠️ Review the system</h2></div>
-<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm flex-shrink-0" data-inema-doubt-toggle="" title="Mark this topic as a question" type="button"><span aria-hidden="true">?</span><span class="hidden sm:inline">I have a question</span></button>
+<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm flex-shrink-0" data-ARCKHÉ-doubt-toggle="" title="Mark this topic as a question" type="button"><span aria-hidden="true">?</span><span class="hidden sm:inline">I have a question</span></button>
 </div>
 <div class="bg-primary/10 border border-primary/30 rounded-xl p-5 mb-6">
 <p class="text-neutral-200"><strong class="text-primary">🧠 Imagine it this way:</strong> a factory doesn’t inspect only the products that go out—it inspects the <em>assembly line</em> that produces them. If the line is crooked, every product comes out crooked. Reviewing only the code is checking the products; reviewing the system is straightening the line.</p>
 </div>
-<p class="text-neutral-300 mb-4 leading-relaxed" data-inema-block="m4-5-t6-p1">The thesis that closes the module is Pocock’s most important statement here: <em>"review not just the code — also review the SYSTEM that produces the code."</em> In the agentic era, the agent writes most of the code. So your review focus moves up a level: less "is this line correct?" and more "the <strong>process</strong> that generated this line trustworthy?” The prompts, skills, crons, review gates — this is the plumbing that, when tuned, keeps the next bug from ever being born.</p>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m4-5-t6-p2">This also answers a dangerous question that comes up in the next module (4.6): <em>"who reviews the AI that says everything is okay?"</em> Response: you, reviewing the system. That’s why it’s worth checking some PRs from time to time that the agent assured you are okay—not out of paranoid distrust, but to <strong>improve the system over time</strong>. Below is a practical summary in the form of a copyable checklist — run it whenever a bug slips through, to turn the fix into a system improvement:</p>
+<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHÉ-block="m4-5-t6-p1">The thesis that closes the module is Pocock’s most important statement here: <em>"review not just the code — also review the SYSTEM that produces the code."</em> In the agentic era, the agent writes most of the code. So your review focus moves up a level: less "is this line correct?" and more "the <strong>process</strong> that generated this line trustworthy?” The prompts, skills, crons, review gates — this is the plumbing that, when tuned, keeps the next bug from ever being born.</p>
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m4-5-t6-p2">This also answers a dangerous question that comes up in the next module (4.6): <em>"who reviews the AI that says everything is okay?"</em> Response: you, reviewing the system. That’s why it’s worth checking some PRs from time to time that the agent assured you are okay—not out of paranoid distrust, but to <strong>improve the system over time</strong>. Below is a practical summary in the form of a copyable checklist — run it whenever a bug slips through, to turn the fix into a system improvement:</p>
 <div class="copybox bg-dark-900 border border-amber-500/30 rounded-xl overflow-hidden mb-6">
 <div class="flex items-center justify-between px-4 py-2 bg-dark-800 border-b border-dark-600">
 <span class="text-xs text-amber-400 font-mono">revisar-o-sistema.txt</span>
@@ -483,18 +483,18 @@
 [ ] SISTEMA — revisei o código OU o sistema que produz o código? (era pra ser os dois)
 Se você só corrigiu o bug, comprou outra bike. Instale o cadeado.</pre>
 </div>
-<div class="inema-check mb-6 bg-dark-800 border border-dark-600 rounded-xl p-6" data-inema-check="modulo-4-5#q2">
+<div class="ARCKHÉ-check mb-6 bg-dark-800 border border-dark-600 rounded-xl p-6" data-ARCKHÉ-check="modulo-4-5#q2">
 <p class="font-medium mb-4">Quick recall: what does "review the system that produces the code" mean?</p>
-<div class="inema-check-options space-y-2">
-<button class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm" data-inema-check-option="0" type="button">Manually review every PR line by line, every time.</button>
-<button class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm" data-inema-check-option="1" type="button">Evaluate and fine-tune the process (prompts, skills, crons, gates) that generates the code—not just the code itself.</button>
-<button class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm" data-inema-check-option="2" type="button">Trust that the AI has already checked, and never look again.</button>
+<div class="ARCKHÉ-check-options space-y-2">
+<button class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm" data-ARCKHÉ-check-option="0" type="button">Manually review every PR line by line, every time.</button>
+<button class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm" data-ARCKHÉ-check-option="1" type="button">Evaluate and fine-tune the process (prompts, skills, crons, gates) that generates the code—not just the code itself.</button>
+<button class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm" data-ARCKHÉ-check-option="2" type="button">Trust that the AI has already checked, and never look again.</button>
 </div>
-<div aria-live="polite" class="mt-4 text-sm" data-inema-check-feedback="" role="status"></div>
+<div aria-live="polite" class="mt-4 text-sm" data-ARCKHÉ-check-feedback="" role="status"></div>
 </div>
 <div class="bg-dark-800/60 border-l-4 border-amber-500 rounded-r-lg p-4 mb-6"><p class="text-sm text-neutral-300"><strong class="text-amber-400">In one sentence:</strong> review not just the code, but the assembly line that produces it — that’s where the next bug dies before it’s born.</p></div>
 <div class="flex justify-start mt-6">
-<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-amber-500/20 border border-amber-500/30 text-amber-400 hover:bg-amber-500/30 transition-colors" data-inema-read-toggle="" type="button"><span aria-hidden="true" class="inema-read-icon">○</span><span class="inema-read-label">Mark as read</span></button>
+<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-amber-500/20 border border-amber-500/30 text-amber-400 hover:bg-amber-500/30 transition-colors" data-ARCKHÉ-read-toggle="" type="button"><span aria-hidden="true" class="ARCKHÉ-read-icon">○</span><span class="ARCKHÉ-read-label">Mark as read</span></button>
 </div>
 </section>
 <!-- RESUMO -->
@@ -514,10 +514,10 @@ Se você só corrigiu o bug, comprou outra bike. Instale o cadeado.</pre>
 </main>
 </div>
 </div>
-<footer class="border-t border-dark-600 py-8 mt-16"><div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 text-center text-neutral-500 text-sm"><p>HARNESS — Agentic Engineering · the Matt Pocock method · <a class="text-sky-400 hover:text-sky-300" href="https://inema.club" target="_blank">INEMA.CLUB</a></p></div></footer>
+<footer class="border-t border-dark-600 py-8 mt-16"><div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 text-center text-neutral-500 text-sm"><p>HARNESS — Agentic Engineering · the Matt Pocock method · <a class="text-sky-400 hover:text-sky-300" href="https://ARCKHÉ AI" target="_blank">ARCKHÉ AI</a></p></div></footer>
 <script>
     function toggleTopic(button){ const ti=button.closest('.topic-item'); if(!ti)return; const e=ti.querySelector('.topic-explanation'); if(e){e.classList.toggle('active'); button.setAttribute('aria-expanded', e.classList.contains('active'));} }
-    (function(){ const tt=document.getElementById('theme-toggle'),di=document.getElementById('theme-toggle-dark-icon'),li=document.getElementById('theme-toggle-light-icon'),h=document.documentElement; function s(){ if(h.classList.contains('dark')){li.classList.remove('hidden');di.classList.add('hidden');}else{di.classList.remove('hidden');li.classList.add('hidden');} } s(); tt&&tt.addEventListener('click',function(){h.classList.toggle('dark');var d=h.classList.contains('dark');h.style.colorScheme=d?'dark':'light';try{var p=JSON.parse(localStorage.getItem('inema.prefs')||'{}');p.theme=d?'inema-dark':'claro';localStorage.setItem('inema.prefs',JSON.stringify(p));localStorage.setItem('theme',d?'dark':'light');}catch(e){}s();}); })();
+    (function(){ const tt=document.getElementById('theme-toggle'),di=document.getElementById('theme-toggle-dark-icon'),li=document.getElementById('theme-toggle-light-icon'),h=document.documentElement; function s(){ if(h.classList.contains('dark')){li.classList.remove('hidden');di.classList.add('hidden');}else{di.classList.remove('hidden');li.classList.add('hidden');} } s(); tt&&tt.addEventListener('click',function(){h.classList.toggle('dark');var d=h.classList.contains('dark');h.style.colorScheme=d?'dark':'light';try{var p=JSON.parse(localStorage.getItem('ARCKHÉ.prefs')||'{}');p.theme=d?'ARCKHÉ-dark':'claro';localStorage.setItem('ARCKHÉ.prefs',JSON.stringify(p));localStorage.setItem('theme',d?'dark':'light');}catch(e){}s();}); })();
     function openModal(id){var m=document.getElementById(id);if(m){m.classList.remove('hidden');document.body.style.overflow='hidden';}}
     function closeModal(){document.querySelectorAll('.modal').forEach(function(m){m.classList.add('hidden');});document.body.style.overflow='auto';}
     document.addEventListener('keydown',function(e){if(e.key==='Escape')closeModal();});
@@ -526,10 +526,10 @@ Se você só corrigiu o bug, comprou outra bike. Instale o cadeado.</pre>
 <script src="../../../assets/learn.js"></script>
 <script>
     document.addEventListener('DOMContentLoaded', function () {
-      if (window.INEMA && typeof INEMA.init === 'function') INEMA.init();
-      if (window.INEMA && INEMA.registerCheck) {
-        INEMA.registerCheck('modulo-4-5#q1', { answer: 1, explain: { 0: 'O modelo barato lê arquivos sim — a questão é o tamanho da tarefa, não a capacidade.', 1: 'Isso! Fatiar mantém barato e acionável, e o rodízio cobre o repo inteiro ao longo dos dias.', 2: 'Não existe regra dessas — fatiar é escolha de design, não imposição.' } });
-        INEMA.registerCheck('modulo-4-5#q2', { answer: 1, explain: { 0: 'Isso é revisar o código manualmente — o oposto de empurrar o checkpoint e melhorar o processo.', 1: 'Exato! Revisar o sistema = afinar prompts, skills, crons e gates que produzem o código.', 2: 'Esse é o erro do "quem revisa a IA que diz que está tudo bem?" — você precisa checar o sistema.' } });
+      if (window.ARCKHÉ && typeof ARCKHÉ.init === 'function') ARCKHÉ.init();
+      if (window.ARCKHÉ && ARCKHÉ.registerCheck) {
+        ARCKHÉ.registerCheck('modulo-4-5#q1', { answer: 1, explain: { 0: 'O modelo barato lê arquivos sim — a questão é o tamanho da tarefa, não a capacidade.', 1: 'Isso! Fatiar mantém barato e acionável, e o rodízio cobre o repo inteiro ao longo dos dias.', 2: 'Não existe regra dessas — fatiar é escolha de design, não imposição.' } });
+        ARCKHÉ.registerCheck('modulo-4-5#q2', { answer: 1, explain: { 0: 'Isso é revisar o código manualmente — o oposto de empurrar o checkpoint e melhorar o processo.', 1: 'Exato! Revisar o sistema = afinar prompts, skills, crons e gates que produzem o código.', 2: 'Esse é o erro do "quem revisa a IA que diz que está tudo bem?" — você precisa checar o sistema.' } });
       }
     });
   </script>

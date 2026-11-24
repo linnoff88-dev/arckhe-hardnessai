@@ -4,28 +4,28 @@
 <head>
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
-<meta content="harness" name="inema-course"/>
+<meta content="harness" name="ARCKHÉ-course"/>
 <title>4.4 Loops × Filas | HARNESS</title>
 <script>
   (function () {
     try {
       var html = document.documentElement;
-      var DEF = { theme: 'inema-dark', font: 'inter', fontScale: 100, lineWidth: 68, leading: 1.7, accent: 'amber' };
+      var DEF = { theme: 'ARCKHÉ-dark', font: 'inter', fontScale: 100, lineWidth: 68, leading: 1.7, accent: 'amber' };
       function clone(o){var r={};for(var x in o)r[x]=o[x];return r;}
       var p = clone(DEF);
       try {
-        var raw = localStorage.getItem('inema.prefs');
+        var raw = localStorage.getItem('ARCKHÉ.prefs');
         if (raw) { var parsed = JSON.parse(raw); if (parsed && typeof parsed==='object'){ for (var k in DEF) if (parsed[k]!=null) p[k]=parsed[k]; } }
-        else { var legacy = localStorage.getItem('theme'); if (legacy==='light') p.theme='claro'; else if (legacy==='dark') p.theme='inema-dark'; }
+        else { var legacy = localStorage.getItem('theme'); if (legacy==='light') p.theme='claro'; else if (legacy==='dark') p.theme='ARCKHÉ-dark'; }
       } catch (e) { p = clone(DEF); }
-      var THEMES = { 'inema-dark':{dark:true,attr:null,cs:'dark'},'claro':{dark:false,attr:null,cs:'light'},'sepia':{dark:false,attr:'sepia',cs:'light'},'foco':{dark:null,attr:'foco',cs:null},'contraste':{dark:true,attr:'contraste',cs:'dark'} };
-      var t = THEMES[p.theme] || THEMES['inema-dark'];
+      var THEMES = { 'ARCKHÉ-dark':{dark:true,attr:null,cs:'dark'},'claro':{dark:false,attr:null,cs:'light'},'sepia':{dark:false,attr:'sepia',cs:'light'},'foco':{dark:null,attr:'foco',cs:null},'contraste':{dark:true,attr:'contraste',cs:'dark'} };
+      var t = THEMES[p.theme] || THEMES['ARCKHÉ-dark'];
       if (t.dark===true) html.classList.add('dark'); else if (t.dark===false) html.classList.remove('dark');
       if (t.attr) html.setAttribute('data-theme', t.attr); else html.removeAttribute('data-theme');
       html.style.colorScheme = (t.cs ? t.cs : (html.classList.contains('dark')?'dark':'light'));
       html.setAttribute('data-font', p.font||'inter'); html.setAttribute('data-accent', p.accent||'amber');
       var s = html.style, scale=(+p.fontScale||100);
-      s.setProperty('--inema-font-scale',(scale/100).toString()); s.setProperty('font-size',scale+'%');
+      s.setProperty('--ARCKHÉ-font-scale',(scale/100).toString()); s.setProperty('font-size',scale+'%');
       s.setProperty('--measure',(+p.lineWidth||68)+'ch'); s.setProperty('--lh-body',(+p.leading||1.7).toString());
     } catch (err) { try { document.documentElement.classList.add('dark'); document.documentElement.style.colorScheme='dark'; } catch(e){} }
   })();
@@ -36,7 +36,7 @@
   </script>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
 <link href="../../../assets/learn.css" rel="stylesheet"/>
-<script data-inema-manifest="" type="application/json">
+<script data-ARCKHÉ-manifest="" type="application/json">
 {
   "course": "harness",
   "tracks": [
@@ -128,8 +128,8 @@
     .dark .divide-dark-600 > :not([hidden]) ~ :not([hidden]) { border-color: #374151; }
     html:not(.dark) svg[role="img"] { filter: saturate(0.82) brightness(0.96); }
   </style>
-<link href="https://inematds.github.io/hardnessai/curso/trilha4/modulo-4-4.html" hreflang="pt-BR" rel="alternate"/><link href="https://inematds.github.io/hardnessai/en/curso/trilha4/modulo-4-4.html" hreflang="en" rel="alternate"/><link href="https://inematds.github.io/hardnessai/es/curso/trilha4/modulo-4-4.html" hreflang="es" rel="alternate"/></head>
-<body class="bg-dark-900 text-neutral-100 min-h-screen"><div class="inema-lang" style="position:fixed;right:14px;bottom:14px;z-index:9999;display:flex;gap:2px;padding:4px;border-radius:10px;background:rgba(12,12,16,.82);border:1px solid rgba(226,162,59,.45);font:600 12px/1 Sora,Inter,system-ui,sans-serif;backdrop-filter:blur(8px)" translate="no"><a href="../../../curso/trilha4/modulo-4-4.html" hreflang="pt-BR" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">PT</a><a href="../../../en/curso/trilha4/modulo-4-4.html" hreflang="en" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">EN</a><a href="modulo-4-4.html" hreflang="es" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#1a1206;background:#E2A23B">ES</a></div>
+<link href="https://linnoff88-dev.github.io/ hreflang="pt-BR" rel="alternate"/><link href="https://linnoff88-dev.github.io/ hreflang="en" rel="alternate"/><link href="https://linnoff88-dev.github.io/ hreflang="es" rel="alternate"/></head>
+<body class="bg-dark-900 text-neutral-100 min-h-screen"><div class="ARCKHÉ-lang" style="position:fixed;right:14px;bottom:14px;z-index:9999;display:flex;gap:2px;padding:4px;border-radius:10px;background:rgba(12,12,16,.82);border:1px solid rgba(226,162,59,.45);font:600 12px/1 Sora,Inter,system-ui,sans-serif;backdrop-filter:blur(8px)" translate="no"><a href="../../../curso/trilha4/modulo-4-4.html" hreflang="pt-BR" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">PT</a><a href="../../../en/curso/trilha4/modulo-4-4.html" hreflang="en" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">EN</a><a href="modulo-4-4.html" hreflang="es" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#1a1206;background:#E2A23B">ES</a></div>
 <a class="sr-only focus:not-sr-only focus:absolute focus:z-50 focus:top-2 focus:left-2 focus:px-4 focus:py-2 focus:bg-dark-800 focus:text-amber-400 focus:rounded-lg" href="#conteudo">Saltar al contenido</a>
 <nav class="sticky top-0 z-50 bg-dark-900/95 backdrop-blur-sm border-b border-dark-600">
 <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -137,7 +137,7 @@
 <div class="flex items-center space-x-4">
 <a class="flex items-center space-x-2 text-yellow-400 hover:text-yellow-300" href="../../index.html"><span class="text-2xl">🏎️</span><span class="font-bold text-lg hidden sm:inline">HARNESS</span></a>
 <span class="text-neutral-600">|</span>
-<a class="text-sky-400 hover:text-sky-300 text-sm font-medium" href="https://inema.club" target="_blank">INEMA.CLUB</a>
+<a class="text-sky-400 hover:text-sky-300 text-sm font-medium" href="https://ARCKHÉ AI" target="_blank">ARCKHÉ AI</a>
 </div>
 <div class="flex items-center space-x-1 sm:space-x-2">
 <a class="px-3 py-1.5 rounded-lg text-sm font-semibold text-neutral-400 hover:text-emerald-400 hover:bg-emerald-500/10 transition-colors" href="../trilha1/index.html"><span class="sm:hidden">T1</span><span class="hidden sm:inline">Harness</span></a>
@@ -145,7 +145,7 @@
 <a class="px-3 py-1.5 rounded-lg text-sm font-semibold text-neutral-400 hover:text-purple-400 hover:bg-purple-500/10 transition-colors" href="../trilha3/index.html"><span class="sm:hidden">T3</span><span class="hidden sm:inline">Skills</span></a>
 <a class="px-3 py-1.5 rounded-lg text-sm font-semibold text-amber-400 bg-amber-500/10" href="index.html"><span class="sm:hidden">T4</span><span class="hidden sm:inline">Avanzado</span></a>
 <a class="px-3 py-1.5 rounded-lg text-sm font-semibold text-neutral-400 hover:text-teal-400 hover:bg-teal-500/10 transition-colors" href="../trilha5/index.html"><span class="sm:hidden">T5</span><span class="hidden sm:inline">Soluciones</span></a>
-<button class="hidden sm:inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg text-sm text-neutral-300 hover:text-neutral-100 hover:bg-dark-700 transition-colors ml-1" data-inema-journey-open="" type="button"><span aria-hidden="true">◷</span><span>Mi recorrido</span><span aria-hidden="true" class="inema-journey-badge hidden"></span></button>
+<button class="hidden sm:inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg text-sm text-neutral-300 hover:text-neutral-100 hover:bg-dark-700 transition-colors ml-1" data-ARCKHÉ-journey-open="" type="button"><span aria-hidden="true">◷</span><span>Mi recorrido</span><span aria-hidden="true" class="ARCKHÉ-journey-badge hidden"></span></button>
 <button aria-label="Cambiar tema" class="p-2 rounded-lg bg-dark-700 hover:bg-dark-600 transition-colors ml-1" id="theme-toggle">
 <svg class="hidden w-5 h-5 text-neutral-300" fill="currentColor" id="theme-toggle-dark-icon" viewbox="0 0 20 20"><path d="M17.293 13.293A8 8 0 016.707 2.707a8.001 8.001 0 1010.586 10.586z"></path></svg>
 <svg class="hidden w-5 h-5 text-neutral-300" fill="currentColor" id="theme-toggle-light-icon" viewbox="0 0 20 20"><path clip-rule="evenodd" d="M10 2a1 1 0 011 1v1a1 1 0 11-2 0V3a1 1 0 011-1zm4 8a4 4 0 11-8 0 4 4 0 018 0zm-.464 4.95l.707.707a1 1 0 001.414-1.414l-.707-.707a1 1 0 00-1.414 1.414zm2.12-10.607a1 1 0 010 1.414l-.706.707a1 1 0 11-1.414-1.414l.707-.707a1 1 0 011.414 0zM17 11a1 1 0 100-2h-1a1 1 0 100 2h1zm-7 4a1 1 0 011 1v1a1 1 0 11-2 0v-1a1 1 0 011-1zM5.05 6.464A1 1 0 106.465 5.05l-.708-.707a1 1 0 00-1.414 1.414l.707.707zm1.414 8.486l-.707.707a1 1 0 01-1.414-1.414l.707-.707a1 1 0 011.414 1.414zM4 11a1 1 0 100-2H3a1 1 0 000 2h1z" fill-rule="evenodd"></path></svg>
@@ -173,28 +173,28 @@
 <div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600"><div class="text-xl font-bold text-amber-400">Práctica</div><div class="text-xs text-neutral-400">Tipo</div></div>
 </div>
 <div class="mt-6 max-w-2xl">
-<div aria-label="Progreso del módulo 4.4" aria-valuemax="100" aria-valuemin="0" class="inema-meter flex items-center gap-3" data-inema-meter="modulo:4-4" role="progressbar">
+<div aria-label="Progreso del módulo 4.4" aria-valuemax="100" aria-valuemin="0" class="ARCKHÉ-meter flex items-center gap-3" data-ARCKHÉ-meter="modulo:4-4" role="progressbar">
 <span class="text-sm text-neutral-400">Progreso:</span>
-<span class="inema-meter-pct text-amber-400 font-bold text-sm">0%</span>
-<span class="inema-meter-count text-xs text-neutral-500">0 de 6</span>
+<span class="ARCKHÉ-meter-pct text-amber-400 font-bold text-sm">0%</span>
+<span class="ARCKHÉ-meter-count text-xs text-neutral-500">0 de 6</span>
 </div>
 </div>
 </div>
 </header>
 <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
 <div class="lg:grid lg:grid-cols-[230px_1fr] lg:gap-10">
-<nav aria-label="Índice de la página" class="hidden lg:block sticky top-24 self-start" data-inema-toc="">
-<p class="text-sm text-neutral-400 mb-3">Sección <span class="inema-toc-pos">1</span> de <span class="inema-toc-total">6</span></p>
+<nav aria-label="Índice de la página" class="hidden lg:block sticky top-24 self-start" data-ARCKHÉ-toc="">
+<p class="text-sm text-neutral-400 mb-3">Sección <span class="ARCKHÉ-toc-pos">1</span> de <span class="ARCKHÉ-toc-total">6</span></p>
 <ul class="space-y-1 text-sm">
-<li><a class="inema-toc-link block px-3 py-1.5 rounded-lg text-neutral-400 hover:text-amber-400 hover:bg-amber-500/10" href="#topico-1">1. El bucle Ralph (Huntley)</a></li>
-<li><a class="inema-toc-link block px-3 py-1.5 rounded-lg text-neutral-400 hover:text-amber-400 hover:bg-amber-500/10" href="#topico-2">2. Por qué loop ≠ respuesta</a></li>
-<li><a class="inema-toc-link block px-3 py-1.5 rounded-lg text-neutral-400 hover:text-amber-400 hover:bg-amber-500/10" href="#topico-3">3. La cola de tareas</a></li>
-<li><a class="inema-toc-link block px-3 py-1.5 rounded-lg text-neutral-400 hover:text-amber-400 hover:bg-amber-500/10" href="#topico-4">4. Clasificación y alcance</a></li>
-<li><a class="inema-toc-link block px-3 py-1.5 rounded-lg text-neutral-400 hover:text-amber-400 hover:bg-amber-500/10" href="#topico-5">5. El rey medieval</a></li>
-<li><a class="inema-toc-link block px-3 py-1.5 rounded-lg text-neutral-400 hover:text-amber-400 hover:bg-amber-500/10" href="#topico-6">6. Múltiples nodos en la cola</a></li>
+<li><a class="ARCKHÉ-toc-link block px-3 py-1.5 rounded-lg text-neutral-400 hover:text-amber-400 hover:bg-amber-500/10" href="#topico-1">1. El bucle Ralph (Huntley)</a></li>
+<li><a class="ARCKHÉ-toc-link block px-3 py-1.5 rounded-lg text-neutral-400 hover:text-amber-400 hover:bg-amber-500/10" href="#topico-2">2. Por qué loop ≠ respuesta</a></li>
+<li><a class="ARCKHÉ-toc-link block px-3 py-1.5 rounded-lg text-neutral-400 hover:text-amber-400 hover:bg-amber-500/10" href="#topico-3">3. La cola de tareas</a></li>
+<li><a class="ARCKHÉ-toc-link block px-3 py-1.5 rounded-lg text-neutral-400 hover:text-amber-400 hover:bg-amber-500/10" href="#topico-4">4. Clasificación y alcance</a></li>
+<li><a class="ARCKHÉ-toc-link block px-3 py-1.5 rounded-lg text-neutral-400 hover:text-amber-400 hover:bg-amber-500/10" href="#topico-5">5. El rey medieval</a></li>
+<li><a class="ARCKHÉ-toc-link block px-3 py-1.5 rounded-lg text-neutral-400 hover:text-amber-400 hover:bg-amber-500/10" href="#topico-6">6. Múltiples nodos en la cola</a></li>
 </ul>
 </nav>
-<main class="inema-prose min-w-0" id="conteudo">
+<main class="ARCKHÉ-prose min-w-0" id="conteudo">
 <!-- GLOSSÁRIO VIVO -->
 <div class="bg-dark-800 border border-amber-500/30 rounded-xl p-6 mb-12">
 <h2 class="text-lg font-bold text-amber-400 mb-2 flex items-center"><span class="mr-2">📖</span> Glosario vivo (los términos nuevos de este módulo)</h2>
@@ -211,16 +211,16 @@
 </div>
 </div>
 <!-- TÓPICO 1 -->
-<section class="mb-16" data-inema-topic="modulo-4-4#topico-1" id="topico-1">
+<section class="mb-16" data-ARCKHÉ-topic="modulo-4-4#topico-1" id="topico-1">
 <div class="flex items-center justify-between gap-4 mb-6">
 <div class="flex items-center space-x-4"><span class="flex items-center justify-center w-12 h-12 rounded-full bg-amber-500/20 text-amber-400 font-bold text-xl flex-shrink-0">1</span><h2 class="text-2xl font-bold">🔁 El bucle Ralph (Huntley)</h2></div>
-<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm flex-shrink-0" data-inema-doubt-toggle="" title="Marcar una duda en este tema" type="button"><span aria-hidden="true">?</span><span class="hidden sm:inline">Tengo una duda</span></button>
+<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm flex-shrink-0" data-ARCKHÉ-doubt-toggle="" title="Marcar una duda en este tema" type="button"><span aria-hidden="true">?</span><span class="hidden sm:inline">Tengo una duda</span></button>
 </div>
 <div class="bg-primary/10 border border-primary/30 rounded-xl p-5 mb-6">
 <p class="text-neutral-200"><strong class="text-primary">🧠 Imagínalo así:</strong> una lavadora en el ciclo de centrifugado: gira, gira, gira sin parar hasta que alguien aprieta el botón. El Ralph loop es eso con IA: «activas el centrifugado» y el agente repite la misma instrucción en círculos, por su cuenta, toda la noche.</p>
 </div>
-<p class="text-neutral-300 mb-4 leading-relaxed" data-inema-block="m4-4-t1-p1">En julio, el ingeniero <strong>Geoffrey Huntley</strong> publicó un artículo (14/jul) que se volvió viral en la comunidad: el <span class="termo" title="Un while en bash que llama a Claude Code repetidamente con el mismo prompt.">Ralph loop</span>. La idea es deliciosamente sencilla: escribes un <span class="termo" title="Bucle: repite la acción mientras la condición sea verdadera.">bucle</span> <code class="text-amber-400">while</code> en <span class="termo" title="El lenguaje de comandos de la terminal Linux/Mac.">bash</span> que llama a <span class="termo" title="El agente de programación de Anthropic, ejecutándose en la terminal.">Claude Code</span> pasando el <em>el mismo prompt</em> una y otra vez. El agente termina una pasada, el loop se reinicia y recibe la instrucción otra vez. Funciona así, en <span class="termo" title="Away From Keyboard: te vas y el agente continúa.">AFK</span>, sin que estés frente al teclado.</p>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m4-4-t1-p2">El nombre "Ralph" es una broma interna (una referencia al personaje Ralph Wiggum, de Los Simpson, que hace lo simple sin pensar demasiado) — y parte de la gracia está justamente en esto: <em>brutalmente simple y aun así eficaz</em>. ¿Por qué funciona? Porque cada nueva pasada del agente empieza con contexto nuevo y vuelve a leer el estado del <span class="termo" title="Los archivos de tu proyecto: el código.">codebase</span> y da un paso más. Es la forma más directa de sacarte de la ecuación. El error común aquí es creer que "loop = magia autónoma": el loop solo repite; quien sigue haciendo el trabajo es el agente, y depende del prompt y del harness que tiene detrás.</p>
+<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHÉ-block="m4-4-t1-p1">En julio, el ingeniero <strong>Geoffrey Huntley</strong> publicó un artículo (14/jul) que se volvió viral en la comunidad: el <span class="termo" title="Un while en bash que llama a Claude Code repetidamente con el mismo prompt.">Ralph loop</span>. La idea es deliciosamente sencilla: escribes un <span class="termo" title="Bucle: repite la acción mientras la condición sea verdadera.">bucle</span> <code class="text-amber-400">while</code> en <span class="termo" title="El lenguaje de comandos de la terminal Linux/Mac.">bash</span> que llama a <span class="termo" title="El agente de programación de Anthropic, ejecutándose en la terminal.">Claude Code</span> pasando el <em>el mismo prompt</em> una y otra vez. El agente termina una pasada, el loop se reinicia y recibe la instrucción otra vez. Funciona así, en <span class="termo" title="Away From Keyboard: te vas y el agente continúa.">AFK</span>, sin que estés frente al teclado.</p>
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m4-4-t1-p2">El nombre "Ralph" es una broma interna (una referencia al personaje Ralph Wiggum, de Los Simpson, que hace lo simple sin pensar demasiado) — y parte de la gracia está justamente en esto: <em>brutalmente simple y aun así eficaz</em>. ¿Por qué funciona? Porque cada nueva pasada del agente empieza con contexto nuevo y vuelve a leer el estado del <span class="termo" title="Los archivos de tu proyecto: el código.">codebase</span> y da un paso más. Es la forma más directa de sacarte de la ecuación. El error común aquí es creer que "loop = magia autónoma": el loop solo repite; quien sigue haciendo el trabajo es el agente, y depende del prompt y del harness que tiene detrás.</p>
 <div class="rounded-2xl border border-amber-500/30 bg-dark-900/40 p-3 sm:p-4 mb-6 overflow-hidden">
 <svg aria-label="Diagrama del Ralph loop: el mismo prompt entra en el agente, que ejecuta y vuelve al inicio del loop repetidamente" class="w-full h-auto" role="img" viewbox="0 0 1000 240">
 <defs>
@@ -253,20 +253,20 @@
 <p class="text-sm text-neutral-300 mt-3">Huntley bautizó la técnica como "Ralph" en tono de broma: el enfoque es tan directo e ingenuo como el personaje que simplemente hace la tarea obvia en un loop, sin una estrategia sofisticada. La idea clave del artículo es que, contra lo que dicta la intuición, esta simplicidad bruta a veces supera a las técnicas elaboradas, siempre que el prompt y el entorno sean buenos. Es la versión de "fuerza bruta" de la automatización agéntica.</p>
 </details>
 <div class="flex justify-start mt-6">
-<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-amber-500/20 border border-amber-500/30 text-amber-400 hover:bg-amber-500/30 transition-colors" data-inema-read-toggle="" type="button"><span aria-hidden="true" class="inema-read-icon">○</span><span class="inema-read-label">Marcar como leído</span></button>
+<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-amber-500/20 border border-amber-500/30 text-amber-400 hover:bg-amber-500/30 transition-colors" data-ARCKHÉ-read-toggle="" type="button"><span aria-hidden="true" class="ARCKHÉ-read-icon">○</span><span class="ARCKHÉ-read-label">Marcar como leído</span></button>
 </div>
 </section>
 <!-- TÓPICO 2 -->
-<section class="mb-16" data-inema-topic="modulo-4-4#topico-2" id="topico-2">
+<section class="mb-16" data-ARCKHÉ-topic="modulo-4-4#topico-2" id="topico-2">
 <div class="flex items-center justify-between gap-4 mb-6">
 <div class="flex items-center space-x-4"><span class="flex items-center justify-center w-12 h-12 rounded-full bg-amber-500/20 text-amber-400 font-bold text-xl flex-shrink-0">2</span><h2 class="text-2xl font-bold">🎯 Por qué loop ≠ respuesta</h2></div>
-<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm flex-shrink-0" data-inema-doubt-toggle="" title="Marcar una duda en este tema" type="button"><span aria-hidden="true">?</span><span class="hidden sm:inline">Tengo una duda</span></button>
+<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm flex-shrink-0" data-ARCKHÉ-doubt-toggle="" title="Marcar una duda en este tema" type="button"><span aria-hidden="true">?</span><span class="hidden sm:inline">Tengo una duda</span></button>
 </div>
 <div class="bg-primary/10 border border-primary/30 rounded-xl p-5 mb-6">
 <p class="text-neutral-200"><strong class="text-primary">🧠 Imagínalo así:</strong> quieres que alguien pinte una pared. Puedes (a) decirle a esa persona «pinta paredes para siempre» y esperar que acierte con la tuya, o (b) darle una tarea específica: «pinta esta pared de azul». La opción (b) casi siempre es mejor. Loop ≠ tarea.</p>
 </div>
-<p class="text-neutral-300 mb-4 leading-relaxed" data-inema-block="m4-4-t2-p1">Aquí entra la postura de Pocock, y es un cambio de perspectiva importante. Reconoce que el Ralph loop es ingenioso, pero dice claramente: <em>"no necesito ejecutarlo en bucle: solo necesito que el agente AFK tome una tarea específica y la haga."</em> En otras palabras, lo que de verdad lo desbloquea no es la <strong>repetición infinita</strong>; é o <strong>AFK</strong> (el agente trabajando sin que estés presente). El loop es solo una forma — y no la mejor — de lograrlo.</p>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m4-4-t2-p2">¿Por qué? Porque un único loop que intenta «hacerlo todo» no coincide con la forma en que trabajan los equipos reales. Un equipo no tiene un robot girando para siempre; tiene un <strong>backlog</strong> de tareas claras, cada una con principio, desarrollo y final. La repetición a ciegas gasta tokens, pierde el foco y dificulta decir "esto ya está listo". La respuesta correcta, según Pocock, es cambiar el verbo: en vez de <em>"hacer un bucle"</em>, piensa en <em>"tomar la siguiente tarea de la cola"</em>. La misma autonomía, mucho más control y claridad. Un error común es confundir «ejecutarse por su cuenta» (bueno: AFK) con «dar vueltas en círculos» (rara vez es lo que quieres).</p>
+<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHÉ-block="m4-4-t2-p1">Aquí entra la postura de Pocock, y es un cambio de perspectiva importante. Reconoce que el Ralph loop es ingenioso, pero dice claramente: <em>"no necesito ejecutarlo en bucle: solo necesito que el agente AFK tome una tarea específica y la haga."</em> En otras palabras, lo que de verdad lo desbloquea no es la <strong>repetición infinita</strong>; é o <strong>AFK</strong> (el agente trabajando sin que estés presente). El loop es solo una forma — y no la mejor — de lograrlo.</p>
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m4-4-t2-p2">¿Por qué? Porque un único loop que intenta «hacerlo todo» no coincide con la forma en que trabajan los equipos reales. Un equipo no tiene un robot girando para siempre; tiene un <strong>backlog</strong> de tareas claras, cada una con principio, desarrollo y final. La repetición a ciegas gasta tokens, pierde el foco y dificulta decir "esto ya está listo". La respuesta correcta, según Pocock, es cambiar el verbo: en vez de <em>"hacer un bucle"</em>, piensa en <em>"tomar la siguiente tarea de la cola"</em>. La misma autonomía, mucho más control y claridad. Un error común es confundir «ejecutarse por su cuenta» (bueno: AFK) con «dar vueltas en círculos» (rara vez es lo que quieres).</p>
 <div class="rounded-2xl border border-amber-500/30 bg-dark-900/40 p-3 sm:p-4 mb-6 overflow-hidden">
 <svg aria-label="Comparación: a la izquierda, un bucle circular y vago; a la derecha, una tarea única bien definida con principio y fin" class="w-full h-auto" role="img" viewbox="0 0 1000 220">
 <defs>
@@ -287,31 +287,31 @@
 <text fill="#9fd9c8" font-family="Inter,sans-serif" font-size="12.5" text-anchor="middle" x="750" y="160">"tomar una tarea específica y hacerla" — Pocock</text>
 </svg>
 </div>
-<div class="inema-check mb-6 bg-dark-800 border border-dark-600 rounded-xl p-6" data-inema-check="modulo-4-4#q1">
+<div class="ARCKHÉ-check mb-6 bg-dark-800 border border-dark-600 rounded-xl p-6" data-ARCKHÉ-check="modulo-4-4#q1">
 <p class="font-medium mb-4">Recuperación rápida: para Pocock, ¿qué realmente libera el trabajo autónomo?</p>
-<div class="inema-check-options space-y-2">
-<button class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm" data-inema-check-option="0" type="button">Ejecutar un <code>while</code> infinito repitiendo el mismo prompt.</button>
-<button class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm" data-inema-check-option="1" type="button">El AFK: que el agente tome una tarea específica y la haga sin que estés frente al teclado.</button>
-<button class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm" data-inema-check-option="2" type="button">Cambiar al modelo más caro disponible.</button>
+<div class="ARCKHÉ-check-options space-y-2">
+<button class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm" data-ARCKHÉ-check-option="0" type="button">Ejecutar un <code>while</code> infinito repitiendo el mismo prompt.</button>
+<button class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm" data-ARCKHÉ-check-option="1" type="button">El AFK: que el agente tome una tarea específica y la haga sin que estés frente al teclado.</button>
+<button class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm" data-ARCKHÉ-check-option="2" type="button">Cambiar al modelo más caro disponible.</button>
 </div>
-<div aria-live="polite" class="mt-4 text-sm" data-inema-check-feedback="" role="status"></div>
+<div aria-live="polite" class="mt-4 text-sm" data-ARCKHÉ-check-feedback="" role="status"></div>
 </div>
 <div class="bg-dark-800/60 border-l-4 border-amber-500 rounded-r-lg p-4 mb-6"><p class="text-sm text-neutral-300"><strong class="text-amber-400">En 1 frase:</strong> lo que te desbloquea es el AFK (una tarea específica hecha sola), no la repetición infinita del loop.</p></div>
 <div class="flex justify-start mt-6">
-<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-amber-500/20 border border-amber-500/30 text-amber-400 hover:bg-amber-500/30 transition-colors" data-inema-read-toggle="" type="button"><span aria-hidden="true" class="inema-read-icon">○</span><span class="inema-read-label">Marcar como leído</span></button>
+<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-amber-500/20 border border-amber-500/30 text-amber-400 hover:bg-amber-500/30 transition-colors" data-ARCKHÉ-read-toggle="" type="button"><span aria-hidden="true" class="ARCKHÉ-read-icon">○</span><span class="ARCKHÉ-read-label">Marcar como leído</span></button>
 </div>
 </section>
 <!-- TÓPICO 3 -->
-<section class="mb-16" data-inema-topic="modulo-4-4#topico-3" id="topico-3">
+<section class="mb-16" data-ARCKHÉ-topic="modulo-4-4#topico-3" id="topico-3">
 <div class="flex items-center justify-between gap-4 mb-6">
 <div class="flex items-center space-x-4"><span class="flex items-center justify-center w-12 h-12 rounded-full bg-amber-500/20 text-amber-400 font-bold text-xl flex-shrink-0">3</span><h2 class="text-2xl font-bold">📋 La cola de tareas</h2></div>
-<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm flex-shrink-0" data-inema-doubt-toggle="" title="Marcar una duda en este tema" type="button"><span aria-hidden="true">?</span><span class="hidden sm:inline">Tengo una duda</span></button>
+<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm flex-shrink-0" data-ARCKHÉ-doubt-toggle="" title="Marcar una duda en este tema" type="button"><span aria-hidden="true">?</span><span class="hidden sm:inline">Tengo una duda</span></button>
 </div>
 <div class="bg-primary/10 border border-primary/30 rounded-xl p-5 mb-6">
 <p class="text-neutral-200"><strong class="text-primary">🧠 Imagínalo así:</strong> la fila de la caja del supermercado. Las personas (tareas) llegan y se ponen en la fila. Cada operador (nodo) llama a la siguiente, la atiende, termina y llama a la siguiente. Nadie se queda «atendiendo para siempre en círculos» — se atiende a un cliente a la vez, hasta que la fila se vacía.</p>
 </div>
-<p class="text-neutral-300 mb-4 leading-relaxed" data-inema-block="m4-4-t3-p1">La frase central de Pocock es: <em>"yo pienso en esto principalmente como <strong>colas</strong>, no loops."</em> Una <span class="termo" title="Lista ordenada de tareas pendientes por hacer: el backlog.">cola</span> es simplemente tu <span class="termo" title="Inventario de tareas, bugs e ideas pendientes.">backlog</span> de tareas. Y da el ejemplo concreto del <strong>Sand Castle</strong> (su herramienta): él mira las <span class="termo" title="Tareas/bugs registrados en GitHub: cada uno es un elemento de trabajo.">issues</span>, hace el triaje (¿es trivial? ¿es posible?), agrega el <span class="termo" title="Etiqueta en un issue que indica el estado y activa una automatización.">label</span> <code class="text-amber-400">agent:implement</code> y el agente lo implementa mediante GitHub Actions (visto en el módulo 4.3).</p>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m4-4-t3-p2">Y entonces viene la definición que organiza todo: <em>"todo el desarrollo es solo una" <strong>cola de tareas</strong>: los PM agregan tareas a la cola y tú las completas; <strong>múltiples nodos (devs) toman elementos de la cola</strong>."</em> Fíjate cómo esto describe a cualquier equipo de software del mundo, sin ninguna IA involucrada. El <span class="termo" title="Product Manager — quien define lo que hay que hacer.">PM</span> alimenta la cola; los desarrolladores consumen. La idea de Pocock es que los «nodos» ahora pueden ser <strong>agentes</strong> en lugar de (o además de) humanos. No cambias el modelo mental del equipo: solo cambias quién toma los elementos. Por eso la fila encaja de forma natural, y el loop único que «lo hace todo» no se ajusta a cómo trabajan los equipos.</p>
+<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHÉ-block="m4-4-t3-p1">La frase central de Pocock es: <em>"yo pienso en esto principalmente como <strong>colas</strong>, no loops."</em> Una <span class="termo" title="Lista ordenada de tareas pendientes por hacer: el backlog.">cola</span> es simplemente tu <span class="termo" title="Inventario de tareas, bugs e ideas pendientes.">backlog</span> de tareas. Y da el ejemplo concreto del <strong>Sand Castle</strong> (su herramienta): él mira las <span class="termo" title="Tareas/bugs registrados en GitHub: cada uno es un elemento de trabajo.">issues</span>, hace el triaje (¿es trivial? ¿es posible?), agrega el <span class="termo" title="Etiqueta en un issue que indica el estado y activa una automatización.">label</span> <code class="text-amber-400">agent:implement</code> y el agente lo implementa mediante GitHub Actions (visto en el módulo 4.3).</p>
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m4-4-t3-p2">Y entonces viene la definición que organiza todo: <em>"todo el desarrollo es solo una" <strong>cola de tareas</strong>: los PM agregan tareas a la cola y tú las completas; <strong>múltiples nodos (devs) toman elementos de la cola</strong>."</em> Fíjate cómo esto describe a cualquier equipo de software del mundo, sin ninguna IA involucrada. El <span class="termo" title="Product Manager — quien define lo que hay que hacer.">PM</span> alimenta la cola; los desarrolladores consumen. La idea de Pocock es que los «nodos» ahora pueden ser <strong>agentes</strong> en lugar de (o además de) humanos. No cambias el modelo mental del equipo: solo cambias quién toma los elementos. Por eso la fila encaja de forma natural, y el loop único que «lo hace todo» no se ajusta a cómo trabajan los equipos.</p>
 <div class="rounded-2xl border border-amber-500/30 bg-dark-900/40 p-3 sm:p-4 mb-6 overflow-hidden">
 <svg aria-label="Una fila de tareas: los PM agregan elementos a la izquierda, varios nodos (desarrolladores/agentes) los toman de la derecha" class="w-full h-auto" role="img" viewbox="0 0 1000 230">
 <defs>
@@ -347,20 +347,20 @@
 <img alt="Ilustración: una cinta de tareas que alimenta a varios trabajadores (humanos y agentes de IA), que toman elementos de la fila" class="w-full h-auto rounded-xl mb-6" loading="lazy" src="../../../curso/trilha4/assets/img/m4-4-2.png"/>
 <div class="bg-dark-800/60 border-l-4 border-amber-500 rounded-r-lg p-4 mb-6"><p class="text-sm text-neutral-300"><strong class="text-amber-400">En 1 frase:</strong> todo desarrollo es una cola: los PM agregan, nosotros (desarrolladores o agentes) tomamos y completamos.</p></div>
 <div class="flex justify-start mt-6">
-<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-amber-500/20 border border-amber-500/30 text-amber-400 hover:bg-amber-500/30 transition-colors" data-inema-read-toggle="" type="button"><span aria-hidden="true" class="inema-read-icon">○</span><span class="inema-read-label">Marcar como leído</span></button>
+<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-amber-500/20 border border-amber-500/30 text-amber-400 hover:bg-amber-500/30 transition-colors" data-ARCKHÉ-read-toggle="" type="button"><span aria-hidden="true" class="ARCKHÉ-read-icon">○</span><span class="ARCKHÉ-read-label">Marcar como leído</span></button>
 </div>
 </section>
 <!-- TÓPICO 4 -->
-<section class="mb-16" data-inema-topic="modulo-4-4#topico-4" id="topico-4">
+<section class="mb-16" data-ARCKHÉ-topic="modulo-4-4#topico-4" id="topico-4">
 <div class="flex items-center justify-between gap-4 mb-6">
 <div class="flex items-center space-x-4"><span class="flex items-center justify-center w-12 h-12 rounded-full bg-amber-500/20 text-amber-400 font-bold text-xl flex-shrink-0">4</span><h2 class="text-2xl font-bold">🔎 Triaje y alcance</h2></div>
-<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm flex-shrink-0" data-inema-doubt-toggle="" title="Marcar una duda en este tema" type="button"><span aria-hidden="true">?</span><span class="hidden sm:inline">Tengo una duda</span></button>
+<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm flex-shrink-0" data-ARCKHÉ-doubt-toggle="" title="Marcar una duda en este tema" type="button"><span aria-hidden="true">?</span><span class="hidden sm:inline">Tengo una duda</span></button>
 </div>
 <div class="bg-primary/10 border border-primary/30 rounded-xl p-5 mb-6">
 <p class="text-neutral-200"><strong class="text-primary">🧠 Imagínalo así:</strong> la sala de urgencias de un hospital. Cuando llega el paciente, la enfermera de <em>clasificación inicial</em> no lo trata en el momento — lo clasifica: leve, urgente, gravísimo. Solo después cada caso va al lugar correcto. La cola de tareas funciona igual: clasificar antes de tratar evita el desperdicio y el caos.</p>
 </div>
-<p class="text-neutral-300 mb-4 leading-relaxed" data-inema-block="m4-4-t4-p1">Antes de que un elemento se convierta en trabajo, pasa por <span class="termo" title="Clasificar una tarea: ¿trivial? ¿posible? ¿prioritaria?">clasificación inicial</span>. En el flujo de Sand Castle, Pocock revisa cada issue y responde dos preguntas: <em>¿es trivial?</em> e <em>¿es posible?</em> — y esto ya se puede hacer en <span class="termo" title="Away From Keyboard: el agente trabaja por su cuenta.">AFK</span>. Hay una <span class="termo" title="Issue real mostrada en el video.">issue real</span> (#795 en su ejemplo), que va cambiando de etiqueta: <code class="text-amber-400">agent:explore</code> → <code class="text-amber-400">agent:in-progress</code>, mientras el bot <code class="text-amber-400">github-actions</code> publica un comentario de <strong>"Triage"</strong> con un <span class="termo" title="Too Long; Didn't Read — resumen muy breve.">TL;DR</span> y una estimación de <strong>Difficulty</strong> (dificultad).</p>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m4-4-t4-p2">¿Por qué esto importa? Porque la clasificación te da <strong>alcance</strong> — y el alcance es lo que separa una tarea «abordable» de un pedido vago. Cuando el agente recibe «implementa la issue #795, dificultad media, TL;DR: tal», tiene un objetivo claro. Compáralo con «corrige los errores» lanzado en un bucle: no hay por dónde empezar ni cómo saber cuándo terminó. El triage también filtra lo que <em>no</em> debe ir solo al agente (cosas que necesitan una decisión humana). El error común es saltarse la clasificación y volcar todo en la cola sin filtrar; así el agente trabaja duro en el elemento equivocado o tropieza con uno imposible.</p>
+<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHÉ-block="m4-4-t4-p1">Antes de que un elemento se convierta en trabajo, pasa por <span class="termo" title="Clasificar una tarea: ¿trivial? ¿posible? ¿prioritaria?">clasificación inicial</span>. En el flujo de Sand Castle, Pocock revisa cada issue y responde dos preguntas: <em>¿es trivial?</em> e <em>¿es posible?</em> — y esto ya se puede hacer en <span class="termo" title="Away From Keyboard: el agente trabaja por su cuenta.">AFK</span>. Hay una <span class="termo" title="Issue real mostrada en el video.">issue real</span> (#795 en su ejemplo), que va cambiando de etiqueta: <code class="text-amber-400">agent:explore</code> → <code class="text-amber-400">agent:in-progress</code>, mientras el bot <code class="text-amber-400">github-actions</code> publica un comentario de <strong>"Triage"</strong> con un <span class="termo" title="Too Long; Didn't Read — resumen muy breve.">TL;DR</span> y una estimación de <strong>Difficulty</strong> (dificultad).</p>
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m4-4-t4-p2">¿Por qué esto importa? Porque la clasificación te da <strong>alcance</strong> — y el alcance es lo que separa una tarea «abordable» de un pedido vago. Cuando el agente recibe «implementa la issue #795, dificultad media, TL;DR: tal», tiene un objetivo claro. Compáralo con «corrige los errores» lanzado en un bucle: no hay por dónde empezar ni cómo saber cuándo terminó. El triage también filtra lo que <em>no</em> debe ir solo al agente (cosas que necesitan una decisión humana). El error común es saltarse la clasificación y volcar todo en la cola sin filtrar; así el agente trabaja duro en el elemento equivocado o tropieza con uno imposible.</p>
 <div class="rounded-2xl border border-amber-500/30 bg-dark-900/40 p-3 sm:p-4 mb-6 overflow-hidden">
 <svg aria-label="Embudo de triaje: entran issues sin procesar, pasan por las preguntas ¿trivial? y ¿posible?, y salen clasificadas como agent:implement, decisión humana o descartadas" class="w-full h-auto" role="img" viewbox="0 0 1000 250">
 <defs>
@@ -398,20 +398,20 @@
 </div>
 <div class="bg-dark-800/60 border-l-4 border-amber-500 rounded-r-lg p-4 mb-6"><p class="text-sm text-neutral-300"><strong class="text-amber-400">En 1 frase:</strong> la clasificación inicial (¿trivial? ¿posible?) define un alcance claro: sin ella, el agente trabaja en el elemento equivocado.</p></div>
 <div class="flex justify-start mt-6">
-<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-amber-500/20 border border-amber-500/30 text-amber-400 hover:bg-amber-500/30 transition-colors" data-inema-read-toggle="" type="button"><span aria-hidden="true" class="inema-read-icon">○</span><span class="inema-read-label">Marcar como leído</span></button>
+<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-amber-500/20 border border-amber-500/30 text-amber-400 hover:bg-amber-500/30 transition-colors" data-ARCKHÉ-read-toggle="" type="button"><span aria-hidden="true" class="ARCKHÉ-read-icon">○</span><span class="ARCKHÉ-read-label">Marcar como leído</span></button>
 </div>
 </section>
 <!-- TÓPICO 5 -->
-<section class="mb-16" data-inema-topic="modulo-4-4#topico-5" id="topico-5">
+<section class="mb-16" data-ARCKHÉ-topic="modulo-4-4#topico-5" id="topico-5">
 <div class="flex items-center justify-between gap-4 mb-6">
 <div class="flex items-center space-x-4"><span class="flex items-center justify-center w-12 h-12 rounded-full bg-amber-500/20 text-amber-400 font-bold text-xl flex-shrink-0">5</span><h2 class="text-2xl font-bold">👑 El rey medieval</h2></div>
-<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm flex-shrink-0" data-inema-doubt-toggle="" title="Marcar una duda en este tema" type="button"><span aria-hidden="true">?</span><span class="hidden sm:inline">Tengo una duda</span></button>
+<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm flex-shrink-0" data-ARCKHÉ-doubt-toggle="" title="Marcar una duda en este tema" type="button"><span aria-hidden="true">?</span><span class="hidden sm:inline">Tengo una duda</span></button>
 </div>
 <div class="bg-primary/10 border border-primary/30 rounded-xl p-5 mb-6">
 <p class="text-neutral-200"><strong class="text-primary">🧠 Imagínalo así:</strong> un rey en una sala del trono. Los problemas llegan a la puerta todo el día: una invasión en la frontera, una cosecha perdida, una propuesta de alianza. El rey no corre hacia cada uno; <em>recibe, evalúa y prioriza</em>. Es exactamente la postura de quien dirige una fila.</p>
 </div>
-<p class="text-neutral-300 mb-4 leading-relaxed" data-inema-block="m4-4-t5-p1">David (el entrevistador) presentó una analogía que cristaliza la diferencia entre loop y cola: el <strong>rey medieval</strong>. Piensa en un <strong>ministro en una región distante ejecutándose en bucle</strong> por su cuenta: puede salir bien o muy mal, y el rey solo se entera cuando el daño ya está hecho. Este es el enfoque de «loop»: autonomía ciega, sin priorización central. El rey sensato no quiere eso.</p>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m4-4-t5-p2">El rey quiere la <strong>enfoque de cola</strong>: los problemas <em>le llegan</em> (una invasión, un hambre, una propuesta de <em>acuerdo de marca</em> — donde primero verifica su reputación antes de aceptar), y él <strong>prioriza</strong>. De 50 bugs que llegan, quizá solo 3 sean críticos, y él decide cuáles abordar ahora. La clave, en palabras de la conversación: tú sigues <strong>en el comando</strong>. La fila no te quita el poder de decisión; lo concentra en lo que importa. El loop le entrega el reino a un ministro distante; la fila mantiene la corona en tu cabeza. Error común: delegar autonomía <em>sin</em> mantener el punto de priorización: así te conviertes en un rey ausente, y el reino hace lo que quiere.</p>
+<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHÉ-block="m4-4-t5-p1">David (el entrevistador) presentó una analogía que cristaliza la diferencia entre loop y cola: el <strong>rey medieval</strong>. Piensa en un <strong>ministro en una región distante ejecutándose en bucle</strong> por su cuenta: puede salir bien o muy mal, y el rey solo se entera cuando el daño ya está hecho. Este es el enfoque de «loop»: autonomía ciega, sin priorización central. El rey sensato no quiere eso.</p>
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m4-4-t5-p2">El rey quiere la <strong>enfoque de cola</strong>: los problemas <em>le llegan</em> (una invasión, un hambre, una propuesta de <em>acuerdo de marca</em> — donde primero verifica su reputación antes de aceptar), y él <strong>prioriza</strong>. De 50 bugs que llegan, quizá solo 3 sean críticos, y él decide cuáles abordar ahora. La clave, en palabras de la conversación: tú sigues <strong>en el comando</strong>. La fila no te quita el poder de decisión; lo concentra en lo que importa. El loop le entrega el reino a un ministro distante; la fila mantiene la corona en tu cabeza. Error común: delegar autonomía <em>sin</em> mantener el punto de priorización: así te conviertes en un rey ausente, y el reino hace lo que quiere.</p>
 <div class="rounded-2xl border border-amber-500/30 bg-dark-900/40 p-3 sm:p-4 mb-6 overflow-hidden">
 <svg aria-label="El rey en el centro recibe los problemas que llegan (invasión, hambre, brand deal) y los prioriza, en vez de delegarlos a un ministro distante en un bucle" class="w-full h-auto" role="img" viewbox="0 0 1000 240">
 <defs>
@@ -443,19 +443,19 @@
 </div>
 <div class="bg-dark-800/60 border-l-4 border-amber-500 rounded-r-lg p-4 mb-6"><p class="text-sm text-neutral-300"><strong class="text-amber-400">En 1 frase:</strong> sé el rey que recibe y prioriza la fila, no quien entrega el reino a un ministro en un ciclo.</p></div>
 <div class="flex justify-start mt-6">
-<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-amber-500/20 border border-amber-500/30 text-amber-400 hover:bg-amber-500/30 transition-colors" data-inema-read-toggle="" type="button"><span aria-hidden="true" class="inema-read-icon">○</span><span class="inema-read-label">Marcar como leído</span></button>
+<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-amber-500/20 border border-amber-500/30 text-amber-400 hover:bg-amber-500/30 transition-colors" data-ARCKHÉ-read-toggle="" type="button"><span aria-hidden="true" class="ARCKHÉ-read-icon">○</span><span class="ARCKHÉ-read-label">Marcar como leído</span></button>
 </div>
 </section>
 <!-- TÓPICO 6 -->
-<section class="mb-16" data-inema-topic="modulo-4-4#topico-6" id="topico-6">
+<section class="mb-16" data-ARCKHÉ-topic="modulo-4-4#topico-6" id="topico-6">
 <div class="flex items-center justify-between gap-4 mb-6">
 <div class="flex items-center space-x-4"><span class="flex items-center justify-center w-12 h-12 rounded-full bg-amber-500/20 text-amber-400 font-bold text-xl flex-shrink-0">6</span><h2 class="text-2xl font-bold">🕸️ Múltiples nodos en la cola</h2></div>
-<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm flex-shrink-0" data-inema-doubt-toggle="" title="Marcar una duda en este tema" type="button"><span aria-hidden="true">?</span><span class="hidden sm:inline">Tengo una duda</span></button>
+<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm flex-shrink-0" data-ARCKHÉ-doubt-toggle="" title="Marcar una duda en este tema" type="button"><span aria-hidden="true">?</span><span class="hidden sm:inline">Tengo una duda</span></button>
 </div>
 <div class="bg-primary/10 border border-primary/30 rounded-xl p-5 mb-6">
 <p class="text-neutral-200"><strong class="text-primary">🧠 Imagínalo así:</strong> una cocina de restaurante concurrido. Hay una sola fila de pedidos (la comanda), pero varios cocineros. Cada uno toma el siguiente pedido, lo prepara y lo entrega. Más cocineros = la misma fila se vacía más rápido, sin que nadie estorbe a los demás.</p>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m4-4-t6-p1">Al cerrar el módulo: la mayor ventaja de pensar en una cola es que escala con <strong>múltiples nodos</strong>. Recuerda la frase de Pocock: <em>"varios nodos (desarrolladores) toman elementos de la cola."</em> Cada <span class="termo" title="Cada trabajador que toma un elemento de la fila, humano o agente.">nodo</span> puedes ser tú, un colega o un agente que se ejecuta en <span class="termo" title="GitHub Actions: agentes en la nube, sin ralentizar tu máquina.">GitHub Actions</span> (módulo 4.3). Como cada tarea tiene un alcance claro (gracias a la clasificación), dos o tres agentes pueden trabajar <strong>en paralelo</strong> en elementos distintos sin estorbarse — exactamente lo que viste en el módulo 4.2 sobre paralelizar con sandboxes. El loop único no escala así: es un solo trabajador, dando vueltas. La cola es una arquitectura — abre espacio para «dos, tres, cuatro de ti», como Pocock describe el AFK. Usa el esqueleto de abajo para probar el Ralph loop y siente en la práctica por qué, al final, vas a querer migrar de él a una cola con clasificación:</p>
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m4-4-t6-p1">Al cerrar el módulo: la mayor ventaja de pensar en una cola es que escala con <strong>múltiples nodos</strong>. Recuerda la frase de Pocock: <em>"varios nodos (desarrolladores) toman elementos de la cola."</em> Cada <span class="termo" title="Cada trabajador que toma un elemento de la fila, humano o agente.">nodo</span> puedes ser tú, un colega o un agente que se ejecuta en <span class="termo" title="GitHub Actions: agentes en la nube, sin ralentizar tu máquina.">GitHub Actions</span> (módulo 4.3). Como cada tarea tiene un alcance claro (gracias a la clasificación), dos o tres agentes pueden trabajar <strong>en paralelo</strong> en elementos distintos sin estorbarse — exactamente lo que viste en el módulo 4.2 sobre paralelizar con sandboxes. El loop único no escala así: es un solo trabajador, dando vueltas. La cola es una arquitectura — abre espacio para «dos, tres, cuatro de ti», como Pocock describe el AFK. Usa el esqueleto de abajo para probar el Ralph loop y siente en la práctica por qué, al final, vas a querer migrar de él a una cola con clasificación:</p>
 <div class="copybox bg-dark-900 border border-amber-500/30 rounded-xl overflow-hidden mb-6">
 <div class="flex items-center justify-between px-4 py-2 bg-dark-800 border-b border-dark-600">
 <span class="text-xs text-amber-400 font-mono">ralph-loop.sh — el esqueleto del loop de Geoffrey Huntley</span>
@@ -485,18 +485,18 @@ done
 # Prefira virar isto numa FILA: triagem -&gt; label agent:implement -&gt;
 # vários nós (agentes em GitHub Actions) puxam itens em paralelo. Você, o rei, prioriza.</pre>
 </div>
-<div class="inema-check mb-6 bg-dark-800 border border-dark-600 rounded-xl p-6" data-inema-check="modulo-4-4#q2">
+<div class="ARCKHÉ-check mb-6 bg-dark-800 border border-dark-600 rounded-xl p-6" data-ARCKHÉ-check="modulo-4-4#q2">
 <p class="font-medium mb-4">Recuperación rápida: ¿cuál es la mayor ventaja de la cola frente al loop único?</p>
-<div class="inema-check-options space-y-2">
-<button class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm" data-inema-check-option="0" type="button">Usa menos líneas de código bash.</button>
-<button class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm" data-inema-check-option="1" type="button">Escala con múltiples nodos (desarrolladores/agentes) que ejecutan en paralelo tareas de alcance claro.</button>
-<button class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm" data-inema-check-option="2" type="button">No requiere ninguna revisión humana.</button>
+<div class="ARCKHÉ-check-options space-y-2">
+<button class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm" data-ARCKHÉ-check-option="0" type="button">Usa menos líneas de código bash.</button>
+<button class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm" data-ARCKHÉ-check-option="1" type="button">Escala con múltiples nodos (desarrolladores/agentes) que ejecutan en paralelo tareas de alcance claro.</button>
+<button class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm" data-ARCKHÉ-check-option="2" type="button">No requiere ninguna revisión humana.</button>
 </div>
-<div aria-live="polite" class="mt-4 text-sm" data-inema-check-feedback="" role="status"></div>
+<div aria-live="polite" class="mt-4 text-sm" data-ARCKHÉ-check-feedback="" role="status"></div>
 </div>
 <div class="bg-dark-800/60 border-l-4 border-amber-500 rounded-r-lg p-4 mb-6"><p class="text-sm text-neutral-300"><strong class="text-amber-400">En 1 frase:</strong> la fila es una arquitectura que escala — varios nodos toman tareas claras en paralelo; el loop es solo un trabajador dando vueltas.</p></div>
 <div class="flex justify-start mt-6">
-<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-amber-500/20 border border-amber-500/30 text-amber-400 hover:bg-amber-500/30 transition-colors" data-inema-read-toggle="" type="button"><span aria-hidden="true" class="inema-read-icon">○</span><span class="inema-read-label">Marcar como leído</span></button>
+<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-amber-500/20 border border-amber-500/30 text-amber-400 hover:bg-amber-500/30 transition-colors" data-ARCKHÉ-read-toggle="" type="button"><span aria-hidden="true" class="ARCKHÉ-read-icon">○</span><span class="ARCKHÉ-read-label">Marcar como leído</span></button>
 </div>
 </section>
 <!-- RESUMO -->
@@ -517,10 +517,10 @@ done
 </main>
 </div>
 </div>
-<footer class="border-t border-dark-600 py-8 mt-16"><div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 text-center text-neutral-500 text-sm"><p>HARNESS — Ingeniería agéntica · el método Matt Pocock · <a class="text-sky-400 hover:text-sky-300" href="https://inema.club" target="_blank">INEMA.CLUB</a></p></div></footer>
+<footer class="border-t border-dark-600 py-8 mt-16"><div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 text-center text-neutral-500 text-sm"><p>HARNESS — Ingeniería agéntica · el método Matt Pocock · <a class="text-sky-400 hover:text-sky-300" href="https://ARCKHÉ AI" target="_blank">ARCKHÉ AI</a></p></div></footer>
 <script>
     function toggleTopic(button){ const ti=button.closest('.topic-item'); if(!ti)return; const e=ti.querySelector('.topic-explanation'); if(e){e.classList.toggle('active'); button.setAttribute('aria-expanded', e.classList.contains('active'));} }
-    (function(){ const tt=document.getElementById('theme-toggle'),di=document.getElementById('theme-toggle-dark-icon'),li=document.getElementById('theme-toggle-light-icon'),h=document.documentElement; function s(){ if(h.classList.contains('dark')){li.classList.remove('hidden');di.classList.add('hidden');}else{di.classList.remove('hidden');li.classList.add('hidden');} } s(); tt&&tt.addEventListener('click',function(){h.classList.toggle('dark');var d=h.classList.contains('dark');h.style.colorScheme=d?'dark':'light';try{var p=JSON.parse(localStorage.getItem('inema.prefs')||'{}');p.theme=d?'inema-dark':'claro';localStorage.setItem('inema.prefs',JSON.stringify(p));localStorage.setItem('theme',d?'dark':'light');}catch(e){}s();}); })();
+    (function(){ const tt=document.getElementById('theme-toggle'),di=document.getElementById('theme-toggle-dark-icon'),li=document.getElementById('theme-toggle-light-icon'),h=document.documentElement; function s(){ if(h.classList.contains('dark')){li.classList.remove('hidden');di.classList.add('hidden');}else{di.classList.remove('hidden');li.classList.add('hidden');} } s(); tt&&tt.addEventListener('click',function(){h.classList.toggle('dark');var d=h.classList.contains('dark');h.style.colorScheme=d?'dark':'light';try{var p=JSON.parse(localStorage.getItem('ARCKHÉ.prefs')||'{}');p.theme=d?'ARCKHÉ-dark':'claro';localStorage.setItem('ARCKHÉ.prefs',JSON.stringify(p));localStorage.setItem('theme',d?'dark':'light');}catch(e){}s();}); })();
     function openModal(id){var m=document.getElementById(id);if(m){m.classList.remove('hidden');document.body.style.overflow='hidden';}}
     function closeModal(){document.querySelectorAll('.modal').forEach(function(m){m.classList.add('hidden');});document.body.style.overflow='auto';}
     document.addEventListener('keydown',function(e){if(e.key==='Escape')closeModal();});
@@ -529,10 +529,10 @@ done
 <script src="../../../assets/learn.js"></script>
 <script>
     document.addEventListener('DOMContentLoaded', function () {
-      if (window.INEMA && typeof INEMA.init === 'function') INEMA.init();
-      if (window.INEMA && INEMA.registerCheck) {
-        INEMA.registerCheck('modulo-4-4#q1', { answer: 1, explain: { 0: 'Esse é o Ralph loop — engenhoso, mas não é o que Pocock recomenda como resposta.', 1: 'Isso! O AFK (tarefa específica feita sozinha) é o que destrava — não a repetição infinita.', 2: 'O modelo importa, mas não é o que destrava o trabalho autônomo aqui.' } });
-        INEMA.registerCheck('modulo-4-4#q2', { answer: 1, explain: { 0: 'Tamanho de código não é o ponto — é arquitetura e escala.', 1: 'Exato! A fila escala com múltiplos nós puxando tarefas de escopo claro em paralelo.', 2: 'Pelo contrário — o checkpoint humano de review continua, só é empurrado pro fim.' } });
+      if (window.ARCKHÉ && typeof ARCKHÉ.init === 'function') ARCKHÉ.init();
+      if (window.ARCKHÉ && ARCKHÉ.registerCheck) {
+        ARCKHÉ.registerCheck('modulo-4-4#q1', { answer: 1, explain: { 0: 'Esse é o Ralph loop — engenhoso, mas não é o que Pocock recomenda como resposta.', 1: 'Isso! O AFK (tarefa específica feita sozinha) é o que destrava — não a repetição infinita.', 2: 'O modelo importa, mas não é o que destrava o trabalho autônomo aqui.' } });
+        ARCKHÉ.registerCheck('modulo-4-4#q2', { answer: 1, explain: { 0: 'Tamanho de código não é o ponto — é arquitetura e escala.', 1: 'Exato! A fila escala com múltiplos nós puxando tarefas de escopo claro em paralelo.', 2: 'Pelo contrário — o checkpoint humano de review continua, só é empurrado pro fim.' } });
       }
     });
   </script>

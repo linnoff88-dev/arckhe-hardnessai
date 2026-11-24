@@ -4,28 +4,28 @@
 <head>
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
-<meta content="harness" name="inema-course"/>
+<meta content="harness" name="ARCKHÉ-course"/>
 <title>5.2 grill-me + 10 Decisions (Teaching Mode) | HARNESS</title>
 <script>
   (function () {
     try {
       var html = document.documentElement;
-      var DEF = { theme: 'inema-dark', font: 'inter', fontScale: 100, lineWidth: 68, leading: 1.7, accent: 'teal' };
+      var DEF = { theme: 'ARCKHÉ-dark', font: 'inter', fontScale: 100, lineWidth: 68, leading: 1.7, accent: 'teal' };
       function clone(o){var r={};for(var x in o)r[x]=o[x];return r;}
       var p = clone(DEF);
       try {
-        var raw = localStorage.getItem('inema.prefs');
+        var raw = localStorage.getItem('ARCKHÉ.prefs');
         if (raw) { var parsed = JSON.parse(raw); if (parsed && typeof parsed==='object'){ for (var k in DEF) if (parsed[k]!=null) p[k]=parsed[k]; } }
-        else { var legacy = localStorage.getItem('theme'); if (legacy==='light') p.theme='claro'; else if (legacy==='dark') p.theme='inema-dark'; }
+        else { var legacy = localStorage.getItem('theme'); if (legacy==='light') p.theme='claro'; else if (legacy==='dark') p.theme='ARCKHÉ-dark'; }
       } catch (e) { p = clone(DEF); }
-      var THEMES = { 'inema-dark':{dark:true,attr:null,cs:'dark'},'claro':{dark:false,attr:null,cs:'light'},'sepia':{dark:false,attr:'sepia',cs:'light'},'foco':{dark:null,attr:'foco',cs:null},'contraste':{dark:true,attr:'contraste',cs:'dark'} };
-      var t = THEMES[p.theme] || THEMES['inema-dark'];
+      var THEMES = { 'ARCKHÉ-dark':{dark:true,attr:null,cs:'dark'},'claro':{dark:false,attr:null,cs:'light'},'sepia':{dark:false,attr:'sepia',cs:'light'},'foco':{dark:null,attr:'foco',cs:null},'contraste':{dark:true,attr:'contraste',cs:'dark'} };
+      var t = THEMES[p.theme] || THEMES['ARCKHÉ-dark'];
       if (t.dark===true) html.classList.add('dark'); else if (t.dark===false) html.classList.remove('dark');
       if (t.attr) html.setAttribute('data-theme', t.attr); else html.removeAttribute('data-theme');
       html.style.colorScheme = (t.cs ? t.cs : (html.classList.contains('dark')?'dark':'light'));
       html.setAttribute('data-font', p.font||'inter'); html.setAttribute('data-accent', p.accent||'teal');
       var s = html.style, scale=(+p.fontScale||100);
-      s.setProperty('--inema-font-scale',(scale/100).toString()); s.setProperty('font-size',scale+'%');
+      s.setProperty('--ARCKHÉ-font-scale',(scale/100).toString()); s.setProperty('font-size',scale+'%');
       s.setProperty('--measure',(+p.lineWidth||68)+'ch'); s.setProperty('--lh-body',(+p.leading||1.7).toString());
     } catch (err) { try { document.documentElement.classList.add('dark'); document.documentElement.style.colorScheme='dark'; } catch(e){} }
   })();
@@ -36,7 +36,7 @@
   </script>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
 <link href="../../../assets/learn.css" rel="stylesheet"/>
-<script data-inema-manifest="" type="application/json">
+<script data-ARCKHÉ-manifest="" type="application/json">
 {
   "course": "harness",
   "tracks": [
@@ -128,8 +128,8 @@
     .dark .divide-dark-600 > :not([hidden]) ~ :not([hidden]) { border-color: #374151; }
     html:not(.dark) svg[role="img"] { filter: saturate(0.82) brightness(0.96); }
   </style>
-<link href="https://inematds.github.io/hardnessai/curso/trilha5/modulo-5-2.html" hreflang="pt-BR" rel="alternate"/><link href="https://inematds.github.io/hardnessai/en/curso/trilha5/modulo-5-2.html" hreflang="en" rel="alternate"/><link href="https://inematds.github.io/hardnessai/es/curso/trilha5/modulo-5-2.html" hreflang="es" rel="alternate"/></head>
-<body class="bg-dark-900 text-neutral-100 min-h-screen"><div class="inema-lang" style="position:fixed;right:14px;bottom:14px;z-index:9999;display:flex;gap:2px;padding:4px;border-radius:10px;background:rgba(12,12,16,.82);border:1px solid rgba(226,162,59,.45);font:600 12px/1 Sora,Inter,system-ui,sans-serif;backdrop-filter:blur(8px)" translate="no"><a href="../../../curso/trilha5/modulo-5-2.html" hreflang="pt-BR" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">PT</a><a href="modulo-5-2.html" hreflang="en" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#1a1206;background:#E2A23B">EN</a><a href="../../../es/curso/trilha5/modulo-5-2.html" hreflang="es" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">ES</a></div>
+<link href="https://linnoff88-dev.github.io/ hreflang="pt-BR" rel="alternate"/><link href="https://linnoff88-dev.github.io/ hreflang="en" rel="alternate"/><link href="https://linnoff88-dev.github.io/ hreflang="es" rel="alternate"/></head>
+<body class="bg-dark-900 text-neutral-100 min-h-screen"><div class="ARCKHÉ-lang" style="position:fixed;right:14px;bottom:14px;z-index:9999;display:flex;gap:2px;padding:4px;border-radius:10px;background:rgba(12,12,16,.82);border:1px solid rgba(226,162,59,.45);font:600 12px/1 Sora,Inter,system-ui,sans-serif;backdrop-filter:blur(8px)" translate="no"><a href="../../../curso/trilha5/modulo-5-2.html" hreflang="pt-BR" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">PT</a><a href="modulo-5-2.html" hreflang="en" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#1a1206;background:#E2A23B">EN</a><a href="../../../es/curso/trilha5/modulo-5-2.html" hreflang="es" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">ES</a></div>
 <a class="sr-only focus:not-sr-only focus:absolute focus:z-50 focus:top-2 focus:left-2 focus:px-4 focus:py-2 focus:bg-dark-800 focus:text-teal-400 focus:rounded-lg" href="#conteudo">Skip to content</a>
 <nav class="sticky top-0 z-50 bg-dark-900/95 backdrop-blur-sm border-b border-dark-600">
 <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -137,7 +137,7 @@
 <div class="flex items-center space-x-4">
 <a class="flex items-center space-x-2 text-yellow-400 hover:text-yellow-300" href="../../index.html"><span class="text-2xl">🏎️</span><span class="font-bold text-lg hidden sm:inline">HARNESS</span></a>
 <span class="text-neutral-600">|</span>
-<a class="text-sky-400 hover:text-sky-300 text-sm font-medium" href="https://inema.club" target="_blank">INEMA.CLUB</a>
+<a class="text-sky-400 hover:text-sky-300 text-sm font-medium" href="https://ARCKHÉ AI" target="_blank">ARCKHÉ AI</a>
 </div>
 <div class="flex items-center space-x-1 sm:space-x-2">
 <a class="px-3 py-1.5 rounded-lg text-sm font-semibold text-neutral-400 hover:text-emerald-400 hover:bg-emerald-500/10 transition-colors" href="../trilha1/index.html"><span class="sm:hidden">T1</span><span class="hidden sm:inline">Harness</span></a>
@@ -145,7 +145,7 @@
 <a class="px-3 py-1.5 rounded-lg text-sm font-semibold text-neutral-400 hover:text-purple-400 hover:bg-purple-500/10 transition-colors" href="../trilha3/index.html"><span class="sm:hidden">T3</span><span class="hidden sm:inline">Skills</span></a>
 <a class="px-3 py-1.5 rounded-lg text-sm font-semibold text-neutral-400 hover:text-amber-400 hover:bg-amber-500/10 transition-colors" href="../trilha4/index.html"><span class="sm:hidden">T4</span><span class="hidden sm:inline">Advanced</span></a>
 <a class="px-3 py-1.5 rounded-lg text-sm font-semibold text-teal-400 bg-teal-500/10" href="index.html"><span class="sm:hidden">T5</span><span class="hidden sm:inline">Solutions</span></a>
-<button class="hidden sm:inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg text-sm text-neutral-300 hover:text-neutral-100 hover:bg-dark-700 transition-colors ml-1" data-inema-journey-open="" type="button"><span aria-hidden="true">◷</span><span>My journey</span><span aria-hidden="true" class="inema-journey-badge hidden"></span></button>
+<button class="hidden sm:inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg text-sm text-neutral-300 hover:text-neutral-100 hover:bg-dark-700 transition-colors ml-1" data-ARCKHÉ-journey-open="" type="button"><span aria-hidden="true">◷</span><span>My journey</span><span aria-hidden="true" class="ARCKHÉ-journey-badge hidden"></span></button>
 <button aria-label="Switch theme" class="p-2 rounded-lg bg-dark-700 hover:bg-dark-600 transition-colors ml-1" id="theme-toggle">
 <svg class="hidden w-5 h-5 text-neutral-300" fill="currentColor" id="theme-toggle-dark-icon" viewbox="0 0 20 20"><path d="M17.293 13.293A8 8 0 016.707 2.707a8.001 8.001 0 1010.586 10.586z"></path></svg>
 <svg class="hidden w-5 h-5 text-neutral-300" fill="currentColor" id="theme-toggle-light-icon" viewbox="0 0 20 20"><path clip-rule="evenodd" d="M10 2a1 1 0 011 1v1a1 1 0 11-2 0V3a1 1 0 011-1zm4 8a4 4 0 11-8 0 4 4 0 018 0zm-.464 4.95l.707.707a1 1 0 001.414-1.414l-.707-.707a1 1 0 00-1.414 1.414zm2.12-10.607a1 1 0 010 1.414l-.706.707a1 1 0 11-1.414-1.414l.707-.707a1 1 0 011.414 0zM17 11a1 1 0 100-2h-1a1 1 0 100 2h1zm-7 4a1 1 0 011 1v1a1 1 0 11-2 0v-1a1 1 0 011-1zM5.05 6.464A1 1 0 106.465 5.05l-.708-.707a1 1 0 00-1.414 1.414l.707.707zm1.414 8.486l-.707.707a1 1 0 01-1.414-1.414l.707-.707a1 1 0 011.414 1.414zM4 11a1 1 0 100-2H3a1 1 0 000 2h1z" fill-rule="evenodd"></path></svg>
@@ -173,28 +173,28 @@
 <div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600"><div class="text-xl font-bold text-teal-400">Practical</div><div class="text-xs text-neutral-400">Level</div></div>
 </div>
 <div class="mt-6 max-w-2xl">
-<div aria-label="Module 5.2 progress" aria-valuemax="100" aria-valuemin="0" class="inema-meter flex items-center gap-3" data-inema-meter="modulo:5-2" role="progressbar">
+<div aria-label="Module 5.2 progress" aria-valuemax="100" aria-valuemin="0" class="ARCKHÉ-meter flex items-center gap-3" data-ARCKHÉ-meter="modulo:5-2" role="progressbar">
 <span class="text-sm text-neutral-400">Progress:</span>
-<span class="inema-meter-pct text-teal-400 font-bold text-sm">0%</span>
-<span class="inema-meter-count text-xs text-neutral-500">0 of 6</span>
+<span class="ARCKHÉ-meter-pct text-teal-400 font-bold text-sm">0%</span>
+<span class="ARCKHÉ-meter-count text-xs text-neutral-500">0 of 6</span>
 </div>
 </div>
 </div>
 </header>
 <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
 <div class="lg:grid lg:grid-cols-[230px_1fr] lg:gap-10">
-<nav aria-label="Page index" class="hidden lg:block sticky top-24 self-start" data-inema-toc="">
-<p class="text-sm text-neutral-400 mb-3">Section <span class="inema-toc-pos">1</span> of <span class="inema-toc-total">6</span></p>
+<nav aria-label="Page index" class="hidden lg:block sticky top-24 self-start" data-ARCKHÉ-toc="">
+<p class="text-sm text-neutral-400 mb-3">Section <span class="ARCKHÉ-toc-pos">1</span> of <span class="ARCKHÉ-toc-total">6</span></p>
 <ul class="space-y-1 text-sm">
-<li><a class="inema-toc-link block px-3 py-1.5 rounded-lg text-neutral-400 hover:text-teal-400 hover:bg-teal-500/10" href="#topico-1">1. The grill-me skill (text)</a></li>
-<li><a class="inema-toc-link block px-3 py-1.5 rounded-lg text-neutral-400 hover:text-teal-400 hover:bg-teal-500/10" href="#topico-2">2. The prompt with 10 decisions</a></li>
-<li><a class="inema-toc-link block px-3 py-1.5 rounded-lg text-neutral-400 hover:text-teal-400 hover:bg-teal-500/10" href="#topico-3">3. "Interview me until 98%"</a></li>
-<li><a class="inema-toc-link block px-3 py-1.5 rounded-lg text-neutral-400 hover:text-teal-400 hover:bg-teal-500/10" href="#topico-4">4. When to use it</a></li>
-<li><a class="inema-toc-link block px-3 py-1.5 rounded-lg text-neutral-400 hover:text-teal-400 hover:bg-teal-500/10" href="#topico-5">5. Adapt it to your project</a></li>
-<li><a class="inema-toc-link block px-3 py-1.5 rounded-lg text-neutral-400 hover:text-teal-400 hover:bg-teal-500/10" href="#topico-6">6. Common Mistakes</a></li>
+<li><a class="ARCKHÉ-toc-link block px-3 py-1.5 rounded-lg text-neutral-400 hover:text-teal-400 hover:bg-teal-500/10" href="#topico-1">1. The grill-me skill (text)</a></li>
+<li><a class="ARCKHÉ-toc-link block px-3 py-1.5 rounded-lg text-neutral-400 hover:text-teal-400 hover:bg-teal-500/10" href="#topico-2">2. The prompt with 10 decisions</a></li>
+<li><a class="ARCKHÉ-toc-link block px-3 py-1.5 rounded-lg text-neutral-400 hover:text-teal-400 hover:bg-teal-500/10" href="#topico-3">3. "Interview me until 98%"</a></li>
+<li><a class="ARCKHÉ-toc-link block px-3 py-1.5 rounded-lg text-neutral-400 hover:text-teal-400 hover:bg-teal-500/10" href="#topico-4">4. When to use it</a></li>
+<li><a class="ARCKHÉ-toc-link block px-3 py-1.5 rounded-lg text-neutral-400 hover:text-teal-400 hover:bg-teal-500/10" href="#topico-5">5. Adapt it to your project</a></li>
+<li><a class="ARCKHÉ-toc-link block px-3 py-1.5 rounded-lg text-neutral-400 hover:text-teal-400 hover:bg-teal-500/10" href="#topico-6">6. Common Mistakes</a></li>
 </ul>
 </nav>
-<main class="inema-prose min-w-0" id="conteudo">
+<main class="ARCKHÉ-prose min-w-0" id="conteudo">
 <!-- GLOSSÁRIO VIVO -->
 <div class="bg-dark-800 border border-teal-500/30 rounded-xl p-6 mb-12">
 <h2 class="text-lg font-bold text-teal-400 mb-2 flex items-center"><span class="mr-2">📖</span> Living glossary (read first — come back whenever you need to)</h2>
@@ -209,16 +209,16 @@
 </div>
 </div>
 <!-- TÓPICO 1 -->
-<section class="mb-16" data-inema-topic="modulo-5-2#topico-1" id="topico-1">
+<section class="mb-16" data-ARCKHÉ-topic="modulo-5-2#topico-1" id="topico-1">
 <div class="flex items-center justify-between gap-4 mb-6">
 <div class="flex items-center space-x-4"><span class="flex items-center justify-center w-12 h-12 rounded-full bg-teal-500/20 text-teal-400 font-bold text-xl flex-shrink-0">1</span><h2 class="text-2xl font-bold">🔥 The grill-me skill (text)</h2></div>
-<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm flex-shrink-0" data-inema-doubt-toggle="" title="Mark this topic as a question" type="button"><span aria-hidden="true">?</span><span class="hidden sm:inline">I have a question</span></button>
+<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm flex-shrink-0" data-ARCKHÉ-doubt-toggle="" title="Mark this topic as a question" type="button"><span aria-hidden="true">?</span><span class="hidden sm:inline">I have a question</span></button>
 </div>
 <div class="bg-primary/10 border border-primary/30 rounded-xl p-5 mb-6">
 <p class="text-neutral-200"><strong class="text-primary">🧠 Imagine it this way:</strong> before building a house, a good architect doesn’t say “okay, I’ll get started.” They <em>asks too many questions</em>: how many bedrooms? Morning or afternoon sun? Budget? Each answer prevents a wall from going in the wrong place. Grill-me turns the AI into that fussy architect—and that’s why it works.</p>
 </div>
-<p class="text-neutral-300 mb-4 leading-relaxed" data-inema-block="m5-2-t1-p1">A <span class="termo" title="A short skill that turns AI into an adversarial interviewer until you reach shared understanding.">grill-me</span> is, in Matt Pocock’s words, <em>"unreasonably effective"</em> (effective to a point that seems unfair) — and the secret is that it <strong class="text-teal-400">tiny</strong>: fits in 4-5 sentences. It doesn’t teach the AI to code; it only changes the <em>stance</em> Instead of AI taking your vague request and coding based on assumptions, it becomes an interviewer <span class="termo" title="A good kind of contrarian: pulls at the thread of assumptions and points out gaps.">adversarial</span> that asks questions, raises ideas you hadn’t considered, and solves the <span class="termo" title="The project’s decision tree, branch by branch.">design tree dependencies</span> one at a time.</p>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m5-2-t1-p2">The detail that makes the skill shine is in the final instructions: <strong>one question at a time</strong> (not a 20-item questionnaire that paralyzes you), <strong>with the recommended answer already included</strong> (you only confirm or correct—much faster) and <strong>if the question can be answered by looking at the codebase, the AI looks at the codebase</strong> instead of asking you. This last point is what separates grill-me from a chatty chatbot: it only spends the <em>your</em> time on what really requires your mind. Below is the REAL skill text (frame 31 of the video)—copy and paste:</p>
+<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHÉ-block="m5-2-t1-p1">A <span class="termo" title="A short skill that turns AI into an adversarial interviewer until you reach shared understanding.">grill-me</span> is, in Matt Pocock’s words, <em>"unreasonably effective"</em> (effective to a point that seems unfair) — and the secret is that it <strong class="text-teal-400">tiny</strong>: fits in 4-5 sentences. It doesn’t teach the AI to code; it only changes the <em>stance</em> Instead of AI taking your vague request and coding based on assumptions, it becomes an interviewer <span class="termo" title="A good kind of contrarian: pulls at the thread of assumptions and points out gaps.">adversarial</span> that asks questions, raises ideas you hadn’t considered, and solves the <span class="termo" title="The project’s decision tree, branch by branch.">design tree dependencies</span> one at a time.</p>
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m5-2-t1-p2">The detail that makes the skill shine is in the final instructions: <strong>one question at a time</strong> (not a 20-item questionnaire that paralyzes you), <strong>with the recommended answer already included</strong> (you only confirm or correct—much faster) and <strong>if the question can be answered by looking at the codebase, the AI looks at the codebase</strong> instead of asking you. This last point is what separates grill-me from a chatty chatbot: it only spends the <em>your</em> time on what really requires your mind. Below is the REAL skill text (frame 31 of the video)—copy and paste:</p>
 <div class="copybox bg-dark-900 border border-teal-500/30 rounded-xl overflow-hidden mb-6">
 <div class="flex items-center justify-between px-4 py-2 bg-dark-800 border-b border-dark-600">
 <span class="text-xs text-teal-400 font-mono">grill-me.md</span>
@@ -265,20 +265,20 @@ by exploring the codebase, explore the codebase instead.</pre>
 <p class="text-sm text-neutral-300 mt-3">When AI dumps 15 questions at once, you answer on autopilot and the important decisions get lost in the middle. One question at a time forces <em>focus</em>: every answer you give updates the context and refines the next question. It’s a dialogue, not a form. Add “give your recommended answer” and you go from writing answers to reviewing them—much less effort per decision.</p>
 </details>
 <div class="flex justify-start mt-6">
-<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-teal-500/20 border border-teal-500/30 text-teal-400 hover:bg-teal-500/30 transition-colors" data-inema-read-toggle="" type="button"><span aria-hidden="true" class="inema-read-icon">○</span><span class="inema-read-label">Mark as read</span></button>
+<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-teal-500/20 border border-teal-500/30 text-teal-400 hover:bg-teal-500/30 transition-colors" data-ARCKHÉ-read-toggle="" type="button"><span aria-hidden="true" class="ARCKHÉ-read-icon">○</span><span class="ARCKHÉ-read-label">Mark as read</span></button>
 </div>
 </section>
 <!-- TÓPICO 2 -->
-<section class="mb-16" data-inema-topic="modulo-5-2#topico-2" id="topico-2">
+<section class="mb-16" data-ARCKHÉ-topic="modulo-5-2#topico-2" id="topico-2">
 <div class="flex items-center justify-between gap-4 mb-6">
 <div class="flex items-center space-x-4"><span class="flex items-center justify-center w-12 h-12 rounded-full bg-teal-500/20 text-teal-400 font-bold text-xl flex-shrink-0">2</span><h2 class="text-2xl font-bold">🔟 The 10-decisions prompt</h2></div>
-<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm flex-shrink-0" data-inema-doubt-toggle="" title="Mark this topic as a question" type="button"><span aria-hidden="true">?</span><span class="hidden sm:inline">I have a question</span></button>
+<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm flex-shrink-0" data-ARCKHÉ-doubt-toggle="" title="Mark this topic as a question" type="button"><span aria-hidden="true">?</span><span class="hidden sm:inline">I have a question</span></button>
 </div>
 <div class="bg-primary/10 border border-primary/30 rounded-xl p-5 mb-6">
 <p class="text-neutral-200"><strong class="text-primary">🧠 Imagine it this way:</strong> you’re going on a road trip across the country. There are a thousand decisions (which gas station, which snack), but only about 10 can change the whole trip: route, car, dates, who’s going with you. Picking the wrong diner costs 5 minutes; taking the wrong route costs the day. David's prompt makes AI list the "routes" before letting you hit the road.</p>
 </div>
-<p class="text-neutral-300 mb-4 leading-relaxed" data-inema-block="m5-2-t2-p1">While grill-me is a <em>saved skill</em>, the favorite prompt of <strong class="text-teal-400">David Ondrej</strong> is an instruction it pastes directly. The structure has three moves in a single sentence: (1) <strong>"describe my vision"</strong> — makes the AI tell you, in its own words, what it understood you want (so you can catch misunderstandings early); (2) <strong>"list the 10 most consequential decisions"</strong> — of <span class="termo" title="How the system is structured internally.">software design / architecture</span> and of <span class="termo" title="What the product does and who it's for.">product</span> — that will shape the project; and (3) <strong>"interview me until you understand 98%"</strong>.</p>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m5-2-t2-p2">The number "10" isn't magic — it's a <strong>attention budget</strong>. It forces the AI to <em>prioritize</em>: separate the choices that shape everything (a <span class="termo" title="A choice that shapes the entire project and is costly to undo.">consequential decision</span>, such as “monolith or microservices,” “which database,” “custom or third-party auth”), from reversible and inexpensive ones (the color of a button). Without this ceiling, the AI either lists 3 obvious things or dumps 50 trivial items. Asking for exactly the 10 most consequential ones is what makes for a conversation worth your time. Copy the prompt:</p>
+<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHÉ-block="m5-2-t2-p1">While grill-me is a <em>saved skill</em>, the favorite prompt of <strong class="text-teal-400">David Ondrej</strong> is an instruction it pastes directly. The structure has three moves in a single sentence: (1) <strong>"describe my vision"</strong> — makes the AI tell you, in its own words, what it understood you want (so you can catch misunderstandings early); (2) <strong>"list the 10 most consequential decisions"</strong> — of <span class="termo" title="How the system is structured internally.">software design / architecture</span> and of <span class="termo" title="What the product does and who it's for.">product</span> — that will shape the project; and (3) <strong>"interview me until you understand 98%"</strong>.</p>
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m5-2-t2-p2">The number "10" isn't magic — it's a <strong>attention budget</strong>. It forces the AI to <em>prioritize</em>: separate the choices that shape everything (a <span class="termo" title="A choice that shapes the entire project and is costly to undo.">consequential decision</span>, such as “monolith or microservices,” “which database,” “custom or third-party auth”), from reversible and inexpensive ones (the color of a button). Without this ceiling, the AI either lists 3 obvious things or dumps 50 trivial items. Asking for exactly the 10 most consequential ones is what makes for a conversation worth your time. Copy the prompt:</p>
 <div class="copybox bg-dark-900 border border-teal-500/30 rounded-xl overflow-hidden mb-6">
 <div class="flex items-center justify-between px-4 py-2 bg-dark-800 border-b border-dark-600">
 <span class="text-xs text-teal-400 font-mono">prompt-10-decisoes.txt</span>
@@ -324,20 +324,20 @@ explore the codebase instead of asking me.</pre>
 <p class="text-sm text-neutral-300"><strong class="text-teal-400">In one sentence:</strong> "describe the vision → list the 10 most consequential decisions → interview me until 98%" makes the AI prioritize before coding.</p>
 </div>
 <div class="flex justify-start mt-6">
-<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-teal-500/20 border border-teal-500/30 text-teal-400 hover:bg-teal-500/30 transition-colors" data-inema-read-toggle="" type="button"><span aria-hidden="true" class="inema-read-icon">○</span><span class="inema-read-label">Mark as read</span></button>
+<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-teal-500/20 border border-teal-500/30 text-teal-400 hover:bg-teal-500/30 transition-colors" data-ARCKHÉ-read-toggle="" type="button"><span aria-hidden="true" class="ARCKHÉ-read-icon">○</span><span class="ARCKHÉ-read-label">Mark as read</span></button>
 </div>
 </section>
 <!-- TÓPICO 3 -->
-<section class="mb-16" data-inema-topic="modulo-5-2#topico-3" id="topico-3">
+<section class="mb-16" data-ARCKHÉ-topic="modulo-5-2#topico-3" id="topico-3">
 <div class="flex items-center justify-between gap-4 mb-6">
 <div class="flex items-center space-x-4"><span class="flex items-center justify-center w-12 h-12 rounded-full bg-teal-500/20 text-teal-400 font-bold text-xl flex-shrink-0">3</span><h2 class="text-2xl font-bold">🎯 "Interview me until 98%"</h2></div>
-<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm flex-shrink-0" data-inema-doubt-toggle="" title="Mark this topic as a question" type="button"><span aria-hidden="true">?</span><span class="hidden sm:inline">I have a question</span></button>
+<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm flex-shrink-0" data-ARCKHÉ-doubt-toggle="" title="Mark this topic as a question" type="button"><span aria-hidden="true">?</span><span class="hidden sm:inline">I have a question</span></button>
 </div>
 <div class="bg-primary/10 border border-primary/30 rounded-xl p-5 mb-6">
 <p class="text-neutral-200"><strong class="text-primary">🧠 Imagine it this way:</strong> "I understand 100%" doesn't exist—there's always a detail that only shows up while coding. But "I understand 60%" is a recipe for rework. 98% is the sweet spot: aligned enough to get started, without turning it into an endless meeting in pursuit of perfection.</p>
 </div>
-<p class="text-neutral-300 mb-4 leading-relaxed" data-inema-block="m5-2-t3-p1">The “98%” is a <strong>stop number</strong> clever. It solves the opposite problem of a loose grill-me: without a target, the interview either ends too soon (the AI thinks it understands and disappears around 50%) or never ends (asking trivial details until the end of the world). By asking for "up to 98%", you tell the AI: <em>keep questioning me as long as consequential decisions remain open; stop when only details that can be resolved during implementation remain</em>. It’s the practical translation of the <span class="termo" title="The point at which you and the AI have the same picture of the project.">shared understanding</span> by Pocock.</p>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m5-2-t3-p2">Why not 100%? Because the last 2% only show up when you’re working with the code—trying to nail them down in the interview is a waste. And why is this prior alignment so valuable? Because it’s <strong>here</strong>, in the cheap conversation, where you "work out the weirdness before implementing" (<em>flush out weirdness before we implement</em>, in Pocock’s words). A misunderstanding caught in the interview costs one sentence; the same misunderstanding caught after 2 hours of coding costs those 2 hours—plus your patience. <strong>Common mistake:</strong> treating the interview as a formality and answering "whatever" to everything — then the 98% is false, and the rework comes back.</p>
+<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHÉ-block="m5-2-t3-p1">The “98%” is a <strong>stop number</strong> clever. It solves the opposite problem of a loose grill-me: without a target, the interview either ends too soon (the AI thinks it understands and disappears around 50%) or never ends (asking trivial details until the end of the world). By asking for "up to 98%", you tell the AI: <em>keep questioning me as long as consequential decisions remain open; stop when only details that can be resolved during implementation remain</em>. It’s the practical translation of the <span class="termo" title="The point at which you and the AI have the same picture of the project.">shared understanding</span> by Pocock.</p>
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m5-2-t3-p2">Why not 100%? Because the last 2% only show up when you’re working with the code—trying to nail them down in the interview is a waste. And why is this prior alignment so valuable? Because it’s <strong>here</strong>, in the cheap conversation, where you "work out the weirdness before implementing" (<em>flush out weirdness before we implement</em>, in Pocock’s words). A misunderstanding caught in the interview costs one sentence; the same misunderstanding caught after 2 hours of coding costs those 2 hours—plus your patience. <strong>Common mistake:</strong> treating the interview as a formality and answering "whatever" to everything — then the 98% is false, and the rework comes back.</p>
 <div class="rounded-2xl border border-teal-500/30 bg-dark-900/40 p-3 sm:p-4 mb-6 overflow-hidden">
 <svg aria-label="An understanding bar: zero means coding in the dark, 60 percent means rework, 98 percent is the sweet spot to start, 100 percent is wasted time" class="w-full h-auto" role="img" viewbox="0 0 1000 200">
 <defs>
@@ -364,29 +364,29 @@ explore the codebase instead of asking me.</pre>
 </div>
 <p class="text-neutral-300 text-sm mt-3">In 3 questions, three consequential decisions were locked in— <em>before</em> a line of code. The AI gets to 98% and only then proposes the plan. Without grill-me, it would have guessed “multi-user + Postgres database + auth,” and you’d discover the overkill only during review.</p>
 </div>
-<div class="inema-check mb-6 bg-dark-800 border border-dark-600 rounded-xl p-6" data-inema-check="modulo-5-2#q1">
+<div class="ARCKHÉ-check mb-6 bg-dark-800 border border-dark-600 rounded-xl p-6" data-ARCKHÉ-check="modulo-5-2#q1">
 <p class="font-medium mb-4">Quick recall: why does the prompt ask for "98%" and not "100%"?</p>
-<div class="inema-check-options space-y-2">
-<button class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm" data-inema-check-option="0" type="button">Because AI can never reach 100%.</button>
-<button class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm" data-inema-check-option="1" type="button">Because the final 2% only show up during implementation—hunting for them in the interview is a waste.</button>
-<button class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm" data-inema-check-option="2" type="button">Because 98% is the skill’s token limit.</button>
+<div class="ARCKHÉ-check-options space-y-2">
+<button class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm" data-ARCKHÉ-check-option="0" type="button">Because AI can never reach 100%.</button>
+<button class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm" data-ARCKHÉ-check-option="1" type="button">Because the final 2% only show up during implementation—hunting for them in the interview is a waste.</button>
+<button class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm" data-ARCKHÉ-check-option="2" type="button">Because 98% is the skill’s token limit.</button>
 </div>
-<div aria-live="polite" class="mt-4 text-sm" data-inema-check-feedback="" role="status"></div>
+<div aria-live="polite" class="mt-4 text-sm" data-ARCKHÉ-check-feedback="" role="status"></div>
 </div>
 <div class="bg-dark-800/60 border-l-4 border-teal-500 rounded-r-lg p-4 mb-6"><p class="text-sm text-neutral-300"><strong class="text-teal-400">In one sentence:</strong> 98% means “aligned enough to start” — the final 2% gets worked out hands-on in the code.</p></div>
 <div class="flex justify-start mt-6">
-<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-teal-500/20 border border-teal-500/30 text-teal-400 hover:bg-teal-500/30 transition-colors" data-inema-read-toggle="" type="button"><span aria-hidden="true" class="inema-read-icon">○</span><span class="inema-read-label">Mark as read</span></button>
+<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-teal-500/20 border border-teal-500/30 text-teal-400 hover:bg-teal-500/30 transition-colors" data-ARCKHÉ-read-toggle="" type="button"><span aria-hidden="true" class="ARCKHÉ-read-icon">○</span><span class="ARCKHÉ-read-label">Mark as read</span></button>
 </div>
 </section>
 <!-- TÓPICO 4 -->
-<section class="mb-16" data-inema-topic="modulo-5-2#topico-4" id="topico-4">
+<section class="mb-16" data-ARCKHÉ-topic="modulo-5-2#topico-4" id="topico-4">
 <div class="flex items-center justify-between gap-4 mb-6">
 <div class="flex items-center space-x-4"><span class="flex items-center justify-center w-12 h-12 rounded-full bg-teal-500/20 text-teal-400 font-bold text-xl flex-shrink-0">4</span><h2 class="text-2xl font-bold">⏱️ When to use</h2></div>
-<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm flex-shrink-0" data-inema-doubt-toggle="" title="Mark this topic as a question" type="button"><span aria-hidden="true">?</span><span class="hidden sm:inline">I have a question</span></button>
+<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm flex-shrink-0" data-ARCKHÉ-doubt-toggle="" title="Mark this topic as a question" type="button"><span aria-hidden="true">?</span><span class="hidden sm:inline">I have a question</span></button>
 </div>
 <div class="bg-primary/10 border border-primary/30 rounded-xl p-5 mb-6"><p class="text-neutral-200"><strong class="text-primary">🧠 Imagine it this way:</strong> you don’t call the architect to change a light bulb. But to build a house? Always. Grill-me is the architect: use it when the task is new, ambiguous, or easy to get wrong — not for a one-line change.</p></div>
-<p class="text-neutral-300 mb-4 leading-relaxed" data-inema-block="m5-2-t4-p1">Pocock positions grill-me as <strong>replacement for the <span class="termo" title="A Claude Code mode that only plans before executing.">plan mode</span></strong>: instead of the agent spitting out a plan for you to approve blindly, it interviews you first. Its phrase sums up the trigger: <em>"here's my idea, interview me, let's reach shared understanding, flush out weirdness before we implement."</em> In other words: always use it whenever there’s a <strong>ambiguous idea</strong> to resolve before execution.</p>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m5-2-t4-p2">In practice, it’s worth it when: the feature is <strong>new</strong> (there’s no established pattern in the codebase), there’s <strong>architecture or product decisions</strong> in play, the cost of getting it wrong is <strong>high</strong> (redoing it hurts), or you feel that your own idea is still <strong>nebula</strong>. It doesn’t apply to small, obvious tasks (“rename this variable,” “fix this typo”)—there, the interview just adds friction. <strong>Common mistake:</strong> using grill-me on everything, including trivial things, and getting annoyed with the AI for “asking too many questions” — the problem isn’t the skill, it’s the wrong context for using it.</p>
+<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHÉ-block="m5-2-t4-p1">Pocock positions grill-me as <strong>replacement for the <span class="termo" title="A Claude Code mode that only plans before executing.">plan mode</span></strong>: instead of the agent spitting out a plan for you to approve blindly, it interviews you first. Its phrase sums up the trigger: <em>"here's my idea, interview me, let's reach shared understanding, flush out weirdness before we implement."</em> In other words: always use it whenever there’s a <strong>ambiguous idea</strong> to resolve before execution.</p>
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m5-2-t4-p2">In practice, it’s worth it when: the feature is <strong>new</strong> (there’s no established pattern in the codebase), there’s <strong>architecture or product decisions</strong> in play, the cost of getting it wrong is <strong>high</strong> (redoing it hurts), or you feel that your own idea is still <strong>nebula</strong>. It doesn’t apply to small, obvious tasks (“rename this variable,” “fix this typo”)—there, the interview just adds friction. <strong>Common mistake:</strong> using grill-me on everything, including trivial things, and getting annoyed with the AI for “asking too many questions” — the problem isn’t the skill, it’s the wrong context for using it.</p>
 <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-6">
 <div class="bg-teal-900/20 rounded-xl border border-teal-500/30 p-6"><h4 class="font-bold text-teal-400 mb-4">✓ Use grill-me when…</h4><ul class="space-y-2 text-neutral-300 text-sm"><li>• New feature, with no pattern in the codebase.</li><li>• Architecture/product decisions are at stake.</li><li>• The cost of getting it wrong is high (redoing it hurts).</li><li>• Your own idea is still unclear.</li></ul></div>
 <div class="bg-red-900/20 rounded-xl border border-red-500/30 p-6"><h4 class="font-bold text-red-400 mb-4">✗ Skip grill-me when…</h4><ul class="space-y-2 text-neutral-300 text-sm"><li>• It’s a typo, rename, or one-line tweak.</li><li>• There’s already a clear pattern to follow.</li><li>• The task is mechanical and reversible.</li><li>• You just want a quick draft to throw away.</li></ul></div>
@@ -415,18 +415,18 @@ explore the codebase instead of asking me.</pre>
 </div>
 <div class="bg-dark-800/60 border-l-4 border-teal-500 rounded-r-lg p-4 mb-6"><p class="text-sm text-neutral-300"><strong class="text-teal-400">In one sentence:</strong> use grill-me as a substitute for plan mode for anything new, ambiguous, or costly to get wrong—not for trivial tasks.</p></div>
 <div class="flex justify-start mt-6">
-<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-teal-500/20 border border-teal-500/30 text-teal-400 hover:bg-teal-500/30 transition-colors" data-inema-read-toggle="" type="button"><span aria-hidden="true" class="inema-read-icon">○</span><span class="inema-read-label">Mark as read</span></button>
+<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-teal-500/20 border border-teal-500/30 text-teal-400 hover:bg-teal-500/30 transition-colors" data-ARCKHÉ-read-toggle="" type="button"><span aria-hidden="true" class="ARCKHÉ-read-icon">○</span><span class="ARCKHÉ-read-label">Mark as read</span></button>
 </div>
 </section>
 <!-- TÓPICO 5 -->
-<section class="mb-16" data-inema-topic="modulo-5-2#topico-5" id="topico-5">
+<section class="mb-16" data-ARCKHÉ-topic="modulo-5-2#topico-5" id="topico-5">
 <div class="flex items-center justify-between gap-4 mb-6">
 <div class="flex items-center space-x-4"><span class="flex items-center justify-center w-12 h-12 rounded-full bg-teal-500/20 text-teal-400 font-bold text-xl flex-shrink-0">5</span><h2 class="text-2xl font-bold">🛠️ Adapt it to your project</h2></div>
-<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm flex-shrink-0" data-inema-doubt-toggle="" title="Mark this topic as a question" type="button"><span aria-hidden="true">?</span><span class="hidden sm:inline">I have a question</span></button>
+<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm flex-shrink-0" data-ARCKHÉ-doubt-toggle="" title="Mark this topic as a question" type="button"><span aria-hidden="true">?</span><span class="hidden sm:inline">I have a question</span></button>
 </div>
 <div class="bg-primary/10 border border-primary/30 rounded-xl p-5 mb-6"><p class="text-neutral-200"><strong class="text-primary">🧠 Imagine it this way:</strong> the grill-me is a base cake recipe. It works as is, but gets better when you adjust it to your oven: change the number of decisions, the project focus, the tone. The structure stays; you calibrate the ingredients.</p></div>
-<p class="text-neutral-300 mb-4 leading-relaxed" data-inema-block="m5-2-t5-p1">Pocock insists that skills are for <strong>adapt</strong>, not worship it. grill-me and the 10-decisions prompt are starting points; the real gains come from calibrating them to your <em>your</em> context. Three levers: (1) <strong>the number</strong> — "10 decisions" might be 5 for a bug fix or 15 for a greenfield product; (2) <strong>the focus</strong> — ask that decisions prioritize what matters to you (performance? accessibility? infrastructure cost?); (3) <strong>the codebase trigger</strong> — in an existing project, reinforce “explore the codebase before asking me” so it doesn't interrogate you about things already decided in the code.</p>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m5-2-t5-p2">Another powerful adaptation: save the grill-me as a <strong>named skill</strong> (e.g.: <code class="text-teal-400">/grill-me</code>) to invoke with a command, and keep the 10 decisions versioned as a <em>snippet</em> that you paste in when the project is large. And the point that connects to the next lesson: grill-me rarely works alone — it’s the <strong>first link</strong> a pipeline (grill-me → PRD → issues) that you’ll see in module 5.3. <strong>Common mistake:</strong> copy the English text and never translate or adapt it to your domain — the skill works much better when it speaks your project's language.</p>
+<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHÉ-block="m5-2-t5-p1">Pocock insists that skills are for <strong>adapt</strong>, not worship it. grill-me and the 10-decisions prompt are starting points; the real gains come from calibrating them to your <em>your</em> context. Three levers: (1) <strong>the number</strong> — "10 decisions" might be 5 for a bug fix or 15 for a greenfield product; (2) <strong>the focus</strong> — ask that decisions prioritize what matters to you (performance? accessibility? infrastructure cost?); (3) <strong>the codebase trigger</strong> — in an existing project, reinforce “explore the codebase before asking me” so it doesn't interrogate you about things already decided in the code.</p>
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m5-2-t5-p2">Another powerful adaptation: save the grill-me as a <strong>named skill</strong> (e.g.: <code class="text-teal-400">/grill-me</code>) to invoke with a command, and keep the 10 decisions versioned as a <em>snippet</em> that you paste in when the project is large. And the point that connects to the next lesson: grill-me rarely works alone — it’s the <strong>first link</strong> a pipeline (grill-me → PRD → issues) that you’ll see in module 5.3. <strong>Common mistake:</strong> copy the English text and never translate or adapt it to your domain — the skill works much better when it speaks your project's language.</p>
 <div class="copybox bg-dark-900 border border-teal-500/30 rounded-xl overflow-hidden mb-6">
 <div class="flex items-center justify-between px-4 py-2 bg-dark-800 border-b border-dark-600">
 <span class="text-xs text-teal-400 font-mono">grill-me-adaptada.md (example)</span>
@@ -445,18 +445,18 @@ perguntar. (N = 5 pra bug fix, 10 padrão, 15 pra projeto novo.)</pre>
 </div>
 <div class="bg-dark-800/60 border-l-4 border-teal-500 rounded-r-lg p-4 mb-6"><p class="text-sm text-neutral-300"><strong class="text-teal-400">In one sentence:</strong> keep the structure (describe → list → interview up to 98%) and calibrate the number, focus, and codebase trigger to your project.</p></div>
 <div class="flex justify-start mt-6">
-<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-teal-500/20 border border-teal-500/30 text-teal-400 hover:bg-teal-500/30 transition-colors" data-inema-read-toggle="" type="button"><span aria-hidden="true" class="inema-read-icon">○</span><span class="inema-read-label">Mark as read</span></button>
+<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-teal-500/20 border border-teal-500/30 text-teal-400 hover:bg-teal-500/30 transition-colors" data-ARCKHÉ-read-toggle="" type="button"><span aria-hidden="true" class="ARCKHÉ-read-icon">○</span><span class="ARCKHÉ-read-label">Mark as read</span></button>
 </div>
 </section>
 <!-- TÓPICO 6 -->
-<section class="mb-16" data-inema-topic="modulo-5-2#topico-6" id="topico-6">
+<section class="mb-16" data-ARCKHÉ-topic="modulo-5-2#topico-6" id="topico-6">
 <div class="flex items-center justify-between gap-4 mb-6">
 <div class="flex items-center space-x-4"><span class="flex items-center justify-center w-12 h-12 rounded-full bg-teal-500/20 text-teal-400 font-bold text-xl flex-shrink-0">6</span><h2 class="text-2xl font-bold">🚧 Common mistakes</h2></div>
-<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm flex-shrink-0" data-inema-doubt-toggle="" title="Mark this topic as a question" type="button"><span aria-hidden="true">?</span><span class="hidden sm:inline">I have a question</span></button>
+<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm flex-shrink-0" data-ARCKHÉ-doubt-toggle="" title="Mark this topic as a question" type="button"><span aria-hidden="true">?</span><span class="hidden sm:inline">I have a question</span></button>
 </div>
 <div class="bg-primary/10 border border-primary/30 rounded-xl p-5 mb-6"><p class="text-neutral-200"><strong class="text-primary">🧠 Imagine it this way:</strong> The world’s best architect is no help if you answer “whatever” to every question. grill-me only works if you play along—it amplifies your clarity; it doesn’t replace it.</p></div>
-<p class="text-neutral-300 mb-4 leading-relaxed" data-inema-block="m5-2-t6-p1">The grill-me fails in a few predictable ways. The first is <strong>inflate the skill</strong>: you "improve" the text by stuffing it with rules, it loses focus and the effect disappears. The second is <strong>answer automatically</strong> ("whatever", "could be") — then the 98% is false and the rework you wanted to avoid comes back. The third is <strong>skip the codebase trigger</strong>: without “explore the codebase instead of asking me,” the AI grills you about things that are already decided in the code, and you get tired for no reason.</p>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m5-2-t6-p2">The fourth is <strong>use in the wrong context</strong> (interviewing over a typo) — pure friction. And the fifth, more subtle: <strong>blindly accept the AI’s guess</strong>. The “recommended answers” are a great shortcut, but you own the product (remember Track 2) — if its guess goes against your vision, the point is to <em>fix</em>, not confirm. grill-me gives you a copilot that asks questions; you’re still the pilot. Use the checklist below before each interview:</p>
+<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHÉ-block="m5-2-t6-p1">The grill-me fails in a few predictable ways. The first is <strong>inflate the skill</strong>: you "improve" the text by stuffing it with rules, it loses focus and the effect disappears. The second is <strong>answer automatically</strong> ("whatever", "could be") — then the 98% is false and the rework you wanted to avoid comes back. The third is <strong>skip the codebase trigger</strong>: without “explore the codebase instead of asking me,” the AI grills you about things that are already decided in the code, and you get tired for no reason.</p>
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m5-2-t6-p2">The fourth is <strong>use in the wrong context</strong> (interviewing over a typo) — pure friction. And the fifth, more subtle: <strong>blindly accept the AI’s guess</strong>. The “recommended answers” are a great shortcut, but you own the product (remember Track 2) — if its guess goes against your vision, the point is to <em>fix</em>, not confirm. grill-me gives you a copilot that asks questions; you’re still the pilot. Use the checklist below before each interview:</p>
 <div class="rounded-2xl border border-teal-500/30 bg-dark-900/40 p-3 sm:p-4 mb-6 overflow-hidden">
 <svg aria-label="Five grill-me pitfalls block the way; getting past them all leads to genuine shared understanding" class="w-full h-auto" role="img" viewbox="0 0 1000 200">
 <defs>
@@ -493,18 +493,18 @@ perguntar. (N = 5 pra bug fix, 10 padrão, 15 pra projeto novo.)</pre>
 [ ] Vou responder DE VERDADE (nada de "tanto faz")?
 [ ] Lembro que o palpite da IA é sugestão — eu decido o produto?</pre>
 </div>
-<div class="inema-check mb-6 bg-dark-800 border border-dark-600 rounded-xl p-6" data-inema-check="modulo-5-2#q2">
+<div class="ARCKHÉ-check mb-6 bg-dark-800 border border-dark-600 rounded-xl p-6" data-ARCKHÉ-check="modulo-5-2#q2">
 <p class="font-medium mb-4">Quick recall: which of these is NOT a misuse of grill-me?</p>
-<div class="inema-check-options space-y-2">
-<button class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm" data-inema-check-option="0" type="button">Inflate the skill with 30 rules to "improve" it.</button>
-<button class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm" data-inema-check-option="1" type="button">Correct the AI's guess when it goes against your perspective.</button>
-<button class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm" data-inema-check-option="2" type="button">Answer “whatever” to every question.</button>
+<div class="ARCKHÉ-check-options space-y-2">
+<button class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm" data-ARCKHÉ-check-option="0" type="button">Inflate the skill with 30 rules to "improve" it.</button>
+<button class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm" data-ARCKHÉ-check-option="1" type="button">Correct the AI's guess when it goes against your perspective.</button>
+<button class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm" data-ARCKHÉ-check-option="2" type="button">Answer “whatever” to every question.</button>
 </div>
-<div aria-live="polite" class="mt-4 text-sm" data-inema-check-feedback="" role="status"></div>
+<div aria-live="polite" class="mt-4 text-sm" data-ARCKHÉ-check-feedback="" role="status"></div>
 </div>
 <div class="bg-dark-800/60 border-l-4 border-teal-500 rounded-r-lg p-4 mb-6"><p class="text-sm text-neutral-300"><strong class="text-teal-400">In one sentence:</strong> the grill-me amplifies your clarity — it fails when you bloat the skill, answer on autopilot, or give up making decisions.</p></div>
 <div class="flex justify-start mt-6">
-<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-teal-500/20 border border-teal-500/30 text-teal-400 hover:bg-teal-500/30 transition-colors" data-inema-read-toggle="" type="button"><span aria-hidden="true" class="inema-read-icon">○</span><span class="inema-read-label">Mark as read</span></button>
+<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-teal-500/20 border border-teal-500/30 text-teal-400 hover:bg-teal-500/30 transition-colors" data-ARCKHÉ-read-toggle="" type="button"><span aria-hidden="true" class="ARCKHÉ-read-icon">○</span><span class="ARCKHÉ-read-label">Mark as read</span></button>
 </div>
 </section>
 <!-- RESUMO -->
@@ -524,10 +524,10 @@ perguntar. (N = 5 pra bug fix, 10 padrão, 15 pra projeto novo.)</pre>
 </main>
 </div>
 </div>
-<footer class="border-t border-dark-600 py-8 mt-16"><div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 text-center text-neutral-500 text-sm"><p>HARNESS — Agentic Engineering · the Matt Pocock method · <a class="text-sky-400 hover:text-sky-300" href="https://inema.club" target="_blank">INEMA.CLUB</a></p></div></footer>
+<footer class="border-t border-dark-600 py-8 mt-16"><div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 text-center text-neutral-500 text-sm"><p>HARNESS — Agentic Engineering · the Matt Pocock method · <a class="text-sky-400 hover:text-sky-300" href="https://ARCKHÉ AI" target="_blank">ARCKHÉ AI</a></p></div></footer>
 <script>
     function toggleTopic(button){ const ti=button.closest('.topic-item'); if(!ti)return; const e=ti.querySelector('.topic-explanation'); if(e){e.classList.toggle('active'); button.setAttribute('aria-expanded', e.classList.contains('active'));} }
-    (function(){ const tt=document.getElementById('theme-toggle'),di=document.getElementById('theme-toggle-dark-icon'),li=document.getElementById('theme-toggle-light-icon'),h=document.documentElement; function s(){ if(h.classList.contains('dark')){li.classList.remove('hidden');di.classList.add('hidden');}else{di.classList.remove('hidden');li.classList.add('hidden');} } s(); tt&&tt.addEventListener('click',function(){h.classList.toggle('dark');var d=h.classList.contains('dark');h.style.colorScheme=d?'dark':'light';try{var p=JSON.parse(localStorage.getItem('inema.prefs')||'{}');p.theme=d?'inema-dark':'claro';localStorage.setItem('inema.prefs',JSON.stringify(p));localStorage.setItem('theme',d?'dark':'light');}catch(e){}s();}); })();
+    (function(){ const tt=document.getElementById('theme-toggle'),di=document.getElementById('theme-toggle-dark-icon'),li=document.getElementById('theme-toggle-light-icon'),h=document.documentElement; function s(){ if(h.classList.contains('dark')){li.classList.remove('hidden');di.classList.add('hidden');}else{di.classList.remove('hidden');li.classList.add('hidden');} } s(); tt&&tt.addEventListener('click',function(){h.classList.toggle('dark');var d=h.classList.contains('dark');h.style.colorScheme=d?'dark':'light';try{var p=JSON.parse(localStorage.getItem('ARCKHÉ.prefs')||'{}');p.theme=d?'ARCKHÉ-dark':'claro';localStorage.setItem('ARCKHÉ.prefs',JSON.stringify(p));localStorage.setItem('theme',d?'dark':'light');}catch(e){}s();}); })();
     function openModal(id){var m=document.getElementById(id);if(m){m.classList.remove('hidden');document.body.style.overflow='hidden';}}
     function closeModal(){document.querySelectorAll('.modal').forEach(function(m){m.classList.add('hidden');});document.body.style.overflow='auto';}
     document.addEventListener('keydown',function(e){if(e.key==='Escape')closeModal();});
@@ -536,10 +536,10 @@ perguntar. (N = 5 pra bug fix, 10 padrão, 15 pra projeto novo.)</pre>
 <script src="../../../assets/learn.js"></script>
 <script>
     document.addEventListener('DOMContentLoaded', function () {
-      if (window.INEMA && typeof INEMA.init === 'function') INEMA.init();
-      if (window.INEMA && INEMA.registerCheck) {
-        INEMA.registerCheck('modulo-5-2#q1', { answer: 1, explain: { 0: 'A IA até chega perto, mas o motivo prático é outro.', 1: 'Isso! Os 2% finais só aparecem ao codar — caçá-los na entrevista é desperdício.', 2: 'Não existe esse "limite de 98%"; é um alvo de alinhamento, não de tokens.' } });
-        INEMA.registerCheck('modulo-5-2#q2', { answer: 1, explain: { 0: 'É erro sim — inflar a skill mata o foco dela.', 1: 'Correto! Corrigir o palpite quando contraria sua visão é exatamente o uso certo — você é o dono do produto.', 2: 'É erro grave — responder no automático produz um 98% falso e traz retrabalho.' } });
+      if (window.ARCKHÉ && typeof ARCKHÉ.init === 'function') ARCKHÉ.init();
+      if (window.ARCKHÉ && ARCKHÉ.registerCheck) {
+        ARCKHÉ.registerCheck('modulo-5-2#q1', { answer: 1, explain: { 0: 'A IA até chega perto, mas o motivo prático é outro.', 1: 'Isso! Os 2% finais só aparecem ao codar — caçá-los na entrevista é desperdício.', 2: 'Não existe esse "limite de 98%"; é um alvo de alinhamento, não de tokens.' } });
+        ARCKHÉ.registerCheck('modulo-5-2#q2', { answer: 1, explain: { 0: 'É erro sim — inflar a skill mata o foco dela.', 1: 'Correto! Corrigir o palpite quando contraria sua visão é exatamente o uso certo — você é o dono do produto.', 2: 'É erro grave — responder no automático produz um 98% falso e traz retrabalho.' } });
       }
     });
   </script>

@@ -4,28 +4,28 @@
 <head>
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
-<meta content="harness" name="inema-course"/>
+<meta content="harness" name="ARCKHÉ-course"/>
 <title>1.5 Token efficiency | HARNESS</title>
 <script>
   (function () {
     try {
       var html = document.documentElement;
-      var DEF = { theme: 'inema-dark', font: 'inter', fontScale: 100, lineWidth: 68, leading: 1.7, accent: 'emerald' };
+      var DEF = { theme: 'ARCKHÉ-dark', font: 'inter', fontScale: 100, lineWidth: 68, leading: 1.7, accent: 'emerald' };
       function clone(o){var r={};for(var x in o)r[x]=o[x];return r;}
       var p = clone(DEF);
       try {
-        var raw = localStorage.getItem('inema.prefs');
+        var raw = localStorage.getItem('ARCKHÉ.prefs');
         if (raw) { var parsed = JSON.parse(raw); if (parsed && typeof parsed==='object'){ for (var k in DEF) if (parsed[k]!=null) p[k]=parsed[k]; } }
-        else { var legacy = localStorage.getItem('theme'); if (legacy==='light') p.theme='claro'; else if (legacy==='dark') p.theme='inema-dark'; }
+        else { var legacy = localStorage.getItem('theme'); if (legacy==='light') p.theme='claro'; else if (legacy==='dark') p.theme='ARCKHÉ-dark'; }
       } catch (e) { p = clone(DEF); }
-      var THEMES = { 'inema-dark':{dark:true,attr:null,cs:'dark'},'claro':{dark:false,attr:null,cs:'light'},'sepia':{dark:false,attr:'sepia',cs:'light'},'foco':{dark:null,attr:'foco',cs:null},'contraste':{dark:true,attr:'contraste',cs:'dark'} };
-      var t = THEMES[p.theme] || THEMES['inema-dark'];
+      var THEMES = { 'ARCKHÉ-dark':{dark:true,attr:null,cs:'dark'},'claro':{dark:false,attr:null,cs:'light'},'sepia':{dark:false,attr:'sepia',cs:'light'},'foco':{dark:null,attr:'foco',cs:null},'contraste':{dark:true,attr:'contraste',cs:'dark'} };
+      var t = THEMES[p.theme] || THEMES['ARCKHÉ-dark'];
       if (t.dark===true) html.classList.add('dark'); else if (t.dark===false) html.classList.remove('dark');
       if (t.attr) html.setAttribute('data-theme', t.attr); else html.removeAttribute('data-theme');
       html.style.colorScheme = (t.cs ? t.cs : (html.classList.contains('dark')?'dark':'light'));
       html.setAttribute('data-font', p.font||'inter'); html.setAttribute('data-accent', p.accent||'emerald');
       var s = html.style, scale=(+p.fontScale||100);
-      s.setProperty('--inema-font-scale',(scale/100).toString()); s.setProperty('font-size',scale+'%');
+      s.setProperty('--ARCKHÉ-font-scale',(scale/100).toString()); s.setProperty('font-size',scale+'%');
       s.setProperty('--measure',(+p.lineWidth||68)+'ch'); s.setProperty('--lh-body',(+p.leading||1.7).toString());
     } catch (err) { try { document.documentElement.classList.add('dark'); document.documentElement.style.colorScheme='dark'; } catch(e){} }
   })();
@@ -36,7 +36,7 @@
   </script>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
 <link href="../../../assets/learn.css" rel="stylesheet"/>
-<script data-inema-manifest="" type="application/json">
+<script data-ARCKHÉ-manifest="" type="application/json">
 {
   "course": "harness",
   "tracks": [
@@ -128,8 +128,8 @@
     .dark .divide-dark-600 > :not([hidden]) ~ :not([hidden]) { border-color: #374151; }
     html:not(.dark) svg[role="img"] { filter: saturate(0.82) brightness(0.96); }
   </style>
-<link href="https://inematds.github.io/hardnessai/curso/trilha1/modulo-1-5.html" hreflang="pt-BR" rel="alternate"/><link href="https://inematds.github.io/hardnessai/en/curso/trilha1/modulo-1-5.html" hreflang="en" rel="alternate"/><link href="https://inematds.github.io/hardnessai/es/curso/trilha1/modulo-1-5.html" hreflang="es" rel="alternate"/></head>
-<body class="bg-dark-900 text-neutral-100 min-h-screen"><div class="inema-lang" style="position:fixed;right:14px;bottom:14px;z-index:9999;display:flex;gap:2px;padding:4px;border-radius:10px;background:rgba(12,12,16,.82);border:1px solid rgba(226,162,59,.45);font:600 12px/1 Sora,Inter,system-ui,sans-serif;backdrop-filter:blur(8px)" translate="no"><a href="../../../curso/trilha1/modulo-1-5.html" hreflang="pt-BR" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">PT</a><a href="modulo-1-5.html" hreflang="en" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#1a1206;background:#E2A23B">EN</a><a href="../../../es/curso/trilha1/modulo-1-5.html" hreflang="es" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">ES</a></div>
+<link href="https://linnoff88-dev.github.io/ hreflang="pt-BR" rel="alternate"/><link href="https://linnoff88-dev.github.io/ hreflang="en" rel="alternate"/><link href="https://linnoff88-dev.github.io/ hreflang="es" rel="alternate"/></head>
+<body class="bg-dark-900 text-neutral-100 min-h-screen"><div class="ARCKHÉ-lang" style="position:fixed;right:14px;bottom:14px;z-index:9999;display:flex;gap:2px;padding:4px;border-radius:10px;background:rgba(12,12,16,.82);border:1px solid rgba(226,162,59,.45);font:600 12px/1 Sora,Inter,system-ui,sans-serif;backdrop-filter:blur(8px)" translate="no"><a href="../../../curso/trilha1/modulo-1-5.html" hreflang="pt-BR" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">PT</a><a href="modulo-1-5.html" hreflang="en" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#1a1206;background:#E2A23B">EN</a><a href="../../../es/curso/trilha1/modulo-1-5.html" hreflang="es" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">ES</a></div>
 <a class="sr-only focus:not-sr-only focus:absolute focus:z-50 focus:top-2 focus:left-2 focus:px-4 focus:py-2 focus:bg-dark-800 focus:text-emerald-400 focus:rounded-lg" href="#conteudo">Skip to content</a>
 <nav class="sticky top-0 z-50 bg-dark-900/95 backdrop-blur-sm border-b border-dark-600">
 <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -137,7 +137,7 @@
 <div class="flex items-center space-x-4">
 <a class="flex items-center space-x-2 text-yellow-400 hover:text-yellow-300" href="../../index.html"><span class="text-2xl">🏎️</span><span class="font-bold text-lg hidden sm:inline">HARNESS</span></a>
 <span class="text-neutral-600">|</span>
-<a class="text-sky-400 hover:text-sky-300 text-sm font-medium" href="https://inema.club" target="_blank">INEMA.CLUB</a>
+<a class="text-sky-400 hover:text-sky-300 text-sm font-medium" href="https://ARCKHÉ AI" target="_blank">ARCKHÉ AI</a>
 </div>
 <div class="flex items-center space-x-1 sm:space-x-2">
 <a class="px-3 py-1.5 rounded-lg text-sm font-semibold text-emerald-400 bg-emerald-500/10" href="index.html"><span class="sm:hidden">T1</span><span class="hidden sm:inline">Harness</span></a>
@@ -145,7 +145,7 @@
 <a class="px-3 py-1.5 rounded-lg text-sm font-semibold text-neutral-400 hover:text-purple-400 hover:bg-purple-500/10 transition-colors" href="../trilha3/index.html"><span class="sm:hidden">T3</span><span class="hidden sm:inline">Skills</span></a>
 <a class="px-3 py-1.5 rounded-lg text-sm font-semibold text-neutral-400 hover:text-amber-400 hover:bg-amber-500/10 transition-colors" href="../trilha4/index.html"><span class="sm:hidden">T4</span><span class="hidden sm:inline">Advanced</span></a>
 <a class="px-3 py-1.5 rounded-lg text-sm font-semibold text-neutral-400 hover:text-teal-400 hover:bg-teal-500/10 transition-colors" href="../trilha5/index.html"><span class="sm:hidden">T5</span><span class="hidden sm:inline">Solutions</span></a>
-<button class="hidden sm:inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg text-sm text-neutral-300 hover:text-neutral-100 hover:bg-dark-700 transition-colors ml-1" data-inema-journey-open="" type="button"><span aria-hidden="true">◷</span><span>My journey</span><span aria-hidden="true" class="inema-journey-badge hidden"></span></button>
+<button class="hidden sm:inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg text-sm text-neutral-300 hover:text-neutral-100 hover:bg-dark-700 transition-colors ml-1" data-ARCKHÉ-journey-open="" type="button"><span aria-hidden="true">◷</span><span>My journey</span><span aria-hidden="true" class="ARCKHÉ-journey-badge hidden"></span></button>
 <button aria-label="Switch theme" class="p-2 rounded-lg bg-dark-700 hover:bg-dark-600 transition-colors ml-1" id="theme-toggle">
 <svg class="hidden w-5 h-5 text-neutral-300" fill="currentColor" id="theme-toggle-dark-icon" viewbox="0 0 20 20"><path d="M17.293 13.293A8 8 0 016.707 2.707a8.001 8.001 0 1010.586 10.586z"></path></svg>
 <svg class="hidden w-5 h-5 text-neutral-300" fill="currentColor" id="theme-toggle-light-icon" viewbox="0 0 20 20"><path clip-rule="evenodd" d="M10 2a1 1 0 011 1v1a1 1 0 11-2 0V3a1 1 0 011-1zm4 8a4 4 0 11-8 0 4 4 0 018 0zm-.464 4.95l.707.707a1 1 0 001.414-1.414l-.707-.707a1 1 0 00-1.414 1.414zm2.12-10.607a1 1 0 010 1.414l-.706.707a1 1 0 11-1.414-1.414l.707-.707a1 1 0 011.414 0zM17 11a1 1 0 100-2h-1a1 1 0 100 2h1zm-7 4a1 1 0 011 1v1a1 1 0 11-2 0v-1a1 1 0 011-1zM5.05 6.464A1 1 0 106.465 5.05l-.708-.707a1 1 0 00-1.414 1.414l.707.707zm1.414 8.486l-.707.707a1 1 0 01-1.414-1.414l.707-.707a1 1 0 011.414 1.414zM4 11a1 1 0 100-2H3a1 1 0 000 2h1z" fill-rule="evenodd"></path></svg>
@@ -173,28 +173,28 @@
 <div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600"><div class="text-xl font-bold text-emerald-400">Practical</div><div class="text-xs text-neutral-400">Type</div></div>
 </div>
 <div class="mt-6 max-w-2xl">
-<div aria-label="Module 1.5 progress" aria-valuemax="100" aria-valuemin="0" class="inema-meter flex items-center gap-3" data-inema-meter="modulo:1-5" role="progressbar">
+<div aria-label="Module 1.5 progress" aria-valuemax="100" aria-valuemin="0" class="ARCKHÉ-meter flex items-center gap-3" data-ARCKHÉ-meter="modulo:1-5" role="progressbar">
 <span class="text-sm text-neutral-400">Progress:</span>
-<span class="inema-meter-pct text-emerald-400 font-bold text-sm">0%</span>
-<span class="inema-meter-count text-xs text-neutral-500">0 of 6</span>
+<span class="ARCKHÉ-meter-pct text-emerald-400 font-bold text-sm">0%</span>
+<span class="ARCKHÉ-meter-count text-xs text-neutral-500">0 of 6</span>
 </div>
 </div>
 </div>
 </header>
 <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
 <div class="lg:grid lg:grid-cols-[230px_1fr] lg:gap-10">
-<nav aria-label="Page index" class="hidden lg:block sticky top-24 self-start" data-inema-toc="">
-<p class="text-sm text-neutral-400 mb-3">Section <span class="inema-toc-pos">1</span> of <span class="inema-toc-total">6</span></p>
+<nav aria-label="Page index" class="hidden lg:block sticky top-24 self-start" data-ARCKHÉ-toc="">
+<p class="text-sm text-neutral-400 mb-3">Section <span class="ARCKHÉ-toc-pos">1</span> of <span class="ARCKHÉ-toc-total">6</span></p>
 <ul class="space-y-1 text-sm">
-<li><a class="inema-toc-link block px-3 py-1.5 rounded-lg text-neutral-400 hover:text-emerald-400 hover:bg-emerald-500/10" href="#topico-1">1. Architecture reduces tokens</a></li>
-<li><a class="inema-toc-link block px-3 py-1.5 rounded-lg text-neutral-400 hover:text-emerald-400 hover:bg-emerald-500/10" href="#topico-2">2. Guardrails save you from banging your head against a wall</a></li>
-<li><a class="inema-toc-link block px-3 py-1.5 rounded-lg text-neutral-400 hover:text-emerald-400 hover:bg-emerald-500/10" href="#topico-3">3. When a dumber model is enough</a></li>
-<li><a class="inema-toc-link block px-3 py-1.5 rounded-lg text-neutral-400 hover:text-emerald-400 hover:bg-emerald-500/10" href="#topico-4">4. The real cost of a bad codebase</a></li>
-<li><a class="inema-toc-link block px-3 py-1.5 rounded-lg text-neutral-400 hover:text-emerald-400 hover:bg-emerald-500/10" href="#topico-5">5. Refactor to lower costs</a></li>
-<li><a class="inema-toc-link block px-3 py-1.5 rounded-lg text-neutral-400 hover:text-emerald-400 hover:bg-emerald-500/10" href="#topico-6">6. Metric: Tokens per Change</a></li>
+<li><a class="ARCKHÉ-toc-link block px-3 py-1.5 rounded-lg text-neutral-400 hover:text-emerald-400 hover:bg-emerald-500/10" href="#topico-1">1. Architecture reduces tokens</a></li>
+<li><a class="ARCKHÉ-toc-link block px-3 py-1.5 rounded-lg text-neutral-400 hover:text-emerald-400 hover:bg-emerald-500/10" href="#topico-2">2. Guardrails save you from banging your head against a wall</a></li>
+<li><a class="ARCKHÉ-toc-link block px-3 py-1.5 rounded-lg text-neutral-400 hover:text-emerald-400 hover:bg-emerald-500/10" href="#topico-3">3. When a dumber model is enough</a></li>
+<li><a class="ARCKHÉ-toc-link block px-3 py-1.5 rounded-lg text-neutral-400 hover:text-emerald-400 hover:bg-emerald-500/10" href="#topico-4">4. The real cost of a bad codebase</a></li>
+<li><a class="ARCKHÉ-toc-link block px-3 py-1.5 rounded-lg text-neutral-400 hover:text-emerald-400 hover:bg-emerald-500/10" href="#topico-5">5. Refactor to lower costs</a></li>
+<li><a class="ARCKHÉ-toc-link block px-3 py-1.5 rounded-lg text-neutral-400 hover:text-emerald-400 hover:bg-emerald-500/10" href="#topico-6">6. Metric: Tokens per Change</a></li>
 </ul>
 </nav>
-<main class="inema-prose min-w-0" id="conteudo">
+<main class="ARCKHÉ-prose min-w-0" id="conteudo">
 <!-- GLOSSÁRIO VIVO -->
 <div class="bg-dark-800 border border-emerald-500/30 rounded-xl p-6 mb-12">
 <h2 class="text-lg font-bold text-emerald-400 mb-2 flex items-center"><span class="mr-2">📖</span> Living glossary (read first — come back whenever you need to)</h2>
@@ -209,16 +209,16 @@
 </div>
 </div>
 <!-- TÓPICO 1 -->
-<section class="mb-16" data-inema-topic="modulo-1-5#topico-1" id="topico-1">
+<section class="mb-16" data-ARCKHÉ-topic="modulo-1-5#topico-1" id="topico-1">
 <div class="flex items-center justify-between gap-4 mb-6">
 <div class="flex items-center space-x-4"><span class="flex items-center justify-center w-12 h-12 rounded-full bg-emerald-500/20 text-emerald-400 font-bold text-xl flex-shrink-0">1</span><h2 class="text-2xl font-bold">🏗️ Architecture reduces tokens</h2></div>
-<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm flex-shrink-0" data-inema-doubt-toggle="" title="Mark this topic as a question" type="button"><span aria-hidden="true">?</span><span class="hidden sm:inline">I have a question</span></button>
+<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm flex-shrink-0" data-ARCKHÉ-doubt-toggle="" title="Mark this topic as a question" type="button"><span aria-hidden="true">?</span><span class="hidden sm:inline">I have a question</span></button>
 </div>
 <div class="bg-primary/10 border border-primary/30 rounded-xl p-5 mb-6">
 <p class="text-neutral-200"><strong class="text-primary">🧠 Imagine it this way:</strong> you ask a courier to drop off a package. At a house with a clear address and a gate out front, they deliver it in 2 minutes. In a maze-like apartment complex with no signs, they walk in circles for half an hour — and you pay for their time. The package is the same; the <em>terrain</em> is what determined the cost.</p>
 </div>
-<p class="text-neutral-300 mb-4 leading-relaxed" data-inema-block="m1-5-t1-p1">Matt Pocock’s key point on this topic is straightforward: <em>"How do you optimize token usage? By having a codebase that’s easier to change."</em> Notice: his answer <strong>no</strong> is “use a magic prompt” or “wait for a better model.” It’s <strong>architecture</strong> — how your <span class="termo" title="The set of files in your project—the code.">codebase</span> is organized. Every time the agent needs to understand the code to change something, it <strong>reads</strong> files (input tokens) and <strong>writes</strong> attempts (output tokens). The more confusing the terrain, the more it needs to read and try — and the <span class="termo" title="How many tokens a task consumes from start to finish.">token spend</span> goes up.</p>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m1-5-t1-p2">Why is this foundational and not a detail? Because the cost of AI is charged by <span class="termo" title="The smallest unit of text the model reads and writes; you pay for each one.">token</span> — both what goes in and what comes out. A giant file with a thousand lines forces the agent to swallow everything just to change one function. A modular codebase (small files, obvious names, everything in its place) lets the agent read <em>only the relevant piece</em>. Same task, same model, a fraction of the tokens. The <strong class="text-emerald-400">common mistake</strong> for beginners is treating AI costs as a fixed number on the bill—when, in fact, they're a direct consequence of how navigable you've made your code.</p>
+<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHÉ-block="m1-5-t1-p1">Matt Pocock’s key point on this topic is straightforward: <em>"How do you optimize token usage? By having a codebase that’s easier to change."</em> Notice: his answer <strong>no</strong> is “use a magic prompt” or “wait for a better model.” It’s <strong>architecture</strong> — how your <span class="termo" title="The set of files in your project—the code.">codebase</span> is organized. Every time the agent needs to understand the code to change something, it <strong>reads</strong> files (input tokens) and <strong>writes</strong> attempts (output tokens). The more confusing the terrain, the more it needs to read and try — and the <span class="termo" title="How many tokens a task consumes from start to finish.">token spend</span> goes up.</p>
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m1-5-t1-p2">Why is this foundational and not a detail? Because the cost of AI is charged by <span class="termo" title="The smallest unit of text the model reads and writes; you pay for each one.">token</span> — both what goes in and what comes out. A giant file with a thousand lines forces the agent to swallow everything just to change one function. A modular codebase (small files, obvious names, everything in its place) lets the agent read <em>only the relevant piece</em>. Same task, same model, a fraction of the tokens. The <strong class="text-emerald-400">common mistake</strong> for beginners is treating AI costs as a fixed number on the bill—when, in fact, they're a direct consequence of how navigable you've made your code.</p>
 <div class="rounded-2xl border border-emerald-500/30 bg-dark-900/40 p-3 sm:p-4 mb-6 overflow-hidden">
 <svg aria-label="Two codebases: the messy one forces the agent to read everything (lots of tokens); the modular one lets it read just one module (few tokens)" class="w-full h-auto" role="img" viewbox="0 0 1000 250">
 <defs>
@@ -259,20 +259,20 @@
 <p class="text-sm text-neutral-300 mt-3">Models don’t read letter by letter or word by word—they break text into "tokens," chunks that occur often in the language (prefixes, suffixes, short whole words). A common word becomes 1 token; a rare or long one becomes several. That’s why pricing is per token: it’s the unit the model actually processes. A practical estimate for Portuguese/code: divide the number of characters by ~4 to get the rough number of tokens.</p>
 </details>
 <div class="flex justify-start mt-6">
-<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-emerald-500/20 border border-emerald-500/30 text-emerald-400 hover:bg-emerald-500/30 transition-colors" data-inema-read-toggle="" type="button"><span aria-hidden="true" class="inema-read-icon">○</span><span class="inema-read-label">Mark as read</span></button>
+<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-emerald-500/20 border border-emerald-500/30 text-emerald-400 hover:bg-emerald-500/30 transition-colors" data-ARCKHÉ-read-toggle="" type="button"><span aria-hidden="true" class="ARCKHÉ-read-icon">○</span><span class="ARCKHÉ-read-label">Mark as read</span></button>
 </div>
 </section>
 <!-- TÓPICO 2 -->
-<section class="mb-16" data-inema-topic="modulo-1-5#topico-2" id="topico-2">
+<section class="mb-16" data-ARCKHÉ-topic="modulo-1-5#topico-2" id="topico-2">
 <div class="flex items-center justify-between gap-4 mb-6">
 <div class="flex items-center space-x-4"><span class="flex items-center justify-center w-12 h-12 rounded-full bg-emerald-500/20 text-emerald-400 font-bold text-xl flex-shrink-0">2</span><h2 class="text-2xl font-bold">🛡️ Guardrails save you from painful mistakes</h2></div>
-<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm flex-shrink-0" data-inema-doubt-toggle="" title="Mark this topic as a question" type="button"><span aria-hidden="true">?</span><span class="hidden sm:inline">I have a question</span></button>
+<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm flex-shrink-0" data-ARCKHÉ-doubt-toggle="" title="Mark this topic as a question" type="button"><span aria-hidden="true">?</span><span class="hidden sm:inline">I have a question</span></button>
 </div>
 <div class="bg-primary/10 border border-primary/30 rounded-xl p-5 mb-6">
 <p class="text-neutral-200"><strong class="text-primary">🧠 Imagine it this way:</strong> those bumpers in kids’ bowling alleys. The child doesn’t need to be a professional bowler to knock down pins—the bumpers guide the ball for them. <span class="termo" title="Guardrails that keep AI from going down the wrong path.">Guardrails</span> do this with AI: it doesn’t need to be brilliant if the codebase pushes it back onto the right path.</p>
 </div>
-<p class="text-neutral-300 mb-4 leading-relaxed" data-inema-block="m1-5-t2-p1">Pocock uses a great image for the cost: without protection, the model becomes <em>"banging your head against the wall"</em> — trying, failing, trying again, burning tokens with each attempt. The solution isn't a smarter model: it's <strong class="text-emerald-400">guardrails</strong>. A guardrail is anything in the codebase that <em>prevents</em> the wrong path and <em>points</em> the right one: a <span class="termo" title="Declared data type — makes the code check out before it runs.">type (type)</span> that won’t compile if you pass the wrong value; a <span class="termo" title="An automatic check that tells you whether the code still does what it should.">test</span> that fails immediately; a <span class="termo" title="A tool that flags style issues and potential bugs in code.">linter</span> that complains; a clear error message that says exactly what’s missing.</p>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m1-5-t2-p2">The reason is pure cost: each guardrail turns a <em>expensive facepalm</em> (the agent discovers the error late, after rewriting half the system) in a <em>cheap fix</em> (the error appears immediately, on one line). Pocock sums it up: <em>"better guardrails, fewer tokens banging their heads against the wall."</em> O <strong>common mistake</strong> here, the opposite happens—people remove tests “to go faster.” Without guardrails, AI stumbles around in the dark, makes bigger mistakes, and costs you more with every step.</p>
+<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHÉ-block="m1-5-t2-p1">Pocock uses a great image for the cost: without protection, the model becomes <em>"banging your head against the wall"</em> — trying, failing, trying again, burning tokens with each attempt. The solution isn't a smarter model: it's <strong class="text-emerald-400">guardrails</strong>. A guardrail is anything in the codebase that <em>prevents</em> the wrong path and <em>points</em> the right one: a <span class="termo" title="Declared data type — makes the code check out before it runs.">type (type)</span> that won’t compile if you pass the wrong value; a <span class="termo" title="An automatic check that tells you whether the code still does what it should.">test</span> that fails immediately; a <span class="termo" title="A tool that flags style issues and potential bugs in code.">linter</span> that complains; a clear error message that says exactly what’s missing.</p>
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m1-5-t2-p2">The reason is pure cost: each guardrail turns a <em>expensive facepalm</em> (the agent discovers the error late, after rewriting half the system) in a <em>cheap fix</em> (the error appears immediately, on one line). Pocock sums it up: <em>"better guardrails, fewer tokens banging their heads against the wall."</em> O <strong>common mistake</strong> here, the opposite happens—people remove tests “to go faster.” Without guardrails, AI stumbles around in the dark, makes bigger mistakes, and costs you more with every step.</p>
 <div class="rounded-2xl border border-emerald-500/30 bg-dark-900/40 p-3 sm:p-4 mb-6 overflow-hidden">
 <svg aria-label="Without guard rails, the AI ball falls into the gutter and hits its head; with guard rails, the wall redirects it toward the right result" class="w-full h-auto" role="img" viewbox="0 0 1000 240">
 <defs>
@@ -307,18 +307,18 @@
 </div>
 <div class="bg-dark-800/60 border-l-4 border-emerald-500 rounded-r-lg p-4 mb-6"><p class="text-sm text-neutral-300"><strong class="text-emerald-400">In one sentence:</strong> a guardrail is the low wall that helps the AI get it right without being a genius—and every time it gets it right immediately, it saves tokens.</p></div>
 <div class="flex justify-start mt-6">
-<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-emerald-500/20 border border-emerald-500/30 text-emerald-400 hover:bg-emerald-500/30 transition-colors" data-inema-read-toggle="" type="button"><span aria-hidden="true" class="inema-read-icon">○</span><span class="inema-read-label">Mark as read</span></button>
+<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-emerald-500/20 border border-emerald-500/30 text-emerald-400 hover:bg-emerald-500/30 transition-colors" data-ARCKHÉ-read-toggle="" type="button"><span aria-hidden="true" class="ARCKHÉ-read-icon">○</span><span class="ARCKHÉ-read-label">Mark as read</span></button>
 </div>
 </section>
 <!-- TÓPICO 3 -->
-<section class="mb-16" data-inema-topic="modulo-1-5#topico-3" id="topico-3">
+<section class="mb-16" data-ARCKHÉ-topic="modulo-1-5#topico-3" id="topico-3">
 <div class="flex items-center justify-between gap-4 mb-6">
 <div class="flex items-center space-x-4"><span class="flex items-center justify-center w-12 h-12 rounded-full bg-emerald-500/20 text-emerald-400 font-bold text-xl flex-shrink-0">3</span><h2 class="text-2xl font-bold">🪙 When a dumber model is enough</h2></div>
-<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm flex-shrink-0" data-inema-doubt-toggle="" title="Mark this topic as a question" type="button"><span aria-hidden="true">?</span><span class="hidden sm:inline">I have a question</span></button>
+<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm flex-shrink-0" data-ARCKHÉ-doubt-toggle="" title="Mark this topic as a question" type="button"><span aria-hidden="true">?</span><span class="hidden sm:inline">I have a question</span></button>
 </div>
 <div class="bg-primary/10 border border-primary/30 rounded-xl p-5 mb-6"><p class="text-neutral-200"><strong class="text-primary">🧠 Imagine it this way:</strong> in a well-organized kitchen—everything labeled, sharp knife, recipe on the counter—even a beginner cook can make a decent dish. In a chaotic kitchen, only an experienced chef can manage. The kitchen (the harness) determines what level of cook (model) you need.</p></div>
-<p class="text-neutral-300 mb-4 leading-relaxed" data-inema-block="m1-5-t3-p1">Here's the heart of the module, in Pocock's words: <em>"Have a codebase that's easier to make changes in → you can employ a stupider/cheaper model to do the same work."</em> Notice the logic: the model's required capability <strong>isn't fixed</strong> — it depends on how difficult you’ve made the task. A good harness <em>lowers the bar</em> of intelligence required. That's why a <span class="termo" title="A smaller, less capable model that costs much less per token.">cheaper model</span> can deliver what, in a bad codebase, only an expensive model could deliver.</p>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m1-5-t3-p2">And the reverse, which Pocock calls by name: <em>"Hamstring your model from day one → you need a smart model."</em> <span class="termo" title="Tie the model's leg — give it confusing terrain that forces it to be expensive.">Hamstringing</span> (literally “cut the tendon”) is giving AI confusing terrain, without guardrails or documentation. Then it stumbles over everything, and you’re <em>thank you</em> to pay for the top model just so it doesn’t lose its way. Connection to module 1.1: since the harness accounts for 50% of the result, it—not the model—sets the cost ceiling. The <strong>common mistake</strong> is the race for the “model of the moment”: investing in an expensive engine to compensate for a chassis you could have fixed yourself for much less.</p>
+<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHÉ-block="m1-5-t3-p1">Here's the heart of the module, in Pocock's words: <em>"Have a codebase that's easier to make changes in → you can employ a stupider/cheaper model to do the same work."</em> Notice the logic: the model's required capability <strong>isn't fixed</strong> — it depends on how difficult you’ve made the task. A good harness <em>lowers the bar</em> of intelligence required. That's why a <span class="termo" title="A smaller, less capable model that costs much less per token.">cheaper model</span> can deliver what, in a bad codebase, only an expensive model could deliver.</p>
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m1-5-t3-p2">And the reverse, which Pocock calls by name: <em>"Hamstring your model from day one → you need a smart model."</em> <span class="termo" title="Tie the model's leg — give it confusing terrain that forces it to be expensive.">Hamstringing</span> (literally “cut the tendon”) is giving AI confusing terrain, without guardrails or documentation. Then it stumbles over everything, and you’re <em>thank you</em> to pay for the top model just so it doesn’t lose its way. Connection to module 1.1: since the harness accounts for 50% of the result, it—not the model—sets the cost ceiling. The <strong>common mistake</strong> is the race for the “model of the moment”: investing in an expensive engine to compensate for a chassis you could have fixed yourself for much less.</p>
 <div class="rounded-2xl border border-emerald-500/30 bg-dark-900/40 p-3 sm:p-4 mb-6 overflow-hidden">
 <svg aria-label="A good harness lets you use a cheap model; a bad harness (hamstring) forces you to use an expensive model" class="w-full h-auto" role="img" viewbox="0 0 1000 220">
 <defs><pattern height="32" id="v15c-grid" patternunits="userSpaceOnUse" width="32"><circle cx="1.3" cy="1.3" fill="#10b981" opacity="0.12" r="1.3"></circle></pattern><filter height="180%" id="v15c-glow" width="180%" x="-40%" y="-40%"><fegaussianblur result="b" stddeviation="1.8"></fegaussianblur><femerge><femergenode in="b"></femergenode><femergenode in="SourceGraphic"></femergenode></femerge></filter><lineargradient id="v15c-grad" x1="0" x2="1" y1="0" y2="1"><stop offset="0" stop-color="#34d399"></stop><stop offset="1" stop-color="#10b981"></stop></lineargradient><marker id="v15c-ah" markerheight="9" markerwidth="9" orient="auto" refx="6.5" refy="4.5"><path d="M0,0 L8,4.5 L0,9 L2.4,4.5 Z" fill="#34d399"></path></marker><marker id="v15c-ahr" markerheight="9" markerwidth="9" orient="auto" refx="6.5" refy="4.5"><path d="M0,0 L8,4.5 L0,9 L2.4,4.5 Z" fill="#f87171"></path></marker></defs>
@@ -344,29 +344,29 @@
 </svg>
 </div>
 <img alt="Illustration: a glowing token coin split in two—on one side, a simple, inexpensive robot working calmly; on the other, an expensive robot sweating in a maze" class="w-full h-auto rounded-xl mb-6" loading="lazy" src="../../../curso/trilha1/assets/img/m1-5-2.png"/>
-<div class="inema-check mb-6 bg-dark-800 border border-dark-600 rounded-xl p-6" data-inema-check="modulo-1-5#q1">
+<div class="ARCKHÉ-check mb-6 bg-dark-800 border border-dark-600 rounded-xl p-6" data-ARCKHÉ-check="modulo-1-5#q1">
 <p class="font-medium mb-4">Quick recall: what does "hamstring your model" mean?</p>
-<div class="inema-check-options space-y-2">
-<button class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm" data-inema-check-option="0" type="button">Use a cheaper model for the task to save money.</button>
-<button class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm" data-inema-check-option="1" type="button">Give AI a confusing codebase with no guardrails—which forces you to use the expensive model.</button>
-<button class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm" data-inema-check-option="2" type="button">Limit how many tokens AI can spend per day.</button>
+<div class="ARCKHÉ-check-options space-y-2">
+<button class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm" data-ARCKHÉ-check-option="0" type="button">Use a cheaper model for the task to save money.</button>
+<button class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm" data-ARCKHÉ-check-option="1" type="button">Give AI a confusing codebase with no guardrails—which forces you to use the expensive model.</button>
+<button class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm" data-ARCKHÉ-check-option="2" type="button">Limit how many tokens AI can spend per day.</button>
 </div>
-<div aria-live="polite" class="mt-4 text-sm" data-inema-check-feedback="" role="status"></div>
+<div aria-live="polite" class="mt-4 text-sm" data-ARCKHÉ-check-feedback="" role="status"></div>
 </div>
 <div class="bg-dark-800/60 border-l-4 border-emerald-500 rounded-r-lg p-4 mb-6"><p class="text-sm text-neutral-300"><strong class="text-emerald-400">In one sentence:</strong> easy codebase = a cheaper model is enough; difficult codebase (hamstring) = you’re forced to pay for the expensive model.</p></div>
 <div class="flex justify-start mt-6">
-<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-emerald-500/20 border border-emerald-500/30 text-emerald-400 hover:bg-emerald-500/30 transition-colors" data-inema-read-toggle="" type="button"><span aria-hidden="true" class="inema-read-icon">○</span><span class="inema-read-label">Mark as read</span></button>
+<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-emerald-500/20 border border-emerald-500/30 text-emerald-400 hover:bg-emerald-500/30 transition-colors" data-ARCKHÉ-read-toggle="" type="button"><span aria-hidden="true" class="ARCKHÉ-read-icon">○</span><span class="ARCKHÉ-read-label">Mark as read</span></button>
 </div>
 </section>
 <!-- TÓPICO 4 -->
-<section class="mb-16" data-inema-topic="modulo-1-5#topico-4" id="topico-4">
+<section class="mb-16" data-ARCKHÉ-topic="modulo-1-5#topico-4" id="topico-4">
 <div class="flex items-center justify-between gap-4 mb-6">
 <div class="flex items-center space-x-4"><span class="flex items-center justify-center w-12 h-12 rounded-full bg-emerald-500/20 text-emerald-400 font-bold text-xl flex-shrink-0">4</span><h2 class="text-2xl font-bold">🕳️ The real cost of a bad codebase</h2></div>
-<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm flex-shrink-0" data-inema-doubt-toggle="" title="Mark this topic as a question" type="button"><span aria-hidden="true">?</span><span class="hidden sm:inline">I have a question</span></button>
+<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm flex-shrink-0" data-ARCKHÉ-doubt-toggle="" title="Mark this topic as a question" type="button"><span aria-hidden="true">?</span><span class="hidden sm:inline">I have a question</span></button>
 </div>
 <div class="bg-primary/10 border border-primary/30 rounded-xl p-5 mb-6"><p class="text-neutral-200"><strong class="text-primary">🧠 Imagine it this way:</strong> a dripping faucet. Each drop is cheap—you barely notice it. But at the end of the month, the water bill is a shock. A bad codebase drips tokens <em>every</em> change, all year long.</p></div>
-<p class="text-neutral-300 mb-4 leading-relaxed" data-inema-block="m1-5-t4-p1">The cost of a bad codebase isn’t a one-time charge; it’s a <strong>recurring tax</strong> about each future task. The AI rereads files it didn't need to read, tries approaches a guardrail would have blocked, and generates code that breaks other parts (because it had no way of knowing they existed). Each of these back-and-forths is <span class="termo" title="The smallest unit of text you’re charged for—input and output.">token</span> expense. Multiply it across every project change, and the “tax” becomes the biggest line item on your bill.</p>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m1-5-t4-p2">There's an even more insidious effect: a bad codebase also <em>hides bugs</em>, and hidden bugs cost tokens (and money) every time the AI trips over them. Pocock observes that many deep bugs don’t require a genius model to find— <em>"you could find these bugs with cheaper models if you looked in the right places and gave them the right prompt/harness."</em> In other words: what seemed to “need expensive AI” was, once again, a harness problem. The <strong>common mistake</strong> is normalizing the dripping faucet (“that’s just how it is, AI is expensive”) instead of turning it off.</p>
+<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHÉ-block="m1-5-t4-p1">The cost of a bad codebase isn’t a one-time charge; it’s a <strong>recurring tax</strong> about each future task. The AI rereads files it didn't need to read, tries approaches a guardrail would have blocked, and generates code that breaks other parts (because it had no way of knowing they existed). Each of these back-and-forths is <span class="termo" title="The smallest unit of text you’re charged for—input and output.">token</span> expense. Multiply it across every project change, and the “tax” becomes the biggest line item on your bill.</p>
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m1-5-t4-p2">There's an even more insidious effect: a bad codebase also <em>hides bugs</em>, and hidden bugs cost tokens (and money) every time the AI trips over them. Pocock observes that many deep bugs don’t require a genius model to find— <em>"you could find these bugs with cheaper models if you looked in the right places and gave them the right prompt/harness."</em> In other words: what seemed to “need expensive AI” was, once again, a harness problem. The <strong>common mistake</strong> is normalizing the dripping faucet (“that’s just how it is, AI is expensive”) instead of turning it off.</p>
 <div class="rounded-2xl border border-emerald-500/30 bg-dark-900/40 p-3 sm:p-4 mb-6 overflow-hidden">
 <svg aria-label="Cumulative cost over time: a bad codebase rises along a steep token curve; a good codebase grows slowly" class="w-full h-auto" role="img" viewbox="0 0 1000 200">
 <defs><pattern height="32" id="v15d-grid" patternunits="userSpaceOnUse" width="32"><circle cx="1.3" cy="1.3" fill="#10b981" opacity="0.12" r="1.3"></circle></pattern><filter height="180%" id="v15d-glow" width="180%" x="-40%" y="-40%"><fegaussianblur result="b" stddeviation="1.8"></fegaussianblur><femerge><femergenode in="b"></femergenode><femergenode in="SourceGraphic"></femergenode></femerge></filter></defs>
@@ -388,18 +388,18 @@
 <p class="text-sm text-neutral-300 mt-3">Pocock uses this analogy: if a bug (or a cost) keeps recurring, fixing the case isn't enough—install the "lock" that prevents it from happening again. In our context: if one area of the code always makes AI use a lot of tokens, paying the bill isn't enough—refactor that area and add guard rails. That's the difference between treating the symptom and treating the root cause. (You'll see this become a system in Track 4, "Self-improving systems".)</p>
 </details>
 <div class="flex justify-start mt-6">
-<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-emerald-500/20 border border-emerald-500/30 text-emerald-400 hover:bg-emerald-500/30 transition-colors" data-inema-read-toggle="" type="button"><span aria-hidden="true" class="inema-read-icon">○</span><span class="inema-read-label">Mark as read</span></button>
+<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-emerald-500/20 border border-emerald-500/30 text-emerald-400 hover:bg-emerald-500/30 transition-colors" data-ARCKHÉ-read-toggle="" type="button"><span aria-hidden="true" class="ARCKHÉ-read-icon">○</span><span class="ARCKHÉ-read-label">Mark as read</span></button>
 </div>
 </section>
 <!-- TÓPICO 5 -->
-<section class="mb-16" data-inema-topic="modulo-1-5#topico-5" id="topico-5">
+<section class="mb-16" data-ARCKHÉ-topic="modulo-1-5#topico-5" id="topico-5">
 <div class="flex items-center justify-between gap-4 mb-6">
 <div class="flex items-center space-x-4"><span class="flex items-center justify-center w-12 h-12 rounded-full bg-emerald-500/20 text-emerald-400 font-bold text-xl flex-shrink-0">5</span><h2 class="text-2xl font-bold">🔧 Refactor to cut costs</h2></div>
-<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm flex-shrink-0" data-inema-doubt-toggle="" title="Mark this topic as a question" type="button"><span aria-hidden="true">?</span><span class="hidden sm:inline">I have a question</span></button>
+<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm flex-shrink-0" data-ARCKHÉ-doubt-toggle="" title="Mark this topic as a question" type="button"><span aria-hidden="true">?</span><span class="hidden sm:inline">I have a question</span></button>
 </div>
 <div class="bg-primary/10 border border-primary/30 rounded-xl p-5 mb-6"><p class="text-neutral-200"><strong class="text-primary">🧠 Imagine it this way:</strong> sharpening the ax before cutting down the tree. Stopping for 10 minutes to sharpen it seems like a delay — but every cut afterward is twice as fast. <span class="termo" title="Rewrite the code internally to make it simpler, without changing what it does externally.">Refactor</span> is sharpening the ax for your codebase.</p></div>
-<p class="text-neutral-300 mb-4 leading-relaxed" data-inema-block="m1-5-t5-p1">The good news: you’re not stuck with the codebase you have. <span class="termo" title="Rewrite the code internally to make it simpler, without changing its behavior.">Refactor</span> is reorganizing the code internally — breaking the giant file into modules, giving them clear names, adding types and tests — <em>without</em> change what the system does externally. And here’s the turning point: <strong>the AI refactors it for you</strong>. You spend tokens once to get things in order, and pay much less for every future change. It’s an investment, not an expense.</p>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m1-5-t5-p2">How Pocock frames it in DX × AX: improving the codebase is one of the levers <em>"frequently forgotten"</em> to improve the agent experience — and, with it, the cost. Refactoring adds guardrails (topic 2), makes the terrain navigable (topic 1), and closes the dripping tap (topic 4) — all three at once. The <strong>common mistake</strong> is putting off refactoring “until you have time”: since the cost recurs, every day you delay means more tokens wasted. See in the copy box below how changing just the <em>way of asking</em> the refactor—from a vague prompt to one with guardrails:</p>
+<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHÉ-block="m1-5-t5-p1">The good news: you’re not stuck with the codebase you have. <span class="termo" title="Rewrite the code internally to make it simpler, without changing its behavior.">Refactor</span> is reorganizing the code internally — breaking the giant file into modules, giving them clear names, adding types and tests — <em>without</em> change what the system does externally. And here’s the turning point: <strong>the AI refactors it for you</strong>. You spend tokens once to get things in order, and pay much less for every future change. It’s an investment, not an expense.</p>
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m1-5-t5-p2">How Pocock frames it in DX × AX: improving the codebase is one of the levers <em>"frequently forgotten"</em> to improve the agent experience — and, with it, the cost. Refactoring adds guardrails (topic 2), makes the terrain navigable (topic 1), and closes the dripping tap (topic 4) — all three at once. The <strong>common mistake</strong> is putting off refactoring “until you have time”: since the cost recurs, every day you delay means more tokens wasted. See in the copy box below how changing just the <em>way of asking</em> the refactor—from a vague prompt to one with guardrails:</p>
 <div class="copybox bg-dark-900 border border-emerald-500/30 rounded-xl overflow-hidden mb-6">
 <div class="flex items-center justify-between px-4 py-2 bg-dark-800 border-b border-dark-600">
 <span class="text-xs text-emerald-400 font-mono">prompt-refatorar.txt — before × after</span>
@@ -421,17 +421,17 @@ Entregue: lista do que mudou + confirmação de testes verdes.</pre>
 </div>
 <div class="bg-dark-800/60 border-l-4 border-emerald-500 rounded-r-lg p-4 mb-6"><p class="text-sm text-neutral-300"><strong class="text-emerald-400">In one sentence:</strong> refactoring is sharpening the axe — spend tokens once to save tokens on every subsequent change.</p></div>
 <div class="flex justify-start mt-6">
-<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-emerald-500/20 border border-emerald-500/30 text-emerald-400 hover:bg-emerald-500/30 transition-colors" data-inema-read-toggle="" type="button"><span aria-hidden="true" class="inema-read-icon">○</span><span class="inema-read-label">Mark as read</span></button>
+<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-emerald-500/20 border border-emerald-500/30 text-emerald-400 hover:bg-emerald-500/30 transition-colors" data-ARCKHÉ-read-toggle="" type="button"><span aria-hidden="true" class="ARCKHÉ-read-icon">○</span><span class="ARCKHÉ-read-label">Mark as read</span></button>
 </div>
 </section>
 <!-- TÓPICO 6 -->
-<section class="mb-16" data-inema-topic="modulo-1-5#topico-6" id="topico-6">
+<section class="mb-16" data-ARCKHÉ-topic="modulo-1-5#topico-6" id="topico-6">
 <div class="flex items-center justify-between gap-4 mb-6">
 <div class="flex items-center space-x-4"><span class="flex items-center justify-center w-12 h-12 rounded-full bg-emerald-500/20 text-emerald-400 font-bold text-xl flex-shrink-0">6</span><h2 class="text-2xl font-bold">📊 Metric: tokens per change</h2></div>
-<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm flex-shrink-0" data-inema-doubt-toggle="" title="Mark this topic as a question" type="button"><span aria-hidden="true">?</span><span class="hidden sm:inline">I have a question</span></button>
+<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm flex-shrink-0" data-ARCKHÉ-doubt-toggle="" title="Mark this topic as a question" type="button"><span aria-hidden="true">?</span><span class="hidden sm:inline">I have a question</span></button>
 </div>
 <div class="bg-primary/10 border border-primary/30 rounded-xl p-5 mb-6"><p class="text-neutral-200"><strong class="text-primary">🧠 Imagine it this way:</strong> your car’s fuel consumption: liters per 100 km. You don’t just look at a full tank—you look at how much it uses <em>per trip</em>. With AI, the equivalent metric is <strong>tokens per change</strong>.</p></div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m1-5-t6-p1">What you don't measure, you can't improve. The right metric isn't "how much I spent this month" (that hides the cause), but <strong class="text-emerald-400">tokens per change</strong>: how many tokens a typical task consumes, from request to delivery. When that number is high, it’s a sign of hamstringing—the codebase is forcing the agent to read and try too much. When it drops after a refactor, you’ve just proved with a number that the harness got better. That’s the practical summary of the whole module: architecture (T1) and guard rails (T2) lower the number; a bad codebase (T4) inflates it; refactoring (T5) brings it down; and a low number lets you use the cheaper model (T3). Copy the checklist below and run it whenever a task costs more than it should:</p>
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m1-5-t6-p1">What you don't measure, you can't improve. The right metric isn't "how much I spent this month" (that hides the cause), but <strong class="text-emerald-400">tokens per change</strong>: how many tokens a typical task consumes, from request to delivery. When that number is high, it’s a sign of hamstringing—the codebase is forcing the agent to read and try too much. When it drops after a refactor, you’ve just proved with a number that the harness got better. That’s the practical summary of the whole module: architecture (T1) and guard rails (T2) lower the number; a bad codebase (T4) inflates it; refactoring (T5) brings it down; and a low number lets you use the cheaper model (T3). Copy the checklist below and run it whenever a task costs more than it should:</p>
 <div class="copybox bg-dark-900 border border-emerald-500/30 rounded-xl overflow-hidden mb-6">
 <div class="flex items-center justify-between px-4 py-2 bg-dark-800 border-b border-dark-600">
 <span class="text-xs text-emerald-400 font-mono">diagnostico-tokens-por-mudanca.txt</span>
@@ -463,18 +463,18 @@ Meta: o número de "tokens por mudança" cair na próxima vez.</pre>
 <text fill="#9fe7c8" font-family="Inter,sans-serif" font-size="11.5" text-anchor="middle" x="500" y="158">…and measure again: tokens per change going down = a better harness</text>
 </svg>
 </div>
-<div class="inema-check mb-6 bg-dark-800 border border-dark-600 rounded-xl p-6" data-inema-check="modulo-1-5#q2">
+<div class="ARCKHÉ-check mb-6 bg-dark-800 border border-dark-600 rounded-xl p-6" data-ARCKHÉ-check="modulo-1-5#q2">
 <p class="font-medium mb-4">Quick retrieval: which metric BEST shows whether your harness got cheaper?</p>
-<div class="inema-check-options space-y-2">
-<button class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm" data-inema-check-option="0" type="button">The total number of tokens spent this month.</button>
-<button class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm" data-inema-check-option="1" type="button">How many tokens a typical task consumes—“tokens per change.”</button>
-<button class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm" data-inema-check-option="2" type="button">Which model is the newest on the market.</button>
+<div class="ARCKHÉ-check-options space-y-2">
+<button class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm" data-ARCKHÉ-check-option="0" type="button">The total number of tokens spent this month.</button>
+<button class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm" data-ARCKHÉ-check-option="1" type="button">How many tokens a typical task consumes—“tokens per change.”</button>
+<button class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm" data-ARCKHÉ-check-option="2" type="button">Which model is the newest on the market.</button>
 </div>
-<div aria-live="polite" class="mt-4 text-sm" data-inema-check-feedback="" role="status"></div>
+<div aria-live="polite" class="mt-4 text-sm" data-ARCKHÉ-check-feedback="" role="status"></div>
 </div>
 <div class="bg-dark-800/60 border-l-4 border-emerald-500 rounded-r-lg p-4 mb-6"><p class="text-sm text-neutral-300"><strong class="text-emerald-400">In one sentence:</strong> measure tokens per change — it’s the “liters per 100 km” of your harness, and what you can actually cut.</p></div>
 <div class="flex justify-start mt-6">
-<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-emerald-500/20 border border-emerald-500/30 text-emerald-400 hover:bg-emerald-500/30 transition-colors" data-inema-read-toggle="" type="button"><span aria-hidden="true" class="inema-read-icon">○</span><span class="inema-read-label">Mark as read</span></button>
+<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-emerald-500/20 border border-emerald-500/30 text-emerald-400 hover:bg-emerald-500/30 transition-colors" data-ARCKHÉ-read-toggle="" type="button"><span aria-hidden="true" class="ARCKHÉ-read-icon">○</span><span class="ARCKHÉ-read-label">Mark as read</span></button>
 </div>
 </section>
 <!-- RESUMO -->
@@ -494,10 +494,10 @@ Meta: o número de "tokens por mudança" cair na próxima vez.</pre>
 </main>
 </div>
 </div>
-<footer class="border-t border-dark-600 py-8 mt-16"><div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 text-center text-neutral-500 text-sm"><p>HARNESS — Agentic Engineering · the Matt Pocock method · <a class="text-sky-400 hover:text-sky-300" href="https://inema.club" target="_blank">INEMA.CLUB</a></p></div></footer>
+<footer class="border-t border-dark-600 py-8 mt-16"><div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 text-center text-neutral-500 text-sm"><p>HARNESS — Agentic Engineering · the Matt Pocock method · <a class="text-sky-400 hover:text-sky-300" href="https://ARCKHÉ AI" target="_blank">ARCKHÉ AI</a></p></div></footer>
 <script>
     function toggleTopic(button){ const ti=button.closest('.topic-item'); if(!ti)return; const e=ti.querySelector('.topic-explanation'); if(e){e.classList.toggle('active'); button.setAttribute('aria-expanded', e.classList.contains('active'));} }
-    (function(){ const tt=document.getElementById('theme-toggle'),di=document.getElementById('theme-toggle-dark-icon'),li=document.getElementById('theme-toggle-light-icon'),h=document.documentElement; function s(){ if(h.classList.contains('dark')){li.classList.remove('hidden');di.classList.add('hidden');}else{di.classList.remove('hidden');li.classList.add('hidden');} } s(); tt&&tt.addEventListener('click',function(){h.classList.toggle('dark');var d=h.classList.contains('dark');h.style.colorScheme=d?'dark':'light';try{var p=JSON.parse(localStorage.getItem('inema.prefs')||'{}');p.theme=d?'inema-dark':'claro';localStorage.setItem('inema.prefs',JSON.stringify(p));localStorage.setItem('theme',d?'dark':'light');}catch(e){}s();}); })();
+    (function(){ const tt=document.getElementById('theme-toggle'),di=document.getElementById('theme-toggle-dark-icon'),li=document.getElementById('theme-toggle-light-icon'),h=document.documentElement; function s(){ if(h.classList.contains('dark')){li.classList.remove('hidden');di.classList.add('hidden');}else{di.classList.remove('hidden');li.classList.add('hidden');} } s(); tt&&tt.addEventListener('click',function(){h.classList.toggle('dark');var d=h.classList.contains('dark');h.style.colorScheme=d?'dark':'light';try{var p=JSON.parse(localStorage.getItem('ARCKHÉ.prefs')||'{}');p.theme=d?'ARCKHÉ-dark':'claro';localStorage.setItem('ARCKHÉ.prefs',JSON.stringify(p));localStorage.setItem('theme',d?'dark':'light');}catch(e){}s();}); })();
     function openModal(id){var m=document.getElementById(id);if(m){m.classList.remove('hidden');document.body.style.overflow='hidden';}}
     function closeModal(){document.querySelectorAll('.modal').forEach(function(m){m.classList.add('hidden');});document.body.style.overflow='auto';}
     document.addEventListener('keydown',function(e){if(e.key==='Escape')closeModal();});
@@ -506,10 +506,10 @@ Meta: o número de "tokens por mudança" cair na próxima vez.</pre>
 <script src="../../../assets/learn.js"></script>
 <script>
     document.addEventListener('DOMContentLoaded', function () {
-      if (window.INEMA && typeof INEMA.init === 'function') INEMA.init();
-      if (window.INEMA && INEMA.registerCheck) {
-        INEMA.registerCheck('modulo-1-5#q1', { answer: 1, explain: { 0: 'Isso é o contrário — usar modelo barato é o RESULTADO de um bom harness, não o hamstring.', 1: 'Isso! Hamstring = amarrar a perna da IA com um codebase ruim, e aí você precisa do modelo caro.', 2: 'Isso é um limite de orçamento, não o hamstring. Hamstring é sobre a qualidade do codebase.' } });
-        INEMA.registerCheck('modulo-1-5#q2', { answer: 1, explain: { 0: 'O total do mês esconde a causa — pode subir só porque você trabalhou mais.', 1: 'Exato! "Tokens por mudança" isola o custo de uma tarefa típica e mostra se o harness melhorou.', 2: 'A novidade do modelo não diz nada sobre o seu custo por tarefa.' } });
+      if (window.ARCKHÉ && typeof ARCKHÉ.init === 'function') ARCKHÉ.init();
+      if (window.ARCKHÉ && ARCKHÉ.registerCheck) {
+        ARCKHÉ.registerCheck('modulo-1-5#q1', { answer: 1, explain: { 0: 'Isso é o contrário — usar modelo barato é o RESULTADO de um bom harness, não o hamstring.', 1: 'Isso! Hamstring = amarrar a perna da IA com um codebase ruim, e aí você precisa do modelo caro.', 2: 'Isso é um limite de orçamento, não o hamstring. Hamstring é sobre a qualidade do codebase.' } });
+        ARCKHÉ.registerCheck('modulo-1-5#q2', { answer: 1, explain: { 0: 'O total do mês esconde a causa — pode subir só porque você trabalhou mais.', 1: 'Exato! "Tokens por mudança" isola o custo de uma tarefa típica e mostra se o harness melhorou.', 2: 'A novidade do modelo não diz nada sobre o seu custo por tarefa.' } });
       }
     });
   </script>

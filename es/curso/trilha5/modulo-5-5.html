@@ -4,28 +4,28 @@
 <head>
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
-<meta content="harness" name="inema-course"/>
+<meta content="harness" name="ARCKHÉ-course"/>
 <title>5.5 Action de review + cron de security | HARNESS</title>
 <script>
   (function () {
     try {
       var html = document.documentElement;
-      var DEF = { theme: 'inema-dark', font: 'inter', fontScale: 100, lineWidth: 68, leading: 1.7, accent: 'teal' };
+      var DEF = { theme: 'ARCKHÉ-dark', font: 'inter', fontScale: 100, lineWidth: 68, leading: 1.7, accent: 'teal' };
       function clone(o){var r={};for(var x in o)r[x]=o[x];return r;}
       var p = clone(DEF);
       try {
-        var raw = localStorage.getItem('inema.prefs');
+        var raw = localStorage.getItem('ARCKHÉ.prefs');
         if (raw) { var parsed = JSON.parse(raw); if (parsed && typeof parsed==='object'){ for (var k in DEF) if (parsed[k]!=null) p[k]=parsed[k]; } }
-        else { var legacy = localStorage.getItem('theme'); if (legacy==='light') p.theme='claro'; else if (legacy==='dark') p.theme='inema-dark'; }
+        else { var legacy = localStorage.getItem('theme'); if (legacy==='light') p.theme='claro'; else if (legacy==='dark') p.theme='ARCKHÉ-dark'; }
       } catch (e) { p = clone(DEF); }
-      var THEMES = { 'inema-dark':{dark:true,attr:null,cs:'dark'},'claro':{dark:false,attr:null,cs:'light'},'sepia':{dark:false,attr:'sepia',cs:'light'},'foco':{dark:null,attr:'foco',cs:null},'contraste':{dark:true,attr:'contraste',cs:'dark'} };
-      var t = THEMES[p.theme] || THEMES['inema-dark'];
+      var THEMES = { 'ARCKHÉ-dark':{dark:true,attr:null,cs:'dark'},'claro':{dark:false,attr:null,cs:'light'},'sepia':{dark:false,attr:'sepia',cs:'light'},'foco':{dark:null,attr:'foco',cs:null},'contraste':{dark:true,attr:'contraste',cs:'dark'} };
+      var t = THEMES[p.theme] || THEMES['ARCKHÉ-dark'];
       if (t.dark===true) html.classList.add('dark'); else if (t.dark===false) html.classList.remove('dark');
       if (t.attr) html.setAttribute('data-theme', t.attr); else html.removeAttribute('data-theme');
       html.style.colorScheme = (t.cs ? t.cs : (html.classList.contains('dark')?'dark':'light'));
       html.setAttribute('data-font', p.font||'inter'); html.setAttribute('data-accent', p.accent||'teal');
       var s = html.style, scale=(+p.fontScale||100);
-      s.setProperty('--inema-font-scale',(scale/100).toString()); s.setProperty('font-size',scale+'%');
+      s.setProperty('--ARCKHÉ-font-scale',(scale/100).toString()); s.setProperty('font-size',scale+'%');
       s.setProperty('--measure',(+p.lineWidth||68)+'ch'); s.setProperty('--lh-body',(+p.leading||1.7).toString());
     } catch (err) { try { document.documentElement.classList.add('dark'); document.documentElement.style.colorScheme='dark'; } catch(e){} }
   })();
@@ -36,7 +36,7 @@
   </script>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
 <link href="../../../assets/learn.css" rel="stylesheet"/>
-<script data-inema-manifest="" type="application/json">
+<script data-ARCKHÉ-manifest="" type="application/json">
 {
   "course": "harness",
   "tracks": [
@@ -128,8 +128,8 @@
     .dark .divide-dark-600 > :not([hidden]) ~ :not([hidden]) { border-color: #374151; }
     html:not(.dark) svg[role="img"] { filter: saturate(0.82) brightness(0.96); }
   </style>
-<link href="https://inematds.github.io/hardnessai/curso/trilha5/modulo-5-5.html" hreflang="pt-BR" rel="alternate"/><link href="https://inematds.github.io/hardnessai/en/curso/trilha5/modulo-5-5.html" hreflang="en" rel="alternate"/><link href="https://inematds.github.io/hardnessai/es/curso/trilha5/modulo-5-5.html" hreflang="es" rel="alternate"/></head>
-<body class="bg-dark-900 text-neutral-100 min-h-screen"><div class="inema-lang" style="position:fixed;right:14px;bottom:14px;z-index:9999;display:flex;gap:2px;padding:4px;border-radius:10px;background:rgba(12,12,16,.82);border:1px solid rgba(226,162,59,.45);font:600 12px/1 Sora,Inter,system-ui,sans-serif;backdrop-filter:blur(8px)" translate="no"><a href="../../../curso/trilha5/modulo-5-5.html" hreflang="pt-BR" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">PT</a><a href="../../../en/curso/trilha5/modulo-5-5.html" hreflang="en" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">EN</a><a href="modulo-5-5.html" hreflang="es" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#1a1206;background:#E2A23B">ES</a></div>
+<link href="https://linnoff88-dev.github.io/ hreflang="pt-BR" rel="alternate"/><link href="https://linnoff88-dev.github.io/ hreflang="en" rel="alternate"/><link href="https://linnoff88-dev.github.io/ hreflang="es" rel="alternate"/></head>
+<body class="bg-dark-900 text-neutral-100 min-h-screen"><div class="ARCKHÉ-lang" style="position:fixed;right:14px;bottom:14px;z-index:9999;display:flex;gap:2px;padding:4px;border-radius:10px;background:rgba(12,12,16,.82);border:1px solid rgba(226,162,59,.45);font:600 12px/1 Sora,Inter,system-ui,sans-serif;backdrop-filter:blur(8px)" translate="no"><a href="../../../curso/trilha5/modulo-5-5.html" hreflang="pt-BR" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">PT</a><a href="../../../en/curso/trilha5/modulo-5-5.html" hreflang="en" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">EN</a><a href="modulo-5-5.html" hreflang="es" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#1a1206;background:#E2A23B">ES</a></div>
 <a class="sr-only focus:not-sr-only focus:absolute focus:z-50 focus:top-2 focus:left-2 focus:px-4 focus:py-2 focus:bg-dark-800 focus:text-teal-400 focus:rounded-lg" href="#conteudo">Saltar al contenido</a>
 <nav class="sticky top-0 z-50 bg-dark-900/95 backdrop-blur-sm border-b border-dark-600">
 <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -137,7 +137,7 @@
 <div class="flex items-center space-x-4">
 <a class="flex items-center space-x-2 text-yellow-400 hover:text-yellow-300" href="../../index.html"><span class="text-2xl">🏎️</span><span class="font-bold text-lg hidden sm:inline">HARNESS</span></a>
 <span class="text-neutral-600">|</span>
-<a class="text-sky-400 hover:text-sky-300 text-sm font-medium" href="https://inema.club" target="_blank">INEMA.CLUB</a>
+<a class="text-sky-400 hover:text-sky-300 text-sm font-medium" href="https://ARCKHÉ AI" target="_blank">ARCKHÉ AI</a>
 </div>
 <div class="flex items-center space-x-1 sm:space-x-2">
 <a class="px-3 py-1.5 rounded-lg text-sm font-semibold text-neutral-400 hover:text-emerald-400 hover:bg-emerald-500/10 transition-colors" href="../trilha1/index.html"><span class="sm:hidden">T1</span><span class="hidden sm:inline">Harness</span></a>
@@ -145,7 +145,7 @@
 <a class="px-3 py-1.5 rounded-lg text-sm font-semibold text-neutral-400 hover:text-purple-400 hover:bg-purple-500/10 transition-colors" href="../trilha3/index.html"><span class="sm:hidden">T3</span><span class="hidden sm:inline">Skills</span></a>
 <a class="px-3 py-1.5 rounded-lg text-sm font-semibold text-neutral-400 hover:text-amber-400 hover:bg-amber-500/10 transition-colors" href="../trilha4/index.html"><span class="sm:hidden">T4</span><span class="hidden sm:inline">Avanzado</span></a>
 <a class="px-3 py-1.5 rounded-lg text-sm font-semibold text-teal-400 bg-teal-500/10" href="index.html"><span class="sm:hidden">T5</span><span class="hidden sm:inline">Soluciones</span></a>
-<button class="hidden sm:inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg text-sm text-neutral-300 hover:text-neutral-100 hover:bg-dark-700 transition-colors ml-1" data-inema-journey-open="" type="button"><span aria-hidden="true">◷</span><span>Mi recorrido</span><span aria-hidden="true" class="inema-journey-badge hidden"></span></button>
+<button class="hidden sm:inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg text-sm text-neutral-300 hover:text-neutral-100 hover:bg-dark-700 transition-colors ml-1" data-ARCKHÉ-journey-open="" type="button"><span aria-hidden="true">◷</span><span>Mi recorrido</span><span aria-hidden="true" class="ARCKHÉ-journey-badge hidden"></span></button>
 <button aria-label="Cambiar tema" class="p-2 rounded-lg bg-dark-700 hover:bg-dark-600 transition-colors ml-1" id="theme-toggle">
 <svg class="hidden w-5 h-5 text-neutral-300" fill="currentColor" id="theme-toggle-dark-icon" viewbox="0 0 20 20"><path d="M17.293 13.293A8 8 0 016.707 2.707a8.001 8.001 0 1010.586 10.586z"></path></svg>
 <svg class="hidden w-5 h-5 text-neutral-300" fill="currentColor" id="theme-toggle-light-icon" viewbox="0 0 20 20"><path clip-rule="evenodd" d="M10 2a1 1 0 011 1v1a1 1 0 11-2 0V3a1 1 0 011-1zm4 8a4 4 0 11-8 0 4 4 0 018 0zm-.464 4.95l.707.707a1 1 0 001.414-1.414l-.707-.707a1 1 0 00-1.414 1.414zm2.12-10.607a1 1 0 010 1.414l-.706.707a1 1 0 11-1.414-1.414l.707-.707a1 1 0 011.414 0zM17 11a1 1 0 100-2h-1a1 1 0 100 2h1zm-7 4a1 1 0 011 1v1a1 1 0 11-2 0v-1a1 1 0 011-1zM5.05 6.464A1 1 0 106.465 5.05l-.708-.707a1 1 0 00-1.414 1.414l.707.707zm1.414 8.486l-.707.707a1 1 0 01-1.414-1.414l.707-.707a1 1 0 011.414 1.414zM4 11a1 1 0 100-2H3a1 1 0 000 2h1z" fill-rule="evenodd"></path></svg>
@@ -173,28 +173,28 @@
 <div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600"><div class="text-xl font-bold text-teal-400">Receta</div><div class="text-xs text-neutral-400">Tipo</div></div>
 </div>
 <div class="mt-6 max-w-2xl">
-<div aria-label="Progreso del módulo 5.5" aria-valuemax="100" aria-valuemin="0" class="inema-meter flex items-center gap-3" data-inema-meter="modulo:5-5" role="progressbar">
+<div aria-label="Progreso del módulo 5.5" aria-valuemax="100" aria-valuemin="0" class="ARCKHÉ-meter flex items-center gap-3" data-ARCKHÉ-meter="modulo:5-5" role="progressbar">
 <span class="text-sm text-neutral-400">Progreso:</span>
-<span class="inema-meter-pct text-teal-400 font-bold text-sm">0%</span>
-<span class="inema-meter-count text-xs text-neutral-500">0 de 6</span>
+<span class="ARCKHÉ-meter-pct text-teal-400 font-bold text-sm">0%</span>
+<span class="ARCKHÉ-meter-count text-xs text-neutral-500">0 de 6</span>
 </div>
 </div>
 </div>
 </header>
 <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
 <div class="lg:grid lg:grid-cols-[230px_1fr] lg:gap-10">
-<nav aria-label="Índice de la página" class="hidden lg:block sticky top-24 self-start" data-inema-toc="">
-<p class="text-sm text-neutral-400 mb-3">Sección <span class="inema-toc-pos">1</span> de <span class="inema-toc-total">6</span></p>
+<nav aria-label="Índice de la página" class="hidden lg:block sticky top-24 self-start" data-ARCKHÉ-toc="">
+<p class="text-sm text-neutral-400 mb-3">Sección <span class="ARCKHÉ-toc-pos">1</span> de <span class="ARCKHÉ-toc-total">6</span></p>
 <ul class="space-y-1 text-sm">
-<li><a class="inema-toc-link block px-3 py-1.5 rounded-lg text-neutral-400 hover:text-teal-400 hover:bg-teal-500/10" href="#topico-1">1. Esqueleto de la Action</a></li>
-<li><a class="inema-toc-link block px-3 py-1.5 rounded-lg text-neutral-400 hover:text-teal-400 hover:bg-teal-500/10" href="#topico-2">2. checkout → type check → revisión</a></li>
-<li><a class="inema-toc-link block px-3 py-1.5 rounded-lg text-neutral-400 hover:text-teal-400 hover:bg-teal-500/10" href="#topico-3">3. Comentar en el PR</a></li>
-<li><a class="inema-toc-link block px-3 py-1.5 rounded-lg text-neutral-400 hover:text-teal-400 hover:bg-teal-500/10" href="#topico-4">4. Cron diario rotativo</a></li>
-<li><a class="inema-toc-link block px-3 py-1.5 rounded-lg text-neutral-400 hover:text-teal-400 hover:bg-teal-500/10" href="#topico-5">5. Estructurar los datos del explore</a></li>
-<li><a class="inema-toc-link block px-3 py-1.5 rounded-lg text-neutral-400 hover:text-teal-400 hover:bg-teal-500/10" href="#topico-6">6. Auto-merge con cautela</a></li>
+<li><a class="ARCKHÉ-toc-link block px-3 py-1.5 rounded-lg text-neutral-400 hover:text-teal-400 hover:bg-teal-500/10" href="#topico-1">1. Esqueleto de la Action</a></li>
+<li><a class="ARCKHÉ-toc-link block px-3 py-1.5 rounded-lg text-neutral-400 hover:text-teal-400 hover:bg-teal-500/10" href="#topico-2">2. checkout → type check → revisión</a></li>
+<li><a class="ARCKHÉ-toc-link block px-3 py-1.5 rounded-lg text-neutral-400 hover:text-teal-400 hover:bg-teal-500/10" href="#topico-3">3. Comentar en el PR</a></li>
+<li><a class="ARCKHÉ-toc-link block px-3 py-1.5 rounded-lg text-neutral-400 hover:text-teal-400 hover:bg-teal-500/10" href="#topico-4">4. Cron diario rotativo</a></li>
+<li><a class="ARCKHÉ-toc-link block px-3 py-1.5 rounded-lg text-neutral-400 hover:text-teal-400 hover:bg-teal-500/10" href="#topico-5">5. Estructurar los datos del explore</a></li>
+<li><a class="ARCKHÉ-toc-link block px-3 py-1.5 rounded-lg text-neutral-400 hover:text-teal-400 hover:bg-teal-500/10" href="#topico-6">6. Auto-merge con cautela</a></li>
 </ul>
 </nav>
-<main class="inema-prose min-w-0" id="conteudo">
+<main class="ARCKHÉ-prose min-w-0" id="conteudo">
 <!-- GLOSSÁRIO VIVO -->
 <div class="bg-dark-800 border border-teal-500/30 rounded-xl p-6 mb-12">
 <h2 class="text-lg font-bold text-teal-400 mb-2 flex items-center"><span class="mr-2">📖</span> Glosario vivo (lee antes — vuelve siempre que lo necesites)</h2>
@@ -211,16 +211,16 @@
 </div>
 </div>
 <!-- TÓPICO 1 -->
-<section class="mb-16" data-inema-topic="modulo-5-5#topico-1" id="topico-1">
+<section class="mb-16" data-ARCKHÉ-topic="modulo-5-5#topico-1" id="topico-1">
 <div class="flex items-center justify-between gap-4 mb-6">
 <div class="flex items-center space-x-4"><span class="flex items-center justify-center w-12 h-12 rounded-full bg-teal-500/20 text-teal-400 font-bold text-xl flex-shrink-0">1</span><h2 class="text-2xl font-bold">🦴 Esqueleto de la Action</h2></div>
-<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm flex-shrink-0" data-inema-doubt-toggle="" title="Marcar una duda en este tema" type="button"><span aria-hidden="true">?</span><span class="hidden sm:inline">Tengo una duda</span></button>
+<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm flex-shrink-0" data-ARCKHÉ-doubt-toggle="" title="Marcar una duda en este tema" type="button"><span aria-hidden="true">?</span><span class="hidden sm:inline">Tengo una duda</span></button>
 </div>
 <div class="bg-primary/10 border border-primary/30 rounded-xl p-5 mb-6">
 <p class="text-neutral-200"><strong class="text-primary">🧠 Imagínalo así:</strong> una fábrica con una cinta transportadora. Cada vez que llega una pieza nueva (un PR), la cinta se pone en marcha sola: toma la pieza, pasa por el control de calidad, llama al inspector (el agente) y le pega una etiqueta con su evaluación. No tienes que poner la cinta en marcha a mano: responde al activador. Una GitHub Action es esa cinta, pero para código.</p>
 </div>
-<p class="text-neutral-300 mb-4 leading-relaxed" data-inema-block="m5-5-t1-p1">Pocock describe una <strong class="text-teal-400">"agent review action"</strong>: una <span class="termo" title="Automatización que GitHub ejecuta en la nube en respuesta a un evento.">GitHub Action</span> que "se ejecuta en un PR, hace checkout, verifica los tipos, ejecuta el agente de revisión (un prompt local) y responde 'looks good'." El secreto de toda Action está en su estructura: tiene un <strong>disparador</strong> (o <code>on:</code> — lo que conecta con la cadena), uno o más <strong>jobs</strong> (lo que se ejecuta), y dentro de cada job una secuencia de <strong>steps</strong> (los pasos). Este esquema siempre es el mismo — solo cambia lo que va dentro.</p>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m5-5-t1-p2">¿Por qué esto lo desbloquea tanto? Porque «run agents on GitHub Actions» es <em>unreasonably effective</em>" — puedes paralelizar todo lo que quieras <strong>sin preocuparte por los recursos de la máquina local</strong>. La cadena se ejecuta en la nube de GitHub: tu laptop puede estar apagada. El <span class="termo" title="El texto/instrucción guardado en el repo que el agente sigue durante el review.">prompt local</span> (un archivo de instrucciones de revisión que vive en el propio repo) es el cerebro del inspector: versionado junto con el código, igual que una skill. <strong>Error común:</strong> creer que necesitas un servidor propio funcionando las 24 horas. No: la Action solo se activa con el disparador, hace el trabajo y se apaga; pagas solo por los minutos usados.</p>
+<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHÉ-block="m5-5-t1-p1">Pocock describe una <strong class="text-teal-400">"agent review action"</strong>: una <span class="termo" title="Automatización que GitHub ejecuta en la nube en respuesta a un evento.">GitHub Action</span> que "se ejecuta en un PR, hace checkout, verifica los tipos, ejecuta el agente de revisión (un prompt local) y responde 'looks good'." El secreto de toda Action está en su estructura: tiene un <strong>disparador</strong> (o <code>on:</code> — lo que conecta con la cadena), uno o más <strong>jobs</strong> (lo que se ejecuta), y dentro de cada job una secuencia de <strong>steps</strong> (los pasos). Este esquema siempre es el mismo — solo cambia lo que va dentro.</p>
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m5-5-t1-p2">¿Por qué esto lo desbloquea tanto? Porque «run agents on GitHub Actions» es <em>unreasonably effective</em>" — puedes paralelizar todo lo que quieras <strong>sin preocuparte por los recursos de la máquina local</strong>. La cadena se ejecuta en la nube de GitHub: tu laptop puede estar apagada. El <span class="termo" title="El texto/instrucción guardado en el repo que el agente sigue durante el review.">prompt local</span> (un archivo de instrucciones de revisión que vive en el propio repo) es el cerebro del inspector: versionado junto con el código, igual que una skill. <strong>Error común:</strong> creer que necesitas un servidor propio funcionando las 24 horas. No: la Action solo se activa con el disparador, hace el trabajo y se apaga; pagas solo por los minutos usados.</p>
 <div class="rounded-2xl border border-teal-500/30 bg-dark-900/40 p-3 sm:p-4 mb-6 overflow-hidden">
 <svg aria-label="Anatomía de una GitHub Action: el disparador 'on' activa el job, que contiene una secuencia de steps hasta que el agente comenta" class="w-full h-auto" role="img" viewbox="0 0 1000 250">
 <defs>
@@ -248,7 +248,7 @@
 <p class="text-xs text-neutral-500 mt-2 text-center">Activador → job → steps. Este esqueleto es universal; lo que cambias es el contenido de los steps.</p>
 </div>
 <img alt="Ilustración: una cinta transportadora futurista que recibe un pull request y pasa por estaciones de inspección automáticas" class="w-full h-auto rounded-xl mb-6" loading="lazy" src="../../../curso/trilha5/assets/img/m5-5-1.png"/>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m5-5-t1-p3">Abajo está el <strong class="text-teal-400">YAML real de la review action</strong> — la primera de las dos piezas copiables de este módulo. Guárdala como <code>.github/workflows/review.yml</code>. Observa el esqueleto: <code>on:</code> (disparador), <code>jobs:</code>, y los <code>steps:</code> en el orden correcto. Copia y ajusta solo el comando de tu type check:</p>
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m5-5-t1-p3">Abajo está el <strong class="text-teal-400">YAML real de la review action</strong> — la primera de las dos piezas copiables de este módulo. Guárdala como <code>.github/workflows/review.yml</code>. Observa el esqueleto: <code>on:</code> (disparador), <code>jobs:</code>, y los <code>steps:</code> en el orden correcto. Copia y ajusta solo el comando de tu type check:</p>
 <div class="copybox bg-dark-900 border border-teal-500/30 rounded-xl overflow-hidden mb-6">
 <div class="flex items-center justify-between px-4 py-2 bg-dark-800 border-b border-dark-600">
 <span class="text-xs text-teal-400 font-mono">.github/workflows/review.yml — agent review action</span>
@@ -291,20 +291,20 @@ jobs:
 <p class="text-sm text-neutral-300 mt-3">Si el "prompt local" de la revisión vive dentro del repositorio (p. ej., <code>.github/review-prompt.md</code>), se versiona junto con el código: mejora en un PR, queda registrada en el historial y todo el equipo ve la misma instrucción. Es el mismo principio del DRY humano (módulo 3-6): "hice esta revisión 100 veces → se convierte en un procedimiento, lo distribuyo al equipo y todos revisan de la misma manera". La Action es solo la cadena de ejecución; el prompt es la skill que ejecuta.</p>
 </details>
 <div class="flex justify-start mt-6">
-<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-teal-500/20 border border-teal-500/30 text-teal-400 hover:bg-teal-500/30 transition-colors" data-inema-read-toggle="" type="button"><span aria-hidden="true" class="inema-read-icon">○</span><span class="inema-read-label">Marcar como leído</span></button>
+<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-teal-500/20 border border-teal-500/30 text-teal-400 hover:bg-teal-500/30 transition-colors" data-ARCKHÉ-read-toggle="" type="button"><span aria-hidden="true" class="ARCKHÉ-read-icon">○</span><span class="ARCKHÉ-read-label">Marcar como leído</span></button>
 </div>
 </section>
 <!-- TÓPICO 2 -->
-<section class="mb-16" data-inema-topic="modulo-5-5#topico-2" id="topico-2">
+<section class="mb-16" data-ARCKHÉ-topic="modulo-5-5#topico-2" id="topico-2">
 <div class="flex items-center justify-between gap-4 mb-6">
 <div class="flex items-center space-x-4"><span class="flex items-center justify-center w-12 h-12 rounded-full bg-teal-500/20 text-teal-400 font-bold text-xl flex-shrink-0">2</span><h2 class="text-2xl font-bold">🔧 checkout → type check → review</h2></div>
-<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm flex-shrink-0" data-inema-doubt-toggle="" title="Marcar una duda en este tema" type="button"><span aria-hidden="true">?</span><span class="hidden sm:inline">Tengo una duda</span></button>
+<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm flex-shrink-0" data-ARCKHÉ-doubt-toggle="" title="Marcar una duda en este tema" type="button"><span aria-hidden="true">?</span><span class="hidden sm:inline">Tengo una duda</span></button>
 </div>
 <div class="bg-primary/10 border border-primary/30 rounded-xl p-5 mb-6">
 <p class="text-neutral-200"><strong class="text-primary">🧠 Imagínalo así:</strong> antes de que el especialista (caro) examine al paciente, el personal de enfermería ya midió la presión y la temperatura (barato y rápido). Si la temperatura ya es altísima, ni hace falta el especialista. El <em>type check</em> es el filtro barato; el <em>agente de revisión</em> es el especialista, y solo lo llamas cuando lo básico ya pasó.</p>
 </div>
-<p class="text-neutral-300 mb-4 leading-relaxed" data-inema-block="m5-5-t2-p1">Estos tres <span class="termo" title="Cada paso ejecutado dentro de un job de la Action.">steps</span> son la columna vertebral de la review action, en el orden que Pocock menciona: "haz <span class="termo" title="Descargar los archivos de la branch en la máquina de la Action.">checkout</span>, <span class="termo" title="Verificación automática de tipos, p. ej., tsc en TypeScript.">type check</span>, ejecuta el agente de revisión». El orden importa por economía: primero descargas el código y después ejecutas la revisión <strong>determinista y barata</strong> (el type check detecta errores obvios en segundos), y solo entonces gastamos tokens con el agente. Si el type check falla, muchas veces ni siquiera vale la pena despertar al agente — ya sabes que el PR está roto.</p>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m5-5-t2-p2">Esto es pura "economía de tokens" (módulo 1-5): el agente es el paso más caro, así que rodéalo de <span class="termo" title="Verificaciones automáticas económicas que evitan activar el modelo innecesariamente.">guard rails</span> baratos. Otro motivo para seguir ese orden: el agente revisa mejor cuando el código ya compila. <strong>Error común:</strong> echarle todo al agente de una vez («revisa y corrige los tipos y ejecuta las pruebas»). No: separa los pasos. Lo determinista (type check, lint, pruebas) hace lo determinista; el agente hace lo que requiere criterio. Cada cual en lo suyo, y lo costoso al final.</p>
+<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHÉ-block="m5-5-t2-p1">Estos tres <span class="termo" title="Cada paso ejecutado dentro de un job de la Action.">steps</span> son la columna vertebral de la review action, en el orden que Pocock menciona: "haz <span class="termo" title="Descargar los archivos de la branch en la máquina de la Action.">checkout</span>, <span class="termo" title="Verificación automática de tipos, p. ej., tsc en TypeScript.">type check</span>, ejecuta el agente de revisión». El orden importa por economía: primero descargas el código y después ejecutas la revisión <strong>determinista y barata</strong> (el type check detecta errores obvios en segundos), y solo entonces gastamos tokens con el agente. Si el type check falla, muchas veces ni siquiera vale la pena despertar al agente — ya sabes que el PR está roto.</p>
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m5-5-t2-p2">Esto es pura "economía de tokens" (módulo 1-5): el agente es el paso más caro, así que rodéalo de <span class="termo" title="Verificaciones automáticas económicas que evitan activar el modelo innecesariamente.">guard rails</span> baratos. Otro motivo para seguir ese orden: el agente revisa mejor cuando el código ya compila. <strong>Error común:</strong> echarle todo al agente de una vez («revisa y corrige los tipos y ejecuta las pruebas»). No: separa los pasos. Lo determinista (type check, lint, pruebas) hace lo determinista; el agente hace lo que requiere criterio. Cada cual en lo suyo, y lo costoso al final.</p>
 <div class="rounded-2xl border border-teal-500/30 bg-dark-900/40 p-3 sm:p-4 mb-6 overflow-hidden">
 <svg aria-label="Embudo de costo creciente: checkout barato, type check barato, review agent caro; lo caro va al final" class="w-full h-auto" role="img" viewbox="0 0 1000 220">
 <defs>
@@ -324,29 +324,29 @@ jobs:
 </svg>
 </div>
 <img alt="Ilustración: tres estaciones de inspección en secuencia, la última destacada con un brillo que indica un costo mayor" class="w-full h-auto rounded-xl mb-6" loading="lazy" src="../../../curso/trilha5/assets/img/m5-5-2.png"/>
-<div class="inema-check mb-6 bg-dark-800 border border-dark-600 rounded-xl p-6" data-inema-check="modulo-5-5#q1">
+<div class="ARCKHÉ-check mb-6 bg-dark-800 border border-dark-600 rounded-xl p-6" data-ARCKHÉ-check="modulo-5-5#q1">
 <p class="font-medium mb-4">Recuperación rápida: ¿por qué el <em>type check</em> viene antes de <em>agente de revisión</em>?</p>
-<div class="inema-check-options space-y-2">
-<button class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm" data-inema-check-option="0" type="button">Porque la verificación de tipos es el paso más caro y debe tener prioridad.</button>
-<button class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm" data-inema-check-option="1" type="button">Es una comprobación barata y determinista que detecta errores obvios antes de gastar tokens con el agente.</button>
-<button class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm" data-inema-check-option="2" type="button">Porque el agente no puede leer código TypeScript.</button>
+<div class="ARCKHÉ-check-options space-y-2">
+<button class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm" data-ARCKHÉ-check-option="0" type="button">Porque la verificación de tipos es el paso más caro y debe tener prioridad.</button>
+<button class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm" data-ARCKHÉ-check-option="1" type="button">Es una comprobación barata y determinista que detecta errores obvios antes de gastar tokens con el agente.</button>
+<button class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm" data-ARCKHÉ-check-option="2" type="button">Porque el agente no puede leer código TypeScript.</button>
 </div>
-<div aria-live="polite" class="mt-4 text-sm" data-inema-check-feedback="" role="status"></div>
+<div aria-live="polite" class="mt-4 text-sm" data-ARCKHÉ-check-feedback="" role="status"></div>
 </div>
 <div class="bg-dark-800/60 border-l-4 border-teal-500 rounded-r-lg p-4 mb-6"><p class="text-sm text-neutral-300"><strong class="text-teal-400">En 1 frase:</strong> primero los baratos y deterministas (checkout, type check), el agente costoso solo al final, y solo si lo básico pasó.</p></div>
 <div class="flex justify-start mt-6">
-<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-teal-500/20 border border-teal-500/30 text-teal-400 hover:bg-teal-500/30 transition-colors" data-inema-read-toggle="" type="button"><span aria-hidden="true" class="inema-read-icon">○</span><span class="inema-read-label">Marcar como leído</span></button>
+<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-teal-500/20 border border-teal-500/30 text-teal-400 hover:bg-teal-500/30 transition-colors" data-ARCKHÉ-read-toggle="" type="button"><span aria-hidden="true" class="ARCKHÉ-read-icon">○</span><span class="ARCKHÉ-read-label">Marcar como leído</span></button>
 </div>
 </section>
 <!-- TÓPICO 3 -->
-<section class="mb-16" data-inema-topic="modulo-5-5#topico-3" id="topico-3">
+<section class="mb-16" data-ARCKHÉ-topic="modulo-5-5#topico-3" id="topico-3">
 <div class="flex items-center justify-between gap-4 mb-6">
 <div class="flex items-center space-x-4"><span class="flex items-center justify-center w-12 h-12 rounded-full bg-teal-500/20 text-teal-400 font-bold text-xl flex-shrink-0">3</span><h2 class="text-2xl font-bold">💬 Comentar en el PR</h2></div>
-<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm flex-shrink-0" data-inema-doubt-toggle="" title="Marcar una duda en este tema" type="button"><span aria-hidden="true">?</span><span class="hidden sm:inline">Tengo una duda</span></button>
+<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm flex-shrink-0" data-ARCKHÉ-doubt-toggle="" title="Marcar una duda en este tema" type="button"><span aria-hidden="true">?</span><span class="hidden sm:inline">Tengo una duda</span></button>
 </div>
 <div class="bg-primary/10 border border-primary/30 rounded-xl p-5 mb-6"><p class="text-neutral-200"><strong class="text-primary">🧠 Imagínalo así:</strong> el inspector de la fábrica no se guarda el dictamen en la cabeza: pega una nota visible en la pieza: «ok» o «atención en el punto X». Quien llegue después lee la nota. El comentario en el PR es esa nota: el resultado del agente queda <em>donde mira el equipo</em>, no perdido en un log.</p></div>
-<p class="text-neutral-300 mb-4 leading-relaxed" data-inema-block="m5-5-t3-p1">El paso final de la review action es <strong class="text-teal-400">comentar en el propio PR</strong> — Pocock dice que el agente «responde “looks good”» ahí mismo. ¿Por qué comentar en el PR y no en un correo o un chat? Porque el PR es donde se toma la decisión: el comentario queda junto al diff, al lado de la discusión, y GitHub ya avisa a quienes lo siguen. Es el resultado natural del AFK en la nube: el agente trabaja solo y <strong>deja el dictamen visible</strong>, cómo hace el bot <code>github-actions</code> que publica un "Triage" con TL;DR y dificultad (viste esto en el módulo 4-4, Loops × Filas).</p>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m5-5-t3-p2">Aquí está el segundo valor del review (módulo 4-6): el comentario no sirve solo para <strong>gate</strong> ("esto es peligroso, detente"): te da <span class="termo" title="La capacidad de ver lo que el sistema está haciendo por dentro.">observabilidad</span>. Lees lo que encontró el agente y ves tu propio sistema de conexiones. <strong>Error común:</strong> dejar que el agente apruebe o rechace en silencio. Si el dictamen no aparece en el PR, pierdes la oportunidad de mejorar el harness con el tiempo — y caes en la trampa de «¿quién revisa a la IA que dice que todo está bien?». El comentario visible es lo que te mantiene al mando.</p>
+<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHÉ-block="m5-5-t3-p1">El paso final de la review action es <strong class="text-teal-400">comentar en el propio PR</strong> — Pocock dice que el agente «responde “looks good”» ahí mismo. ¿Por qué comentar en el PR y no en un correo o un chat? Porque el PR es donde se toma la decisión: el comentario queda junto al diff, al lado de la discusión, y GitHub ya avisa a quienes lo siguen. Es el resultado natural del AFK en la nube: el agente trabaja solo y <strong>deja el dictamen visible</strong>, cómo hace el bot <code>github-actions</code> que publica un "Triage" con TL;DR y dificultad (viste esto en el módulo 4-4, Loops × Filas).</p>
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m5-5-t3-p2">Aquí está el segundo valor del review (módulo 4-6): el comentario no sirve solo para <strong>gate</strong> ("esto es peligroso, detente"): te da <span class="termo" title="La capacidad de ver lo que el sistema está haciendo por dentro.">observabilidad</span>. Lees lo que encontró el agente y ves tu propio sistema de conexiones. <strong>Error común:</strong> dejar que el agente apruebe o rechace en silencio. Si el dictamen no aparece en el PR, pierdes la oportunidad de mejorar el harness con el tiempo — y caes en la trampa de «¿quién revisa a la IA que dice que todo está bien?». El comentario visible es lo que te mantiene al mando.</p>
 <div class="rounded-2xl border border-teal-500/30 bg-dark-900/40 p-3 sm:p-4 mb-6 overflow-hidden">
 <svg aria-label="El agente termina la review y publica un comentario en el PR, visible para el equipo, con un dictamen estructurado" class="w-full h-auto" role="img" viewbox="0 0 1000 230">
 <defs>
@@ -383,19 +383,19 @@ jobs:
 </div>
 <div class="bg-dark-800/60 border-l-4 border-teal-500 rounded-r-lg p-4 mb-6"><p class="text-sm text-neutral-300"><strong class="text-teal-400">En 1 frase:</strong> el dictamen del agente va al PR —donde lo ve el equipo— para servir de gate y darte observabilidad de tu sistema.</p></div>
 <div class="flex justify-start mt-6">
-<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-teal-500/20 border border-teal-500/30 text-teal-400 hover:bg-teal-500/30 transition-colors" data-inema-read-toggle="" type="button"><span aria-hidden="true" class="inema-read-icon">○</span><span class="inema-read-label">Marcar como leído</span></button>
+<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-teal-500/20 border border-teal-500/30 text-teal-400 hover:bg-teal-500/30 transition-colors" data-ARCKHÉ-read-toggle="" type="button"><span aria-hidden="true" class="ARCKHÉ-read-icon">○</span><span class="ARCKHÉ-read-label">Marcar como leído</span></button>
 </div>
 </section>
 <!-- TÓPICO 4 -->
-<section class="mb-16" data-inema-topic="modulo-5-5#topico-4" id="topico-4">
+<section class="mb-16" data-ARCKHÉ-topic="modulo-5-5#topico-4" id="topico-4">
 <div class="flex items-center justify-between gap-4 mb-6">
 <div class="flex items-center space-x-4"><span class="flex items-center justify-center w-12 h-12 rounded-full bg-teal-500/20 text-teal-400 font-bold text-xl flex-shrink-0">4</span><h2 class="text-2xl font-bold">🗓️ Cron diario rotativo</h2></div>
-<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm flex-shrink-0" data-inema-doubt-toggle="" title="Marcar una duda en este tema" type="button"><span aria-hidden="true">?</span><span class="hidden sm:inline">Tengo una duda</span></button>
+<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm flex-shrink-0" data-ARCKHÉ-doubt-toggle="" title="Marcar una duda en este tema" type="button"><span aria-hidden="true">?</span><span class="hidden sm:inline">Tengo una duda</span></button>
 </div>
 <div class="bg-primary/10 border border-primary/30 rounded-xl p-5 mb-6"><p class="text-neutral-200"><strong class="text-primary">🧠 Imagínalo así:</strong> "si alguien vive robándote la bicicleta, quizá deberías comprar un candado." En vez de corregir un problema de seguridad solo cuando estalla, pones un guardia que hace una ronda todos los días, y cada día inspecciona una calle diferente del barrio. En un mes, se habrá revisado todo el barrio, sin que nadie se canse.</p></div>
-<p class="text-neutral-300 mb-4 leading-relaxed" data-inema-block="m5-5-t4-p1">La segunda automatización es la joya del módulo. Pocock cuenta que el modelo Fable encontró bugs profundos y fallas de seguridad que otros no vieron, pero recalca: <em>no es magia del modelo</em>. "Descubrirías estos bugs con modelos más baratos si buscaras en los lugares correctos y usaras el prompt/harness adecuado." La receta: <strong class="text-teal-400">un cron diario de revisión de seguridad</strong> que "cada día revisa una parte nueva del repo con un modelo relativamente sencillo". El <span class="termo" title="Programador: ejecuta algo en un horario fijo, p. ej., todos los días a las 9h.">cron</span> es el programador; lo «rotativo» es el truco: no revisas todo el repo cada día (es caro y lento), revisas <strong>una sección por día</strong>, recorriendo el repositorio.</p>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m5-5-t4-p2">¿Por qué funciona tan bien la rotación? Porque distribuye el costo en el tiempo y, tarde o temprano, lo cubre todo. ¿Un repo con 30 carpetas? Una carpeta al día → cobertura total en 30 días, con un modelo barato. Y el beneficio real no es solo encontrar el bug: es la lección. «¿Qué aprendiste? Que hay problemas de seguridad en tu código; deberías tener algo que se ejecute y revise si hay más en el futuro». Ese es el corazón de los <span class="termo" title="Sistemas que detectan sus propios fallos y generan mejoras.">sistemas que se mejoran a sí mismos</span> (módulo 4-5): no revisas solo el código, revisas el <strong>sistema que produce el código</strong>. <strong>Error común:</strong> ejecutar la revisión de seguridad en todo el repo de una vez — sale caro, tarda y al final terminas desactivándola. La rotación es lo que hace que el hábito sea sostenible.</p>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m5-5-t4-p3">La línea de <span class="termo" title="La sintaxis que le indica a cron cuándo ejecutarse: minuto, hora, día, mes, día de la semana.">crontab</span> es el corazón técnico de esto y la segunda pieza del módulo que puedes copiar. Son cinco campos: minuto, hora, día del mes, mes y día de la semana; y el <code>*</code> significa "todo". La línea de abajo es la real que pegas en el <code>schedule:</code> de una GitHub Action para ejecutarla todos los días a las 9h UTC. Copia:</p>
+<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHÉ-block="m5-5-t4-p1">La segunda automatización es la joya del módulo. Pocock cuenta que el modelo Fable encontró bugs profundos y fallas de seguridad que otros no vieron, pero recalca: <em>no es magia del modelo</em>. "Descubrirías estos bugs con modelos más baratos si buscaras en los lugares correctos y usaras el prompt/harness adecuado." La receta: <strong class="text-teal-400">un cron diario de revisión de seguridad</strong> que "cada día revisa una parte nueva del repo con un modelo relativamente sencillo". El <span class="termo" title="Programador: ejecuta algo en un horario fijo, p. ej., todos los días a las 9h.">cron</span> es el programador; lo «rotativo» es el truco: no revisas todo el repo cada día (es caro y lento), revisas <strong>una sección por día</strong>, recorriendo el repositorio.</p>
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m5-5-t4-p2">¿Por qué funciona tan bien la rotación? Porque distribuye el costo en el tiempo y, tarde o temprano, lo cubre todo. ¿Un repo con 30 carpetas? Una carpeta al día → cobertura total en 30 días, con un modelo barato. Y el beneficio real no es solo encontrar el bug: es la lección. «¿Qué aprendiste? Que hay problemas de seguridad en tu código; deberías tener algo que se ejecute y revise si hay más en el futuro». Ese es el corazón de los <span class="termo" title="Sistemas que detectan sus propios fallos y generan mejoras.">sistemas que se mejoran a sí mismos</span> (módulo 4-5): no revisas solo el código, revisas el <strong>sistema que produce el código</strong>. <strong>Error común:</strong> ejecutar la revisión de seguridad en todo el repo de una vez — sale caro, tarda y al final terminas desactivándola. La rotación es lo que hace que el hábito sea sostenible.</p>
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m5-5-t4-p3">La línea de <span class="termo" title="La sintaxis que le indica a cron cuándo ejecutarse: minuto, hora, día, mes, día de la semana.">crontab</span> es el corazón técnico de esto y la segunda pieza del módulo que puedes copiar. Son cinco campos: minuto, hora, día del mes, mes y día de la semana; y el <code>*</code> significa "todo". La línea de abajo es la real que pegas en el <code>schedule:</code> de una GitHub Action para ejecutarla todos los días a las 9h UTC. Copia:</p>
 <div class="copybox bg-dark-900 border border-teal-500/30 rounded-xl overflow-hidden mb-6">
 <div class="flex items-center justify-between px-4 py-2 bg-dark-800 border-b border-dark-600">
 <span class="text-xs text-teal-400 font-mono">.github/workflows/security.yml — crontab de la revisión de seguridad diaria</span>
@@ -435,18 +435,18 @@ on:
 <p class="text-sm text-neutral-300 mt-3">Dos formas sencillas. (1) <strong>Por calendario:</strong> usa el día del mes para indexar una lista de carpetas (día 1 → carpeta 0, día 2 → carpeta 1…). (2) <strong>Por prioridad:</strong> mantén una fila de las carpetas «más activas» (con commits más recientes o que afectan auth/pago) y recórrela primero. Lo importante es que la porción sea <em>pequeña y diferente cada día</em> — así el modelo barato puede encargarse y el costo se mantiene estable. Pocock también sugiere encontrar la <strong>causa raíz</strong>: ¿por qué este bug pasó tanto tiempo sin que lo notaras? La respuesta se convierte en la próxima mejora del sistema.</p>
 </details>
 <div class="flex justify-start mt-6">
-<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-teal-500/20 border border-teal-500/30 text-teal-400 hover:bg-teal-500/30 transition-colors" data-inema-read-toggle="" type="button"><span aria-hidden="true" class="inema-read-icon">○</span><span class="inema-read-label">Marcar como leído</span></button>
+<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-teal-500/20 border border-teal-500/30 text-teal-400 hover:bg-teal-500/30 transition-colors" data-ARCKHÉ-read-toggle="" type="button"><span aria-hidden="true" class="ARCKHÉ-read-icon">○</span><span class="ARCKHÉ-read-label">Marcar como leído</span></button>
 </div>
 </section>
 <!-- TÓPICO 5 -->
-<section class="mb-16" data-inema-topic="modulo-5-5#topico-5" id="topico-5">
+<section class="mb-16" data-ARCKHÉ-topic="modulo-5-5#topico-5" id="topico-5">
 <div class="flex items-center justify-between gap-4 mb-6">
 <div class="flex items-center space-x-4"><span class="flex items-center justify-center w-12 h-12 rounded-full bg-teal-500/20 text-teal-400 font-bold text-xl flex-shrink-0">5</span><h2 class="text-2xl font-bold">🧱 Estructurar los datos de explore</h2></div>
-<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm flex-shrink-0" data-inema-doubt-toggle="" title="Marcar una duda en este tema" type="button"><span aria-hidden="true">?</span><span class="hidden sm:inline">Tengo una duda</span></button>
+<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm flex-shrink-0" data-ARCKHÉ-doubt-toggle="" title="Marcar una duda en este tema" type="button"><span aria-hidden="true">?</span><span class="hidden sm:inline">Tengo una duda</span></button>
 </div>
 <div class="bg-primary/10 border border-primary/30 rounded-xl p-5 mb-6"><p class="text-neutral-200"><strong class="text-primary">🧠 Imagínalo así:</strong> el detective vuelve de la investigación. Si te cuenta la historia en un párrafo enredado, tienes que leerlo todo para decidir. Pero si te entrega un <em>formulario completado</em> — "¿Es grave? Sí. ¿Puede corregirlo por su cuenta? Sí. ¿Confianza? 90%" — decides en 2 segundos y hasta un robot puede leerlo. El secreto del AFK es hacer que el agente entregue el formulario, no la historia.</p></div>
-<p class="text-neutral-300 mb-4 leading-relaxed" data-inema-block="m5-5-t5-p1">Pocock describe el flujo completo de <span class="termo" title="La fase en la que el agente investiga el problema antes de actuar.">explora</span>: «error de telemetría (Sentry) → crea un issue → etiqueta <code>explore</code> → el agente devuelve <strong>dato estructurado</strong> (¿se puede corregir ya o hace falta una persona?) → implementa → revisa → etiqueta <code>auto-merge</code> o le avisa a una persona." El punto clave es el <span class="termo" title="Respuesta en formato fijo (campos), legible por máquina.">structured output</span>: en lugar de que el agente devuelva un texto larguísimo, devuelve campos fijos: gravedad, si se puede corregir automáticamente y confianza. ¿Por qué? Porque un campo «se puede corregir automáticamente: sí/no» es algo que <strong>otro programa puede leerlo y usarlo para decidir el siguiente paso</strong> por su cuenta. Texto suelto, no.</p>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m5-5-t5-p2">Es lo que conecta toda la cola (módulo 4-4): la issue recibe labels (<code>agent:explore</code> → <code>agent:in-progress</code>), el agente hace la clasificación AFK y devuelve el dato estructurado, y ese dato decide el enrutamiento: corregirlo de inmediato o enviar el <span class="termo" title="Punto en el que una persona debe aprobar antes de continuar.">punto de control human-in-the-loop</span> más adelante. «Push human-in-the-loop checkpoints further toward the final output.» <strong>Error común:</strong> dejar que el agente responda en prosa e intentar adivinar con una regex si aprobó. Frágil. Pide JSON con campos definidos — así la automatización encadena acciones sin ambigüedad.</p>
+<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHÉ-block="m5-5-t5-p1">Pocock describe el flujo completo de <span class="termo" title="La fase en la que el agente investiga el problema antes de actuar.">explora</span>: «error de telemetría (Sentry) → crea un issue → etiqueta <code>explore</code> → el agente devuelve <strong>dato estructurado</strong> (¿se puede corregir ya o hace falta una persona?) → implementa → revisa → etiqueta <code>auto-merge</code> o le avisa a una persona." El punto clave es el <span class="termo" title="Respuesta en formato fijo (campos), legible por máquina.">structured output</span>: en lugar de que el agente devuelva un texto larguísimo, devuelve campos fijos: gravedad, si se puede corregir automáticamente y confianza. ¿Por qué? Porque un campo «se puede corregir automáticamente: sí/no» es algo que <strong>otro programa puede leerlo y usarlo para decidir el siguiente paso</strong> por su cuenta. Texto suelto, no.</p>
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m5-5-t5-p2">Es lo que conecta toda la cola (módulo 4-4): la issue recibe labels (<code>agent:explore</code> → <code>agent:in-progress</code>), el agente hace la clasificación AFK y devuelve el dato estructurado, y ese dato decide el enrutamiento: corregirlo de inmediato o enviar el <span class="termo" title="Punto en el que una persona debe aprobar antes de continuar.">punto de control human-in-the-loop</span> más adelante. «Push human-in-the-loop checkpoints further toward the final output.» <strong>Error común:</strong> dejar que el agente responda en prosa e intentar adivinar con una regex si aprobó. Frágil. Pide JSON con campos definidos — así la automatización encadena acciones sin ambigüedad.</p>
 <div class="copybox bg-dark-900 border border-teal-500/30 rounded-xl overflow-hidden mb-6">
 <div class="flex items-center justify-between px-4 py-2 bg-dark-800 border-b border-dark-600">
 <span class="text-xs text-teal-400 font-mono">structured output de explore (el agente devuelve esto)</span>
@@ -485,18 +485,18 @@ on:
 </div>
 <div class="bg-dark-800/60 border-l-4 border-teal-500 rounded-r-lg p-4 mb-6"><p class="text-sm text-neutral-300"><strong class="text-teal-400">En 1 frase:</strong> haz que el explore devuelva campos (JSON), no prosa — así la automatización lee, decide y encadena por sí sola.</p></div>
 <div class="flex justify-start mt-6">
-<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-teal-500/20 border border-teal-500/30 text-teal-400 hover:bg-teal-500/30 transition-colors" data-inema-read-toggle="" type="button"><span aria-hidden="true" class="inema-read-icon">○</span><span class="inema-read-label">Marcar como leído</span></button>
+<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-teal-500/20 border border-teal-500/30 text-teal-400 hover:bg-teal-500/30 transition-colors" data-ARCKHÉ-read-toggle="" type="button"><span aria-hidden="true" class="ARCKHÉ-read-icon">○</span><span class="ARCKHÉ-read-label">Marcar como leído</span></button>
 </div>
 </section>
 <!-- TÓPICO 6 -->
-<section class="mb-16" data-inema-topic="modulo-5-5#topico-6" id="topico-6">
+<section class="mb-16" data-ARCKHÉ-topic="modulo-5-5#topico-6" id="topico-6">
 <div class="flex items-center justify-between gap-4 mb-6">
 <div class="flex items-center space-x-4"><span class="flex items-center justify-center w-12 h-12 rounded-full bg-teal-500/20 text-teal-400 font-bold text-xl flex-shrink-0">6</span><h2 class="text-2xl font-bold">⚠️ Auto-merge con cautela</h2></div>
-<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm flex-shrink-0" data-inema-doubt-toggle="" title="Marcar una duda en este tema" type="button"><span aria-hidden="true">?</span><span class="hidden sm:inline">Tengo una duda</span></button>
+<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm flex-shrink-0" data-ARCKHÉ-doubt-toggle="" title="Marcar una duda en este tema" type="button"><span aria-hidden="true">?</span><span class="hidden sm:inline">Tengo una duda</span></button>
 </div>
 <div class="bg-primary/10 border border-primary/30 rounded-xl p-5 mb-6"><p class="text-neutral-200"><strong class="text-primary">🧠 Imagínalo así:</strong> un portón automático que se abre solo es una maravilla… hasta el día en que se abre para el auto equivocado. La solución no es cerrar el portón para siempre, sino establecer condiciones claras (solo se abre para una placa registrada, durante el día y con el sensor funcionando). Auto-merge es ese portón: excelente con controles, peligroso sin ellos.</p></div>
-<p class="text-neutral-300 mb-4 leading-relaxed" data-inema-block="m5-5-t6-p1">Al final del flujo, el agente «tag <span class="termo" title="Integrar el PR al código principal sin hacer clic manualmente.">auto-merge</span> o le avisa a una persona". El auto-merge es el máximo nivel de AFK: el PR entra en el código principal <strong>sin que nadie haga clic</strong>. Pero también es el lugar más peligroso; por eso el nombre del tema incluye «con cautela». Pocock insiste en el objetivo correcto: «<em>push</em> human-in-the-loop checkpoints further toward the final output" — empuja el punto de aprobación hacia adelante, <strong>eliminando</strong> puntos de control donde se pueda, <strong>con cuidado</strong>. No se trata de sacar a las personas de todo, sino de apartarlas de donde no aportan valor.</p>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m5-5-t6-p2">¿Dónde se puede hacer auto-merge con tranquilidad? Cuando «el PR solo refactoriza internamente, no cambia el comportamiento; la IA dice “no hace falta revisarlo”». Pero entonces llega la pregunta de oro de Pocock: <em>"¿quién revisa a la IA que dice que todo está bien?"</em> (¿quién revisa a la IA que dice que todo está bien?). La respuesta: necesitas <strong>muestrear</strong> algunos PR que el agente aprobó por su cuenta, para calibrar la confianza con el tiempo. «We're reviewing not just the code, but the SYSTEM that produces the code.» <strong>Error común:</strong> activar auto-merge en todo el día 1. Empieza con poco (solo los campos <code>auto_fixable: true</code> + <code>confidence ≥ 0.9</code> + comprobación de tipos en verde), audita durante unos días y solo entonces amplía. La cautela es lo que mantiene confiable el sistema.</p>
+<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHÉ-block="m5-5-t6-p1">Al final del flujo, el agente «tag <span class="termo" title="Integrar el PR al código principal sin hacer clic manualmente.">auto-merge</span> o le avisa a una persona". El auto-merge es el máximo nivel de AFK: el PR entra en el código principal <strong>sin que nadie haga clic</strong>. Pero también es el lugar más peligroso; por eso el nombre del tema incluye «con cautela». Pocock insiste en el objetivo correcto: «<em>push</em> human-in-the-loop checkpoints further toward the final output" — empuja el punto de aprobación hacia adelante, <strong>eliminando</strong> puntos de control donde se pueda, <strong>con cuidado</strong>. No se trata de sacar a las personas de todo, sino de apartarlas de donde no aportan valor.</p>
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m5-5-t6-p2">¿Dónde se puede hacer auto-merge con tranquilidad? Cuando «el PR solo refactoriza internamente, no cambia el comportamiento; la IA dice “no hace falta revisarlo”». Pero entonces llega la pregunta de oro de Pocock: <em>"¿quién revisa a la IA que dice que todo está bien?"</em> (¿quién revisa a la IA que dice que todo está bien?). La respuesta: necesitas <strong>muestrear</strong> algunos PR que el agente aprobó por su cuenta, para calibrar la confianza con el tiempo. «We're reviewing not just the code, but the SYSTEM that produces the code.» <strong>Error común:</strong> activar auto-merge en todo el día 1. Empieza con poco (solo los campos <code>auto_fixable: true</code> + <code>confidence ≥ 0.9</code> + comprobación de tipos en verde), audita durante unos días y solo entonces amplía. La cautela es lo que mantiene confiable el sistema.</p>
 <div class="rounded-2xl border border-teal-500/30 bg-dark-900/40 p-3 sm:p-4 mb-6 overflow-hidden">
 <svg aria-label="Gate de auto-merge: deben cumplirse tres condiciones para hacer merge automáticamente; de lo contrario, se avisa a una persona" class="w-full h-auto" role="img" viewbox="0 0 1000 220">
 <defs>
@@ -521,18 +521,18 @@ on:
 <rect fill="#1a1010" height="48" rx="12" stroke="#f87171" stroke-width="2" width="218" x="742" y="134"></rect><text fill="#fca5a5" font-family="Inter,sans-serif" font-size="13" font-weight="600" text-anchor="middle" x="851" y="163">no → avisa al humano</text>
 </svg>
 </div>
-<div class="inema-check mb-6 bg-dark-800 border border-dark-600 rounded-xl p-6" data-inema-check="modulo-5-5#q2">
+<div class="ARCKHÉ-check mb-6 bg-dark-800 border border-dark-600 rounded-xl p-6" data-ARCKHÉ-check="modulo-5-5#q2">
 <p class="font-medium mb-4">Recuperación rápida: ¿cuál es la postura correcta de Pocock sobre el auto-merge?</p>
-<div class="inema-check-options space-y-2">
-<button class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm" data-inema-check-option="0" type="button">Activar el auto-merge en todos los PRs el día 1 para maximizar el tiempo sin supervisión.</button>
-<button class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm" data-inema-check-option="1" type="button">Aplazar con cuidado el punto de control humano, con criterios claros y revisando una muestra de los PR aprobados.</button>
-<button class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm" data-inema-check-option="2" type="button">Nunca uses auto-merge: revisa siempre todo manualmente.</button>
+<div class="ARCKHÉ-check-options space-y-2">
+<button class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm" data-ARCKHÉ-check-option="0" type="button">Activar el auto-merge en todos los PRs el día 1 para maximizar el tiempo sin supervisión.</button>
+<button class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm" data-ARCKHÉ-check-option="1" type="button">Aplazar con cuidado el punto de control humano, con criterios claros y revisando una muestra de los PR aprobados.</button>
+<button class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm" data-ARCKHÉ-check-option="2" type="button">Nunca uses auto-merge: revisa siempre todo manualmente.</button>
 </div>
-<div aria-live="polite" class="mt-4 text-sm" data-inema-check-feedback="" role="status"></div>
+<div aria-live="polite" class="mt-4 text-sm" data-ARCKHÉ-check-feedback="" role="status"></div>
 </div>
 <div class="bg-dark-800/60 border-l-4 border-teal-500 rounded-r-lg p-4 mb-6"><p class="text-sm text-neutral-300"><strong class="text-teal-400">En 1 frase:</strong> auto-merge es una puerta automática: funciona muy bien con gates claros, y aún puedes tomar una muestra para preguntarte «¿quién revisa a la IA que dice que todo está bien?».</p></div>
 <div class="flex justify-start mt-6">
-<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-teal-500/20 border border-teal-500/30 text-teal-400 hover:bg-teal-500/30 transition-colors" data-inema-read-toggle="" type="button"><span aria-hidden="true" class="inema-read-icon">○</span><span class="inema-read-label">Marcar como leído</span></button>
+<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-teal-500/20 border border-teal-500/30 text-teal-400 hover:bg-teal-500/30 transition-colors" data-ARCKHÉ-read-toggle="" type="button"><span aria-hidden="true" class="ARCKHÉ-read-icon">○</span><span class="ARCKHÉ-read-label">Marcar como leído</span></button>
 </div>
 </section>
 <!-- RESUMO -->
@@ -552,10 +552,10 @@ on:
 </main>
 </div>
 </div>
-<footer class="border-t border-dark-600 py-8 mt-16"><div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 text-center text-neutral-500 text-sm"><p>HARNESS — Ingeniería agéntica · el método Matt Pocock · <a class="text-sky-400 hover:text-sky-300" href="https://inema.club" target="_blank">INEMA.CLUB</a></p></div></footer>
+<footer class="border-t border-dark-600 py-8 mt-16"><div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 text-center text-neutral-500 text-sm"><p>HARNESS — Ingeniería agéntica · el método Matt Pocock · <a class="text-sky-400 hover:text-sky-300" href="https://ARCKHÉ AI" target="_blank">ARCKHÉ AI</a></p></div></footer>
 <script>
     function toggleTopic(button){ const ti=button.closest('.topic-item'); if(!ti)return; const e=ti.querySelector('.topic-explanation'); if(e){e.classList.toggle('active'); button.setAttribute('aria-expanded', e.classList.contains('active'));} }
-    (function(){ const tt=document.getElementById('theme-toggle'),di=document.getElementById('theme-toggle-dark-icon'),li=document.getElementById('theme-toggle-light-icon'),h=document.documentElement; function s(){ if(h.classList.contains('dark')){li.classList.remove('hidden');di.classList.add('hidden');}else{di.classList.remove('hidden');li.classList.add('hidden');} } s(); tt&&tt.addEventListener('click',function(){h.classList.toggle('dark');var d=h.classList.contains('dark');h.style.colorScheme=d?'dark':'light';try{var p=JSON.parse(localStorage.getItem('inema.prefs')||'{}');p.theme=d?'inema-dark':'claro';localStorage.setItem('inema.prefs',JSON.stringify(p));localStorage.setItem('theme',d?'dark':'light');}catch(e){}s();}); })();
+    (function(){ const tt=document.getElementById('theme-toggle'),di=document.getElementById('theme-toggle-dark-icon'),li=document.getElementById('theme-toggle-light-icon'),h=document.documentElement; function s(){ if(h.classList.contains('dark')){li.classList.remove('hidden');di.classList.add('hidden');}else{di.classList.remove('hidden');li.classList.add('hidden');} } s(); tt&&tt.addEventListener('click',function(){h.classList.toggle('dark');var d=h.classList.contains('dark');h.style.colorScheme=d?'dark':'light';try{var p=JSON.parse(localStorage.getItem('ARCKHÉ.prefs')||'{}');p.theme=d?'ARCKHÉ-dark':'claro';localStorage.setItem('ARCKHÉ.prefs',JSON.stringify(p));localStorage.setItem('theme',d?'dark':'light');}catch(e){}s();}); })();
     function openModal(id){var m=document.getElementById(id);if(m){m.classList.remove('hidden');document.body.style.overflow='hidden';}}
     function closeModal(){document.querySelectorAll('.modal').forEach(function(m){m.classList.add('hidden');});document.body.style.overflow='auto';}
     document.addEventListener('keydown',function(e){if(e.key==='Escape')closeModal();});
@@ -564,10 +564,10 @@ on:
 <script src="../../../assets/learn.js"></script>
 <script>
     document.addEventListener('DOMContentLoaded', function () {
-      if (window.INEMA && typeof INEMA.init === 'function') INEMA.init();
-      if (window.INEMA && INEMA.registerCheck) {
-        INEMA.registerCheck('modulo-5-5#q1', { answer: 1, explain: { 0: 'Ao contrário — o type check é o passo barato; o agente é o caro.', 1: 'Isso! Guard rail barato e determinístico antes de gastar tokens com o agente.', 2: 'Não — o agente lê código sim; a questão é custo e ordem.' } });
-        INEMA.registerCheck('modulo-5-5#q2', { answer: 1, explain: { 0: 'Perigoso — auto-merge em tudo no dia 1 é o erro comum; comece estreito.', 1: 'Exato! Empurrar o checkpoint com cuidado, gates claros e amostrar PRs aprovados.', 2: 'Cauteloso demais — Pocock quer remover checkpoints onde dá, com cuidado, não nunca.' } });
+      if (window.ARCKHÉ && typeof ARCKHÉ.init === 'function') ARCKHÉ.init();
+      if (window.ARCKHÉ && ARCKHÉ.registerCheck) {
+        ARCKHÉ.registerCheck('modulo-5-5#q1', { answer: 1, explain: { 0: 'Ao contrário — o type check é o passo barato; o agente é o caro.', 1: 'Isso! Guard rail barato e determinístico antes de gastar tokens com o agente.', 2: 'Não — o agente lê código sim; a questão é custo e ordem.' } });
+        ARCKHÉ.registerCheck('modulo-5-5#q2', { answer: 1, explain: { 0: 'Perigoso — auto-merge em tudo no dia 1 é o erro comum; comece estreito.', 1: 'Exato! Empurrar o checkpoint com cuidado, gates claros e amostrar PRs aprovados.', 2: 'Cauteloso demais — Pocock quer remover checkpoints onde dá, com cuidado, não nunca.' } });
       }
     });
   </script>

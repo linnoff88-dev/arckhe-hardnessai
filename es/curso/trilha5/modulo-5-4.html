@@ -4,28 +4,28 @@
 <head>
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
-<meta content="harness" name="inema-course"/>
+<meta content="harness" name="ARCKHÉ-course"/>
 <title>5.4 Setup AFK completo | HARNESS</title>
 <script>
   (function () {
     try {
       var html = document.documentElement;
-      var DEF = { theme: 'inema-dark', font: 'inter', fontScale: 100, lineWidth: 68, leading: 1.7, accent: 'emerald' };
+      var DEF = { theme: 'ARCKHÉ-dark', font: 'inter', fontScale: 100, lineWidth: 68, leading: 1.7, accent: 'emerald' };
       function clone(o){var r={};for(var x in o)r[x]=o[x];return r;}
       var p = clone(DEF);
       try {
-        var raw = localStorage.getItem('inema.prefs');
+        var raw = localStorage.getItem('ARCKHÉ.prefs');
         if (raw) { var parsed = JSON.parse(raw); if (parsed && typeof parsed==='object'){ for (var k in DEF) if (parsed[k]!=null) p[k]=parsed[k]; } }
-        else { var legacy = localStorage.getItem('theme'); if (legacy==='light') p.theme='claro'; else if (legacy==='dark') p.theme='inema-dark'; }
+        else { var legacy = localStorage.getItem('theme'); if (legacy==='light') p.theme='claro'; else if (legacy==='dark') p.theme='ARCKHÉ-dark'; }
       } catch (e) { p = clone(DEF); }
-      var THEMES = { 'inema-dark':{dark:true,attr:null,cs:'dark'},'claro':{dark:false,attr:null,cs:'light'},'sepia':{dark:false,attr:'sepia',cs:'light'},'foco':{dark:null,attr:'foco',cs:null},'contraste':{dark:true,attr:'contraste',cs:'dark'} };
-      var t = THEMES[p.theme] || THEMES['inema-dark'];
+      var THEMES = { 'ARCKHÉ-dark':{dark:true,attr:null,cs:'dark'},'claro':{dark:false,attr:null,cs:'light'},'sepia':{dark:false,attr:'sepia',cs:'light'},'foco':{dark:null,attr:'foco',cs:null},'contraste':{dark:true,attr:'contraste',cs:'dark'} };
+      var t = THEMES[p.theme] || THEMES['ARCKHÉ-dark'];
       if (t.dark===true) html.classList.add('dark'); else if (t.dark===false) html.classList.remove('dark');
       if (t.attr) html.setAttribute('data-theme', t.attr); else html.removeAttribute('data-theme');
       html.style.colorScheme = (t.cs ? t.cs : (html.classList.contains('dark')?'dark':'light'));
       html.setAttribute('data-font', p.font||'inter'); html.setAttribute('data-accent', p.accent||'emerald');
       var s = html.style, scale=(+p.fontScale||100);
-      s.setProperty('--inema-font-scale',(scale/100).toString()); s.setProperty('font-size',scale+'%');
+      s.setProperty('--ARCKHÉ-font-scale',(scale/100).toString()); s.setProperty('font-size',scale+'%');
       s.setProperty('--measure',(+p.lineWidth||68)+'ch'); s.setProperty('--lh-body',(+p.leading||1.7).toString());
     } catch (err) { try { document.documentElement.classList.add('dark'); document.documentElement.style.colorScheme='dark'; } catch(e){} }
   })();
@@ -38,7 +38,7 @@
   </script>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
 <link href="../../../assets/learn.css" rel="stylesheet"/>
-<script data-inema-manifest="" type="application/json">
+<script data-ARCKHÉ-manifest="" type="application/json">
   {
     "course": "harness",
     "tracks": [
@@ -130,8 +130,8 @@
     .dark .divide-dark-600 > :not([hidden]) ~ :not([hidden]) { border-color: #374151; }
     html:not(.dark) svg[role="img"] { filter: saturate(0.82) brightness(0.96); }
   </style>
-<link href="https://inematds.github.io/hardnessai/curso/trilha5/modulo-5-4.html" hreflang="pt-BR" rel="alternate"/><link href="https://inematds.github.io/hardnessai/en/curso/trilha5/modulo-5-4.html" hreflang="en" rel="alternate"/><link href="https://inematds.github.io/hardnessai/es/curso/trilha5/modulo-5-4.html" hreflang="es" rel="alternate"/></head>
-<body class="bg-dark-900 text-neutral-100 min-h-screen"><div class="inema-lang" style="position:fixed;right:14px;bottom:14px;z-index:9999;display:flex;gap:2px;padding:4px;border-radius:10px;background:rgba(12,12,16,.82);border:1px solid rgba(226,162,59,.45);font:600 12px/1 Sora,Inter,system-ui,sans-serif;backdrop-filter:blur(8px)" translate="no"><a href="../../../curso/trilha5/modulo-5-4.html" hreflang="pt-BR" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">PT</a><a href="../../../en/curso/trilha5/modulo-5-4.html" hreflang="en" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">EN</a><a href="modulo-5-4.html" hreflang="es" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#1a1206;background:#E2A23B">ES</a></div>
+<link href="https://linnoff88-dev.github.io/ hreflang="pt-BR" rel="alternate"/><link href="https://linnoff88-dev.github.io/ hreflang="en" rel="alternate"/><link href="https://linnoff88-dev.github.io/ hreflang="es" rel="alternate"/></head>
+<body class="bg-dark-900 text-neutral-100 min-h-screen"><div class="ARCKHÉ-lang" style="position:fixed;right:14px;bottom:14px;z-index:9999;display:flex;gap:2px;padding:4px;border-radius:10px;background:rgba(12,12,16,.82);border:1px solid rgba(226,162,59,.45);font:600 12px/1 Sora,Inter,system-ui,sans-serif;backdrop-filter:blur(8px)" translate="no"><a href="../../../curso/trilha5/modulo-5-4.html" hreflang="pt-BR" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">PT</a><a href="../../../en/curso/trilha5/modulo-5-4.html" hreflang="en" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">EN</a><a href="modulo-5-4.html" hreflang="es" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#1a1206;background:#E2A23B">ES</a></div>
 <a class="sr-only focus:not-sr-only focus:absolute focus:z-50 focus:top-2 focus:left-2 focus:px-4 focus:py-2 focus:bg-dark-800 focus:text-teal-400 focus:rounded-lg" href="#conteudo">Saltar al contenido</a>
 <nav class="sticky top-0 z-50 bg-dark-900/95 backdrop-blur-sm border-b border-dark-600">
 <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -139,7 +139,7 @@
 <div class="flex items-center space-x-4">
 <a class="flex items-center space-x-2 text-yellow-400 hover:text-yellow-300" href="../../index.html"><span class="text-2xl">🏎️</span><span class="font-bold text-lg hidden sm:inline">HARNESS</span></a>
 <span class="text-neutral-600">|</span>
-<a class="text-sky-400 hover:text-sky-300 text-sm font-medium" href="https://inema.club" target="_blank">INEMA.CLUB</a>
+<a class="text-sky-400 hover:text-sky-300 text-sm font-medium" href="https://ARCKHÉ AI" target="_blank">ARCKHÉ AI</a>
 </div>
 <div class="flex items-center space-x-1 sm:space-x-2">
 <a class="px-3 py-1.5 rounded-lg text-sm font-semibold text-neutral-400 hover:text-emerald-400 hover:bg-emerald-500/10 transition-colors" href="../trilha1/index.html"><span class="sm:hidden">T1</span><span class="hidden sm:inline">Harness</span></a>
@@ -147,7 +147,7 @@
 <a class="px-3 py-1.5 rounded-lg text-sm font-semibold text-neutral-400 hover:text-purple-400 hover:bg-purple-500/10 transition-colors" href="../trilha3/index.html"><span class="sm:hidden">T3</span><span class="hidden sm:inline">Skills</span></a>
 <a class="px-3 py-1.5 rounded-lg text-sm font-semibold text-neutral-400 hover:text-amber-400 hover:bg-amber-500/10 transition-colors" href="../trilha4/index.html"><span class="sm:hidden">T4</span><span class="hidden sm:inline">Avanzado</span></a>
 <a class="px-3 py-1.5 rounded-lg text-sm font-semibold text-teal-400 bg-teal-500/10" href="index.html"><span class="sm:hidden">T5</span><span class="hidden sm:inline">Soluciones</span></a>
-<button class="hidden sm:inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg text-sm text-neutral-300 hover:text-neutral-100 hover:bg-dark-700 transition-colors ml-1" data-inema-journey-open="" type="button"><span aria-hidden="true">◷</span><span>Mi recorrido</span><span aria-hidden="true" class="inema-journey-badge hidden"></span></button>
+<button class="hidden sm:inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg text-sm text-neutral-300 hover:text-neutral-100 hover:bg-dark-700 transition-colors ml-1" data-ARCKHÉ-journey-open="" type="button"><span aria-hidden="true">◷</span><span>Mi recorrido</span><span aria-hidden="true" class="ARCKHÉ-journey-badge hidden"></span></button>
 <button aria-label="Cambiar tema" class="p-2 rounded-lg bg-dark-700 hover:bg-dark-600 transition-colors ml-1" id="theme-toggle">
 <svg class="hidden w-5 h-5 text-neutral-300" fill="currentColor" id="theme-toggle-dark-icon" viewbox="0 0 20 20"><path d="M17.293 13.293A8 8 0 016.707 2.707a8.001 8.001 0 1010.586 10.586z"></path></svg>
 <svg class="hidden w-5 h-5 text-neutral-300" fill="currentColor" id="theme-toggle-light-icon" viewbox="0 0 20 20"><path clip-rule="evenodd" d="M10 2a1 1 0 011 1v1a1 1 0 11-2 0V3a1 1 0 011-1zm4 8a4 4 0 11-8 0 4 4 0 018 0zm-.464 4.95l.707.707a1 1 0 001.414-1.414l-.707-.707a1 1 0 00-1.414 1.414zm2.12-10.607a1 1 0 010 1.414l-.706.707a1 1 0 11-1.414-1.414l.707-.707a1 1 0 011.414 0zM17 11a1 1 0 100-2h-1a1 1 0 100 2h1zm-7 4a1 1 0 011 1v1a1 1 0 11-2 0v-1a1 1 0 011-1zM5.05 6.464A1 1 0 106.465 5.05l-.708-.707a1 1 0 00-1.414 1.414l.707.707zm1.414 8.486l-.707.707a1 1 0 01-1.414-1.414l.707-.707a1 1 0 011.414 1.414zM4 11a1 1 0 100-2H3a1 1 0 000 2h1z" fill-rule="evenodd"></path></svg>
@@ -175,28 +175,28 @@
 <div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600"><div class="text-xl font-bold text-teal-400">Receta</div><div class="text-xs text-neutral-400">Tipo</div></div>
 </div>
 <div class="mt-6 max-w-2xl">
-<div aria-label="Progreso del módulo 5.4" aria-valuemax="100" aria-valuemin="0" class="inema-meter flex items-center gap-3" data-inema-meter="modulo:5-4" role="progressbar">
+<div aria-label="Progreso del módulo 5.4" aria-valuemax="100" aria-valuemin="0" class="ARCKHÉ-meter flex items-center gap-3" data-ARCKHÉ-meter="modulo:5-4" role="progressbar">
 <span class="text-sm text-neutral-400">Progreso:</span>
-<span class="inema-meter-pct text-teal-400 font-bold text-sm">0%</span>
-<span class="inema-meter-count text-xs text-neutral-500">0 de 6</span>
+<span class="ARCKHÉ-meter-pct text-teal-400 font-bold text-sm">0%</span>
+<span class="ARCKHÉ-meter-count text-xs text-neutral-500">0 de 6</span>
 </div>
 </div>
 </div>
 </header>
 <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
 <div class="lg:grid lg:grid-cols-[230px_1fr] lg:gap-10">
-<nav aria-label="Índice de la página" class="hidden lg:block sticky top-24 self-start" data-inema-toc="">
-<p class="text-sm text-neutral-400 mb-3">Sección <span class="inema-toc-pos">1</span> de <span class="inema-toc-total">6</span></p>
+<nav aria-label="Índice de la página" class="hidden lg:block sticky top-24 self-start" data-ARCKHÉ-toc="">
+<p class="text-sm text-neutral-400 mb-3">Sección <span class="ARCKHÉ-toc-pos">1</span> de <span class="ARCKHÉ-toc-total">6</span></p>
 <ul class="space-y-1 text-sm">
-<li><a class="inema-toc-link block px-3 py-1.5 rounded-lg text-neutral-400 hover:text-teal-400 hover:bg-teal-500/10" href="#topico-1">1. Claude Code + Opus 4.8 medium</a></li>
-<li><a class="inema-toc-link block px-3 py-1.5 rounded-lg text-neutral-400 hover:text-teal-400 hover:bg-teal-500/10" href="#topico-2">2. AFK mediante sandbox</a></li>
-<li><a class="inema-toc-link block px-3 py-1.5 rounded-lg text-neutral-400 hover:text-teal-400 hover:bg-teal-500/10" href="#topico-3">3. Configuración de Sand Castle</a></li>
-<li><a class="inema-toc-link block px-3 py-1.5 rounded-lg text-neutral-400 hover:text-teal-400 hover:bg-teal-500/10" href="#topico-4">4. Paralelizar de forma segura</a></li>
-<li><a class="inema-toc-link block px-3 py-1.5 rounded-lg text-neutral-400 hover:text-teal-400 hover:bg-teal-500/10" href="#topico-5">5. Recuperar commits</a></li>
-<li><a class="inema-toc-link block px-3 py-1.5 rounded-lg text-neutral-400 hover:text-teal-400 hover:bg-teal-500/10" href="#topico-6">6. Tu configuración mínima</a></li>
+<li><a class="ARCKHÉ-toc-link block px-3 py-1.5 rounded-lg text-neutral-400 hover:text-teal-400 hover:bg-teal-500/10" href="#topico-1">1. Claude Code + Opus 4.8 medium</a></li>
+<li><a class="ARCKHÉ-toc-link block px-3 py-1.5 rounded-lg text-neutral-400 hover:text-teal-400 hover:bg-teal-500/10" href="#topico-2">2. AFK mediante sandbox</a></li>
+<li><a class="ARCKHÉ-toc-link block px-3 py-1.5 rounded-lg text-neutral-400 hover:text-teal-400 hover:bg-teal-500/10" href="#topico-3">3. Configuración de Sand Castle</a></li>
+<li><a class="ARCKHÉ-toc-link block px-3 py-1.5 rounded-lg text-neutral-400 hover:text-teal-400 hover:bg-teal-500/10" href="#topico-4">4. Paralelizar de forma segura</a></li>
+<li><a class="ARCKHÉ-toc-link block px-3 py-1.5 rounded-lg text-neutral-400 hover:text-teal-400 hover:bg-teal-500/10" href="#topico-5">5. Recuperar commits</a></li>
+<li><a class="ARCKHÉ-toc-link block px-3 py-1.5 rounded-lg text-neutral-400 hover:text-teal-400 hover:bg-teal-500/10" href="#topico-6">6. Tu configuración mínima</a></li>
 </ul>
 </nav>
-<main class="inema-prose min-w-0" id="conteudo">
+<main class="ARCKHÉ-prose min-w-0" id="conteudo">
 <!-- GLOSSÁRIO VIVO -->
 <div class="bg-dark-800 border border-teal-500/30 rounded-xl p-6 mb-12">
 <h2 class="text-lg font-bold text-teal-400 mb-2 flex items-center"><span class="mr-2">📖</span> Glosario vivo (lee antes — vuelve siempre que lo necesites)</h2>
@@ -214,16 +214,16 @@
 </div>
 </div>
 <!-- TÓPICO 1 -->
-<section class="mb-16" data-inema-topic="modulo-5-4#topico-1" id="topico-1">
+<section class="mb-16" data-ARCKHÉ-topic="modulo-5-4#topico-1" id="topico-1">
 <div class="flex items-center justify-between gap-4 mb-6">
 <div class="flex items-center space-x-4"><span class="flex items-center justify-center w-12 h-12 rounded-full bg-teal-500/20 text-teal-400 font-bold text-xl flex-shrink-0">1</span><h2 class="text-2xl font-bold">🖥️ Claude Code + Opus 4.8 medium</h2></div>
-<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm flex-shrink-0" data-inema-doubt-toggle="" title="Marcar una duda en este tema" type="button"><span aria-hidden="true">?</span><span class="hidden sm:inline">Tengo una duda</span></button>
+<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm flex-shrink-0" data-ARCKHÉ-doubt-toggle="" title="Marcar una duda en este tema" type="button"><span aria-hidden="true">?</span><span class="hidden sm:inline">Tengo una duda</span></button>
 </div>
 <div class="bg-primary/10 border border-primary/30 rounded-xl p-5 mb-6">
 <p class="text-neutral-200"><strong class="text-primary">🧠 Imagínalo así:</strong> antes de mandar al equipo a construir la casa entera, el ingeniero se sienta contigo en la obra, dibuja el plano y levanta la primera pared con sus propias manos — para garantizar que el resto siga el camino correcto. Eso es lo que hace Matt <em>localmente</em> con Claude Code antes de dejar el resto del trabajo AFK.</p>
 </div>
-<p class="text-neutral-300 mb-4 leading-relaxed" data-inema-block="m5-4-t1-p1">El corazón de la configuración de Pocock es simple y nada exótico: usa el <span class="termo" title="Agente de programación en la terminal: lee y edita archivos, y ejecuta comandos en tu proyecto.">Claude Code</span> en ejecución <span class="termo" title="El modelo de IA que Matt usa en esta etapa.">Opus 4.8</span> en <span class="termo" title="Nivel medio de esfuerzo de razonamiento del modelo: equilibrio entre calidad y costo de tokens.">medium effort</span>. Fíjate en el detalle: él <strong>no</strong> usa el modelo más «esforzado» disponible de forma predeterminada (y, en sus palabras, «<em>NO Fable</em>"). El nivel <em>medium</em> es el punto de equilibrio: lo bastante bueno para planificar e implementar, sin gastar demasiados tokens. Recuerda la Trilha 1: el resultado es <strong>50/50</strong> entre el modelo y el harness, así que no vale la pena gastar todo el presupuesto solo aumentando el «effort» del motor.</p>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m5-4-t1-p2">También hay una disciplina de <strong>paciencia con el modelo nuevo</strong>: Matt espera <strong>alrededor de 1 mes</strong> antes de adoptar un modelo recién lanzado (hizo exactamente eso con el Opus 4.5). ¿Por qué? Porque cambiar de motor cada semana es el error de <em>vibe coder</em> de la Trilha 1: pasas tiempo reoptimizando en vez de construir. El Claude Code local sirve para <strong>dos</strong> cosas en su flujo: (1) <strong>planificar</strong> la tarea contigo presente (human-in-the-loop) y (2) hacer <strong>parte</strong> de la implementación ahí mismo, cuando se trata de algo complejo o que aún no está bien definido. La mayor parte del trabajo repetitivo va para AFK, que veremos a continuación. <strong>Error común:</strong> creer que "AFK" significa dejar todo sin volver a abrir Claude Code; en realidad, el trabajo local de planificación es lo que hace que AFK funcione.</p>
+<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHÉ-block="m5-4-t1-p1">El corazón de la configuración de Pocock es simple y nada exótico: usa el <span class="termo" title="Agente de programación en la terminal: lee y edita archivos, y ejecuta comandos en tu proyecto.">Claude Code</span> en ejecución <span class="termo" title="El modelo de IA que Matt usa en esta etapa.">Opus 4.8</span> en <span class="termo" title="Nivel medio de esfuerzo de razonamiento del modelo: equilibrio entre calidad y costo de tokens.">medium effort</span>. Fíjate en el detalle: él <strong>no</strong> usa el modelo más «esforzado» disponible de forma predeterminada (y, en sus palabras, «<em>NO Fable</em>"). El nivel <em>medium</em> es el punto de equilibrio: lo bastante bueno para planificar e implementar, sin gastar demasiados tokens. Recuerda la Trilha 1: el resultado es <strong>50/50</strong> entre el modelo y el harness, así que no vale la pena gastar todo el presupuesto solo aumentando el «effort» del motor.</p>
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m5-4-t1-p2">También hay una disciplina de <strong>paciencia con el modelo nuevo</strong>: Matt espera <strong>alrededor de 1 mes</strong> antes de adoptar un modelo recién lanzado (hizo exactamente eso con el Opus 4.5). ¿Por qué? Porque cambiar de motor cada semana es el error de <em>vibe coder</em> de la Trilha 1: pasas tiempo reoptimizando en vez de construir. El Claude Code local sirve para <strong>dos</strong> cosas en su flujo: (1) <strong>planificar</strong> la tarea contigo presente (human-in-the-loop) y (2) hacer <strong>parte</strong> de la implementación ahí mismo, cuando se trata de algo complejo o que aún no está bien definido. La mayor parte del trabajo repetitivo va para AFK, que veremos a continuación. <strong>Error común:</strong> creer que "AFK" significa dejar todo sin volver a abrir Claude Code; en realidad, el trabajo local de planificación es lo que hace que AFK funcione.</p>
 <div class="rounded-2xl border border-teal-500/30 bg-dark-900/40 p-3 sm:p-4 mb-6 overflow-hidden">
 <svg aria-label="Diagrama: Claude Code local con Opus 4.8 medium se encarga de planificar y de parte de la implementación; el resto pasa al trabajo AFK" class="w-full h-auto" role="img" viewbox="0 0 1000 250">
 <defs>
@@ -255,20 +255,20 @@
 <p class="text-sm text-neutral-300"><strong class="text-teal-400">En 1 frase:</strong> Claude Code + Opus 4.8 medium, local, para planificar y hacer una parte; el resto va al AFK.</p>
 </div>
 <div class="flex justify-start mt-6">
-<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-teal-500/20 border border-teal-500/30 text-teal-400 hover:bg-teal-500/30 transition-colors" data-inema-read-toggle="" type="button"><span aria-hidden="true" class="inema-read-icon">○</span><span class="inema-read-label">Marcar como leído</span></button>
+<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-teal-500/20 border border-teal-500/30 text-teal-400 hover:bg-teal-500/30 transition-colors" data-ARCKHÉ-read-toggle="" type="button"><span aria-hidden="true" class="ARCKHÉ-read-icon">○</span><span class="ARCKHÉ-read-label">Marcar como leído</span></button>
 </div>
 </section>
 <!-- TÓPICO 2 -->
-<section class="mb-16" data-inema-topic="modulo-5-4#topico-2" id="topico-2">
+<section class="mb-16" data-ARCKHÉ-topic="modulo-5-4#topico-2" id="topico-2">
 <div class="flex items-center justify-between gap-4 mb-6">
 <div class="flex items-center space-x-4"><span class="flex items-center justify-center w-12 h-12 rounded-full bg-teal-500/20 text-teal-400 font-bold text-xl flex-shrink-0">2</span><h2 class="text-2xl font-bold">🛰️ AFK vía sandbox</h2></div>
-<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm flex-shrink-0" data-inema-doubt-toggle="" title="Marcar una duda en este tema" type="button"><span aria-hidden="true">?</span><span class="hidden sm:inline">Tengo una duda</span></button>
+<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm flex-shrink-0" data-ARCKHÉ-doubt-toggle="" title="Marcar una duda en este tema" type="button"><span aria-hidden="true">?</span><span class="hidden sm:inline">Tengo una duda</span></button>
 </div>
 <div class="bg-primary/10 border border-primary/30 rounded-xl p-5 mb-6">
 <p class="text-neutral-200"><strong class="text-primary">🧠 Imagínalo así:</strong> tú dejas un robot de limpieza suelto en casa mientras sales. Si solo puede ocuparse de una habitación cerrada (el sandbox), está bien dejarlo trabajando solo. Si puede entrar en cualquier lugar, incluso en tu cajón de documentos, no puedes dormir tranquilo.</p>
 </div>
-<p class="text-neutral-300 mb-4 leading-relaxed" data-inema-block="m5-4-t2-p1">A <strong>la mayor parte</strong> del trabajo de Matt es <span class="termo" title="Lejos del teclado — pones en marcha el agente y te vas; él trabaja solo.">AFK</span>: activa el agente y se va. Pero hay una regla de oro que no negocia: <strong>AFK solo dentro de un sandbox</strong>. Un <span class="termo" title="Caja aislada de tu computadora real: el agente trabaja ahí dentro sin tocar tus archivos ni contraseñas.">sandbox</span> es un entorno cerrado, separado de tu computadora real. Sin él, un agente que se ejecuta por su cuenta puede causar daños reales; en palabras del propio Pocock, puede "<em>eliminar tu directorio home</em>" (borrar tu carpeta de usuario) o "<em>exfiltrar env vars</em>" (filtrar tus variables de entorno — donde se guardan contraseñas, tokens de API, claves). No es paranoia: es el agente actuando sin que nadie lo supervise.</p>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m5-4-t2-p2">La lógica es directa: <strong>quien está en el loop</strong> (mientras tú supervisas) puedes aprobar cada paso peligroso; <strong>quien está AFK</strong> no hay nadie que apruebe nada — así que el entorno debe ser seguro <em>por construcción</em>. El sandbox permite eso: el agente lee el código, lo edita, ejecuta pruebas y hace commits, pero todo dentro de la caja. Si algo sale mal, descartas la caja y nada de tu sistema se ve afectado. Por eso la frase de Matt es «<em>AFK is just incredible — takes a bit of setup, but then it goes</em>": el "bit of setup" es precisamente configurar el sandbox una vez. Después, escala por sí solo.</p>
+<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHÉ-block="m5-4-t2-p1">A <strong>la mayor parte</strong> del trabajo de Matt es <span class="termo" title="Lejos del teclado — pones en marcha el agente y te vas; él trabaja solo.">AFK</span>: activa el agente y se va. Pero hay una regla de oro que no negocia: <strong>AFK solo dentro de un sandbox</strong>. Un <span class="termo" title="Caja aislada de tu computadora real: el agente trabaja ahí dentro sin tocar tus archivos ni contraseñas.">sandbox</span> es un entorno cerrado, separado de tu computadora real. Sin él, un agente que se ejecuta por su cuenta puede causar daños reales; en palabras del propio Pocock, puede "<em>eliminar tu directorio home</em>" (borrar tu carpeta de usuario) o "<em>exfiltrar env vars</em>" (filtrar tus variables de entorno — donde se guardan contraseñas, tokens de API, claves). No es paranoia: es el agente actuando sin que nadie lo supervise.</p>
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m5-4-t2-p2">La lógica es directa: <strong>quien está en el loop</strong> (mientras tú supervisas) puedes aprobar cada paso peligroso; <strong>quien está AFK</strong> no hay nadie que apruebe nada — así que el entorno debe ser seguro <em>por construcción</em>. El sandbox permite eso: el agente lee el código, lo edita, ejecuta pruebas y hace commits, pero todo dentro de la caja. Si algo sale mal, descartas la caja y nada de tu sistema se ve afectado. Por eso la frase de Matt es «<em>AFK is just incredible — takes a bit of setup, but then it goes</em>": el "bit of setup" es precisamente configurar el sandbox una vez. Después, escala por sí solo.</p>
 <div class="rounded-2xl border border-teal-500/30 bg-dark-900/40 p-3 sm:p-4 mb-6 overflow-hidden">
 <svg aria-label="Comparación: un agente AFK sin sandbox accede al sistema real y puede causar daños; con sandbox queda contenido en una caja aislada" class="w-full h-auto" role="img" viewbox="0 0 1000 240">
 <defs>
@@ -290,29 +290,29 @@
 <text fill="#9fe7df" font-family="Inter,sans-serif" font-size="11" text-anchor="middle" x="760" y="166">el error queda atrapado aquí dentro</text>
 </svg>
 </div>
-<div class="inema-check mb-6 bg-dark-800 border border-dark-600 rounded-xl p-6" data-inema-check="modulo-5-4#q1">
+<div class="ARCKHÉ-check mb-6 bg-dark-800 border border-dark-600 rounded-xl p-6" data-ARCKHÉ-check="modulo-5-4#q1">
 <p class="font-medium mb-4">Recuperación rápida: ¿por qué Matt solo ejecuta AFK dentro de una sandbox?</p>
-<div class="inema-check-options space-y-2">
-<button class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm" data-inema-check-option="0" type="button">Porque el sandbox hace que el modelo sea más inteligente.</button>
-<button class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm" data-inema-check-option="1" type="button">Sin nadie que apruebe los pasos, un agente suelto puede borrar archivos o filtrar contraseñas; el sandbox contiene el daño.</button>
-<button class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm" data-inema-check-option="2" type="button">Porque es obligatorio para usar Claude Code.</button>
+<div class="ARCKHÉ-check-options space-y-2">
+<button class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm" data-ARCKHÉ-check-option="0" type="button">Porque el sandbox hace que el modelo sea más inteligente.</button>
+<button class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm" data-ARCKHÉ-check-option="1" type="button">Sin nadie que apruebe los pasos, un agente suelto puede borrar archivos o filtrar contraseñas; el sandbox contiene el daño.</button>
+<button class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm" data-ARCKHÉ-check-option="2" type="button">Porque es obligatorio para usar Claude Code.</button>
 </div>
-<div aria-live="polite" class="mt-4 text-sm" data-inema-check-feedback="" role="status"></div>
+<div aria-live="polite" class="mt-4 text-sm" data-ARCKHÉ-check-feedback="" role="status"></div>
 </div>
 <div class="bg-dark-800/60 border-l-4 border-teal-500 rounded-r-lg p-4 mb-6"><p class="text-sm text-neutral-300"><strong class="text-teal-400">En 1 frase:</strong> AFK solo dentro de un sandbox: sin nadie mirando, el entorno debe ser seguro por diseño.</p></div>
 <div class="flex justify-start mt-6">
-<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-teal-500/20 border border-teal-500/30 text-teal-400 hover:bg-teal-500/30 transition-colors" data-inema-read-toggle="" type="button"><span aria-hidden="true" class="inema-read-icon">○</span><span class="inema-read-label">Marcar como leído</span></button>
+<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-teal-500/20 border border-teal-500/30 text-teal-400 hover:bg-teal-500/30 transition-colors" data-ARCKHÉ-read-toggle="" type="button"><span aria-hidden="true" class="ARCKHÉ-read-icon">○</span><span class="ARCKHÉ-read-label">Marcar como leído</span></button>
 </div>
 </section>
 <!-- TÓPICO 3 -->
-<section class="mb-16" data-inema-topic="modulo-5-4#topico-3" id="topico-3">
+<section class="mb-16" data-ARCKHÉ-topic="modulo-5-4#topico-3" id="topico-3">
 <div class="flex items-center justify-between gap-4 mb-6">
 <div class="flex items-center space-x-4"><span class="flex items-center justify-center w-12 h-12 rounded-full bg-teal-500/20 text-teal-400 font-bold text-xl flex-shrink-0">3</span><h2 class="text-2xl font-bold">🏰 Configuración de Sand Castle</h2></div>
-<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm flex-shrink-0" data-inema-doubt-toggle="" title="Marcar una duda en este tema" type="button"><span aria-hidden="true">?</span><span class="hidden sm:inline">Tengo una duda</span></button>
+<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm flex-shrink-0" data-ARCKHÉ-doubt-toggle="" title="Marcar una duda en este tema" type="button"><span aria-hidden="true">?</span><span class="hidden sm:inline">Tengo una duda</span></button>
 </div>
 <div class="bg-primary/10 border border-primary/30 rounded-xl p-5 mb-6"><p class="text-neutral-200"><strong class="text-primary">🧠 Imagínalo así:</strong> una central de despacho de taxis. Cada viaje (issue) entra en la fila, un auto disponible (un sandbox) lo toma y lo completa por su cuenta. La central no conduce: distribuye y supervisa. Sand Castle es la central; cada auto es un sandbox.</p></div>
-<p class="text-neutral-300 mb-4 leading-relaxed" data-inema-block="m5-4-t3-p1">La herramienta concreta que usa Matt para este flujo es <span class="termo" title="Herramienta de Matt que ejecuta agentes AFK en sandboxes, organizados por issues.">Sand Castle</span>. Hace dos cosas: (1) <strong>ejecuta los agentes dentro de sandboxes</strong> — y aquí eliges el «motor» del sandbox: <span class="termo" title="Programas que crean contenedores (sandboxes ligeros) en tu máquina.">Docker o Podman</span> (en tu máquina) o <span class="termo" title="Sandbox que funciona en la nube de Vercel, no en tu PC.">Vercel sandboxes</span> (en la nube); y (2) organiza el trabajo como <strong>cola de issues</strong> — cada tarea es una <em>issue</em> que un sandbox detecta y resuelve. Como vimos en la Trilha 4, Matt piensa el desarrollo como <strong>una fila de tareas, no un loop</strong>: "<em>all development is just a queue of tasks</em>".</p>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m5-4-t3-p2">En la práctica, la configuración mínima de Sand Castle es: instalar la herramienta, tener Docker (o Podman) en ejecución, apuntar a tu repositorio y dar la configuración del agente: qué herramienta de programación (Claude Code), qué modelo (Opus 4.8) y qué nivel de esfuerzo (medium). A partir de ahí, le das una issue («implementa X») y Sand Castle crea un sandbox nuevo, hace que el agente trabaje allí y produce commits. <strong>¿Por qué es tan poderoso?</strong> Porque el "<em>un poco de configuración</em>" se paga una sola vez — después, abrir una nueva tarea cuesta tan poco como crear un issue. <strong>Error común:</strong> intentar ejecutar Sand Castle sin tener Docker/Podman activo: sin el motor de contenedores, no hay sandbox donde colocar al agente.</p>
+<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHÉ-block="m5-4-t3-p1">La herramienta concreta que usa Matt para este flujo es <span class="termo" title="Herramienta de Matt que ejecuta agentes AFK en sandboxes, organizados por issues.">Sand Castle</span>. Hace dos cosas: (1) <strong>ejecuta los agentes dentro de sandboxes</strong> — y aquí eliges el «motor» del sandbox: <span class="termo" title="Programas que crean contenedores (sandboxes ligeros) en tu máquina.">Docker o Podman</span> (en tu máquina) o <span class="termo" title="Sandbox que funciona en la nube de Vercel, no en tu PC.">Vercel sandboxes</span> (en la nube); y (2) organiza el trabajo como <strong>cola de issues</strong> — cada tarea es una <em>issue</em> que un sandbox detecta y resuelve. Como vimos en la Trilha 4, Matt piensa el desarrollo como <strong>una fila de tareas, no un loop</strong>: "<em>all development is just a queue of tasks</em>".</p>
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m5-4-t3-p2">En la práctica, la configuración mínima de Sand Castle es: instalar la herramienta, tener Docker (o Podman) en ejecución, apuntar a tu repositorio y dar la configuración del agente: qué herramienta de programación (Claude Code), qué modelo (Opus 4.8) y qué nivel de esfuerzo (medium). A partir de ahí, le das una issue («implementa X») y Sand Castle crea un sandbox nuevo, hace que el agente trabaje allí y produce commits. <strong>¿Por qué es tan poderoso?</strong> Porque el "<em>un poco de configuración</em>" se paga una sola vez — después, abrir una nueva tarea cuesta tan poco como crear un issue. <strong>Error común:</strong> intentar ejecutar Sand Castle sin tener Docker/Podman activo: sin el motor de contenedores, no hay sandbox donde colocar al agente.</p>
 <div class="rounded-2xl border border-teal-500/30 bg-dark-900/40 p-3 sm:p-4 mb-6 overflow-hidden">
 <svg aria-label="Sand Castle como central: recibe issues de la cola y asigna cada una a un sandbox (Docker, Podman o Vercel) que devuelve commits" class="w-full h-auto" role="img" viewbox="0 0 1000 250">
 <defs>
@@ -346,18 +346,18 @@
 </details>
 <div class="bg-dark-800/60 border-l-4 border-teal-500 rounded-r-lg p-4 mb-6"><p class="text-sm text-neutral-300"><strong class="text-teal-400">En 1 frase:</strong> Sand Castle es la central que toma issues de la cola y ejecuta cada una en un sandbox (Docker, Podman o Vercel).</p></div>
 <div class="flex justify-start mt-6">
-<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-teal-500/20 border border-teal-500/30 text-teal-400 hover:bg-teal-500/30 transition-colors" data-inema-read-toggle="" type="button"><span aria-hidden="true" class="inema-read-icon">○</span><span class="inema-read-label">Marcar como leído</span></button>
+<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-teal-500/20 border border-teal-500/30 text-teal-400 hover:bg-teal-500/30 transition-colors" data-ARCKHÉ-read-toggle="" type="button"><span aria-hidden="true" class="ARCKHÉ-read-icon">○</span><span class="ARCKHÉ-read-label">Marcar como leído</span></button>
 </div>
 </section>
 <!-- TÓPICO 4 -->
-<section class="mb-16" data-inema-topic="modulo-5-4#topico-4" id="topico-4">
+<section class="mb-16" data-ARCKHÉ-topic="modulo-5-4#topico-4" id="topico-4">
 <div class="flex items-center justify-between gap-4 mb-6">
 <div class="flex items-center space-x-4"><span class="flex items-center justify-center w-12 h-12 rounded-full bg-teal-500/20 text-teal-400 font-bold text-xl flex-shrink-0">4</span><h2 class="text-2xl font-bold">⚡ Paralelizar de forma segura</h2></div>
-<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm flex-shrink-0" data-inema-doubt-toggle="" title="Marcar una duda en este tema" type="button"><span aria-hidden="true">?</span><span class="hidden sm:inline">Tengo una duda</span></button>
+<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm flex-shrink-0" data-ARCKHÉ-doubt-toggle="" title="Marcar una duda en este tema" type="button"><span aria-hidden="true">?</span><span class="hidden sm:inline">Tengo una duda</span></button>
 </div>
 <div class="bg-primary/10 border border-primary/30 rounded-xl p-5 mb-6"><p class="text-neutral-200"><strong class="text-primary">🧠 Imagínalo así:</strong> un restaurante con 5 cocinas separadas, cada una con su estufa. Puedes preparar 5 platos al mismo tiempo y, si una cocina se incendia, las otras 4 siguen funcionando. Eso es lo que permiten los sandboxes aislados: trabajar en paralelo sin que un agente estorbe a otro.</p></div>
-<p class="text-neutral-300 mb-4 leading-relaxed" data-inema-block="m5-4-t4-p1">Aquí está el truco de la configuración AFK: como cada agente se ejecuta en el <strong>tu propio sandbox aislado</strong>, puedes ejecutar <strong>muchos al mismo tiempo</strong> sin que uno se interponga en el otro. Matt lo resume: ejecutar agentes mediante "<em>Sand Castle on GitHub Actions — unreasonably effective, parallelize as much as you want, not worried about local resources</em>" (irracionalmente eficaz, paraleliza todo lo que quieras, sin preocuparte por los recursos locales). Es el "<em>two, three, four, five of me</em>" de la Ruta 4 hecha realidad: varios "tú" trabajando en paralelo.</p>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m5-4-t4-p2">La pieza que desbloquea el paralelismo en la nube es el <span class="termo" title="Robots que se ejecutan en la nube de GitHub cuando sucede algo (p. ej., se abrió un PR).">GitHub Actions</span>. En vez de que cada agente consuma CPU y RAM de tu notebook, se ejecutan en los servidores de GitHub, así que la cantidad no depende de tu máquina. Pero atención a la <strong>orden de las dos reglas</strong>: paralelizar solo es seguro <em>porque</em> cada agente está aislado. Sin sandbox, ejecutar 5 agentes sueltos al mismo tiempo multiplica por 5 las posibilidades de causar daños. <strong>Error común:</strong> "paralelizar para ir más rápido" desactivando el aislamiento: cambias velocidad por el riesgo de borrar el repositorio. La receta correcta es: <strong>aísla primero, paraleliza después</strong>.</p>
+<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHÉ-block="m5-4-t4-p1">Aquí está el truco de la configuración AFK: como cada agente se ejecuta en el <strong>tu propio sandbox aislado</strong>, puedes ejecutar <strong>muchos al mismo tiempo</strong> sin que uno se interponga en el otro. Matt lo resume: ejecutar agentes mediante "<em>Sand Castle on GitHub Actions — unreasonably effective, parallelize as much as you want, not worried about local resources</em>" (irracionalmente eficaz, paraleliza todo lo que quieras, sin preocuparte por los recursos locales). Es el "<em>two, three, four, five of me</em>" de la Ruta 4 hecha realidad: varios "tú" trabajando en paralelo.</p>
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m5-4-t4-p2">La pieza que desbloquea el paralelismo en la nube es el <span class="termo" title="Robots que se ejecutan en la nube de GitHub cuando sucede algo (p. ej., se abrió un PR).">GitHub Actions</span>. En vez de que cada agente consuma CPU y RAM de tu notebook, se ejecutan en los servidores de GitHub, así que la cantidad no depende de tu máquina. Pero atención a la <strong>orden de las dos reglas</strong>: paralelizar solo es seguro <em>porque</em> cada agente está aislado. Sin sandbox, ejecutar 5 agentes sueltos al mismo tiempo multiplica por 5 las posibilidades de causar daños. <strong>Error común:</strong> "paralelizar para ir más rápido" desactivando el aislamiento: cambias velocidad por el riesgo de borrar el repositorio. La receta correcta es: <strong>aísla primero, paraleliza después</strong>.</p>
 <div class="rounded-2xl border border-teal-500/30 bg-dark-900/40 p-3 sm:p-4 mb-6 overflow-hidden">
 <svg aria-label="Varios entornos aislados ejecutándose en paralelo mediante GitHub Actions, cada uno con su agente, sin interferir entre sí" class="w-full h-auto" role="img" viewbox="0 0 1000 230">
 <defs>
@@ -394,18 +394,18 @@
 </div>
 <div class="bg-dark-800/60 border-l-4 border-teal-500 rounded-r-lg p-4 mb-6"><p class="text-sm text-neutral-300"><strong class="text-teal-400">En 1 frase:</strong> aísla primero, paraleliza después — los sandboxes aislados permiten que muchos agentes trabajen juntos sin riesgo.</p></div>
 <div class="flex justify-start mt-6">
-<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-teal-500/20 border border-teal-500/30 text-teal-400 hover:bg-teal-500/30 transition-colors" data-inema-read-toggle="" type="button"><span aria-hidden="true" class="inema-read-icon">○</span><span class="inema-read-label">Marcar como leído</span></button>
+<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-teal-500/20 border border-teal-500/30 text-teal-400 hover:bg-teal-500/30 transition-colors" data-ARCKHÉ-read-toggle="" type="button"><span aria-hidden="true" class="ARCKHÉ-read-icon">○</span><span class="ARCKHÉ-read-label">Marcar como leído</span></button>
 </div>
 </section>
 <!-- TÓPICO 5 -->
-<section class="mb-16" data-inema-topic="modulo-5-4#topico-5" id="topico-5">
+<section class="mb-16" data-ARCKHÉ-topic="modulo-5-4#topico-5" id="topico-5">
 <div class="flex items-center justify-between gap-4 mb-6">
 <div class="flex items-center space-x-4"><span class="flex items-center justify-center w-12 h-12 rounded-full bg-teal-500/20 text-teal-400 font-bold text-xl flex-shrink-0">5</span><h2 class="text-2xl font-bold">⬇️ Recuperar commits</h2></div>
-<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm flex-shrink-0" data-inema-doubt-toggle="" title="Marcar una duda en este tema" type="button"><span aria-hidden="true">?</span><span class="hidden sm:inline">Tengo una duda</span></button>
+<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm flex-shrink-0" data-ARCKHÉ-doubt-toggle="" title="Marcar una duda en este tema" type="button"><span aria-hidden="true">?</span><span class="hidden sm:inline">Tengo una duda</span></button>
 </div>
 <div class="bg-primary/10 border border-primary/30 rounded-xl p-5 mb-6"><p class="text-neutral-200"><strong class="text-primary">🧠 Imagínalo así:</strong> la cocina (sandbox) preparó el plato, pero no llega a tu mesa por sí solo — el mesero trae la bandeja, lo pruebas y solo entonces apruebas servirlo a los clientes. Traer los commits es tarea del mesero; revisar antes de fusionar es probarlo tú.</p></div>
-<p class="text-neutral-300 mb-4 leading-relaxed" data-inema-block="m5-4-t5-p1">El agente trabajó de forma aislada y generó el resultado <em>dentro</em> del sandbox. Ahora falta la última pieza: traer ese resultado de vuelta a tu repositorio. En Git, ese resultado llega como <span class="termo" title="Un «guardar» en el historial de Git: un cambio registrado.">commits</span> en una <span class="termo" title="Rama de trabajo paralela en Git, separada de la principal.">branch</span> propia, envueltos en un <span class="termo" title="Pull request — solicitud para integrar una rama en la principal, con revisión previa.">PR</span> (pull request). El flujo de Matt encaja directamente en la Trilha 4: el agente AFK produce un <strong>PR como salida</strong>, y el PR es exactamente el punto donde <strong>tú</strong> entra a revisar antes de fusionar. No recibes el código en bruto del sandbox: recibes un PR limpio, lees el diff, lo apruebas (o pides ajustes).</p>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m5-4-t5-p2">Este es el <strong>punto de control de revisión desplazado hacia la derecha</strong> de la Trilha 4: el humano no interviene en cada paso; entra <em>al final</em>, cuando ya hay un PR listo para evaluar. Con los buenos PR, haces el merge; con los dudosos, pides otra ronda o te encargas tú mismo. <strong>Error común:</strong> dejar los commits «atrapados» en el sandbox y nunca traerlos — o, en el extremo opuesto, configurar auto-merge sin que nadie revise. El punto de equilibrio de Matt es: <strong>el agente crea el PR, el humano lo aprueba</strong>. A continuación, el resumen del flujo de salida para que lo copies.</p>
+<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHÉ-block="m5-4-t5-p1">El agente trabajó de forma aislada y generó el resultado <em>dentro</em> del sandbox. Ahora falta la última pieza: traer ese resultado de vuelta a tu repositorio. En Git, ese resultado llega como <span class="termo" title="Un «guardar» en el historial de Git: un cambio registrado.">commits</span> en una <span class="termo" title="Rama de trabajo paralela en Git, separada de la principal.">branch</span> propia, envueltos en un <span class="termo" title="Pull request — solicitud para integrar una rama en la principal, con revisión previa.">PR</span> (pull request). El flujo de Matt encaja directamente en la Trilha 4: el agente AFK produce un <strong>PR como salida</strong>, y el PR es exactamente el punto donde <strong>tú</strong> entra a revisar antes de fusionar. No recibes el código en bruto del sandbox: recibes un PR limpio, lees el diff, lo apruebas (o pides ajustes).</p>
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m5-4-t5-p2">Este es el <strong>punto de control de revisión desplazado hacia la derecha</strong> de la Trilha 4: el humano no interviene en cada paso; entra <em>al final</em>, cuando ya hay un PR listo para evaluar. Con los buenos PR, haces el merge; con los dudosos, pides otra ronda o te encargas tú mismo. <strong>Error común:</strong> dejar los commits «atrapados» en el sandbox y nunca traerlos — o, en el extremo opuesto, configurar auto-merge sin que nadie revise. El punto de equilibrio de Matt es: <strong>el agente crea el PR, el humano lo aprueba</strong>. A continuación, el resumen del flujo de salida para que lo copies.</p>
 <div class="copybox bg-dark-900 border border-teal-500/30 rounded-xl overflow-hidden mb-6">
 <div class="flex items-center justify-between px-4 py-2 bg-dark-800 border-b border-dark-600">
 <span class="text-xs text-teal-400 font-mono">puxar-commits-de-volta.sh</span>
@@ -448,17 +448,17 @@ gh pr merge 795 --squash --delete-branch
 </div>
 <div class="bg-dark-800/60 border-l-4 border-teal-500 rounded-r-lg p-4 mb-6"><p class="text-sm text-neutral-300"><strong class="text-teal-400">En 1 frase:</strong> el agente crea un PR; tú lees el diff y haces el merge — el commit vuelve por el checkpoint, no directamente.</p></div>
 <div class="flex justify-start mt-6">
-<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-teal-500/20 border border-teal-500/30 text-teal-400 hover:bg-teal-500/30 transition-colors" data-inema-read-toggle="" type="button"><span aria-hidden="true" class="inema-read-icon">○</span><span class="inema-read-label">Marcar como leído</span></button>
+<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-teal-500/20 border border-teal-500/30 text-teal-400 hover:bg-teal-500/30 transition-colors" data-ARCKHÉ-read-toggle="" type="button"><span aria-hidden="true" class="ARCKHÉ-read-icon">○</span><span class="ARCKHÉ-read-label">Marcar como leído</span></button>
 </div>
 </section>
 <!-- TÓPICO 6 -->
-<section class="mb-16" data-inema-topic="modulo-5-4#topico-6" id="topico-6">
+<section class="mb-16" data-ARCKHÉ-topic="modulo-5-4#topico-6" id="topico-6">
 <div class="flex items-center justify-between gap-4 mb-6">
 <div class="flex items-center space-x-4"><span class="flex items-center justify-center w-12 h-12 rounded-full bg-teal-500/20 text-teal-400 font-bold text-xl flex-shrink-0">6</span><h2 class="text-2xl font-bold">📋 Tu configuración mínima</h2></div>
-<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm flex-shrink-0" data-inema-doubt-toggle="" title="Marcar una duda en este tema" type="button"><span aria-hidden="true">?</span><span class="hidden sm:inline">Tengo una duda</span></button>
+<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm flex-shrink-0" data-ARCKHÉ-doubt-toggle="" title="Marcar una duda en este tema" type="button"><span aria-hidden="true">?</span><span class="hidden sm:inline">Tengo una duda</span></button>
 </div>
 <div class="bg-primary/10 border border-primary/30 rounded-xl p-5 mb-6"><p class="text-neutral-200"><strong class="text-primary">🧠 Imagínalo así:</strong> no necesitas todo el garaje de F1 para empezar a entrenar: necesitas un auto que funcione y una pista segura. La configuración mínima de abajo es ese «auto que funciona»: lo básico del AFK de Matt, sin adornos.</p></div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m5-4-t6-p1">Al cerrar el módulo: aquí está el <strong>configuración mínima</strong> reunido en un solo lugar, listo para copiar. Son tres bloques — (1) el <strong>configuración de Claude Code</strong> fijando Opus 4.8 en medium effort; (2) el <strong>comando para ejecutar al agente AFK en sandbox</strong> (Sand Castle apuntado a tu repo); y (3) los <strong>pasos para recuperar los commits</strong>. Es el esqueleto exacto del flujo de Matt, reducido a lo esencial. Empieza por aquí hoy, ejecuta <em>una</em> tarea pequeña AFK, y ve aumentando la cola.</p>
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m5-4-t6-p1">Al cerrar el módulo: aquí está el <strong>configuración mínima</strong> reunido en un solo lugar, listo para copiar. Son tres bloques — (1) el <strong>configuración de Claude Code</strong> fijando Opus 4.8 en medium effort; (2) el <strong>comando para ejecutar al agente AFK en sandbox</strong> (Sand Castle apuntado a tu repo); y (3) los <strong>pasos para recuperar los commits</strong>. Es el esqueleto exacto del flujo de Matt, reducido a lo esencial. Empieza por aquí hoy, ejecuta <em>una</em> tarea pequeña AFK, y ve aumentando la cola.</p>
 <div class="copybox bg-dark-900 border border-teal-500/30 rounded-xl overflow-hidden mb-6">
 <div class="flex items-center justify-between px-4 py-2 bg-dark-800 border-b border-dark-600">
 <span class="text-xs text-teal-400 font-mono">setup-afk-minimo.sh</span>
@@ -492,18 +492,18 @@ gh pr checkout 795                      # baixar pra inspecionar
 git diff main...HEAD                    # LER o diff antes de aceitar
 gh pr merge 795 --squash --delete-branch   # aprovou? merge.</pre>
 </div>
-<div class="inema-check mb-6 bg-dark-800 border border-dark-600 rounded-xl p-6" data-inema-check="modulo-5-4#q2">
+<div class="ARCKHÉ-check mb-6 bg-dark-800 border border-dark-600 rounded-xl p-6" data-ARCKHÉ-check="modulo-5-4#q2">
 <p class="font-medium mb-4">Recuperación rápida: ¿cuál es el orden correcto de la configuración AFK mínima de Matt?</p>
-<div class="inema-check-options space-y-2">
-<button class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm" data-inema-check-option="0" type="button">Ejecutar todo AFK sin sandbox y revisarlo después.</button>
-<button class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm" data-inema-check-option="1" type="button">Planificar localmente (Claude Code + Opus 4.8 medium) → ejecutar AFK en sandbox → traer los commits mediante PR y revisarlos.</button>
-<button class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm" data-inema-check-option="2" type="button">Esperar a que se lance la AGI y automatizar solo entonces.</button>
+<div class="ARCKHÉ-check-options space-y-2">
+<button class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm" data-ARCKHÉ-check-option="0" type="button">Ejecutar todo AFK sin sandbox y revisarlo después.</button>
+<button class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm" data-ARCKHÉ-check-option="1" type="button">Planificar localmente (Claude Code + Opus 4.8 medium) → ejecutar AFK en sandbox → traer los commits mediante PR y revisarlos.</button>
+<button class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm" data-ARCKHÉ-check-option="2" type="button">Esperar a que se lance la AGI y automatizar solo entonces.</button>
 </div>
-<div aria-live="polite" class="mt-4 text-sm" data-inema-check-feedback="" role="status"></div>
+<div aria-live="polite" class="mt-4 text-sm" data-ARCKHÉ-check-feedback="" role="status"></div>
 </div>
 <div class="bg-dark-800/60 border-l-4 border-teal-500 rounded-r-lg p-4 mb-6"><p class="text-sm text-neutral-300"><strong class="text-teal-400">En 1 frase:</strong> configuración del modelo + un comando AFK en sandbox + traer de vuelta el PR = lo esencial del AFK de Matt.</p></div>
 <div class="flex justify-start mt-6">
-<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-teal-500/20 border border-teal-500/30 text-teal-400 hover:bg-teal-500/30 transition-colors" data-inema-read-toggle="" type="button"><span aria-hidden="true" class="inema-read-icon">○</span><span class="inema-read-label">Marcar como leído</span></button>
+<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-teal-500/20 border border-teal-500/30 text-teal-400 hover:bg-teal-500/30 transition-colors" data-ARCKHÉ-read-toggle="" type="button"><span aria-hidden="true" class="ARCKHÉ-read-icon">○</span><span class="ARCKHÉ-read-label">Marcar como leído</span></button>
 </div>
 </section>
 <!-- RESUMO -->
@@ -524,10 +524,10 @@ gh pr merge 795 --squash --delete-branch   # aprovou? merge.</pre>
 </main>
 </div>
 </div>
-<footer class="border-t border-dark-600 py-8 mt-16"><div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 text-center text-neutral-500 text-sm"><p>HARNESS — Ingeniería agéntica · el método Matt Pocock · <a class="text-sky-400 hover:text-sky-300" href="https://inema.club" target="_blank">INEMA.CLUB</a></p></div></footer>
+<footer class="border-t border-dark-600 py-8 mt-16"><div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 text-center text-neutral-500 text-sm"><p>HARNESS — Ingeniería agéntica · el método Matt Pocock · <a class="text-sky-400 hover:text-sky-300" href="https://ARCKHÉ AI" target="_blank">ARCKHÉ AI</a></p></div></footer>
 <script>
     function toggleTopic(button){ const ti=button.closest('.topic-item'); if(!ti)return; const e=ti.querySelector('.topic-explanation'); if(e){e.classList.toggle('active'); button.setAttribute('aria-expanded', e.classList.contains('active'));} }
-    (function(){ const tt=document.getElementById('theme-toggle'),di=document.getElementById('theme-toggle-dark-icon'),li=document.getElementById('theme-toggle-light-icon'),h=document.documentElement; function s(){ if(h.classList.contains('dark')){li.classList.remove('hidden');di.classList.add('hidden');}else{di.classList.remove('hidden');li.classList.add('hidden');} } s(); tt&&tt.addEventListener('click',function(){h.classList.toggle('dark');var d=h.classList.contains('dark');h.style.colorScheme=d?'dark':'light';try{var p=JSON.parse(localStorage.getItem('inema.prefs')||'{}');p.theme=d?'inema-dark':'claro';localStorage.setItem('inema.prefs',JSON.stringify(p));localStorage.setItem('theme',d?'dark':'light');}catch(e){}s();}); })();
+    (function(){ const tt=document.getElementById('theme-toggle'),di=document.getElementById('theme-toggle-dark-icon'),li=document.getElementById('theme-toggle-light-icon'),h=document.documentElement; function s(){ if(h.classList.contains('dark')){li.classList.remove('hidden');di.classList.add('hidden');}else{di.classList.remove('hidden');li.classList.add('hidden');} } s(); tt&&tt.addEventListener('click',function(){h.classList.toggle('dark');var d=h.classList.contains('dark');h.style.colorScheme=d?'dark':'light';try{var p=JSON.parse(localStorage.getItem('ARCKHÉ.prefs')||'{}');p.theme=d?'ARCKHÉ-dark':'claro';localStorage.setItem('ARCKHÉ.prefs',JSON.stringify(p));localStorage.setItem('theme',d?'dark':'light');}catch(e){}s();}); })();
     function openModal(id){var m=document.getElementById(id);if(m){m.classList.remove('hidden');document.body.style.overflow='hidden';}}
     function closeModal(){document.querySelectorAll('.modal').forEach(function(m){m.classList.add('hidden');});document.body.style.overflow='auto';}
     document.addEventListener('keydown',function(e){if(e.key==='Escape')closeModal();});
@@ -536,10 +536,10 @@ gh pr merge 795 --squash --delete-branch   # aprovou? merge.</pre>
 <script src="../../../assets/learn.js"></script>
 <script>
     document.addEventListener('DOMContentLoaded', function () {
-      if (window.INEMA && typeof INEMA.init === 'function') INEMA.init();
-      if (window.INEMA && INEMA.registerCheck) {
-        INEMA.registerCheck('modulo-5-4#q1', { answer: 1, explain: { 0: 'Não — sandbox não muda o modelo; ele isola o ambiente.', 1: 'Isso! AFK não tem humano aprovando passos; o sandbox contém qualquer estrago.', 2: 'Não é obrigatório pra usar o Claude Code — é a regra de segurança do AFK.' } });
-        INEMA.registerCheck('modulo-5-4#q2', { answer: 1, explain: { 0: 'Rodar sem sandbox é o erro perigoso — pode apagar/vazar.', 1: 'Exato: planejar local → AFK em sandbox → puxar o PR e revisar.', 2: 'Esperar a AGI é a armadilha do Bitter Lesson; comece hoje.' } });
+      if (window.ARCKHÉ && typeof ARCKHÉ.init === 'function') ARCKHÉ.init();
+      if (window.ARCKHÉ && ARCKHÉ.registerCheck) {
+        ARCKHÉ.registerCheck('modulo-5-4#q1', { answer: 1, explain: { 0: 'Não — sandbox não muda o modelo; ele isola o ambiente.', 1: 'Isso! AFK não tem humano aprovando passos; o sandbox contém qualquer estrago.', 2: 'Não é obrigatório pra usar o Claude Code — é a regra de segurança do AFK.' } });
+        ARCKHÉ.registerCheck('modulo-5-4#q2', { answer: 1, explain: { 0: 'Rodar sem sandbox é o erro perigoso — pode apagar/vazar.', 1: 'Exato: planejar local → AFK em sandbox → puxar o PR e revisar.', 2: 'Esperar a AGI é a armadilha do Bitter Lesson; comece hoje.' } });
       }
     });
   </script>

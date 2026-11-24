@@ -4,28 +4,28 @@
 <head>
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
-<meta content="harness" name="inema-course"/>
+<meta content="harness" name="ARCKHÉ-course"/>
 <title>1.3 Configuración agnóstica al agente | HARNESS</title>
 <script>
   (function () {
     try {
       var html = document.documentElement;
-      var DEF = { theme: 'inema-dark', font: 'inter', fontScale: 100, lineWidth: 68, leading: 1.7, accent: 'emerald' };
+      var DEF = { theme: 'ARCKHÉ-dark', font: 'inter', fontScale: 100, lineWidth: 68, leading: 1.7, accent: 'emerald' };
       function clone(o){var r={};for(var x in o)r[x]=o[x];return r;}
       var p = clone(DEF);
       try {
-        var raw = localStorage.getItem('inema.prefs');
+        var raw = localStorage.getItem('ARCKHÉ.prefs');
         if (raw) { var parsed = JSON.parse(raw); if (parsed && typeof parsed==='object'){ for (var k in DEF) if (parsed[k]!=null) p[k]=parsed[k]; } }
-        else { var legacy = localStorage.getItem('theme'); if (legacy==='light') p.theme='claro'; else if (legacy==='dark') p.theme='inema-dark'; }
+        else { var legacy = localStorage.getItem('theme'); if (legacy==='light') p.theme='claro'; else if (legacy==='dark') p.theme='ARCKHÉ-dark'; }
       } catch (e) { p = clone(DEF); }
-      var THEMES = { 'inema-dark':{dark:true,attr:null,cs:'dark'},'claro':{dark:false,attr:null,cs:'light'},'sepia':{dark:false,attr:'sepia',cs:'light'},'foco':{dark:null,attr:'foco',cs:null},'contraste':{dark:true,attr:'contraste',cs:'dark'} };
-      var t = THEMES[p.theme] || THEMES['inema-dark'];
+      var THEMES = { 'ARCKHÉ-dark':{dark:true,attr:null,cs:'dark'},'claro':{dark:false,attr:null,cs:'light'},'sepia':{dark:false,attr:'sepia',cs:'light'},'foco':{dark:null,attr:'foco',cs:null},'contraste':{dark:true,attr:'contraste',cs:'dark'} };
+      var t = THEMES[p.theme] || THEMES['ARCKHÉ-dark'];
       if (t.dark===true) html.classList.add('dark'); else if (t.dark===false) html.classList.remove('dark');
       if (t.attr) html.setAttribute('data-theme', t.attr); else html.removeAttribute('data-theme');
       html.style.colorScheme = (t.cs ? t.cs : (html.classList.contains('dark')?'dark':'light'));
       html.setAttribute('data-font', p.font||'inter'); html.setAttribute('data-accent', p.accent||'emerald');
       var s = html.style, scale=(+p.fontScale||100);
-      s.setProperty('--inema-font-scale',(scale/100).toString()); s.setProperty('font-size',scale+'%');
+      s.setProperty('--ARCKHÉ-font-scale',(scale/100).toString()); s.setProperty('font-size',scale+'%');
       s.setProperty('--measure',(+p.lineWidth||68)+'ch'); s.setProperty('--lh-body',(+p.leading||1.7).toString());
     } catch (err) { try { document.documentElement.classList.add('dark'); document.documentElement.style.colorScheme='dark'; } catch(e){} }
   })();
@@ -36,7 +36,7 @@
   </script>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
 <link href="../../../assets/learn.css" rel="stylesheet"/>
-<script data-inema-manifest="" type="application/json">
+<script data-ARCKHÉ-manifest="" type="application/json">
 {
   "course": "harness",
   "tracks": [
@@ -128,8 +128,8 @@
     .dark .divide-dark-600 > :not([hidden]) ~ :not([hidden]) { border-color: #374151; }
     html:not(.dark) svg[role="img"] { filter: saturate(0.82) brightness(0.96); }
   </style>
-<link href="https://inematds.github.io/hardnessai/curso/trilha1/modulo-1-3.html" hreflang="pt-BR" rel="alternate"/><link href="https://inematds.github.io/hardnessai/en/curso/trilha1/modulo-1-3.html" hreflang="en" rel="alternate"/><link href="https://inematds.github.io/hardnessai/es/curso/trilha1/modulo-1-3.html" hreflang="es" rel="alternate"/></head>
-<body class="bg-dark-900 text-neutral-100 min-h-screen"><div class="inema-lang" style="position:fixed;right:14px;bottom:14px;z-index:9999;display:flex;gap:2px;padding:4px;border-radius:10px;background:rgba(12,12,16,.82);border:1px solid rgba(226,162,59,.45);font:600 12px/1 Sora,Inter,system-ui,sans-serif;backdrop-filter:blur(8px)" translate="no"><a href="../../../curso/trilha1/modulo-1-3.html" hreflang="pt-BR" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">PT</a><a href="../../../en/curso/trilha1/modulo-1-3.html" hreflang="en" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">EN</a><a href="modulo-1-3.html" hreflang="es" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#1a1206;background:#E2A23B">ES</a></div>
+<link href="https://linnoff88-dev.github.io/ hreflang="pt-BR" rel="alternate"/><link href="https://linnoff88-dev.github.io/ hreflang="en" rel="alternate"/><link href="https://linnoff88-dev.github.io/ hreflang="es" rel="alternate"/></head>
+<body class="bg-dark-900 text-neutral-100 min-h-screen"><div class="ARCKHÉ-lang" style="position:fixed;right:14px;bottom:14px;z-index:9999;display:flex;gap:2px;padding:4px;border-radius:10px;background:rgba(12,12,16,.82);border:1px solid rgba(226,162,59,.45);font:600 12px/1 Sora,Inter,system-ui,sans-serif;backdrop-filter:blur(8px)" translate="no"><a href="../../../curso/trilha1/modulo-1-3.html" hreflang="pt-BR" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">PT</a><a href="../../../en/curso/trilha1/modulo-1-3.html" hreflang="en" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">EN</a><a href="modulo-1-3.html" hreflang="es" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#1a1206;background:#E2A23B">ES</a></div>
 <a class="sr-only focus:not-sr-only focus:absolute focus:z-50 focus:top-2 focus:left-2 focus:px-4 focus:py-2 focus:bg-dark-800 focus:text-emerald-400 focus:rounded-lg" href="#conteudo">Saltar al contenido</a>
 <nav class="sticky top-0 z-50 bg-dark-900/95 backdrop-blur-sm border-b border-dark-600">
 <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -137,7 +137,7 @@
 <div class="flex items-center space-x-4">
 <a class="flex items-center space-x-2 text-yellow-400 hover:text-yellow-300" href="../../index.html"><span class="text-2xl">🏎️</span><span class="font-bold text-lg hidden sm:inline">HARNESS</span></a>
 <span class="text-neutral-600">|</span>
-<a class="text-sky-400 hover:text-sky-300 text-sm font-medium" href="https://inema.club" target="_blank">INEMA.CLUB</a>
+<a class="text-sky-400 hover:text-sky-300 text-sm font-medium" href="https://ARCKHÉ AI" target="_blank">ARCKHÉ AI</a>
 </div>
 <div class="flex items-center space-x-1 sm:space-x-2">
 <a class="px-3 py-1.5 rounded-lg text-sm font-semibold text-emerald-400 bg-emerald-500/10" href="index.html"><span class="sm:hidden">T1</span><span class="hidden sm:inline">Harness</span></a>
@@ -145,7 +145,7 @@
 <a class="px-3 py-1.5 rounded-lg text-sm font-semibold text-neutral-400 hover:text-purple-400 hover:bg-purple-500/10 transition-colors" href="../trilha3/index.html"><span class="sm:hidden">T3</span><span class="hidden sm:inline">Skills</span></a>
 <a class="px-3 py-1.5 rounded-lg text-sm font-semibold text-neutral-400 hover:text-amber-400 hover:bg-amber-500/10 transition-colors" href="../trilha4/index.html"><span class="sm:hidden">T4</span><span class="hidden sm:inline">Avanzado</span></a>
 <a class="px-3 py-1.5 rounded-lg text-sm font-semibold text-neutral-400 hover:text-teal-400 hover:bg-teal-500/10 transition-colors" href="../trilha5/index.html"><span class="sm:hidden">T5</span><span class="hidden sm:inline">Soluciones</span></a>
-<button class="hidden sm:inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg text-sm text-neutral-300 hover:text-neutral-100 hover:bg-dark-700 transition-colors ml-1" data-inema-journey-open="" type="button"><span aria-hidden="true">◷</span><span>Mi recorrido</span><span aria-hidden="true" class="inema-journey-badge hidden"></span></button>
+<button class="hidden sm:inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg text-sm text-neutral-300 hover:text-neutral-100 hover:bg-dark-700 transition-colors ml-1" data-ARCKHÉ-journey-open="" type="button"><span aria-hidden="true">◷</span><span>Mi recorrido</span><span aria-hidden="true" class="ARCKHÉ-journey-badge hidden"></span></button>
 <button aria-label="Cambiar tema" class="p-2 rounded-lg bg-dark-700 hover:bg-dark-600 transition-colors ml-1" id="theme-toggle">
 <svg class="hidden w-5 h-5 text-neutral-300" fill="currentColor" id="theme-toggle-dark-icon" viewbox="0 0 20 20"><path d="M17.293 13.293A8 8 0 016.707 2.707a8.001 8.001 0 1010.586 10.586z"></path></svg>
 <svg class="hidden w-5 h-5 text-neutral-300" fill="currentColor" id="theme-toggle-light-icon" viewbox="0 0 20 20"><path clip-rule="evenodd" d="M10 2a1 1 0 011 1v1a1 1 0 11-2 0V3a1 1 0 011-1zm4 8a4 4 0 11-8 0 4 4 0 018 0zm-.464 4.95l.707.707a1 1 0 001.414-1.414l-.707-.707a1 1 0 00-1.414 1.414zm2.12-10.607a1 1 0 010 1.414l-.706.707a1 1 0 11-1.414-1.414l.707-.707a1 1 0 011.414 0zM17 11a1 1 0 100-2h-1a1 1 0 100 2h1zm-7 4a1 1 0 011 1v1a1 1 0 11-2 0v-1a1 1 0 011-1zM5.05 6.464A1 1 0 106.465 5.05l-.708-.707a1 1 0 00-1.414 1.414l.707.707zm1.414 8.486l-.707.707a1 1 0 01-1.414-1.414l.707-.707a1 1 0 011.414 1.414zM4 11a1 1 0 100-2H3a1 1 0 000 2h1z" fill-rule="evenodd"></path></svg>
@@ -173,28 +173,28 @@
 <div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600"><div class="text-xl font-bold text-emerald-400">Práctica</div><div class="text-xs text-neutral-400">Tipo</div></div>
 </div>
 <div class="mt-6 max-w-2xl">
-<div aria-label="Progreso del módulo 1.3" aria-valuemax="100" aria-valuemin="0" class="inema-meter flex items-center gap-3" data-inema-meter="modulo:1-3" role="progressbar">
+<div aria-label="Progreso del módulo 1.3" aria-valuemax="100" aria-valuemin="0" class="ARCKHÉ-meter flex items-center gap-3" data-ARCKHÉ-meter="modulo:1-3" role="progressbar">
 <span class="text-sm text-neutral-400">Progreso:</span>
-<span class="inema-meter-pct text-emerald-400 font-bold text-sm">0%</span>
-<span class="inema-meter-count text-xs text-neutral-500">0 de 6</span>
+<span class="ARCKHÉ-meter-pct text-emerald-400 font-bold text-sm">0%</span>
+<span class="ARCKHÉ-meter-count text-xs text-neutral-500">0 de 6</span>
 </div>
 </div>
 </div>
 </header>
 <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
 <div class="lg:grid lg:grid-cols-[230px_1fr] lg:gap-10">
-<nav aria-label="Índice de la página" class="hidden lg:block sticky top-24 self-start" data-inema-toc="">
-<p class="text-sm text-neutral-400 mb-3">Sección <span class="inema-toc-pos">1</span> de <span class="inema-toc-total">6</span></p>
+<nav aria-label="Índice de la página" class="hidden lg:block sticky top-24 self-start" data-ARCKHÉ-toc="">
+<p class="text-sm text-neutral-400 mb-3">Sección <span class="ARCKHÉ-toc-pos">1</span> de <span class="ARCKHÉ-toc-total">6</span></p>
 <ul class="space-y-1 text-sm">
-<li><a class="inema-toc-link block px-3 py-1.5 rounded-lg text-neutral-400 hover:text-emerald-400 hover:bg-emerald-500/10" href="#topico-1">1. Mantenerse agnóstico</a></li>
-<li><a class="inema-toc-link block px-3 py-1.5 rounded-lg text-neutral-400 hover:text-emerald-400 hover:bg-emerald-500/10" href="#topico-2">2. El costo de optimizar para uno solo</a></li>
-<li><a class="inema-toc-link block px-3 py-1.5 rounded-lg text-neutral-400 hover:text-emerald-400 hover:bg-emerald-500/10" href="#topico-3">3. Fundamentos que no caducan</a></li>
-<li><a class="inema-toc-link block px-3 py-1.5 rounded-lg text-neutral-400 hover:text-emerald-400 hover:bg-emerald-500/10" href="#topico-4">4. El vibe coder que cambia cada semana</a></li>
-<li><a class="inema-toc-link block px-3 py-1.5 rounded-lg text-neutral-400 hover:text-emerald-400 hover:bg-emerald-500/10" href="#topico-5">5. Blindar tu setup</a></li>
-<li><a class="inema-toc-link block px-3 py-1.5 rounded-lg text-neutral-400 hover:text-emerald-400 hover:bg-emerald-500/10" href="#topico-6">6. Lista de verificación de agnosticismo</a></li>
+<li><a class="ARCKHÉ-toc-link block px-3 py-1.5 rounded-lg text-neutral-400 hover:text-emerald-400 hover:bg-emerald-500/10" href="#topico-1">1. Mantenerse agnóstico</a></li>
+<li><a class="ARCKHÉ-toc-link block px-3 py-1.5 rounded-lg text-neutral-400 hover:text-emerald-400 hover:bg-emerald-500/10" href="#topico-2">2. El costo de optimizar para uno solo</a></li>
+<li><a class="ARCKHÉ-toc-link block px-3 py-1.5 rounded-lg text-neutral-400 hover:text-emerald-400 hover:bg-emerald-500/10" href="#topico-3">3. Fundamentos que no caducan</a></li>
+<li><a class="ARCKHÉ-toc-link block px-3 py-1.5 rounded-lg text-neutral-400 hover:text-emerald-400 hover:bg-emerald-500/10" href="#topico-4">4. El vibe coder que cambia cada semana</a></li>
+<li><a class="ARCKHÉ-toc-link block px-3 py-1.5 rounded-lg text-neutral-400 hover:text-emerald-400 hover:bg-emerald-500/10" href="#topico-5">5. Blindar tu setup</a></li>
+<li><a class="ARCKHÉ-toc-link block px-3 py-1.5 rounded-lg text-neutral-400 hover:text-emerald-400 hover:bg-emerald-500/10" href="#topico-6">6. Lista de verificación de agnosticismo</a></li>
 </ul>
 </nav>
-<main class="inema-prose min-w-0" id="conteudo">
+<main class="ARCKHÉ-prose min-w-0" id="conteudo">
 <!-- GLOSSÁRIO VIVO -->
 <div class="bg-dark-800 border border-emerald-500/30 rounded-xl p-6 mb-12">
 <h2 class="text-lg font-bold text-emerald-400 mb-2 flex items-center"><span class="mr-2">📖</span> Glosario vivo (lee antes — vuelve siempre que lo necesites)</h2>
@@ -209,16 +209,16 @@
 </div>
 </div>
 <!-- TÓPICO 1 -->
-<section class="mb-16" data-inema-topic="modulo-1-3#topico-1" id="topico-1">
+<section class="mb-16" data-ARCKHÉ-topic="modulo-1-3#topico-1" id="topico-1">
 <div class="flex items-center justify-between gap-4 mb-6">
 <div class="flex items-center space-x-4"><span class="flex items-center justify-center w-12 h-12 rounded-full bg-emerald-500/20 text-emerald-400 font-bold text-xl flex-shrink-0">1</span><h2 class="text-2xl font-bold">🧭 Mantenerse agnóstico</h2></div>
-<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm flex-shrink-0" data-inema-doubt-toggle="" title="Marcar una duda en este tema" type="button"><span aria-hidden="true">?</span><span class="hidden sm:inline">Tengo una duda</span></button>
+<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm flex-shrink-0" data-ARCKHÉ-doubt-toggle="" title="Marcar una duda en este tema" type="button"><span aria-hidden="true">?</span><span class="hidden sm:inline">Tengo una duda</span></button>
 </div>
 <div class="bg-primary/10 border border-primary/30 rounded-xl p-5 mb-6">
 <p class="text-neutral-200"><strong class="text-primary">🧠 Imagínalo así:</strong> tú compras un taladro que solo acepta brocas de <em>una</em> marca. Mientras esa marca exista y sea buena, perfecto. El día que salga una broca mejor (o la tuya desaparezca del mercado), todo tu taladro se convierte en basura. Ahora imagina un taladro con un encaje universal: cambias la broca y conservas el taladro. Una configuración agnóstica es el taladro universal.</p>
 </div>
-<p class="text-neutral-300 mb-4 leading-relaxed" data-inema-block="m1-3-t1-p1">En el módulo 1.2 concluimos que no vale la pena <em>quedarse esperando</em> la IA mejore. Pero en el módulo 1.1 vimos que el <span class="termo" title="La inteligencia en sí: un modelo de lenguaje como Claude/GPT/Gemini.">modelo</span> cambia todo el tiempo. ¿Cómo actuar ahora sin depender de un modelo que quedará obsoleto en tres meses? La respuesta de Matt Pocock es mantener tu <span class="termo" title="Tu configuración de trabajo: herramienta de IA + skills + entorno.">configuración</span> <span class="termo" title="No está ligado a ningún modelo específico: puedes cambiar de modelo sin reconstruir todo.">agent-agnostic</span> (agnóstico al agente).</p>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m1-3-t1-p2">Agnóstico significa: tu <span class="termo" title="Todo lo que construyes alrededor del modelo: prompts, skills, entorno, codebase.">harness</span> — tus prompts, tus skills, la forma en que tu <span class="termo" title="Los archivos de tu proyecto: el código.">codebase</span> está organizado — <strong>no depende</strong> de qué IA hay dentro. En sus palabras: <em>"mantén el harness independiente del agente y aplica buenos fundamentos → seguirá funcionando con el próximo modelo."</em> La consecuencia es poderosa: cuando salga un modelo mejor, solo cambias el motor. El auto (que pasaste tiempo ajustando) sigue valiendo. Es lo opuesto a reconstruir todo con cada lanzamiento, y por eso Pocock dice que no es un «pundit» (opinólogo), solo está <em>"haciendo lo mejor que puedo con lo que tengo ahora."</em></p>
+<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHÉ-block="m1-3-t1-p1">En el módulo 1.2 concluimos que no vale la pena <em>quedarse esperando</em> la IA mejore. Pero en el módulo 1.1 vimos que el <span class="termo" title="La inteligencia en sí: un modelo de lenguaje como Claude/GPT/Gemini.">modelo</span> cambia todo el tiempo. ¿Cómo actuar ahora sin depender de un modelo que quedará obsoleto en tres meses? La respuesta de Matt Pocock es mantener tu <span class="termo" title="Tu configuración de trabajo: herramienta de IA + skills + entorno.">configuración</span> <span class="termo" title="No está ligado a ningún modelo específico: puedes cambiar de modelo sin reconstruir todo.">agent-agnostic</span> (agnóstico al agente).</p>
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m1-3-t1-p2">Agnóstico significa: tu <span class="termo" title="Todo lo que construyes alrededor del modelo: prompts, skills, entorno, codebase.">harness</span> — tus prompts, tus skills, la forma en que tu <span class="termo" title="Los archivos de tu proyecto: el código.">codebase</span> está organizado — <strong>no depende</strong> de qué IA hay dentro. En sus palabras: <em>"mantén el harness independiente del agente y aplica buenos fundamentos → seguirá funcionando con el próximo modelo."</em> La consecuencia es poderosa: cuando salga un modelo mejor, solo cambias el motor. El auto (que pasaste tiempo ajustando) sigue valiendo. Es lo opuesto a reconstruir todo con cada lanzamiento, y por eso Pocock dice que no es un «pundit» (opinólogo), solo está <em>"haciendo lo mejor que puedo con lo que tengo ahora."</em></p>
 <div class="rounded-2xl border border-emerald-500/30 bg-dark-900/40 p-3 sm:p-4 mb-6 overflow-hidden">
 <svg aria-label="Un enchufe universal: el harness permanece fijo y cualquier modelo (Claude, GPT, Gemini o el próximo) se conecta al mismo conector" class="w-full h-auto" role="img" viewbox="0 0 1000 250">
 <defs>
@@ -250,20 +250,20 @@
 <p class="text-sm text-neutral-300"><strong class="text-emerald-400">En 1 frase:</strong> agnóstico = encaje universal: cambias el modelo sin reconstruir el harness.</p>
 </div>
 <div class="flex justify-start mt-6">
-<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-emerald-500/20 border border-emerald-500/30 text-emerald-400 hover:bg-emerald-500/30 transition-colors" data-inema-read-toggle="" type="button"><span aria-hidden="true" class="inema-read-icon">○</span><span class="inema-read-label">Marcar como leído</span></button>
+<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-emerald-500/20 border border-emerald-500/30 text-emerald-400 hover:bg-emerald-500/30 transition-colors" data-ARCKHÉ-read-toggle="" type="button"><span aria-hidden="true" class="ARCKHÉ-read-icon">○</span><span class="ARCKHÉ-read-label">Marcar como leído</span></button>
 </div>
 </section>
 <!-- TÓPICO 2 -->
-<section class="mb-16" data-inema-topic="modulo-1-3#topico-2" id="topico-2">
+<section class="mb-16" data-ARCKHÉ-topic="modulo-1-3#topico-2" id="topico-2">
 <div class="flex items-center justify-between gap-4 mb-6">
 <div class="flex items-center space-x-4"><span class="flex items-center justify-center w-12 h-12 rounded-full bg-emerald-500/20 text-emerald-400 font-bold text-xl flex-shrink-0">2</span><h2 class="text-2xl font-bold">⛓️ El costo de optimizar para uno solo</h2></div>
-<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm flex-shrink-0" data-inema-doubt-toggle="" title="Marcar una duda en este tema" type="button"><span aria-hidden="true">?</span><span class="hidden sm:inline">Tengo una duda</span></button>
+<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm flex-shrink-0" data-ARCKHÉ-doubt-toggle="" title="Marcar una duda en este tema" type="button"><span aria-hidden="true">?</span><span class="hidden sm:inline">Tengo una duda</span></button>
 </div>
 <div class="bg-primary/10 border border-primary/30 rounded-xl p-5 mb-6">
 <p class="text-neutral-200"><strong class="text-primary">🧠 Imagínalo así:</strong> una prenda hecha a medida para el cuerpo de una sola persona. Le queda perfecta. Pero nadie más puede ponérsela, y si esa persona sube 2 kilos, la prenda ya no le sirve. Optimizar demasiado para un modelo es coser la prenda tan ajustada que cualquier cambio la rompe.</p>
 </div>
-<p class="text-neutral-300 mb-4 leading-relaxed" data-inema-block="m1-3-t2-p1"><span class="termo" title="Ajustar algo hasta que quede perfecto para una sola situación.">Optimizar</span> es bueno, pero esconde un veneno en la palabra <strong>over</strong>optimizar. El propio Pocock confiesa el riesgo, con una frase que vale la pena recordar: <em>"If I over-optimize around a model... I lose focus on the fundamentals"</em> (si optimizo demasiado para un modelo, pierdo el foco en los fundamentos). Cuando adaptas cada prompt, cada skill y cada truco al estilo específico de un modelo, creas un <span class="termo" title="Quedar atado a un proveedor: cambiar cuesta tanto que no lo haces.">dependencia de proveedor</span>: cambiar pasa a doler tanto que simplemente no cambias, incluso cuando deberías.</p>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m1-3-t2-p2">El costo aparece de tres formas. <strong>(1) Trabajo repetido:</strong> sale un modelo nuevo, y tus prompts «mágicos» que dependían de un truco del anterior dejan de funcionar: tienes que rehacer todo. <strong>(2) Ceguera:</strong> tú te involucras tanto en los trucos de un modelo que no te das cuenta cuando otro, más barato, ya haría lo mismo. <strong>(3) Fragilidad:</strong> tu configuración se convierte en un castillo de naipes ajustado a un solo motor. Pocock equilibra las cosas (el famoso 50/50 del módulo 1.1): el esfuerzo inteligente se dedica al harness, pero el harness no puede <em>casado</em> con el motor. Optimiza el auto, no la dependencia del motor.</p>
+<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHÉ-block="m1-3-t2-p1"><span class="termo" title="Ajustar algo hasta que quede perfecto para una sola situación.">Optimizar</span> es bueno, pero esconde un veneno en la palabra <strong>over</strong>optimizar. El propio Pocock confiesa el riesgo, con una frase que vale la pena recordar: <em>"If I over-optimize around a model... I lose focus on the fundamentals"</em> (si optimizo demasiado para un modelo, pierdo el foco en los fundamentos). Cuando adaptas cada prompt, cada skill y cada truco al estilo específico de un modelo, creas un <span class="termo" title="Quedar atado a un proveedor: cambiar cuesta tanto que no lo haces.">dependencia de proveedor</span>: cambiar pasa a doler tanto que simplemente no cambias, incluso cuando deberías.</p>
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m1-3-t2-p2">El costo aparece de tres formas. <strong>(1) Trabajo repetido:</strong> sale un modelo nuevo, y tus prompts «mágicos» que dependían de un truco del anterior dejan de funcionar: tienes que rehacer todo. <strong>(2) Ceguera:</strong> tú te involucras tanto en los trucos de un modelo que no te das cuenta cuando otro, más barato, ya haría lo mismo. <strong>(3) Fragilidad:</strong> tu configuración se convierte en un castillo de naipes ajustado a un solo motor. Pocock equilibra las cosas (el famoso 50/50 del módulo 1.1): el esfuerzo inteligente se dedica al harness, pero el harness no puede <em>casado</em> con el motor. Optimiza el auto, no la dependencia del motor.</p>
 <div class="rounded-2xl border border-emerald-500/30 bg-dark-900/40 p-3 sm:p-4 mb-6 overflow-hidden">
 <svg aria-label="Comparación: un harness ligado a un solo modelo se rompe cuando el modelo cambia; un harness con margen sigue funcionando" class="w-full h-auto" role="img" viewbox="0 0 1000 230">
 <defs>
@@ -288,29 +288,29 @@
 <text fill="#9ca3af" font-family="Inter,sans-serif" font-size="12" text-anchor="middle" x="760" y="206">cambia el modelo → sigue funcionando</text>
 </svg>
 </div>
-<div class="inema-check mb-6 bg-dark-800 border border-dark-600 rounded-xl p-6" data-inema-check="modulo-1-3#q1">
+<div class="ARCKHÉ-check mb-6 bg-dark-800 border border-dark-600 rounded-xl p-6" data-ARCKHÉ-check="modulo-1-3#q1">
 <p class="font-medium mb-4">Recuperación rápida: ¿cuál es el peligro de <em>over</em>¿optimizar para un solo modelo?</p>
-<div class="inema-check-options space-y-2">
-<button class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm" data-inema-check-option="0" type="button">Ninguno: cuanto más optimizado, mejor siempre.</button>
-<button class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm" data-inema-check-option="1" type="button">Generas dependencia: la configuración falla cuando cambia el modelo y pierdes de vista los fundamentos.</button>
-<button class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm" data-inema-check-option="2" type="button">El modelo se vuelve más lento debido a la optimización.</button>
+<div class="ARCKHÉ-check-options space-y-2">
+<button class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm" data-ARCKHÉ-check-option="0" type="button">Ninguno: cuanto más optimizado, mejor siempre.</button>
+<button class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm" data-ARCKHÉ-check-option="1" type="button">Generas dependencia: la configuración falla cuando cambia el modelo y pierdes de vista los fundamentos.</button>
+<button class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm" data-ARCKHÉ-check-option="2" type="button">El modelo se vuelve más lento debido a la optimización.</button>
 </div>
-<div aria-live="polite" class="mt-4 text-sm" data-inema-check-feedback="" role="status"></div>
+<div aria-live="polite" class="mt-4 text-sm" data-ARCKHÉ-check-feedback="" role="status"></div>
 </div>
 <div class="bg-dark-800/60 border-l-4 border-emerald-500 rounded-r-lg p-4 mb-6"><p class="text-sm text-neutral-300"><strong class="text-emerald-400">En 1 frase:</strong> sobreoptimizar para un motor es como un traje a medida: perfecto hoy, basura en el próximo lanzamiento.</p></div>
 <div class="flex justify-start mt-6">
-<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-emerald-500/20 border border-emerald-500/30 text-emerald-400 hover:bg-emerald-500/30 transition-colors" data-inema-read-toggle="" type="button"><span aria-hidden="true" class="inema-read-icon">○</span><span class="inema-read-label">Marcar como leído</span></button>
+<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-emerald-500/20 border border-emerald-500/30 text-emerald-400 hover:bg-emerald-500/30 transition-colors" data-ARCKHÉ-read-toggle="" type="button"><span aria-hidden="true" class="ARCKHÉ-read-icon">○</span><span class="ARCKHÉ-read-label">Marcar como leído</span></button>
 </div>
 </section>
 <!-- TÓPICO 3 -->
-<section class="mb-16" data-inema-topic="modulo-1-3#topico-3" id="topico-3">
+<section class="mb-16" data-ARCKHÉ-topic="modulo-1-3#topico-3" id="topico-3">
 <div class="flex items-center justify-between gap-4 mb-6">
 <div class="flex items-center space-x-4"><span class="flex items-center justify-center w-12 h-12 rounded-full bg-emerald-500/20 text-emerald-400 font-bold text-xl flex-shrink-0">3</span><h2 class="text-2xl font-bold">🏛️ Fundamentos que no caducan</h2></div>
-<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm flex-shrink-0" data-inema-doubt-toggle="" title="Marcar una duda en este tema" type="button"><span aria-hidden="true">?</span><span class="hidden sm:inline">Tengo una duda</span></button>
+<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm flex-shrink-0" data-ARCKHÉ-doubt-toggle="" title="Marcar una duda en este tema" type="button"><span aria-hidden="true">?</span><span class="hidden sm:inline">Tengo una duda</span></button>
 </div>
 <div class="bg-primary/10 border border-primary/30 rounded-xl p-5 mb-6"><p class="text-neutral-200"><strong class="text-primary">🧠 Imagínalo así:</strong> la moda cambia cada temporada, pero saber coser nunca pasa de moda. Quien solo compra la ropa del momento depende de la tienda. Quien sabe coser se viste en cualquier temporada. Los fundamentos del software son «saber coser».</p></div>
-<p class="text-neutral-300 mb-4 leading-relaxed" data-inema-block="m1-3-t3-p1">Esta es la frase más importante de todo el método, y Pocock la repite: <em>"People are focused on the wrong thing — the big shiny new thing — when in fact just focus on the stuff that's been working for 30-40 years."</em> Dicho de otro modo: la gente mira el juguete nuevo y brillante, cuando lo que importa es enfocarse en lo que <span class="termo" title="Los principios de software que funcionan desde hace 30-40 años.">funciona desde hace 30-40 años</span>. Estos son los <span class="termo" title="Principios de software que no cambian cuando sale un modelo nuevo.">fundamentos</span> — y, por definición, son agnósticos: ningún modelo de IA puede invalidarlos.</p>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m1-3-t3-p2">¿Cuáles son? <strong>Versionar con git</strong> (el «botón de deshacer» de tu proyecto), <strong>escribir pruebas</strong> (pruebas automáticas de que el código funciona), <strong>organizar bien los archivos</strong>, <strong>documentar lo suficiente</strong>, <strong>definir claramente el alcance de las tareas</strong>. Fíjate: nada de esto tiene que ver con «qué IA». Son principios de ingeniería que servían antes de la IA y siguen sirviendo después. Y aquí está la clave: cuando tu base de código respeta estos fundamentos, <em>cualquier</em> el modelo trabaja mejor con él — incluso los más baratos (lo verás claramente en el módulo 1.5). Los fundamentos no son «la forma antigua»; son la base que hace funcionar la nueva forma.</p>
+<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHÉ-block="m1-3-t3-p1">Esta es la frase más importante de todo el método, y Pocock la repite: <em>"People are focused on the wrong thing — the big shiny new thing — when in fact just focus on the stuff that's been working for 30-40 years."</em> Dicho de otro modo: la gente mira el juguete nuevo y brillante, cuando lo que importa es enfocarse en lo que <span class="termo" title="Los principios de software que funcionan desde hace 30-40 años.">funciona desde hace 30-40 años</span>. Estos son los <span class="termo" title="Principios de software que no cambian cuando sale un modelo nuevo.">fundamentos</span> — y, por definición, son agnósticos: ningún modelo de IA puede invalidarlos.</p>
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m1-3-t3-p2">¿Cuáles son? <strong>Versionar con git</strong> (el «botón de deshacer» de tu proyecto), <strong>escribir pruebas</strong> (pruebas automáticas de que el código funciona), <strong>organizar bien los archivos</strong>, <strong>documentar lo suficiente</strong>, <strong>definir claramente el alcance de las tareas</strong>. Fíjate: nada de esto tiene que ver con «qué IA». Son principios de ingeniería que servían antes de la IA y siguen sirviendo después. Y aquí está la clave: cuando tu base de código respeta estos fundamentos, <em>cualquier</em> el modelo trabaja mejor con él — incluso los más baratos (lo verás claramente en el módulo 1.5). Los fundamentos no son «la forma antigua»; son la base que hace funcionar la nueva forma.</p>
 <div class="rounded-2xl border border-emerald-500/30 bg-dark-900/40 p-3 sm:p-4 mb-6 overflow-hidden">
 <svg aria-label="Una columna sólida de fundamentos que sostiene modelos que van y vienen en la cima" class="w-full h-auto" role="img" viewbox="0 0 1000 240">
 <defs>
@@ -344,18 +344,18 @@
 </details>
 <div class="bg-dark-800/60 border-l-4 border-emerald-500 rounded-r-lg p-4 mb-6"><p class="text-sm text-neutral-300"><strong class="text-emerald-400">En 1 frase:</strong> la moda (el modelo) cambia cada temporada; saber coser (los fundamentos) nunca pasa de moda.</p></div>
 <div class="flex justify-start mt-6">
-<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-emerald-500/20 border border-emerald-500/30 text-emerald-400 hover:bg-emerald-500/30 transition-colors" data-inema-read-toggle="" type="button"><span aria-hidden="true" class="inema-read-icon">○</span><span class="inema-read-label">Marcar como leído</span></button>
+<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-emerald-500/20 border border-emerald-500/30 text-emerald-400 hover:bg-emerald-500/30 transition-colors" data-ARCKHÉ-read-toggle="" type="button"><span aria-hidden="true" class="ARCKHÉ-read-icon">○</span><span class="ARCKHÉ-read-label">Marcar como leído</span></button>
 </div>
 </section>
 <!-- TÓPICO 4 -->
-<section class="mb-16" data-inema-topic="modulo-1-3#topico-4" id="topico-4">
+<section class="mb-16" data-ARCKHÉ-topic="modulo-1-3#topico-4" id="topico-4">
 <div class="flex items-center justify-between gap-4 mb-6">
 <div class="flex items-center space-x-4"><span class="flex items-center justify-center w-12 h-12 rounded-full bg-emerald-500/20 text-emerald-400 font-bold text-xl flex-shrink-0">4</span><h2 class="text-2xl font-bold">🌀 El vibe coder que cambia cada semana</h2></div>
-<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm flex-shrink-0" data-inema-doubt-toggle="" title="Marcar una duda en este tema" type="button"><span aria-hidden="true">?</span><span class="hidden sm:inline">Tengo una duda</span></button>
+<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm flex-shrink-0" data-ARCKHÉ-doubt-toggle="" title="Marcar una duda en este tema" type="button"><span aria-hidden="true">?</span><span class="hidden sm:inline">Tengo una duda</span></button>
 </div>
 <div class="bg-primary/10 border border-primary/30 rounded-xl p-5 mb-6"><p class="text-neutral-200"><strong class="text-primary">🧠 Imagínalo así:</strong> alguien que cambia de gimnasio cada semana buscando la «mejor cinta de correr del mercado», pero nunca termina un entrenamiento. Equipo nuevo todo el tiempo, ningún músculo. La cinta no es el problema: la falta de constancia sí.</p></div>
-<p class="text-neutral-300 mb-4 leading-relaxed" data-inema-block="m1-3-t4-p1">Pocock da un ejemplo concreto del antipatrón: el <span class="termo" title="Quien crea apps por intuición, saltando de herramienta en herramienta con cada moda, sin aprender los fundamentos.">vibe coder</span> que <em>"cambia de herramienta cada semana (replit → lovable → …) y nunca aprende ningún principio."</em> Cada semana sale una app o un modelo nuevo, y la gente migra: nuevo dashboard, nuevos atajos, una nueva promesa. El problema no es la curiosidad: es que cada cambio <strong>reinicia el aprendizaje</strong>. Quien nunca pasa suficiente tiempo en una herramienta nunca llega más allá de su superficie.</p>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m1-3-t4-p2">Aquí está el matiz que Pocock insiste en señalar: <em>"la diferencia está en el ENFOQUE, no en creer o no en la IA."</em> Él <strong>no</strong> está diciendo «no uses IA» ni «la IA es puro hype». Tanto él como el vibe coder creen en la IA; la diferencia es el <em>manera</em>. El vibe coder optimiza para la novedad (la herramienta del momento); el método Pocock optimiza para los fundamentos (la habilidad que perdura). Es exactamente la trampa del módulo 1.2 vista desde otro ángulo: en vez de quedarse esperando a que el modelo mejore, el vibe coder persigue cada modelo nuevo, y ambos extremos dan el mismo resultado: nunca construir nada que dure.</p>
+<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHÉ-block="m1-3-t4-p1">Pocock da un ejemplo concreto del antipatrón: el <span class="termo" title="Quien crea apps por intuición, saltando de herramienta en herramienta con cada moda, sin aprender los fundamentos.">vibe coder</span> que <em>"cambia de herramienta cada semana (replit → lovable → …) y nunca aprende ningún principio."</em> Cada semana sale una app o un modelo nuevo, y la gente migra: nuevo dashboard, nuevos atajos, una nueva promesa. El problema no es la curiosidad: es que cada cambio <strong>reinicia el aprendizaje</strong>. Quien nunca pasa suficiente tiempo en una herramienta nunca llega más allá de su superficie.</p>
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m1-3-t4-p2">Aquí está el matiz que Pocock insiste en señalar: <em>"la diferencia está en el ENFOQUE, no en creer o no en la IA."</em> Él <strong>no</strong> está diciendo «no uses IA» ni «la IA es puro hype». Tanto él como el vibe coder creen en la IA; la diferencia es el <em>manera</em>. El vibe coder optimiza para la novedad (la herramienta del momento); el método Pocock optimiza para los fundamentos (la habilidad que perdura). Es exactamente la trampa del módulo 1.2 vista desde otro ángulo: en vez de quedarse esperando a que el modelo mejore, el vibe coder persigue cada modelo nuevo, y ambos extremos dan el mismo resultado: nunca construir nada que dure.</p>
 <img alt="Ilustración: un desarrollador rodeado de logos de herramientas que cambia caóticamente entre ellas sin terminar nada" class="w-full h-auto rounded-xl mb-6" loading="lazy" src="../../../curso/trilha1/assets/img/m1-3-3.png"/>
 <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-6">
 <div class="bg-red-900/20 rounded-xl border border-red-500/30 p-6"><h4 class="font-bold text-red-400 mb-4">✗ Vibe coder (optimiza por la novedad)</h4><ul class="space-y-2 text-neutral-300 text-sm"><li>• Cambiar de herramienta con cada nueva moda.</li><li>• Reaprendes la interfaz y olvidas el resto.</li><li>• Nunca ir más allá de la superficie de nada.</li><li>• La configuración se vuelve un mosaico de remiendos.</li></ul></div>
@@ -363,18 +363,18 @@
 </div>
 <div class="bg-dark-800/60 border-l-4 border-emerald-500 rounded-r-lg p-4 mb-6"><p class="text-sm text-neutral-300"><strong class="text-emerald-400">En 1 frase:</strong> el vibe coder cambia de herramienta cada semana y nunca aprende nada — la diferencia está en el enfoque, no en la fe en la IA.</p></div>
 <div class="flex justify-start mt-6">
-<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-emerald-500/20 border border-emerald-500/30 text-emerald-400 hover:bg-emerald-500/30 transition-colors" data-inema-read-toggle="" type="button"><span aria-hidden="true" class="inema-read-icon">○</span><span class="inema-read-label">Marcar como leído</span></button>
+<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-emerald-500/20 border border-emerald-500/30 text-emerald-400 hover:bg-emerald-500/30 transition-colors" data-ARCKHÉ-read-toggle="" type="button"><span aria-hidden="true" class="ARCKHÉ-read-icon">○</span><span class="ARCKHÉ-read-label">Marcar como leído</span></button>
 </div>
 </section>
 <!-- TÓPICO 5 -->
-<section class="mb-16" data-inema-topic="modulo-1-3#topico-5" id="topico-5">
+<section class="mb-16" data-ARCKHÉ-topic="modulo-1-3#topico-5" id="topico-5">
 <div class="flex items-center justify-between gap-4 mb-6">
 <div class="flex items-center space-x-4"><span class="flex items-center justify-center w-12 h-12 rounded-full bg-emerald-500/20 text-emerald-400 font-bold text-xl flex-shrink-0">5</span><h2 class="text-2xl font-bold">🛡️ Blindar tu setup</h2></div>
-<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm flex-shrink-0" data-inema-doubt-toggle="" title="Marcar una duda en este tema" type="button"><span aria-hidden="true">?</span><span class="hidden sm:inline">Tengo una duda</span></button>
+<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm flex-shrink-0" data-ARCKHÉ-doubt-toggle="" title="Marcar una duda en este tema" type="button"><span aria-hidden="true">?</span><span class="hidden sm:inline">Tengo una duda</span></button>
 </div>
 <div class="bg-primary/10 border border-primary/30 rounded-xl p-5 mb-6"><p class="text-neutral-200"><strong class="text-primary">🧠 Imagínalo así:</strong> una cocina profesional. Las recetas (skills) están en fichas; los ingredientes (codebase), organizados; las estufas (modelos) se pueden cambiar sin rehacer el menú. Mejoras un poco la cocina cada día, pero usas la mejor estufa disponible.</p></div>
-<p class="text-neutral-300 mb-4 leading-relaxed" data-inema-block="m1-3-t5-p1">"Blindarse" no es dejar de evolucionar — es todo lo contrario. Pocock y David Ondrej coinciden en un punto práctico: <strong>mejora activamente la configuración, todos los días</strong> (Ondrej menciona cosas como VPS, Tailscale, etc.) <strong>Y usa el mejor modelo</strong>. Las dos cosas juntas. El secreto es <em>dónde</em> tú inviertes ese esfuerzo en las piezas que permanecen (skills bien redactadas, codebase organizado, fundamentos), no en trucos ligados a un motor que se irá. Mueves todas las palancas del módulo 1.1, pero te enfocas en las que son agnósticas.</p>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m1-3-t5-p2">Incluso hay una advertencia de prudencia en el método: Pocock <em>espera cerca de un mes</em> antes de adoptar un modelo nuevo en el flujo de producción (fue lo que hizo con el Opus 4.5). No es miedo a las novedades: es dar tiempo para saber si el nuevo motor realmente encaja sin sorpresas. Una configuración blindada significa que adoptas lo mejor, pero a tu ritmo, sin que cada lanzamiento se convierta en una emergencia.</p>
+<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHÉ-block="m1-3-t5-p1">"Blindarse" no es dejar de evolucionar — es todo lo contrario. Pocock y David Ondrej coinciden en un punto práctico: <strong>mejora activamente la configuración, todos los días</strong> (Ondrej menciona cosas como VPS, Tailscale, etc.) <strong>Y usa el mejor modelo</strong>. Las dos cosas juntas. El secreto es <em>dónde</em> tú inviertes ese esfuerzo en las piezas que permanecen (skills bien redactadas, codebase organizado, fundamentos), no en trucos ligados a un motor que se irá. Mueves todas las palancas del módulo 1.1, pero te enfocas en las que son agnósticas.</p>
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m1-3-t5-p2">Incluso hay una advertencia de prudencia en el método: Pocock <em>espera cerca de un mes</em> antes de adoptar un modelo nuevo en el flujo de producción (fue lo que hizo con el Opus 4.5). No es miedo a las novedades: es dar tiempo para saber si el nuevo motor realmente encaja sin sorpresas. Una configuración blindada significa que adoptas lo mejor, pero a tu ritmo, sin que cada lanzamiento se convierta en una emergencia.</p>
 <div class="bg-blue-900/20 border border-blue-500/30 rounded-xl p-6 mb-6">
 <h3 class="font-semibold text-blue-400 mb-3">🔬 Ejemplo resuelto: el lanzamiento de un modelo nuevo</h3>
 <p class="text-neutral-300 text-sm mb-3">Escenario: sale el «Modelo X 2.0» y todo el mundo se entusiasma. Dos desarrolladores reaccionan:</p>
@@ -402,17 +402,17 @@
 </div>
 <div class="bg-dark-800/60 border-l-4 border-emerald-500 rounded-r-lg p-4 mb-6"><p class="text-sm text-neutral-300"><strong class="text-emerald-400">En 1 frase:</strong> blindar = mejorar la configuración cada día y usar el mejor modelo, pero solo en las piezas que se quedan.</p></div>
 <div class="flex justify-start mt-6">
-<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-emerald-500/20 border border-emerald-500/30 text-emerald-400 hover:bg-emerald-500/30 transition-colors" data-inema-read-toggle="" type="button"><span aria-hidden="true" class="inema-read-icon">○</span><span class="inema-read-label">Marcar como leído</span></button>
+<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-emerald-500/20 border border-emerald-500/30 text-emerald-400 hover:bg-emerald-500/30 transition-colors" data-ARCKHÉ-read-toggle="" type="button"><span aria-hidden="true" class="ARCKHÉ-read-icon">○</span><span class="ARCKHÉ-read-label">Marcar como leído</span></button>
 </div>
 </section>
 <!-- TÓPICO 6 -->
-<section class="mb-16" data-inema-topic="modulo-1-3#topico-6" id="topico-6">
+<section class="mb-16" data-ARCKHÉ-topic="modulo-1-3#topico-6" id="topico-6">
 <div class="flex items-center justify-between gap-4 mb-6">
 <div class="flex items-center space-x-4"><span class="flex items-center justify-center w-12 h-12 rounded-full bg-emerald-500/20 text-emerald-400 font-bold text-xl flex-shrink-0">6</span><h2 class="text-2xl font-bold">✅ Lista de verificación de agnosticismo</h2></div>
-<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm flex-shrink-0" data-inema-doubt-toggle="" title="Marcar una duda en este tema" type="button"><span aria-hidden="true">?</span><span class="hidden sm:inline">Tengo una duda</span></button>
+<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm flex-shrink-0" data-ARCKHÉ-doubt-toggle="" title="Marcar una duda en este tema" type="button"><span aria-hidden="true">?</span><span class="hidden sm:inline">Tengo una duda</span></button>
 </div>
 <div class="bg-primary/10 border border-primary/30 rounded-xl p-5 mb-6"><p class="text-neutral-200"><strong class="text-primary">🧠 Imagínalo así:</strong> antes de cualquier decoración en la casa, el albañil revisa los cimientos. Esta lista de verificación es tu «inspección de los cimientos» — ejecútala antes de dedicar tiempo a optimizar trucos del modelo.</p></div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m1-3-t6-p1">Para cerrar: cada vez que vayas a adoptar una nueva herramienta, prompt o truco, haz <strong class="text-emerald-400">una pregunta de filtro</strong> — «¿esto sigue siendo válido si mañana cambio de modelo?». Si la respuesta es no, estás creando dependencia, no patrimonio. La lista de verificación de abajo es el resumen práctico del módulo. Cópiala, pégala al principio de tu proyecto y ejecútala antes de cada decisión de configuración:</p>
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m1-3-t6-p1">Para cerrar: cada vez que vayas a adoptar una nueva herramienta, prompt o truco, haz <strong class="text-emerald-400">una pregunta de filtro</strong> — «¿esto sigue siendo válido si mañana cambio de modelo?». Si la respuesta es no, estás creando dependencia, no patrimonio. La lista de verificación de abajo es el resumen práctico del módulo. Cópiala, pégala al principio de tu proyecto y ejecútala antes de cada decisión de configuración:</p>
 <div class="copybox bg-dark-900 border border-emerald-500/30 rounded-xl overflow-hidden mb-6">
 <div class="flex items-center justify-between px-4 py-2 bg-dark-800 border-b border-dark-600">
 <span class="text-xs text-emerald-400 font-mono">checklist-agnostico.txt</span>
@@ -448,18 +448,18 @@ Pergunta de filtro: "isto continua valendo se eu trocar o modelo amanhã?"
 <rect fill="#0e2018" height="56" rx="12" stroke="#34d399" stroke-width="2" width="190" x="780" y="62"></rect><text fill="#34d399" font-family="Inter,sans-serif" font-size="14" font-weight="600" text-anchor="middle" x="875" y="88">configuración blindada</text><text fill="#9fe7c8" font-family="Inter,sans-serif" font-size="11" text-anchor="middle" x="875" y="107">solo lo que sobrevive entra</text>
 </svg>
 </div>
-<div class="inema-check mb-6 bg-dark-800 border border-dark-600 rounded-xl p-6" data-inema-check="modulo-1-3#q2">
+<div class="ARCKHÉ-check mb-6 bg-dark-800 border border-dark-600 rounded-xl p-6" data-ARCKHÉ-check="modulo-1-3#q2">
 <p class="font-medium mb-4">Recuperación rápida: ¿cuál es la "pregunta de filtro" del checklist agnóstico?</p>
-<div class="inema-check-options space-y-2">
-<button class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm" data-inema-check-option="0" type="button">"¿Este es el modelo más caro y potente disponible?"</button>
-<button class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm" data-inema-check-option="1" type="button">"¿Esto seguirá siendo válido si mañana cambio de modelo?"</button>
-<button class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm" data-inema-check-option="2" type="button">"¿Todo el mundo que está en el hype ya usa esta herramienta?"</button>
+<div class="ARCKHÉ-check-options space-y-2">
+<button class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm" data-ARCKHÉ-check-option="0" type="button">"¿Este es el modelo más caro y potente disponible?"</button>
+<button class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm" data-ARCKHÉ-check-option="1" type="button">"¿Esto seguirá siendo válido si mañana cambio de modelo?"</button>
+<button class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm" data-ARCKHÉ-check-option="2" type="button">"¿Todo el mundo que está en el hype ya usa esta herramienta?"</button>
 </div>
-<div aria-live="polite" class="mt-4 text-sm" data-inema-check-feedback="" role="status"></div>
+<div aria-live="polite" class="mt-4 text-sm" data-ARCKHÉ-check-feedback="" role="status"></div>
 </div>
 <div class="bg-dark-800/60 border-l-4 border-emerald-500 rounded-r-lg p-4 mb-6"><p class="text-sm text-neutral-300"><strong class="text-emerald-400">En 1 frase:</strong> antes de adoptar cualquier cosa, pregunta «¿sobrevive al cambio de modelo?»; solo lo que pase entra en la configuración.</p></div>
 <div class="flex justify-start mt-6">
-<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-emerald-500/20 border border-emerald-500/30 text-emerald-400 hover:bg-emerald-500/30 transition-colors" data-inema-read-toggle="" type="button"><span aria-hidden="true" class="inema-read-icon">○</span><span class="inema-read-label">Marcar como leído</span></button>
+<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-emerald-500/20 border border-emerald-500/30 text-emerald-400 hover:bg-emerald-500/30 transition-colors" data-ARCKHÉ-read-toggle="" type="button"><span aria-hidden="true" class="ARCKHÉ-read-icon">○</span><span class="ARCKHÉ-read-label">Marcar como leído</span></button>
 </div>
 </section>
 <!-- RESUMO -->
@@ -480,10 +480,10 @@ Pergunta de filtro: "isto continua valendo se eu trocar o modelo amanhã?"
 </main>
 </div>
 </div>
-<footer class="border-t border-dark-600 py-8 mt-16"><div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 text-center text-neutral-500 text-sm"><p>HARNESS — Ingeniería agéntica · el método Matt Pocock · <a class="text-sky-400 hover:text-sky-300" href="https://inema.club" target="_blank">INEMA.CLUB</a></p></div></footer>
+<footer class="border-t border-dark-600 py-8 mt-16"><div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 text-center text-neutral-500 text-sm"><p>HARNESS — Ingeniería agéntica · el método Matt Pocock · <a class="text-sky-400 hover:text-sky-300" href="https://ARCKHÉ AI" target="_blank">ARCKHÉ AI</a></p></div></footer>
 <script>
     function toggleTopic(button){ const ti=button.closest('.topic-item'); if(!ti)return; const e=ti.querySelector('.topic-explanation'); if(e){e.classList.toggle('active'); button.setAttribute('aria-expanded', e.classList.contains('active'));} }
-    (function(){ const tt=document.getElementById('theme-toggle'),di=document.getElementById('theme-toggle-dark-icon'),li=document.getElementById('theme-toggle-light-icon'),h=document.documentElement; function s(){ if(h.classList.contains('dark')){li.classList.remove('hidden');di.classList.add('hidden');}else{di.classList.remove('hidden');li.classList.add('hidden');} } s(); tt&&tt.addEventListener('click',function(){h.classList.toggle('dark');var d=h.classList.contains('dark');h.style.colorScheme=d?'dark':'light';try{var p=JSON.parse(localStorage.getItem('inema.prefs')||'{}');p.theme=d?'inema-dark':'claro';localStorage.setItem('inema.prefs',JSON.stringify(p));localStorage.setItem('theme',d?'dark':'light');}catch(e){}s();}); })();
+    (function(){ const tt=document.getElementById('theme-toggle'),di=document.getElementById('theme-toggle-dark-icon'),li=document.getElementById('theme-toggle-light-icon'),h=document.documentElement; function s(){ if(h.classList.contains('dark')){li.classList.remove('hidden');di.classList.add('hidden');}else{di.classList.remove('hidden');li.classList.add('hidden');} } s(); tt&&tt.addEventListener('click',function(){h.classList.toggle('dark');var d=h.classList.contains('dark');h.style.colorScheme=d?'dark':'light';try{var p=JSON.parse(localStorage.getItem('ARCKHÉ.prefs')||'{}');p.theme=d?'ARCKHÉ-dark':'claro';localStorage.setItem('ARCKHÉ.prefs',JSON.stringify(p));localStorage.setItem('theme',d?'dark':'light');}catch(e){}s();}); })();
     function openModal(id){var m=document.getElementById(id);if(m){m.classList.remove('hidden');document.body.style.overflow='hidden';}}
     function closeModal(){document.querySelectorAll('.modal').forEach(function(m){m.classList.add('hidden');});document.body.style.overflow='auto';}
     document.addEventListener('keydown',function(e){if(e.key==='Escape')closeModal();});
@@ -492,10 +492,10 @@ Pergunta de filtro: "isto continua valendo se eu trocar o modelo amanhã?"
 <script src="../../../assets/learn.js"></script>
 <script>
     document.addEventListener('DOMContentLoaded', function () {
-      if (window.INEMA && typeof INEMA.init === 'function') INEMA.init();
-      if (window.INEMA && INEMA.registerCheck) {
-        INEMA.registerCheck('modulo-1-3#q1', { answer: 1, explain: { 0: 'Não — otimização sem freio cria dependência; existe o "over".', 1: 'Isso! Over-otimizar cria lock-in: quebra na troca e tira o foco dos fundamentos.', 2: 'A otimização do harness não deixa o modelo lento; o risco é a dependência.' } });
-        INEMA.registerCheck('modulo-1-3#q2', { answer: 1, explain: { 0: 'Não — o filtro não é sobre potência/custo do modelo.', 1: 'Exato! Se não sobrevive à troca de modelo, é dependência, não patrimônio.', 2: 'Seguir o hype é justamente o anti-padrão do vibe coder.' } });
+      if (window.ARCKHÉ && typeof ARCKHÉ.init === 'function') ARCKHÉ.init();
+      if (window.ARCKHÉ && ARCKHÉ.registerCheck) {
+        ARCKHÉ.registerCheck('modulo-1-3#q1', { answer: 1, explain: { 0: 'Não — otimização sem freio cria dependência; existe o "over".', 1: 'Isso! Over-otimizar cria lock-in: quebra na troca e tira o foco dos fundamentos.', 2: 'A otimização do harness não deixa o modelo lento; o risco é a dependência.' } });
+        ARCKHÉ.registerCheck('modulo-1-3#q2', { answer: 1, explain: { 0: 'Não — o filtro não é sobre potência/custo do modelo.', 1: 'Exato! Se não sobrevive à troca de modelo, é dependência, não patrimônio.', 2: 'Seguir o hype é justamente o anti-padrão do vibe coder.' } });
       }
     });
   </script>

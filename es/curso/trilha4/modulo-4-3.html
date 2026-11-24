@@ -4,28 +4,28 @@
 <head>
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
-<meta content="harness" name="inema-course"/>
+<meta content="harness" name="ARCKHÉ-course"/>
 <title>4.3 GitHub Actions + agentes (modo enseñanza) | HARNESS</title>
 <script>
   (function () {
     try {
       var html = document.documentElement;
-      var DEF = { theme: 'inema-dark', font: 'inter', fontScale: 100, lineWidth: 68, leading: 1.7, accent: 'amber' };
+      var DEF = { theme: 'ARCKHÉ-dark', font: 'inter', fontScale: 100, lineWidth: 68, leading: 1.7, accent: 'amber' };
       function clone(o){var r={};for(var x in o)r[x]=o[x];return r;}
       var p = clone(DEF);
       try {
-        var raw = localStorage.getItem('inema.prefs');
+        var raw = localStorage.getItem('ARCKHÉ.prefs');
         if (raw) { var parsed = JSON.parse(raw); if (parsed && typeof parsed==='object'){ for (var k in DEF) if (parsed[k]!=null) p[k]=parsed[k]; } }
-        else { var legacy = localStorage.getItem('theme'); if (legacy==='light') p.theme='claro'; else if (legacy==='dark') p.theme='inema-dark'; }
+        else { var legacy = localStorage.getItem('theme'); if (legacy==='light') p.theme='claro'; else if (legacy==='dark') p.theme='ARCKHÉ-dark'; }
       } catch (e) { p = clone(DEF); }
-      var THEMES = { 'inema-dark':{dark:true,attr:null,cs:'dark'},'claro':{dark:false,attr:null,cs:'light'},'sepia':{dark:false,attr:'sepia',cs:'light'},'foco':{dark:null,attr:'foco',cs:null},'contraste':{dark:true,attr:'contraste',cs:'dark'} };
-      var t = THEMES[p.theme] || THEMES['inema-dark'];
+      var THEMES = { 'ARCKHÉ-dark':{dark:true,attr:null,cs:'dark'},'claro':{dark:false,attr:null,cs:'light'},'sepia':{dark:false,attr:'sepia',cs:'light'},'foco':{dark:null,attr:'foco',cs:null},'contraste':{dark:true,attr:'contraste',cs:'dark'} };
+      var t = THEMES[p.theme] || THEMES['ARCKHÉ-dark'];
       if (t.dark===true) html.classList.add('dark'); else if (t.dark===false) html.classList.remove('dark');
       if (t.attr) html.setAttribute('data-theme', t.attr); else html.removeAttribute('data-theme');
       html.style.colorScheme = (t.cs ? t.cs : (html.classList.contains('dark')?'dark':'light'));
       html.setAttribute('data-font', p.font||'inter'); html.setAttribute('data-accent', p.accent||'amber');
       var s = html.style, scale=(+p.fontScale||100);
-      s.setProperty('--inema-font-scale',(scale/100).toString()); s.setProperty('font-size',scale+'%');
+      s.setProperty('--ARCKHÉ-font-scale',(scale/100).toString()); s.setProperty('font-size',scale+'%');
       s.setProperty('--measure',(+p.lineWidth||68)+'ch'); s.setProperty('--lh-body',(+p.leading||1.7).toString());
     } catch (err) { try { document.documentElement.classList.add('dark'); document.documentElement.style.colorScheme='dark'; } catch(e){} }
   })();
@@ -36,7 +36,7 @@
   </script>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
 <link href="../../../assets/learn.css" rel="stylesheet"/>
-<script data-inema-manifest="" type="application/json">
+<script data-ARCKHÉ-manifest="" type="application/json">
 {
   "course": "harness",
   "tracks": [
@@ -128,8 +128,8 @@
     .dark .divide-dark-600 > :not([hidden]) ~ :not([hidden]) { border-color: #374151; }
     html:not(.dark) svg[role="img"] { filter: saturate(0.82) brightness(0.96); }
   </style>
-<link href="https://inematds.github.io/hardnessai/curso/trilha4/modulo-4-3.html" hreflang="pt-BR" rel="alternate"/><link href="https://inematds.github.io/hardnessai/en/curso/trilha4/modulo-4-3.html" hreflang="en" rel="alternate"/><link href="https://inematds.github.io/hardnessai/es/curso/trilha4/modulo-4-3.html" hreflang="es" rel="alternate"/></head>
-<body class="bg-dark-900 text-neutral-100 min-h-screen"><div class="inema-lang" style="position:fixed;right:14px;bottom:14px;z-index:9999;display:flex;gap:2px;padding:4px;border-radius:10px;background:rgba(12,12,16,.82);border:1px solid rgba(226,162,59,.45);font:600 12px/1 Sora,Inter,system-ui,sans-serif;backdrop-filter:blur(8px)" translate="no"><a href="../../../curso/trilha4/modulo-4-3.html" hreflang="pt-BR" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">PT</a><a href="../../../en/curso/trilha4/modulo-4-3.html" hreflang="en" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">EN</a><a href="modulo-4-3.html" hreflang="es" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#1a1206;background:#E2A23B">ES</a></div>
+<link href="https://linnoff88-dev.github.io/ hreflang="pt-BR" rel="alternate"/><link href="https://linnoff88-dev.github.io/ hreflang="en" rel="alternate"/><link href="https://linnoff88-dev.github.io/ hreflang="es" rel="alternate"/></head>
+<body class="bg-dark-900 text-neutral-100 min-h-screen"><div class="ARCKHÉ-lang" style="position:fixed;right:14px;bottom:14px;z-index:9999;display:flex;gap:2px;padding:4px;border-radius:10px;background:rgba(12,12,16,.82);border:1px solid rgba(226,162,59,.45);font:600 12px/1 Sora,Inter,system-ui,sans-serif;backdrop-filter:blur(8px)" translate="no"><a href="../../../curso/trilha4/modulo-4-3.html" hreflang="pt-BR" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">PT</a><a href="../../../en/curso/trilha4/modulo-4-3.html" hreflang="en" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">EN</a><a href="modulo-4-3.html" hreflang="es" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#1a1206;background:#E2A23B">ES</a></div>
 <a class="sr-only focus:not-sr-only focus:absolute focus:z-50 focus:top-2 focus:left-2 focus:px-4 focus:py-2 focus:bg-dark-800 focus:text-amber-400 focus:rounded-lg" href="#conteudo">Saltar al contenido</a>
 <nav class="sticky top-0 z-50 bg-dark-900/95 backdrop-blur-sm border-b border-dark-600">
 <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -137,7 +137,7 @@
 <div class="flex items-center space-x-4">
 <a class="flex items-center space-x-2 text-yellow-400 hover:text-yellow-300" href="../../index.html"><span class="text-2xl">🏎️</span><span class="font-bold text-lg hidden sm:inline">HARNESS</span></a>
 <span class="text-neutral-600">|</span>
-<a class="text-sky-400 hover:text-sky-300 text-sm font-medium" href="https://inema.club" target="_blank">INEMA.CLUB</a>
+<a class="text-sky-400 hover:text-sky-300 text-sm font-medium" href="https://ARCKHÉ AI" target="_blank">ARCKHÉ AI</a>
 </div>
 <div class="flex items-center space-x-1 sm:space-x-2">
 <a class="px-3 py-1.5 rounded-lg text-sm font-semibold text-neutral-400 hover:text-emerald-400 hover:bg-emerald-500/10 transition-colors" href="../trilha1/index.html"><span class="sm:hidden">T1</span><span class="hidden sm:inline">Harness</span></a>
@@ -145,7 +145,7 @@
 <a class="px-3 py-1.5 rounded-lg text-sm font-semibold text-neutral-400 hover:text-purple-400 hover:bg-purple-500/10 transition-colors" href="../trilha3/index.html"><span class="sm:hidden">T3</span><span class="hidden sm:inline">Skills</span></a>
 <a class="px-3 py-1.5 rounded-lg text-sm font-semibold text-amber-400 bg-amber-500/10" href="index.html"><span class="sm:hidden">T4</span><span class="hidden sm:inline">Avanzado</span></a>
 <a class="px-3 py-1.5 rounded-lg text-sm font-semibold text-neutral-400 hover:text-teal-400 hover:bg-teal-500/10 transition-colors" href="../trilha5/index.html"><span class="sm:hidden">T5</span><span class="hidden sm:inline">Soluciones</span></a>
-<button class="hidden sm:inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg text-sm text-neutral-300 hover:text-neutral-100 hover:bg-dark-700 transition-colors ml-1" data-inema-journey-open="" type="button"><span aria-hidden="true">◷</span><span>Mi recorrido</span><span aria-hidden="true" class="inema-journey-badge hidden"></span></button>
+<button class="hidden sm:inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg text-sm text-neutral-300 hover:text-neutral-100 hover:bg-dark-700 transition-colors ml-1" data-ARCKHÉ-journey-open="" type="button"><span aria-hidden="true">◷</span><span>Mi recorrido</span><span aria-hidden="true" class="ARCKHÉ-journey-badge hidden"></span></button>
 <button aria-label="Cambiar tema" class="p-2 rounded-lg bg-dark-700 hover:bg-dark-600 transition-colors ml-1" id="theme-toggle">
 <svg class="hidden w-5 h-5 text-neutral-300" fill="currentColor" id="theme-toggle-dark-icon" viewbox="0 0 20 20"><path d="M17.293 13.293A8 8 0 016.707 2.707a8.001 8.001 0 1010.586 10.586z"></path></svg>
 <svg class="hidden w-5 h-5 text-neutral-300" fill="currentColor" id="theme-toggle-light-icon" viewbox="0 0 20 20"><path clip-rule="evenodd" d="M10 2a1 1 0 011 1v1a1 1 0 11-2 0V3a1 1 0 011-1zm4 8a4 4 0 11-8 0 4 4 0 018 0zm-.464 4.95l.707.707a1 1 0 001.414-1.414l-.707-.707a1 1 0 00-1.414 1.414zm2.12-10.607a1 1 0 010 1.414l-.706.707a1 1 0 11-1.414-1.414l.707-.707a1 1 0 011.414 0zM17 11a1 1 0 100-2h-1a1 1 0 100 2h1zm-7 4a1 1 0 011 1v1a1 1 0 11-2 0v-1a1 1 0 011-1zM5.05 6.464A1 1 0 106.465 5.05l-.708-.707a1 1 0 00-1.414 1.414l.707.707zm1.414 8.486l-.707.707a1 1 0 01-1.414-1.414l.707-.707a1 1 0 011.414 1.414zM4 11a1 1 0 100-2H3a1 1 0 000 2h1z" fill-rule="evenodd"></path></svg>
@@ -173,28 +173,28 @@
 <div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600"><div class="text-xl font-bold text-amber-400">Práctica</div><div class="text-xs text-neutral-400">Tipo</div></div>
 </div>
 <div class="mt-6 max-w-2xl">
-<div aria-label="Progreso del módulo 4.3" aria-valuemax="100" aria-valuemin="0" class="inema-meter flex items-center gap-3" data-inema-meter="modulo:4-3" role="progressbar">
+<div aria-label="Progreso del módulo 4.3" aria-valuemax="100" aria-valuemin="0" class="ARCKHÉ-meter flex items-center gap-3" data-ARCKHÉ-meter="modulo:4-3" role="progressbar">
 <span class="text-sm text-neutral-400">Progreso:</span>
-<span class="inema-meter-pct text-amber-400 font-bold text-sm">0%</span>
-<span class="inema-meter-count text-xs text-neutral-500">0 de 6</span>
+<span class="ARCKHÉ-meter-pct text-amber-400 font-bold text-sm">0%</span>
+<span class="ARCKHÉ-meter-count text-xs text-neutral-500">0 de 6</span>
 </div>
 </div>
 </div>
 </header>
 <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
 <div class="lg:grid lg:grid-cols-[230px_1fr] lg:gap-10">
-<nav aria-label="Índice de la página" class="hidden lg:block sticky top-24 self-start" data-inema-toc="">
-<p class="text-sm text-neutral-400 mb-3">Sección <span class="inema-toc-pos">1</span> de <span class="inema-toc-total">6</span></p>
+<nav aria-label="Índice de la página" class="hidden lg:block sticky top-24 self-start" data-ARCKHÉ-toc="">
+<p class="text-sm text-neutral-400 mb-3">Sección <span class="ARCKHÉ-toc-pos">1</span> de <span class="ARCKHÉ-toc-total">6</span></p>
 <ul class="space-y-1 text-sm">
-<li><a class="inema-toc-link block px-3 py-1.5 rounded-lg text-neutral-400 hover:text-amber-400 hover:bg-amber-500/10" href="#topico-1">1. Agentes en CI</a></li>
-<li><a class="inema-toc-link block px-3 py-1.5 rounded-lg text-neutral-400 hover:text-amber-400 hover:bg-amber-500/10" href="#topico-2">2. La acción de revisión</a></li>
-<li><a class="inema-toc-link block px-3 py-1.5 rounded-lg text-neutral-400 hover:text-amber-400 hover:bg-amber-500/10" href="#topico-3">3. Labels que activan</a></li>
-<li><a class="inema-toc-link block px-3 py-1.5 rounded-lg text-neutral-400 hover:text-amber-400 hover:bg-amber-500/10" href="#topico-4">4. PR como resultado</a></li>
-<li><a class="inema-toc-link block px-3 py-1.5 rounded-lg text-neutral-400 hover:text-amber-400 hover:bg-amber-500/10" href="#topico-5">5. Sin bloquear tu máquina local</a></li>
-<li><a class="inema-toc-link block px-3 py-1.5 rounded-lg text-neutral-400 hover:text-amber-400 hover:bg-amber-500/10" href="#topico-6">6. Armar la tuya</a></li>
+<li><a class="ARCKHÉ-toc-link block px-3 py-1.5 rounded-lg text-neutral-400 hover:text-amber-400 hover:bg-amber-500/10" href="#topico-1">1. Agentes en CI</a></li>
+<li><a class="ARCKHÉ-toc-link block px-3 py-1.5 rounded-lg text-neutral-400 hover:text-amber-400 hover:bg-amber-500/10" href="#topico-2">2. La acción de revisión</a></li>
+<li><a class="ARCKHÉ-toc-link block px-3 py-1.5 rounded-lg text-neutral-400 hover:text-amber-400 hover:bg-amber-500/10" href="#topico-3">3. Labels que activan</a></li>
+<li><a class="ARCKHÉ-toc-link block px-3 py-1.5 rounded-lg text-neutral-400 hover:text-amber-400 hover:bg-amber-500/10" href="#topico-4">4. PR como resultado</a></li>
+<li><a class="ARCKHÉ-toc-link block px-3 py-1.5 rounded-lg text-neutral-400 hover:text-amber-400 hover:bg-amber-500/10" href="#topico-5">5. Sin bloquear tu máquina local</a></li>
+<li><a class="ARCKHÉ-toc-link block px-3 py-1.5 rounded-lg text-neutral-400 hover:text-amber-400 hover:bg-amber-500/10" href="#topico-6">6. Armar la tuya</a></li>
 </ul>
 </nav>
-<main class="inema-prose min-w-0" id="conteudo">
+<main class="ARCKHÉ-prose min-w-0" id="conteudo">
 <!-- GLOSSÁRIO VIVO -->
 <div class="bg-dark-800 border border-amber-500/30 rounded-xl p-6 mb-12">
 <h2 class="text-lg font-bold text-amber-400 mb-2 flex items-center"><span class="mr-2">📖</span> Glosario vivo (lee antes — vuelve siempre que lo necesites)</h2>
@@ -211,16 +211,16 @@
 </div>
 </div>
 <!-- TÓPICO 1 -->
-<section class="mb-16" data-inema-topic="modulo-4-3#topico-1" id="topico-1">
+<section class="mb-16" data-ARCKHÉ-topic="modulo-4-3#topico-1" id="topico-1">
 <div class="flex items-center justify-between gap-4 mb-6">
 <div class="flex items-center space-x-4"><span class="flex items-center justify-center w-12 h-12 rounded-full bg-amber-500/20 text-amber-400 font-bold text-xl flex-shrink-0">1</span><h2 class="text-2xl font-bold">☁️ Agentes en CI</h2></div>
-<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm flex-shrink-0" data-inema-doubt-toggle="" title="Marcar una duda en este tema" type="button"><span aria-hidden="true">?</span><span class="hidden sm:inline">Tengo una duda</span></button>
+<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm flex-shrink-0" data-ARCKHÉ-doubt-toggle="" title="Marcar una duda en este tema" type="button"><span aria-hidden="true">?</span><span class="hidden sm:inline">Tengo una duda</span></button>
 </div>
 <div class="bg-primary/10 border border-primary/30 rounded-xl p-5 mb-6">
 <p class="text-neutral-200"><strong class="text-primary">🧠 Imagínalo así:</strong> tienes un excelente empleado, pero solo trabaja cuando está sentado en la <em>tu</em> mesa, usando el <em>tu</em> computadora. Ahora imagina que le das una sala propia en la oficina de la empresa (la nube), que se activa sola cada vez que llega un pedido. Trabaja allí y tu escritorio queda libre. Eso es lo que CI hace con el agente.</p>
 </div>
-<p class="text-neutral-300 mb-4 leading-relaxed" data-inema-block="m4-3-t1-p1">En los módulos anteriores ejecutaste el agente <strong>AFK</strong> (lejos del teclado) en tu máquina, dentro de una <span class="termo" title="Entorno aislado donde el agente se ejecuta sin poder dañar el resto del sistema.">sandbox</span>. El siguiente nivel es sacar al agente de tu computadora y ponerlo en el <span class="termo" title="Continuous Integration — robot en la nube que ejecuta verificaciones automáticas con cada cambio de código.">CI (integración continua)</span>. CI es simplemente un robot que vive junto a tu repositorio y <strong>ejecuta pasos automáticamente</strong> cuando sucede algo: alguien abre un PR, hace un <em>push</em>, o pega una etiqueta. En GitHub, este robot se llama <span class="termo" title="Herramienta de CI de GitHub: un archivo .yml describe los activadores y los pasos que se ejecutan en la nube.">GitHub Action</span>.</p>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m4-3-t1-p2">La clave de Matt Pocock es unir ambas cosas: <em>"Run agents using Sand Castle on GitHub Actions — unreasonably effective, parallelize as much as you want, not worried about local resources."</em> Es decir: ejecutar agentes en la nube de GitHub es increíblemente eficaz, porque puedes <strong>paralelizar tantas como quieras</strong> sin preocuparte por los recursos de tu máquina. El <span class="termo" title="Continuous Integration — el robot en la nube.">CI</span> se convierte en el nuevo hogar del agente: se activa solo cuando un <span class="termo" title="Evento que activa la Action: un PR abierto, un push, una etiqueta agregada.">disparador</span> lanza, realiza la tarea en una máquina virtual descartable y desaparece. El <strong>porqué</strong> de que esto sea tan potente: no dependes de que tu notebook esté encendida, y la Action ya tiene acceso al código, al historial y a las credenciales del proyecto.</p>
+<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHÉ-block="m4-3-t1-p1">En los módulos anteriores ejecutaste el agente <strong>AFK</strong> (lejos del teclado) en tu máquina, dentro de una <span class="termo" title="Entorno aislado donde el agente se ejecuta sin poder dañar el resto del sistema.">sandbox</span>. El siguiente nivel es sacar al agente de tu computadora y ponerlo en el <span class="termo" title="Continuous Integration — robot en la nube que ejecuta verificaciones automáticas con cada cambio de código.">CI (integración continua)</span>. CI es simplemente un robot que vive junto a tu repositorio y <strong>ejecuta pasos automáticamente</strong> cuando sucede algo: alguien abre un PR, hace un <em>push</em>, o pega una etiqueta. En GitHub, este robot se llama <span class="termo" title="Herramienta de CI de GitHub: un archivo .yml describe los activadores y los pasos que se ejecutan en la nube.">GitHub Action</span>.</p>
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m4-3-t1-p2">La clave de Matt Pocock es unir ambas cosas: <em>"Run agents using Sand Castle on GitHub Actions — unreasonably effective, parallelize as much as you want, not worried about local resources."</em> Es decir: ejecutar agentes en la nube de GitHub es increíblemente eficaz, porque puedes <strong>paralelizar tantas como quieras</strong> sin preocuparte por los recursos de tu máquina. El <span class="termo" title="Continuous Integration — el robot en la nube.">CI</span> se convierte en el nuevo hogar del agente: se activa solo cuando un <span class="termo" title="Evento que activa la Action: un PR abierto, un push, una etiqueta agregada.">disparador</span> lanza, realiza la tarea en una máquina virtual descartable y desaparece. El <strong>porqué</strong> de que esto sea tan potente: no dependes de que tu notebook esté encendida, y la Action ya tiene acceso al código, al historial y a las credenciales del proyecto.</p>
 <div class="rounded-2xl border border-amber-500/30 bg-dark-900/40 p-3 sm:p-4 mb-6 overflow-hidden">
 <svg aria-label="El agente sale de la máquina local y empieza a ejecutarse en la nube de GitHub, activado por un evento del repositorio" class="w-full h-auto" role="img" viewbox="0 0 1000 250">
 <defs>
@@ -260,20 +260,20 @@
 <p class="text-sm text-neutral-300 mt-3">La GitHub Action es el <em>disparador</em> y la máquina; el <span class="termo" title="Herramienta de Matt Pocock que ejecuta agentes en sandboxes aislados.">Sand Castle</span> es lo que ejecuta al agente <strong>con aislamiento</strong> dentro de ella. Sin sandbox, un agente suelto podría, en palabras de Matt, «delete your home directory or exfiltrate env vars». La Action proporciona la infraestructura en la nube; el sandbox proporciona la contención. Los dos juntos = AFK en la nube con seguridad.</p>
 </details>
 <div class="flex justify-start mt-6">
-<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-amber-500/20 border border-amber-500/30 text-amber-400 hover:bg-amber-500/30 transition-colors" data-inema-read-toggle="" type="button"><span aria-hidden="true" class="inema-read-icon">○</span><span class="inema-read-label">Marcar como leído</span></button>
+<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-amber-500/20 border border-amber-500/30 text-amber-400 hover:bg-amber-500/30 transition-colors" data-ARCKHÉ-read-toggle="" type="button"><span aria-hidden="true" class="ARCKHÉ-read-icon">○</span><span class="ARCKHÉ-read-label">Marcar como leído</span></button>
 </div>
 </section>
 <!-- TÓPICO 2 -->
-<section class="mb-16" data-inema-topic="modulo-4-3#topico-2" id="topico-2">
+<section class="mb-16" data-ARCKHÉ-topic="modulo-4-3#topico-2" id="topico-2">
 <div class="flex items-center justify-between gap-4 mb-6">
 <div class="flex items-center space-x-4"><span class="flex items-center justify-center w-12 h-12 rounded-full bg-amber-500/20 text-amber-400 font-bold text-xl flex-shrink-0">2</span><h2 class="text-2xl font-bold">🔍 La acción de review</h2></div>
-<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm flex-shrink-0" data-inema-doubt-toggle="" title="Marcar una duda en este tema" type="button"><span aria-hidden="true">?</span><span class="hidden sm:inline">Tengo una duda</span></button>
+<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm flex-shrink-0" data-ARCKHÉ-doubt-toggle="" title="Marcar una duda en este tema" type="button"><span aria-hidden="true">?</span><span class="hidden sm:inline">Tengo una duda</span></button>
 </div>
 <div class="bg-primary/10 border border-primary/30 rounded-xl p-5 mb-6">
 <p class="text-neutral-200"><strong class="text-primary">🧠 Imagínalo así:</strong> cada vez que alguien entrega un informe, un revisor con experiencia lo lee enseguida y pega una nota adhesiva: "está excelente" o "mira este párrafo". Nunca duerme, nunca olvida y hace esto gratis con cada informe. La <em>acción de revisión</em> es ese revisor, pero para código.</p>
 </div>
-<p class="text-neutral-300 mb-4 leading-relaxed" data-inema-block="m4-3-t2-p1">El ejemplo concreto que da Matt es una <strong class="text-amber-400">agent review action</strong>: <em>"una acción de revisión del agente que se ejecuta en un PR, hace un checkout, verifica los tipos, ejecuta el agente de revisión (un prompt local) y responde 'se ve bien'."</em> Al dividir esto en pasos, la Action hace cuatro cosas, en este orden: (1) se activa cuando un <span class="termo" title="Pull Request — propuesta de cambio que se puede revisar y aprobar antes de incorporarla.">PR</span> está abierto; (2) hace el <span class="termo" title="Descargar el código del repositorio en la máquina virtual.">checkout</span> del código; (3) ejecuta el <span class="termo" title="Verificación de tipos: comprueba si el código coincide con los tipos declarados.">type check</span> para detectar errores obvios; y (4) llama al <span class="termo" title="El agente actúa como revisor: lee el diff y escribe un comentario.">agente de revisión</span>, que lee el <span class="termo" title="Las líneas que cambiaron en el PR (lo que se agregó/eliminó).">diff</span> y comenta.</p>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m4-3-t2-p2">Fíjate en algo importante: el review agent es <strong>"un prompt local"</strong> — es decir, el cerebro del revisor es solo un prompt guardado en el propio repositorio (una instrucción como «revisa este diff en busca de errores, seguridad y claridad; responde en portugués»). Esto es puro <strong>harness</strong>: la Action es el chasis que lleva ese prompt a la nube y lo ejecuta en cada PR. El <strong>porqué</strong> de que esto valga oro: creas una barrera de calidad que se ejecuta en <em>todo</em> PR, sin depender de que alguien se acuerde de revisarlo. Y el <strong>error común</strong> es pedirle a este agente que <em>aprueba y haz merge por tu cuenta</em> — al principio solo <strong>comenta</strong>; quien decide sigues siendo tú (volveremos a esto en el tema 6 y en el módulo 4.6).</p>
+<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHÉ-block="m4-3-t2-p1">El ejemplo concreto que da Matt es una <strong class="text-amber-400">agent review action</strong>: <em>"una acción de revisión del agente que se ejecuta en un PR, hace un checkout, verifica los tipos, ejecuta el agente de revisión (un prompt local) y responde 'se ve bien'."</em> Al dividir esto en pasos, la Action hace cuatro cosas, en este orden: (1) se activa cuando un <span class="termo" title="Pull Request — propuesta de cambio que se puede revisar y aprobar antes de incorporarla.">PR</span> está abierto; (2) hace el <span class="termo" title="Descargar el código del repositorio en la máquina virtual.">checkout</span> del código; (3) ejecuta el <span class="termo" title="Verificación de tipos: comprueba si el código coincide con los tipos declarados.">type check</span> para detectar errores obvios; y (4) llama al <span class="termo" title="El agente actúa como revisor: lee el diff y escribe un comentario.">agente de revisión</span>, que lee el <span class="termo" title="Las líneas que cambiaron en el PR (lo que se agregó/eliminó).">diff</span> y comenta.</p>
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m4-3-t2-p2">Fíjate en algo importante: el review agent es <strong>"un prompt local"</strong> — es decir, el cerebro del revisor es solo un prompt guardado en el propio repositorio (una instrucción como «revisa este diff en busca de errores, seguridad y claridad; responde en portugués»). Esto es puro <strong>harness</strong>: la Action es el chasis que lleva ese prompt a la nube y lo ejecuta en cada PR. El <strong>porqué</strong> de que esto valga oro: creas una barrera de calidad que se ejecuta en <em>todo</em> PR, sin depender de que alguien se acuerde de revisarlo. Y el <strong>error común</strong> es pedirle a este agente que <em>aprueba y haz merge por tu cuenta</em> — al principio solo <strong>comenta</strong>; quien decide sigues siendo tú (volveremos a esto en el tema 6 y en el módulo 4.6).</p>
 <div class="rounded-2xl border border-amber-500/30 bg-dark-900/40 p-3 sm:p-4 mb-6 overflow-hidden">
 <svg aria-label="Flujo de la review action: al abrirse un PR, se ejecutan checkout, type check y review agent, y al final se publica un comentario en el PR" class="w-full h-auto" role="img" viewbox="0 0 1000 220">
 <defs>
@@ -295,29 +295,29 @@
 </svg>
 </div>
 <img alt="Ilustración: un agente revisor que lee un pull request y escribe un comentario de aprobación" class="w-full h-auto rounded-xl mb-6" loading="lazy" src="../../../curso/trilha4/assets/img/m4-3-2.png"/>
-<div class="inema-check mb-6 bg-dark-800 border border-dark-600 rounded-xl p-6" data-inema-check="modulo-4-3#q1">
+<div class="ARCKHÉ-check mb-6 bg-dark-800 border border-dark-600 rounded-xl p-6" data-ARCKHÉ-check="modulo-4-3#q1">
 <p class="font-medium mb-4">Recuperación rápida: en la review action de Matt, ¿qué es el «review agent»?</p>
-<div class="inema-check-options space-y-2">
-<button class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm" data-inema-check-option="0" type="button">Un servicio pago de GitHub que aprueba PR automáticamente.</button>
-<button class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm" data-inema-check-option="1" type="button">El agente ejecutando un prompt local que lee el diff del PR y escribe un comentario.</button>
-<button class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm" data-inema-check-option="2" type="button">Otro modelo de IA que reemplaza a Claude en el servidor.</button>
+<div class="ARCKHÉ-check-options space-y-2">
+<button class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm" data-ARCKHÉ-check-option="0" type="button">Un servicio pago de GitHub que aprueba PR automáticamente.</button>
+<button class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm" data-ARCKHÉ-check-option="1" type="button">El agente ejecutando un prompt local que lee el diff del PR y escribe un comentario.</button>
+<button class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm" data-ARCKHÉ-check-option="2" type="button">Otro modelo de IA que reemplaza a Claude en el servidor.</button>
 </div>
-<div aria-live="polite" class="mt-4 text-sm" data-inema-check-feedback="" role="status"></div>
+<div aria-live="polite" class="mt-4 text-sm" data-ARCKHÉ-check-feedback="" role="status"></div>
 </div>
 <div class="bg-dark-800/60 border-l-4 border-amber-500 rounded-r-lg p-4 mb-6"><p class="text-sm text-neutral-300"><strong class="text-amber-400">En 1 frase:</strong> la review action es "checkout → type check → agente lee el diff → comenta en el PR" — un revisor que nunca duerme.</p></div>
 <div class="flex justify-start mt-6">
-<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-amber-500/20 border border-amber-500/30 text-amber-400 hover:bg-amber-500/30 transition-colors" data-inema-read-toggle="" type="button"><span aria-hidden="true" class="inema-read-icon">○</span><span class="inema-read-label">Marcar como leído</span></button>
+<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-amber-500/20 border border-amber-500/30 text-amber-400 hover:bg-amber-500/30 transition-colors" data-ARCKHÉ-read-toggle="" type="button"><span aria-hidden="true" class="ARCKHÉ-read-icon">○</span><span class="ARCKHÉ-read-label">Marcar como leído</span></button>
 </div>
 </section>
 <!-- TÓPICO 3 -->
-<section class="mb-16" data-inema-topic="modulo-4-3#topico-3" id="topico-3">
+<section class="mb-16" data-ARCKHÉ-topic="modulo-4-3#topico-3" id="topico-3">
 <div class="flex items-center justify-between gap-4 mb-6">
 <div class="flex items-center space-x-4"><span class="flex items-center justify-center w-12 h-12 rounded-full bg-amber-500/20 text-amber-400 font-bold text-xl flex-shrink-0">3</span><h2 class="text-2xl font-bold">🏷️ Etiquetas que activan</h2></div>
-<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm flex-shrink-0" data-inema-doubt-toggle="" title="Marcar una duda en este tema" type="button"><span aria-hidden="true">?</span><span class="hidden sm:inline">Tengo una duda</span></button>
+<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm flex-shrink-0" data-ARCKHÉ-doubt-toggle="" title="Marcar una duda en este tema" type="button"><span aria-hidden="true">?</span><span class="hidden sm:inline">Tengo una duda</span></button>
 </div>
 <div class="bg-primary/10 border border-primary/30 rounded-xl p-5 mb-6"><p class="text-neutral-200"><strong class="text-primary">🧠 Imagínalo así:</strong> en la cocina de un restaurante, el mesero no grita la orden: pega un papelito en la rueda de pedidos. El cocinero ve «🟥 postre» y empieza. La label es ese papelito: pegas una etiqueta y el agente adecuado empieza a trabajar.</p></div>
-<p class="text-neutral-300 mb-4 leading-relaxed" data-inema-block="m4-3-t3-p1">Aquí está el truco: no necesitas «ejecutar un comando» para activar al agente. Basta con <strong>agregar una etiqueta</strong>. Matt lo muestra al revisar las issues de <span class="termo" title="Herramienta de Matt Pocock que ejecuta agentes en sandboxes.">Sand Castle</span>: después de la clasificación, <em>"adds a label <code>agent:implement</code> and implements on GitHub Actions"</em>. La label es el disparador: la Action escucha el evento "se agregó una label" y activa al agente correspondiente. En su flujo real aparecen tres labels (issue #795): <code class="text-amber-400">agent:explore</code> (investigará y volverá con datos), <code class="text-amber-400">agent:in-progress</code> (está trabajando) y <code class="text-amber-400">agent:implement</code> (ordena implementarlo de verdad).</p>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m4-3-t3-p2">¿Por qué usar labels en vez de comandos? Porque, en palabras de Matt, <em>"todo el desarrollo es solo una cola de tareas: los PM las agregan a la cola y tú las completas; varios nodos van sacando tareas de la cola."</em> Todo desarrollo es una <strong>cola</strong> de tareas. La label indica cómo entra la tarea en la cola y dice <em>qué tipo</em> de trabajo necesita. En su ejemplo, el bot <code class="text-amber-400">github-actions</code> todavía publica un comentario de <strong>"Triage"</strong> con un TL;DR y la dificultad estimada, todo activado por el cambio de etiqueta. El <strong>error común</strong> aquí es intentar un único loop gigante que lo haga todo; eso «no coincide con la forma en que trabajan los equipos». Las etiquetas separan las fases (explorar → implementar) y te mantienen al mando en cada paso. Esto prepara el módulo 4.4 («Loops × Filas»).</p>
+<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHÉ-block="m4-3-t3-p1">Aquí está el truco: no necesitas «ejecutar un comando» para activar al agente. Basta con <strong>agregar una etiqueta</strong>. Matt lo muestra al revisar las issues de <span class="termo" title="Herramienta de Matt Pocock que ejecuta agentes en sandboxes.">Sand Castle</span>: después de la clasificación, <em>"adds a label <code>agent:implement</code> and implements on GitHub Actions"</em>. La label es el disparador: la Action escucha el evento "se agregó una label" y activa al agente correspondiente. En su flujo real aparecen tres labels (issue #795): <code class="text-amber-400">agent:explore</code> (investigará y volverá con datos), <code class="text-amber-400">agent:in-progress</code> (está trabajando) y <code class="text-amber-400">agent:implement</code> (ordena implementarlo de verdad).</p>
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m4-3-t3-p2">¿Por qué usar labels en vez de comandos? Porque, en palabras de Matt, <em>"todo el desarrollo es solo una cola de tareas: los PM las agregan a la cola y tú las completas; varios nodos van sacando tareas de la cola."</em> Todo desarrollo es una <strong>cola</strong> de tareas. La label indica cómo entra la tarea en la cola y dice <em>qué tipo</em> de trabajo necesita. En su ejemplo, el bot <code class="text-amber-400">github-actions</code> todavía publica un comentario de <strong>"Triage"</strong> con un TL;DR y la dificultad estimada, todo activado por el cambio de etiqueta. El <strong>error común</strong> aquí es intentar un único loop gigante que lo haga todo; eso «no coincide con la forma en que trabajan los equipos». Las etiquetas separan las fases (explorar → implementar) y te mantienen al mando en cada paso. Esto prepara el módulo 4.4 («Loops × Filas»).</p>
 <div class="rounded-2xl border border-amber-500/30 bg-dark-900/40 p-3 sm:p-4 mb-6 overflow-hidden">
 <svg aria-label="Un issue recibe labels en secuencia: agent:explore inicia la investigación, agent:in-progress indica que el trabajo está en curso, agent:implement ordena implementar" class="w-full h-auto" role="img" viewbox="0 0 1000 230">
 <defs>
@@ -344,18 +344,18 @@
 </div>
 <div class="bg-dark-800/60 border-l-4 border-amber-500 rounded-r-lg p-4 mb-6"><p class="text-sm text-neutral-300"><strong class="text-amber-400">En 1 frase:</strong> agregar una etiqueta como <code>agent:explore</code> o <code>agent:implement</code> es el disparador: la etiqueta activa al agente correcto.</p></div>
 <div class="flex justify-start mt-6">
-<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-amber-500/20 border border-amber-500/30 text-amber-400 hover:bg-amber-500/30 transition-colors" data-inema-read-toggle="" type="button"><span aria-hidden="true" class="inema-read-icon">○</span><span class="inema-read-label">Marcar como leído</span></button>
+<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-amber-500/20 border border-amber-500/30 text-amber-400 hover:bg-amber-500/30 transition-colors" data-ARCKHÉ-read-toggle="" type="button"><span aria-hidden="true" class="ARCKHÉ-read-icon">○</span><span class="ARCKHÉ-read-label">Marcar como leído</span></button>
 </div>
 </section>
 <!-- TÓPICO 4 -->
-<section class="mb-16" data-inema-topic="modulo-4-3#topico-4" id="topico-4">
+<section class="mb-16" data-ARCKHÉ-topic="modulo-4-3#topico-4" id="topico-4">
 <div class="flex items-center justify-between gap-4 mb-6">
 <div class="flex items-center space-x-4"><span class="flex items-center justify-center w-12 h-12 rounded-full bg-amber-500/20 text-amber-400 font-bold text-xl flex-shrink-0">4</span><h2 class="text-2xl font-bold">📤 El PR como resultado</h2></div>
-<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm flex-shrink-0" data-inema-doubt-toggle="" title="Marcar una duda en este tema" type="button"><span aria-hidden="true">?</span><span class="hidden sm:inline">Tengo una duda</span></button>
+<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm flex-shrink-0" data-ARCKHÉ-doubt-toggle="" title="Marcar una duda en este tema" type="button"><span aria-hidden="true">?</span><span class="hidden sm:inline">Tengo una duda</span></button>
 </div>
 <div class="bg-primary/10 border border-primary/30 rounded-xl p-5 mb-6"><p class="text-neutral-200"><strong class="text-primary">🧠 Imagínalo así:</strong> un empleado no publica nada directamente en el sitio web de la empresa. Te entrega un <em>borrador en una carpeta</em> para que lo revises y apruebes. El PR es esa carpeta: el agente nunca toca el código principal por su cuenta; te entrega una propuesta.</p></div>
-<p class="text-neutral-300 mb-4 leading-relaxed" data-inema-block="m4-3-t4-p1">Cuando el agente termina una tarea en la nube, el <strong>su salida es un PR</strong> — no un commit directo en la <span class="termo" title="La línea principal del proyecto, normalmente llamada main o master.">branch principal</span>. Esto es fundamental por dos motivos. Primero, <strong>seguridad</strong>: el código nuevo queda en una <span class="termo" title="Una copia paralela del código donde los cambios quedan aislados hasta que se aprueban.">branch</span> separada, así que nada entra en el producto sin pasar por una puerta de control. En segundo lugar, <strong>visibilidad</strong>: el PR reúne en un solo lugar el diff, los comentarios de la review action, el resultado del type check y la discusión; se convierte en el «paquete» que revisas.</p>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m4-3-t4-p2">Aquí es donde todo encaja: el agente <em>produce</em> el PR (tema 3 → label → implementa), la acción de review <em>comenta</em> en ese mismo PR (tema 2), y tú <strong>decide</strong> el merge. Matt describe el ciclo completo de una automatización: <em>"error de telemetría (Sentry) → crea issue → label explore → el agente devuelve datos estructurados (¿se puede corregir ya o hace falta una persona?) → implementa → revisa → tag auto-merge o avisa a la persona."</em> Fíjate en el final: o lo marca para <span class="termo" title="Hacer merge del PR automáticamente cuando pasen todas las verificaciones.">auto-merge</span>, o él <strong>te llama</strong>. La idea clave del módulo 4.6 ya aparece: <em>"push human-in-the-loop checkpoints further toward the final output"</em> — empujar cada vez más hacia el final el punto en el que tú intervienes. El <strong>error común</strong> es dejar que el agente haga commit directamente en main «para ir más rápido»; pierdes de una vez la instancia de revisión y la observabilidad.</p>
+<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHÉ-block="m4-3-t4-p1">Cuando el agente termina una tarea en la nube, el <strong>su salida es un PR</strong> — no un commit directo en la <span class="termo" title="La línea principal del proyecto, normalmente llamada main o master.">branch principal</span>. Esto es fundamental por dos motivos. Primero, <strong>seguridad</strong>: el código nuevo queda en una <span class="termo" title="Una copia paralela del código donde los cambios quedan aislados hasta que se aprueban.">branch</span> separada, así que nada entra en el producto sin pasar por una puerta de control. En segundo lugar, <strong>visibilidad</strong>: el PR reúne en un solo lugar el diff, los comentarios de la review action, el resultado del type check y la discusión; se convierte en el «paquete» que revisas.</p>
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m4-3-t4-p2">Aquí es donde todo encaja: el agente <em>produce</em> el PR (tema 3 → label → implementa), la acción de review <em>comenta</em> en ese mismo PR (tema 2), y tú <strong>decide</strong> el merge. Matt describe el ciclo completo de una automatización: <em>"error de telemetría (Sentry) → crea issue → label explore → el agente devuelve datos estructurados (¿se puede corregir ya o hace falta una persona?) → implementa → revisa → tag auto-merge o avisa a la persona."</em> Fíjate en el final: o lo marca para <span class="termo" title="Hacer merge del PR automáticamente cuando pasen todas las verificaciones.">auto-merge</span>, o él <strong>te llama</strong>. La idea clave del módulo 4.6 ya aparece: <em>"push human-in-the-loop checkpoints further toward the final output"</em> — empujar cada vez más hacia el final el punto en el que tú intervienes. El <strong>error común</strong> es dejar que el agente haga commit directamente en main «para ir más rápido»; pierdes de una vez la instancia de revisión y la observabilidad.</p>
 <div class="rounded-2xl border border-amber-500/30 bg-dark-900/40 p-3 sm:p-4 mb-6 overflow-hidden">
 <svg aria-label="El agente activado por una label produce un PR como resultado — un paquete con diff, type check y el comentario de la review action — y la persona decide entre hacer auto-merge o revisar; nada entra directamente a main" class="w-full h-auto" role="img" viewbox="0 0 1000 240">
 <defs>
@@ -403,17 +403,17 @@
 <img alt="Ilustración: un pull request como un paquete organizado que contiene diff, comentarios de review y verificaciones, a la espera de aprobación" class="w-full h-auto rounded-xl mb-6" loading="lazy" src="../../../curso/trilha4/assets/img/m4-3-3.png"/>
 <div class="bg-dark-800/60 border-l-4 border-amber-500 rounded-r-lg p-4 mb-6"><p class="text-sm text-neutral-300"><strong class="text-amber-400">En 1 frase:</strong> la salida del agente es un PR — una propuesta que se puede revisar, nunca un commit directo en main.</p></div>
 <div class="flex justify-start mt-6">
-<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-amber-500/20 border border-amber-500/30 text-amber-400 hover:bg-amber-500/30 transition-colors" data-inema-read-toggle="" type="button"><span aria-hidden="true" class="inema-read-icon">○</span><span class="inema-read-label">Marcar como leído</span></button>
+<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-amber-500/20 border border-amber-500/30 text-amber-400 hover:bg-amber-500/30 transition-colors" data-ARCKHÉ-read-toggle="" type="button"><span aria-hidden="true" class="ARCKHÉ-read-icon">○</span><span class="ARCKHÉ-read-label">Marcar como leído</span></button>
 </div>
 </section>
 <!-- TÓPICO 5 -->
-<section class="mb-16" data-inema-topic="modulo-4-3#topico-5" id="topico-5">
+<section class="mb-16" data-ARCKHÉ-topic="modulo-4-3#topico-5" id="topico-5">
 <div class="flex items-center justify-between gap-4 mb-6">
 <div class="flex items-center space-x-4"><span class="flex items-center justify-center w-12 h-12 rounded-full bg-amber-500/20 text-amber-400 font-bold text-xl flex-shrink-0">5</span><h2 class="text-2xl font-bold">🔋 Sin bloquear la máquina local</h2></div>
-<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm flex-shrink-0" data-inema-doubt-toggle="" title="Marcar una duda en este tema" type="button"><span aria-hidden="true">?</span><span class="hidden sm:inline">Tengo una duda</span></button>
+<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm flex-shrink-0" data-ARCKHÉ-doubt-toggle="" title="Marcar una duda en este tema" type="button"><span aria-hidden="true">?</span><span class="hidden sm:inline">Tengo una duda</span></button>
 </div>
 <div class="bg-primary/10 border border-primary/30 rounded-xl p-5 mb-6"><p class="text-neutral-200"><strong class="text-primary">🧠 Imagínalo así:</strong> tienes un solo horno en casa y quieres hornear diez pasteles. En casa, haces uno a la vez y la cocina se pone muy caliente. Si alquilas diez hornos en una cocina industrial, horneas los diez al mismo tiempo y tu casa se mantiene fresca. La nube es la cocina industrial.</p></div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m4-3-t5-p1">Este es el gran motivo práctico para mover agentes a CI. La frase de Matt lo dice todo: <em>"paraleliza todo lo que quieras, no me preocupan los recursos locales."</em> Cada Action se ejecuta en una <strong>máquina virtual propia</strong> y desechable, proporcionada por GitHub. Puedes tener cinco PR abiertos al mismo tiempo, cada uno con su agente trabajando en paralelo, y tu laptop ni siquiera se calienta; incluso puede estar apagada. Esto conecta con el módulo 4.2 ("Paralelizar &amp; sandboxes"): allí los agentes paralelos competían por el <em>tu</em> CPU; aquí se ejecutan en máquinas separadas en la nube, así que la paralelización se vuelve prácticamente <strong>ilimitada</strong>. Hay un beneficio adicional de <strong>ahorro</strong> que conecta con el módulo 1.5: con un harness bien configurado (guard rails, verificación de tipos, prompts claros), puedes usar un modelo más barato para hacer el mismo trabajo, con menos tokens "dándose contra la pared". El <strong>error común</strong> es seguir ejecutándolo todo localmente «porque es más sencillo» y bloquear toda la máquina cada vez que inicias dos o tres agentes.</p>
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m4-3-t5-p1">Este es el gran motivo práctico para mover agentes a CI. La frase de Matt lo dice todo: <em>"paraleliza todo lo que quieras, no me preocupan los recursos locales."</em> Cada Action se ejecuta en una <strong>máquina virtual propia</strong> y desechable, proporcionada por GitHub. Puedes tener cinco PR abiertos al mismo tiempo, cada uno con su agente trabajando en paralelo, y tu laptop ni siquiera se calienta; incluso puede estar apagada. Esto conecta con el módulo 4.2 ("Paralelizar &amp; sandboxes"): allí los agentes paralelos competían por el <em>tu</em> CPU; aquí se ejecutan en máquinas separadas en la nube, así que la paralelización se vuelve prácticamente <strong>ilimitada</strong>. Hay un beneficio adicional de <strong>ahorro</strong> que conecta con el módulo 1.5: con un harness bien configurado (guard rails, verificación de tipos, prompts claros), puedes usar un modelo más barato para hacer el mismo trabajo, con menos tokens "dándose contra la pared". El <strong>error común</strong> es seguir ejecutándolo todo localmente «porque es más sencillo» y bloquear toda la máquina cada vez que inicias dos o tres agentes.</p>
 <div class="rounded-2xl border border-amber-500/30 bg-dark-900/40 p-3 sm:p-4 mb-6 overflow-hidden">
 <svg aria-label="Comparación: en la máquina local, los agentes compiten por una CPU; en la nube, cada agente tiene su propia máquina virtual y todos trabajan en paralelo" class="w-full h-auto" role="img" viewbox="0 0 1000 230">
 <defs>
@@ -437,17 +437,17 @@
 </div>
 <div class="bg-dark-800/60 border-l-4 border-amber-500 rounded-r-lg p-4 mb-6"><p class="text-sm text-neutral-300"><strong class="text-amber-400">En 1 frase:</strong> en la nube cada agente obtiene su propia máquina virtual: paralelización casi ilimitada, tu máquina siempre libre.</p></div>
 <div class="flex justify-start mt-6">
-<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-amber-500/20 border border-amber-500/30 text-amber-400 hover:bg-amber-500/30 transition-colors" data-inema-read-toggle="" type="button"><span aria-hidden="true" class="inema-read-icon">○</span><span class="inema-read-label">Marcar como leído</span></button>
+<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-amber-500/20 border border-amber-500/30 text-amber-400 hover:bg-amber-500/30 transition-colors" data-ARCKHÉ-read-toggle="" type="button"><span aria-hidden="true" class="ARCKHÉ-read-icon">○</span><span class="ARCKHÉ-read-label">Marcar como leído</span></button>
 </div>
 </section>
 <!-- TÓPICO 6 -->
-<section class="mb-16" data-inema-topic="modulo-4-3#topico-6" id="topico-6">
+<section class="mb-16" data-ARCKHÉ-topic="modulo-4-3#topico-6" id="topico-6">
 <div class="flex items-center justify-between gap-4 mb-6">
 <div class="flex items-center space-x-4"><span class="flex items-center justify-center w-12 h-12 rounded-full bg-amber-500/20 text-amber-400 font-bold text-xl flex-shrink-0">6</span><h2 class="text-2xl font-bold">🛠️ Armar la tuya</h2></div>
-<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm flex-shrink-0" data-inema-doubt-toggle="" title="Marcar una duda en este tema" type="button"><span aria-hidden="true">?</span><span class="hidden sm:inline">Tengo una duda</span></button>
+<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm flex-shrink-0" data-ARCKHÉ-doubt-toggle="" title="Marcar una duda en este tema" type="button"><span aria-hidden="true">?</span><span class="hidden sm:inline">Tengo una duda</span></button>
 </div>
 <div class="bg-primary/10 border border-primary/30 rounded-xl p-5 mb-6"><p class="text-neutral-200"><strong class="text-primary">🧠 Imagínalo así:</strong> crear tu primera Action es como instalar un interruptor en la pared: trabajoso una vez, mágico para siempre. Después solo tienes que «apretar el botón» (abrir un PR) y la luz se enciende sola.</p></div>
-<p class="text-neutral-300 mb-4 leading-relaxed" data-inema-block="m4-3-t6-p1">Es hora de juntar todo en un archivo real. Crea un archivo en <code class="text-amber-400">.github/workflows/agent-review.yml</code> en tu repositorio. Hace exactamente lo que describe Matt: dispara <code class="text-amber-400">on: pull_request</code>, hace el <strong>checkout</strong>, ejecuta el <strong>type check</strong>, llama al <strong>agente de revisión</strong> (con el prompt local) y <strong>comenta en el PR</strong>. Lee cada línea: está todo comentado:</p>
+<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHÉ-block="m4-3-t6-p1">Es hora de juntar todo en un archivo real. Crea un archivo en <code class="text-amber-400">.github/workflows/agent-review.yml</code> en tu repositorio. Hace exactamente lo que describe Matt: dispara <code class="text-amber-400">on: pull_request</code>, hace el <strong>checkout</strong>, ejecuta el <strong>type check</strong>, llama al <strong>agente de revisión</strong> (con el prompt local) y <strong>comenta en el PR</strong>. Lee cada línea: está todo comentado:</p>
 <div class="copybox bg-dark-900 border border-amber-500/30 rounded-xl overflow-hidden mb-6">
 <div class="flex items-center justify-between px-4 py-2 bg-dark-800 border-b border-dark-600">
 <span class="text-xs text-amber-400 font-mono">.github/workflows/agent-review.yml</span>
@@ -521,15 +521,15 @@ jobs:
               body: "Agent Review\n\n" + body
             });</pre>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m4-3-t6-p2">Eso es todo. Observa que lo «inteligente» del revisor está en <code class="text-amber-400">.github/prompts/review.md</code> — un prompt local, como dice Matt. Cambiar el comportamiento del revisor es editar un texto, no tocar las tuberías. Este mismo esqueleto se convierte en la base de todo el curso: cambia el <strong>disparador</strong> (de <code>pull_request</code> para <code>schedule</code>) y se convierte en el cron de revisión de seguridad del módulo 4.5; cambia la etiqueta que lo activa y se convierte en el agente de implementación del tema 3. <strong>Empieza con algo simple</strong>: solo la revisión comenta. No le des permiso para hacer auto-merge de inmediato; recuerda el módulo 4.6, <em>"¿quién revisa a la IA que dice que todo está bien?"</em>. Primero observa cómo trabaja el agente (la observabilidad que te da la revisión); después, a medida que confíes en él, acerca el punto de control humano al final.</p>
-<div class="inema-check mb-6 bg-dark-800 border border-dark-600 rounded-xl p-6" data-inema-check="modulo-4-3#q2">
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m4-3-t6-p2">Eso es todo. Observa que lo «inteligente» del revisor está en <code class="text-amber-400">.github/prompts/review.md</code> — un prompt local, como dice Matt. Cambiar el comportamiento del revisor es editar un texto, no tocar las tuberías. Este mismo esqueleto se convierte en la base de todo el curso: cambia el <strong>disparador</strong> (de <code>pull_request</code> para <code>schedule</code>) y se convierte en el cron de revisión de seguridad del módulo 4.5; cambia la etiqueta que lo activa y se convierte en el agente de implementación del tema 3. <strong>Empieza con algo simple</strong>: solo la revisión comenta. No le des permiso para hacer auto-merge de inmediato; recuerda el módulo 4.6, <em>"¿quién revisa a la IA que dice que todo está bien?"</em>. Primero observa cómo trabaja el agente (la observabilidad que te da la revisión); después, a medida que confíes en él, acerca el punto de control humano al final.</p>
+<div class="ARCKHÉ-check mb-6 bg-dark-800 border border-dark-600 rounded-xl p-6" data-ARCKHÉ-check="modulo-4-3#q2">
 <p class="font-medium mb-4">En el YAML anterior, ¿dónde está el «cerebro» (el comportamiento) del agente de revisión?</p>
-<div class="inema-check-options space-y-2">
-<button class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm" data-inema-check-option="0" type="button">En el campo <code>runs-on: ubuntu-latest</code>, que define el modelo.</button>
-<button class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm" data-inema-check-option="1" type="button">En un prompt local versionado en el repo (<code>.github/prompts/review.md</code>), leído en runtime.</button>
-<button class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm" data-inema-check-option="2" type="button">Dentro del paso de checkout, que entrena al agente.</button>
+<div class="ARCKHÉ-check-options space-y-2">
+<button class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm" data-ARCKHÉ-check-option="0" type="button">En el campo <code>runs-on: ubuntu-latest</code>, que define el modelo.</button>
+<button class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm" data-ARCKHÉ-check-option="1" type="button">En un prompt local versionado en el repo (<code>.github/prompts/review.md</code>), leído en runtime.</button>
+<button class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm" data-ARCKHÉ-check-option="2" type="button">Dentro del paso de checkout, que entrena al agente.</button>
 </div>
-<div aria-live="polite" class="mt-4 text-sm" data-inema-check-feedback="" role="status"></div>
+<div aria-live="polite" class="mt-4 text-sm" data-ARCKHÉ-check-feedback="" role="status"></div>
 </div>
 <details class="mb-6 bg-dark-800 border border-dark-600 rounded-lg p-4">
 <summary class="cursor-pointer font-medium text-amber-400">Profundiza (opcional): qué es ese <code>secrets.ANTHROPIC_API_KEY</code>?</summary>
@@ -537,7 +537,7 @@ jobs:
 </details>
 <div class="bg-dark-800/60 border-l-4 border-amber-500 rounded-r-lg p-4 mb-6"><p class="text-sm text-neutral-300"><strong class="text-amber-400">En 1 frase:</strong> un YAML de ~40 líneas + un prompt local ya te da un revisor en la nube; cambia el disparador y se convierte en cualquier otra automatización.</p></div>
 <div class="flex justify-start mt-6">
-<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-amber-500/20 border border-amber-500/30 text-amber-400 hover:bg-amber-500/30 transition-colors" data-inema-read-toggle="" type="button"><span aria-hidden="true" class="inema-read-icon">○</span><span class="inema-read-label">Marcar como leído</span></button>
+<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-amber-500/20 border border-amber-500/30 text-amber-400 hover:bg-amber-500/30 transition-colors" data-ARCKHÉ-read-toggle="" type="button"><span aria-hidden="true" class="ARCKHÉ-read-icon">○</span><span class="ARCKHÉ-read-label">Marcar como leído</span></button>
 </div>
 </section>
 <!-- RESUMO -->
@@ -558,10 +558,10 @@ jobs:
 </main>
 </div>
 </div>
-<footer class="border-t border-dark-600 py-8 mt-16"><div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 text-center text-neutral-500 text-sm"><p>HARNESS — Ingeniería agéntica · el método Matt Pocock · <a class="text-sky-400 hover:text-sky-300" href="https://inema.club" target="_blank">INEMA.CLUB</a></p></div></footer>
+<footer class="border-t border-dark-600 py-8 mt-16"><div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 text-center text-neutral-500 text-sm"><p>HARNESS — Ingeniería agéntica · el método Matt Pocock · <a class="text-sky-400 hover:text-sky-300" href="https://ARCKHÉ AI" target="_blank">ARCKHÉ AI</a></p></div></footer>
 <script>
     function toggleTopic(button){ const ti=button.closest('.topic-item'); if(!ti)return; const e=ti.querySelector('.topic-explanation'); if(e){e.classList.toggle('active'); button.setAttribute('aria-expanded', e.classList.contains('active'));} }
-    (function(){ const tt=document.getElementById('theme-toggle'),di=document.getElementById('theme-toggle-dark-icon'),li=document.getElementById('theme-toggle-light-icon'),h=document.documentElement; function s(){ if(h.classList.contains('dark')){li.classList.remove('hidden');di.classList.add('hidden');}else{di.classList.remove('hidden');li.classList.add('hidden');} } s(); tt&&tt.addEventListener('click',function(){h.classList.toggle('dark');var d=h.classList.contains('dark');h.style.colorScheme=d?'dark':'light';try{var p=JSON.parse(localStorage.getItem('inema.prefs')||'{}');p.theme=d?'inema-dark':'claro';localStorage.setItem('inema.prefs',JSON.stringify(p));localStorage.setItem('theme',d?'dark':'light');}catch(e){}s();}); })();
+    (function(){ const tt=document.getElementById('theme-toggle'),di=document.getElementById('theme-toggle-dark-icon'),li=document.getElementById('theme-toggle-light-icon'),h=document.documentElement; function s(){ if(h.classList.contains('dark')){li.classList.remove('hidden');di.classList.add('hidden');}else{di.classList.remove('hidden');li.classList.add('hidden');} } s(); tt&&tt.addEventListener('click',function(){h.classList.toggle('dark');var d=h.classList.contains('dark');h.style.colorScheme=d?'dark':'light';try{var p=JSON.parse(localStorage.getItem('ARCKHÉ.prefs')||'{}');p.theme=d?'ARCKHÉ-dark':'claro';localStorage.setItem('ARCKHÉ.prefs',JSON.stringify(p));localStorage.setItem('theme',d?'dark':'light');}catch(e){}s();}); })();
     function openModal(id){var m=document.getElementById(id);if(m){m.classList.remove('hidden');document.body.style.overflow='hidden';}}
     function closeModal(){document.querySelectorAll('.modal').forEach(function(m){m.classList.add('hidden');});document.body.style.overflow='auto';}
     document.addEventListener('keydown',function(e){if(e.key==='Escape')closeModal();});
@@ -570,10 +570,10 @@ jobs:
 <script src="../../../assets/learn.js"></script>
 <script>
     document.addEventListener('DOMContentLoaded', function () {
-      if (window.INEMA && typeof INEMA.init === 'function') INEMA.init();
-      if (window.INEMA && INEMA.registerCheck) {
-        INEMA.registerCheck('modulo-4-3#q1', { answer: 1, explain: { 0: 'Não — não é serviço pago; é o agente rodando um prompt local seu.', 1: 'Isso! O review agent é o agente rodando um prompt local que lê o diff e comenta.', 2: 'Não — é o mesmo agente atuando como revisor, não um modelo substituto.' } });
-        INEMA.registerCheck('modulo-4-3#q2', { answer: 1, explain: { 0: 'Não — runs-on só define a máquina virtual, não o comportamento.', 1: 'Isso! O comportamento mora num prompt local versionado (.github/prompts/review.md).', 2: 'Não — checkout só baixa o código; não treina nem define o agente.' } });
+      if (window.ARCKHÉ && typeof ARCKHÉ.init === 'function') ARCKHÉ.init();
+      if (window.ARCKHÉ && ARCKHÉ.registerCheck) {
+        ARCKHÉ.registerCheck('modulo-4-3#q1', { answer: 1, explain: { 0: 'Não — não é serviço pago; é o agente rodando um prompt local seu.', 1: 'Isso! O review agent é o agente rodando um prompt local que lê o diff e comenta.', 2: 'Não — é o mesmo agente atuando como revisor, não um modelo substituto.' } });
+        ARCKHÉ.registerCheck('modulo-4-3#q2', { answer: 1, explain: { 0: 'Não — runs-on só define a máquina virtual, não o comportamento.', 1: 'Isso! O comportamento mora num prompt local versionado (.github/prompts/review.md).', 2: 'Não — checkout só baixa o código; não treina nem define o agente.' } });
       }
     });
   </script>

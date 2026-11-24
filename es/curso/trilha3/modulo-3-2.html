@@ -4,28 +4,28 @@
 <head>
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
-<meta content="harness" name="inema-course"/>
+<meta content="harness" name="ARCKHÉ-course"/>
 <title>3.2 Costo de contexto de la skill (modo de enseñanza) | HARNESS</title>
 <script>
   (function () {
     try {
       var html = document.documentElement;
-      var DEF = { theme: 'inema-dark', font: 'inter', fontScale: 100, lineWidth: 68, leading: 1.7, accent: 'purple' };
+      var DEF = { theme: 'ARCKHÉ-dark', font: 'inter', fontScale: 100, lineWidth: 68, leading: 1.7, accent: 'purple' };
       function clone(o){var r={};for(var x in o)r[x]=o[x];return r;}
       var p = clone(DEF);
       try {
-        var raw = localStorage.getItem('inema.prefs');
+        var raw = localStorage.getItem('ARCKHÉ.prefs');
         if (raw) { var parsed = JSON.parse(raw); if (parsed && typeof parsed==='object'){ for (var k in DEF) if (parsed[k]!=null) p[k]=parsed[k]; } }
-        else { var legacy = localStorage.getItem('theme'); if (legacy==='light') p.theme='claro'; else if (legacy==='dark') p.theme='inema-dark'; }
+        else { var legacy = localStorage.getItem('theme'); if (legacy==='light') p.theme='claro'; else if (legacy==='dark') p.theme='ARCKHÉ-dark'; }
       } catch (e) { p = clone(DEF); }
-      var THEMES = { 'inema-dark':{dark:true,attr:null,cs:'dark'},'claro':{dark:false,attr:null,cs:'light'},'sepia':{dark:false,attr:'sepia',cs:'light'},'foco':{dark:null,attr:'foco',cs:null},'contraste':{dark:true,attr:'contraste',cs:'dark'} };
-      var t = THEMES[p.theme] || THEMES['inema-dark'];
+      var THEMES = { 'ARCKHÉ-dark':{dark:true,attr:null,cs:'dark'},'claro':{dark:false,attr:null,cs:'light'},'sepia':{dark:false,attr:'sepia',cs:'light'},'foco':{dark:null,attr:'foco',cs:null},'contraste':{dark:true,attr:'contraste',cs:'dark'} };
+      var t = THEMES[p.theme] || THEMES['ARCKHÉ-dark'];
       if (t.dark===true) html.classList.add('dark'); else if (t.dark===false) html.classList.remove('dark');
       if (t.attr) html.setAttribute('data-theme', t.attr); else html.removeAttribute('data-theme');
       html.style.colorScheme = (t.cs ? t.cs : (html.classList.contains('dark')?'dark':'light'));
       html.setAttribute('data-font', p.font||'inter'); html.setAttribute('data-accent', p.accent||'purple');
       var s = html.style, scale=(+p.fontScale||100);
-      s.setProperty('--inema-font-scale',(scale/100).toString()); s.setProperty('font-size',scale+'%');
+      s.setProperty('--ARCKHÉ-font-scale',(scale/100).toString()); s.setProperty('font-size',scale+'%');
       s.setProperty('--measure',(+p.lineWidth||68)+'ch'); s.setProperty('--lh-body',(+p.leading||1.7).toString());
     } catch (err) { try { document.documentElement.classList.add('dark'); document.documentElement.style.colorScheme='dark'; } catch(e){} }
   })();
@@ -36,7 +36,7 @@
   </script>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
 <link href="../../../assets/learn.css" rel="stylesheet"/>
-<script data-inema-manifest="" type="application/json">
+<script data-ARCKHÉ-manifest="" type="application/json">
 {
   "course": "harness",
   "tracks": [
@@ -128,8 +128,8 @@
     .dark .divide-dark-600 > :not([hidden]) ~ :not([hidden]) { border-color: #374151; }
     html:not(.dark) svg[role="img"] { filter: saturate(0.82) brightness(0.96); }
   </style>
-<link href="https://inematds.github.io/hardnessai/curso/trilha3/modulo-3-2.html" hreflang="pt-BR" rel="alternate"/><link href="https://inematds.github.io/hardnessai/en/curso/trilha3/modulo-3-2.html" hreflang="en" rel="alternate"/><link href="https://inematds.github.io/hardnessai/es/curso/trilha3/modulo-3-2.html" hreflang="es" rel="alternate"/></head>
-<body class="bg-dark-900 text-neutral-100 min-h-screen"><div class="inema-lang" style="position:fixed;right:14px;bottom:14px;z-index:9999;display:flex;gap:2px;padding:4px;border-radius:10px;background:rgba(12,12,16,.82);border:1px solid rgba(226,162,59,.45);font:600 12px/1 Sora,Inter,system-ui,sans-serif;backdrop-filter:blur(8px)" translate="no"><a href="../../../curso/trilha3/modulo-3-2.html" hreflang="pt-BR" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">PT</a><a href="../../../en/curso/trilha3/modulo-3-2.html" hreflang="en" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">EN</a><a href="modulo-3-2.html" hreflang="es" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#1a1206;background:#E2A23B">ES</a></div>
+<link href="https://linnoff88-dev.github.io/ hreflang="pt-BR" rel="alternate"/><link href="https://linnoff88-dev.github.io/ hreflang="en" rel="alternate"/><link href="https://linnoff88-dev.github.io/ hreflang="es" rel="alternate"/></head>
+<body class="bg-dark-900 text-neutral-100 min-h-screen"><div class="ARCKHÉ-lang" style="position:fixed;right:14px;bottom:14px;z-index:9999;display:flex;gap:2px;padding:4px;border-radius:10px;background:rgba(12,12,16,.82);border:1px solid rgba(226,162,59,.45);font:600 12px/1 Sora,Inter,system-ui,sans-serif;backdrop-filter:blur(8px)" translate="no"><a href="../../../curso/trilha3/modulo-3-2.html" hreflang="pt-BR" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">PT</a><a href="../../../en/curso/trilha3/modulo-3-2.html" hreflang="en" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">EN</a><a href="modulo-3-2.html" hreflang="es" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#1a1206;background:#E2A23B">ES</a></div>
 <a class="sr-only focus:not-sr-only focus:absolute focus:z-50 focus:top-2 focus:left-2 focus:px-4 focus:py-2 focus:bg-dark-800 focus:text-purple-400 focus:rounded-lg" href="#conteudo">Saltar al contenido</a>
 <nav class="sticky top-0 z-50 bg-dark-900/95 backdrop-blur-sm border-b border-dark-600">
 <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -137,7 +137,7 @@
 <div class="flex items-center space-x-4">
 <a class="flex items-center space-x-2 text-yellow-400 hover:text-yellow-300" href="../../index.html"><span class="text-2xl">🏎️</span><span class="font-bold text-lg hidden sm:inline">HARNESS</span></a>
 <span class="text-neutral-600">|</span>
-<a class="text-sky-400 hover:text-sky-300 text-sm font-medium" href="https://inema.club" target="_blank">INEMA.CLUB</a>
+<a class="text-sky-400 hover:text-sky-300 text-sm font-medium" href="https://ARCKHÉ AI" target="_blank">ARCKHÉ AI</a>
 </div>
 <div class="flex items-center space-x-1 sm:space-x-2">
 <a class="px-3 py-1.5 rounded-lg text-sm font-semibold text-neutral-400 hover:text-emerald-400 hover:bg-emerald-500/10 transition-colors" href="../trilha1/index.html"><span class="sm:hidden">T1</span><span class="hidden sm:inline">Harness</span></a>
@@ -145,7 +145,7 @@
 <a class="px-3 py-1.5 rounded-lg text-sm font-semibold text-purple-400 bg-purple-500/10" href="index.html"><span class="sm:hidden">T3</span><span class="hidden sm:inline">Skills</span></a>
 <a class="px-3 py-1.5 rounded-lg text-sm font-semibold text-neutral-400 hover:text-amber-400 hover:bg-amber-500/10 transition-colors" href="../trilha4/index.html"><span class="sm:hidden">T4</span><span class="hidden sm:inline">Avanzado</span></a>
 <a class="px-3 py-1.5 rounded-lg text-sm font-semibold text-neutral-400 hover:text-teal-400 hover:bg-teal-500/10 transition-colors" href="../trilha5/index.html"><span class="sm:hidden">T5</span><span class="hidden sm:inline">Soluciones</span></a>
-<button class="hidden sm:inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg text-sm text-neutral-300 hover:text-neutral-100 hover:bg-dark-700 transition-colors ml-1" data-inema-journey-open="" type="button"><span aria-hidden="true">◷</span><span>Mi recorrido</span><span aria-hidden="true" class="inema-journey-badge hidden"></span></button>
+<button class="hidden sm:inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg text-sm text-neutral-300 hover:text-neutral-100 hover:bg-dark-700 transition-colors ml-1" data-ARCKHÉ-journey-open="" type="button"><span aria-hidden="true">◷</span><span>Mi recorrido</span><span aria-hidden="true" class="ARCKHÉ-journey-badge hidden"></span></button>
 <button aria-label="Cambiar tema" class="p-2 rounded-lg bg-dark-700 hover:bg-dark-600 transition-colors ml-1" id="theme-toggle">
 <svg class="hidden w-5 h-5 text-neutral-300" fill="currentColor" id="theme-toggle-dark-icon" viewbox="0 0 20 20"><path d="M17.293 13.293A8 8 0 016.707 2.707a8.001 8.001 0 1010.586 10.586z"></path></svg>
 <svg class="hidden w-5 h-5 text-neutral-300" fill="currentColor" id="theme-toggle-light-icon" viewbox="0 0 20 20"><path clip-rule="evenodd" d="M10 2a1 1 0 011 1v1a1 1 0 11-2 0V3a1 1 0 011-1zm4 8a4 4 0 11-8 0 4 4 0 018 0zm-.464 4.95l.707.707a1 1 0 001.414-1.414l-.707-.707a1 1 0 00-1.414 1.414zm2.12-10.607a1 1 0 010 1.414l-.706.707a1 1 0 11-1.414-1.414l.707-.707a1 1 0 011.414 0zM17 11a1 1 0 100-2h-1a1 1 0 100 2h1zm-7 4a1 1 0 011 1v1a1 1 0 11-2 0v-1a1 1 0 011-1zM5.05 6.464A1 1 0 106.465 5.05l-.708-.707a1 1 0 00-1.414 1.414l.707.707zm1.414 8.486l-.707.707a1 1 0 01-1.414-1.414l.707-.707a1 1 0 011.414 1.414zM4 11a1 1 0 100-2H3a1 1 0 000 2h1z" fill-rule="evenodd"></path></svg>
@@ -173,28 +173,28 @@
 <div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600"><div class="text-xl font-bold text-purple-400">Práctica</div><div class="text-xs text-neutral-400">Tipo</div></div>
 </div>
 <div class="mt-6 max-w-2xl">
-<div aria-label="Progreso del módulo 3.2" aria-valuemax="100" aria-valuemin="0" class="inema-meter flex items-center gap-3" data-inema-meter="modulo:3-2" role="progressbar">
+<div aria-label="Progreso del módulo 3.2" aria-valuemax="100" aria-valuemin="0" class="ARCKHÉ-meter flex items-center gap-3" data-ARCKHÉ-meter="modulo:3-2" role="progressbar">
 <span class="text-sm text-neutral-400">Progreso:</span>
-<span class="inema-meter-pct text-purple-400 font-bold text-sm">0%</span>
-<span class="inema-meter-count text-xs text-neutral-500">0 de 6</span>
+<span class="ARCKHÉ-meter-pct text-purple-400 font-bold text-sm">0%</span>
+<span class="ARCKHÉ-meter-count text-xs text-neutral-500">0 de 6</span>
 </div>
 </div>
 </div>
 </header>
 <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
 <div class="lg:grid lg:grid-cols-[230px_1fr] lg:gap-10">
-<nav aria-label="Índice de la página" class="hidden lg:block sticky top-24 self-start" data-inema-toc="">
-<p class="text-sm text-neutral-400 mb-3">Sección <span class="inema-toc-pos">1</span> de <span class="inema-toc-total">6</span></p>
+<nav aria-label="Índice de la página" class="hidden lg:block sticky top-24 self-start" data-ARCKHÉ-toc="">
+<p class="text-sm text-neutral-400 mb-3">Sección <span class="ARCKHÉ-toc-pos">1</span> de <span class="ARCKHÉ-toc-total">6</span></p>
 <ul class="space-y-1 text-sm">
-<li><a class="inema-toc-link block px-3 py-1.5 rounded-lg text-neutral-400 hover:text-purple-400 hover:bg-purple-500/10" href="#topico-1">1. La descripción filtra</a></li>
-<li><a class="inema-toc-link block px-3 py-1.5 rounded-lg text-neutral-400 hover:text-purple-400 hover:bg-purple-500/10" href="#topico-2">2. 100 skills, 100 descripciones</a></li>
-<li><a class="inema-toc-link block px-3 py-1.5 rounded-lg text-neutral-400 hover:text-purple-400 hover:bg-purple-500/10" href="#topico-3">3. disable model invocation</a></li>
-<li><a class="inema-toc-link block px-3 py-1.5 rounded-lg text-neutral-400 hover:text-purple-400 hover:bg-purple-500/10" href="#topico-4">4. Conocimiento en el humano</a></li>
-<li><a class="inema-toc-link block px-3 py-1.5 rounded-lg text-neutral-400 hover:text-purple-400 hover:bg-purple-500/10" href="#topico-5">5. Skills concisas</a></li>
-<li><a class="inema-toc-link block px-3 py-1.5 rounded-lg text-neutral-400 hover:text-purple-400 hover:bg-purple-500/10" href="#topico-6">6. Auditar lo que se filtra</a></li>
+<li><a class="ARCKHÉ-toc-link block px-3 py-1.5 rounded-lg text-neutral-400 hover:text-purple-400 hover:bg-purple-500/10" href="#topico-1">1. La descripción filtra</a></li>
+<li><a class="ARCKHÉ-toc-link block px-3 py-1.5 rounded-lg text-neutral-400 hover:text-purple-400 hover:bg-purple-500/10" href="#topico-2">2. 100 skills, 100 descripciones</a></li>
+<li><a class="ARCKHÉ-toc-link block px-3 py-1.5 rounded-lg text-neutral-400 hover:text-purple-400 hover:bg-purple-500/10" href="#topico-3">3. disable model invocation</a></li>
+<li><a class="ARCKHÉ-toc-link block px-3 py-1.5 rounded-lg text-neutral-400 hover:text-purple-400 hover:bg-purple-500/10" href="#topico-4">4. Conocimiento en el humano</a></li>
+<li><a class="ARCKHÉ-toc-link block px-3 py-1.5 rounded-lg text-neutral-400 hover:text-purple-400 hover:bg-purple-500/10" href="#topico-5">5. Skills concisas</a></li>
+<li><a class="ARCKHÉ-toc-link block px-3 py-1.5 rounded-lg text-neutral-400 hover:text-purple-400 hover:bg-purple-500/10" href="#topico-6">6. Auditar lo que se filtra</a></li>
 </ul>
 </nav>
-<main class="inema-prose min-w-0" id="conteudo">
+<main class="ARCKHÉ-prose min-w-0" id="conteudo">
 <!-- GLOSSÁRIO VIVO -->
 <div class="bg-dark-800 border border-purple-500/30 rounded-xl p-6 mb-12">
 <h2 class="text-lg font-bold text-purple-400 mb-2 flex items-center"><span class="mr-2">📖</span> Glosario vivo (lee antes — vuelve siempre que lo necesites)</h2>
@@ -211,16 +211,16 @@
 </div>
 </div>
 <!-- TÓPICO 1 -->
-<section class="mb-16" data-inema-topic="modulo-3-2#topico-1" id="topico-1">
+<section class="mb-16" data-ARCKHÉ-topic="modulo-3-2#topico-1" id="topico-1">
 <div class="flex items-center justify-between gap-4 mb-6">
 <div class="flex items-center space-x-4"><span class="flex items-center justify-center w-12 h-12 rounded-full bg-purple-500/20 text-purple-400 font-bold text-xl flex-shrink-0">1</span><h2 class="text-2xl font-bold">💧 La descripción se filtra</h2></div>
-<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm flex-shrink-0" data-inema-doubt-toggle="" title="Marcar una duda en este tema" type="button"><span aria-hidden="true">?</span><span class="hidden sm:inline">Tengo una duda</span></button>
+<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm flex-shrink-0" data-ARCKHÉ-doubt-toggle="" title="Marcar una duda en este tema" type="button"><span aria-hidden="true">?</span><span class="hidden sm:inline">Tengo una duda</span></button>
 </div>
 <div class="bg-primary/10 border border-primary/30 rounded-xl p-5 mb-6">
 <p class="text-neutral-200"><strong class="text-primary">🧠 Imagínalo así:</strong> imagina un manojo de llaves en tu bolsillo. Cada llave tiene una etiquetita ("puerta principal", "auto", "armario"). Casi nunca usas la del armario, pero su etiqueta ocupa espacio en el manojo <em>todo el tiempo</em>. Las descripciones de las skills son exactamente esas etiquetas: siempre están ahí, consumiendo recursos, incluso cuando no abres esa puerta.</p>
 </div>
-<p class="text-neutral-300 mb-4 leading-relaxed" data-inema-block="m3-2-t1-p1">En el módulo 3.1 viste qué es una <span class="termo" title="Procedimiento reutilizable que le das al agente.">skill</span> y que tiene un <span class="termo" title="El encabezado de la skill, con el nombre y la descripción, antes del cuerpo de instrucciones.">frontmatter</span> con una <span class="termo" title="La línea que dice para qué sirve la skill; el modelo decide usarla basándose en ella.">description</span>. Ahora viene la parte que casi nadie nota: en palabras de Matt Pocock, <em>"cada skill filtra tu" <code>description</code> en la ventana de contexto"</em>. Es decir: en cuanto instalas una skill, la frase que la describe empieza a ocupar espacio en la <span class="termo" title="La memoria de trabajo del modelo, medida en tokens; es finita.">ventana de contexto</span> del modelo, en cada turno, uses esa skill o no.</p>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m3-2-t1-p2">¿Por qué se filtra? Porque así es como el modelo <strong>descubre</strong> que la skill existe. Para que decida "ah, para esta tarea podría usar la skill X", tiene que haber leído antes la descripción de X. Entonces el sistema inyecta todas las descripciones desde el principio. El <strong>por qué importa</strong>: la ventana de contexto es finita y se mide en <span class="termo" title="Fragmento de texto; el modelo cuenta todo en tokens.">tokens</span>; cada description filtrada deja menos espacio para lo que de verdad importa (tu código, tu pedido). El <strong>error común</strong> es instalar una skill «porque es bueno tenerla»: cada una cobra un peaje silencioso, aunque esté inactiva.</p>
+<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHÉ-block="m3-2-t1-p1">En el módulo 3.1 viste qué es una <span class="termo" title="Procedimiento reutilizable que le das al agente.">skill</span> y que tiene un <span class="termo" title="El encabezado de la skill, con el nombre y la descripción, antes del cuerpo de instrucciones.">frontmatter</span> con una <span class="termo" title="La línea que dice para qué sirve la skill; el modelo decide usarla basándose en ella.">description</span>. Ahora viene la parte que casi nadie nota: en palabras de Matt Pocock, <em>"cada skill filtra tu" <code>description</code> en la ventana de contexto"</em>. Es decir: en cuanto instalas una skill, la frase que la describe empieza a ocupar espacio en la <span class="termo" title="La memoria de trabajo del modelo, medida en tokens; es finita.">ventana de contexto</span> del modelo, en cada turno, uses esa skill o no.</p>
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m3-2-t1-p2">¿Por qué se filtra? Porque así es como el modelo <strong>descubre</strong> que la skill existe. Para que decida "ah, para esta tarea podría usar la skill X", tiene que haber leído antes la descripción de X. Entonces el sistema inyecta todas las descripciones desde el principio. El <strong>por qué importa</strong>: la ventana de contexto es finita y se mide en <span class="termo" title="Fragmento de texto; el modelo cuenta todo en tokens.">tokens</span>; cada description filtrada deja menos espacio para lo que de verdad importa (tu código, tu pedido). El <strong>error común</strong> es instalar una skill «porque es bueno tenerla»: cada una cobra un peaje silencioso, aunque esté inactiva.</p>
 <div class="rounded-2xl border border-purple-500/30 bg-dark-900/40 p-3 sm:p-4 mb-6 overflow-hidden">
 <svg aria-label="La ventana de contexto es una caja; cada skill instalada inyecta su description y ocupa espacio incluso cuando no se usa" class="w-full h-auto" role="img" viewbox="0 0 1000 250">
 <defs>
@@ -256,20 +256,20 @@
 <p class="text-sm text-neutral-300 mt-3">El modelo no tiene un «menú de skills» mágico que consulta gratis. Solo sabe lo que está escrito en la ventana de contexto en ese momento. Para que pueda decidir «esta tarea encaja con la skill X», la frase que describe X tiene que estar visible para él <em>antes</em> de decidir. Es un trade-off: la visibilidad (el modelo puede elegir por su cuenta) consume contexto; ocultarlo ahorra contexto, pero elimina esa elección automática, que es exactamente lo que el <code>disable model invocation</code> hace (tema 3).</p>
 </details>
 <div class="flex justify-start mt-6">
-<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-purple-500/20 border border-purple-500/30 text-purple-400 hover:bg-purple-500/30 transition-colors" data-inema-read-toggle="" type="button"><span aria-hidden="true" class="inema-read-icon">○</span><span class="inema-read-label">Marcar como leído</span></button>
+<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-purple-500/20 border border-purple-500/30 text-purple-400 hover:bg-purple-500/30 transition-colors" data-ARCKHÉ-read-toggle="" type="button"><span aria-hidden="true" class="ARCKHÉ-read-icon">○</span><span class="ARCKHÉ-read-label">Marcar como leído</span></button>
 </div>
 </section>
 <!-- TÓPICO 2 -->
-<section class="mb-16" data-inema-topic="modulo-3-2#topico-2" id="topico-2">
+<section class="mb-16" data-ARCKHÉ-topic="modulo-3-2#topico-2" id="topico-2">
 <div class="flex items-center justify-between gap-4 mb-6">
 <div class="flex items-center space-x-4"><span class="flex items-center justify-center w-12 h-12 rounded-full bg-purple-500/20 text-purple-400 font-bold text-xl flex-shrink-0">2</span><h2 class="text-2xl font-bold">📚 100 habilidades, 100 descripciones</h2></div>
-<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm flex-shrink-0" data-inema-doubt-toggle="" title="Marcar una duda en este tema" type="button"><span aria-hidden="true">?</span><span class="hidden sm:inline">Tengo una duda</span></button>
+<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm flex-shrink-0" data-ARCKHÉ-doubt-toggle="" title="Marcar una duda en este tema" type="button"><span aria-hidden="true">?</span><span class="hidden sm:inline">Tengo una duda</span></button>
 </div>
 <div class="bg-primary/10 border border-primary/30 rounded-xl p-5 mb-6">
 <p class="text-neutral-200"><strong class="text-primary">🧠 Imagínalo así:</strong> una mesa de trabajo. ¿Una regla encima? Está bien. Pero 100 reglas, 100 bolígrafos, 100 manuales apilados: ya ni ves dónde está el papel que necesitas escribir. El desorden no te ayuda; te estorba. Demasiadas skills visibles hacen eso con la mente del modelo.</p>
 </div>
-<p class="text-neutral-300 mb-4 leading-relaxed" data-inema-block="m3-2-t2-p1">Una skill filtra muy poco — quizá una o dos frases. «Entonces, ¿cuál es el problema?», preguntas. El problema es la <strong>multiplicación</strong>. Como dice Pocock directamente: <em>"100 skills = 100 descripciones en el contexto"</em>. Suma eso a tu CLAUDE.md, a los archivos abiertos y al historial de la conversación, y de repente ya se habrá consumido buena parte de la ventana <em>incluso antes</em> antes de que el modelo empiece a pensar en tu tarea.</p>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m3-2-t2-p2">Esto se conecta directamente con el concepto de <span class="termo" title="Inflación de contexto: llenar la ventana hasta que queda poco espacio para razonar.">bloat de contexto</span>. Cuando la ventana se llena, aparecen dos efectos negativos: se vuelve más <strong>caro</strong> (pagas por tokens) y se vuelve más <strong>tonto</strong> — con muchas cosas compitiendo por la atención, el modelo «se pierde» y razona peor sobre lo que realmente importa. El <strong>error común</strong> aquí está la mentalidad de coleccionista: «instalé 80 skills del repositorio, ahora soy productivo». En la práctica, solo llenaste la mesa de reglas. Menos skills <em>visibles</em> suele dar mejores resultados.</p>
+<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHÉ-block="m3-2-t2-p1">Una skill filtra muy poco — quizá una o dos frases. «Entonces, ¿cuál es el problema?», preguntas. El problema es la <strong>multiplicación</strong>. Como dice Pocock directamente: <em>"100 skills = 100 descripciones en el contexto"</em>. Suma eso a tu CLAUDE.md, a los archivos abiertos y al historial de la conversación, y de repente ya se habrá consumido buena parte de la ventana <em>incluso antes</em> antes de que el modelo empiece a pensar en tu tarea.</p>
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m3-2-t2-p2">Esto se conecta directamente con el concepto de <span class="termo" title="Inflación de contexto: llenar la ventana hasta que queda poco espacio para razonar.">bloat de contexto</span>. Cuando la ventana se llena, aparecen dos efectos negativos: se vuelve más <strong>caro</strong> (pagas por tokens) y se vuelve más <strong>tonto</strong> — con muchas cosas compitiendo por la atención, el modelo «se pierde» y razona peor sobre lo que realmente importa. El <strong>error común</strong> aquí está la mentalidad de coleccionista: «instalé 80 skills del repositorio, ahora soy productivo». En la práctica, solo llenaste la mesa de reglas. Menos skills <em>visibles</em> suele dar mejores resultados.</p>
 <div class="rounded-2xl border border-purple-500/30 bg-dark-900/40 p-3 sm:p-4 mb-6 overflow-hidden">
 <svg aria-label="Comparación: una ventana con 3 skills tiene mucho espacio libre; una ventana con 100 skills está casi llena solo de descripciones" class="w-full h-auto" role="img" viewbox="0 0 1000 230">
 <defs>
@@ -288,29 +288,29 @@
 <text fill="#f87171" font-family="Inter,sans-serif" font-size="12" text-anchor="middle" x="750" y="182">queda poco → más caro + más tonto</text>
 </svg>
 </div>
-<div class="inema-check mb-6 bg-dark-800 border border-dark-600 rounded-xl p-6" data-inema-check="modulo-3-2#q1">
+<div class="ARCKHÉ-check mb-6 bg-dark-800 border border-dark-600 rounded-xl p-6" data-ARCKHÉ-check="modulo-3-2#q1">
 <p class="font-medium mb-4">Recuperación rápida: ¿por qué tener 100 skills instaladas es un problema, aunque solo uses 2 al día?</p>
-<div class="inema-check-options space-y-2">
-<button class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm" data-inema-check-option="0" type="button">No es un problema: una skill que no se usa no ocupa nada.</button>
-<button class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm" data-inema-check-option="1" type="button">Las 100 descripciones se filtran al contexto y llenan la ventana (bloat): cuesta más y el modelo razona peor.</button>
-<button class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm" data-inema-check-option="2" type="button">El problema es solo de espacio en disco en tu computadora.</button>
+<div class="ARCKHÉ-check-options space-y-2">
+<button class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm" data-ARCKHÉ-check-option="0" type="button">No es un problema: una skill que no se usa no ocupa nada.</button>
+<button class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm" data-ARCKHÉ-check-option="1" type="button">Las 100 descripciones se filtran al contexto y llenan la ventana (bloat): cuesta más y el modelo razona peor.</button>
+<button class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm" data-ARCKHÉ-check-option="2" type="button">El problema es solo de espacio en disco en tu computadora.</button>
 </div>
-<div aria-live="polite" class="mt-4 text-sm" data-inema-check-feedback="" role="status"></div>
+<div aria-live="polite" class="mt-4 text-sm" data-ARCKHÉ-check-feedback="" role="status"></div>
 </div>
 <div class="bg-dark-800/60 border-l-4 border-purple-500 rounded-r-lg p-4 mb-6"><p class="text-sm text-neutral-300"><strong class="text-purple-400">En 1 frase:</strong> 100 skills = 100 descripciones filtradas; el costo no es por skill, sino por la suma.</p></div>
 <div class="flex justify-start mt-6">
-<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-purple-500/20 border border-purple-500/30 text-purple-400 hover:bg-purple-500/30 transition-colors" data-inema-read-toggle="" type="button"><span aria-hidden="true" class="inema-read-icon">○</span><span class="inema-read-label">Marcar como leído</span></button>
+<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-purple-500/20 border border-purple-500/30 text-purple-400 hover:bg-purple-500/30 transition-colors" data-ARCKHÉ-read-toggle="" type="button"><span aria-hidden="true" class="ARCKHÉ-read-icon">○</span><span class="ARCKHÉ-read-label">Marcar como leído</span></button>
 </div>
 </section>
 <!-- TÓPICO 3 -->
-<section class="mb-16" data-inema-topic="modulo-3-2#topico-3" id="topico-3">
+<section class="mb-16" data-ARCKHÉ-topic="modulo-3-2#topico-3" id="topico-3">
 <div class="flex items-center justify-between gap-4 mb-6">
 <div class="flex items-center space-x-4"><span class="flex items-center justify-center w-12 h-12 rounded-full bg-purple-500/20 text-purple-400 font-bold text-xl flex-shrink-0">3</span><h2 class="text-2xl font-bold">🙈 disable model invocation</h2></div>
-<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm flex-shrink-0" data-inema-doubt-toggle="" title="Marcar una duda en este tema" type="button"><span aria-hidden="true">?</span><span class="hidden sm:inline">Tengo una duda</span></button>
+<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm flex-shrink-0" data-ARCKHÉ-doubt-toggle="" title="Marcar una duda en este tema" type="button"><span aria-hidden="true">?</span><span class="hidden sm:inline">Tengo una duda</span></button>
 </div>
 <div class="bg-primary/10 border border-primary/30 rounded-xl p-5 mb-6"><p class="text-neutral-200"><strong class="text-primary">🧠 Imagínalo así:</strong> una herramienta de tu taller que <em>solo tú</em> sabe usar. Le quitas la etiqueta y la guardas en el cajón. El aprendiz (el modelo) ni siquiera sabe que existe — así que no intenta agarrarla, y su etiqueta ya no ocupa espacio en la mesa de trabajo. Cuando la necesitas, abres el cajón y la usas. Es exactamente el <code>disable model invocation</code>.</p></div>
-<p class="text-neutral-300 mb-4 leading-relaxed" data-inema-block="m3-2-t3-p1">Aquí está el botón que resuelve el problema de los temas 1 y 2. En el frontmatter de la skill existe la clave <code class="text-purple-400">disable-model-invocation: true</code>. Cuando la activas, pasan dos cosas, en palabras de Pocock: <em>"solo el usuario invoca [la skill], y la description NO se filtra"</em>. En palabras sencillas: (1) el <strong>el modelo ya no puede llamar</strong> esa skill por tu cuenta — se convierte en una <span class="termo" title="Skill que solo activa una persona, nunca el modelo automáticamente.">procedure</span> pura, activada solo por ti; y (2) como el modelo ya no necesita «saber» de la skill para decidir usarla, la <strong>description deja de filtrar</strong> en el contexto. Recuperas ese espacio.</p>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m3-2-t3-p2">El ejemplo que da Pocock es la skill <strong class="text-purple-400">"engineering zoom out"</strong>: es un procedimiento suyo, que invoca cuando quiere; no tiene sentido que el modelo decida usarlo por sí solo, así que lo oculta con <code>disable-model-invocation: true</code>. O <strong>porqué</strong> es directo: cambias la «conveniencia» de que el modelo elija la skill automáticamente por <strong>contexto más limpio</strong> — y, en el caso de los procedures, de todos modos ibas a iniciar la skill manualmente. El <strong>error común</strong> es conectar esto a una <em>ability</em> (una skill cuyo valor está en que el modelo la active por sí solo, como "coding standards"): así rompes precisamente lo que la hacía útil.</p>
+<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHÉ-block="m3-2-t3-p1">Aquí está el botón que resuelve el problema de los temas 1 y 2. En el frontmatter de la skill existe la clave <code class="text-purple-400">disable-model-invocation: true</code>. Cuando la activas, pasan dos cosas, en palabras de Pocock: <em>"solo el usuario invoca [la skill], y la description NO se filtra"</em>. En palabras sencillas: (1) el <strong>el modelo ya no puede llamar</strong> esa skill por tu cuenta — se convierte en una <span class="termo" title="Skill que solo activa una persona, nunca el modelo automáticamente.">procedure</span> pura, activada solo por ti; y (2) como el modelo ya no necesita «saber» de la skill para decidir usarla, la <strong>description deja de filtrar</strong> en el contexto. Recuperas ese espacio.</p>
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m3-2-t3-p2">El ejemplo que da Pocock es la skill <strong class="text-purple-400">"engineering zoom out"</strong>: es un procedimiento suyo, que invoca cuando quiere; no tiene sentido que el modelo decida usarlo por sí solo, así que lo oculta con <code>disable-model-invocation: true</code>. O <strong>porqué</strong> es directo: cambias la «conveniencia» de que el modelo elija la skill automáticamente por <strong>contexto más limpio</strong> — y, en el caso de los procedures, de todos modos ibas a iniciar la skill manualmente. El <strong>error común</strong> es conectar esto a una <em>ability</em> (una skill cuyo valor está en que el modelo la active por sí solo, como "coding standards"): así rompes precisamente lo que la hacía útil.</p>
 <div class="copybox bg-dark-900 border border-purple-500/30 rounded-xl overflow-hidden mb-6">
 <div class="flex items-center justify-between px-4 py-2 bg-dark-800 border-b border-dark-600">
 <span class="text-xs text-purple-400 font-mono">.claude/skills/engineering-zoom-out/SKILL.md</span>
@@ -355,29 +355,29 @@ So depois que eu aprovar, volte a escrever codigo.</pre>
 <text fill="#d8b4fe" font-family="Inter,sans-serif" font-size="11" text-anchor="middle" x="495" y="106">disable</text>
 </svg>
 </div>
-<div class="inema-check mb-6 bg-dark-800 border border-dark-600 rounded-xl p-6" data-inema-check="modulo-3-2#q2">
+<div class="ARCKHÉ-check mb-6 bg-dark-800 border border-dark-600 rounded-xl p-6" data-ARCKHÉ-check="modulo-3-2#q2">
 <p class="font-medium mb-4">Recuperación rápida: qué <code>disable-model-invocation: true</code> ¿lo hace?</p>
-<div class="inema-check-options space-y-2">
-<button class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm" data-inema-check-option="0" type="button">Borra la skill del disco.</button>
-<button class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm" data-inema-check-option="1" type="button">Haz que solo el humano pueda invocar la skill, y la description dejará de filtrarse en el contexto.</button>
-<button class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm" data-inema-check-option="2" type="button">Hace que el modelo invoque la skill con más frecuencia.</button>
+<div class="ARCKHÉ-check-options space-y-2">
+<button class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm" data-ARCKHÉ-check-option="0" type="button">Borra la skill del disco.</button>
+<button class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm" data-ARCKHÉ-check-option="1" type="button">Haz que solo el humano pueda invocar la skill, y la description dejará de filtrarse en el contexto.</button>
+<button class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm" data-ARCKHÉ-check-option="2" type="button">Hace que el modelo invoque la skill con más frecuencia.</button>
 </div>
-<div aria-live="polite" class="mt-4 text-sm" data-inema-check-feedback="" role="status"></div>
+<div aria-live="polite" class="mt-4 text-sm" data-ARCKHÉ-check-feedback="" role="status"></div>
 </div>
 <div class="bg-dark-800/60 border-l-4 border-purple-500 rounded-r-lg p-4 mb-6"><p class="text-sm text-neutral-300"><strong class="text-purple-400">En 1 frase:</strong> <code>disable-model-invocation: true</code> oculta la skill del modelo (solo tú la invocas) y la description deja de filtrarse.</p></div>
 <div class="flex justify-start mt-6">
-<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-purple-500/20 border border-purple-500/30 text-purple-400 hover:bg-purple-500/30 transition-colors" data-inema-read-toggle="" type="button"><span aria-hidden="true" class="inema-read-icon">○</span><span class="inema-read-label">Marcar como leído</span></button>
+<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-purple-500/20 border border-purple-500/30 text-purple-400 hover:bg-purple-500/30 transition-colors" data-ARCKHÉ-read-toggle="" type="button"><span aria-hidden="true" class="ARCKHÉ-read-icon">○</span><span class="ARCKHÉ-read-label">Marcar como leído</span></button>
 </div>
 </section>
 <!-- TÓPICO 4 -->
-<section class="mb-16" data-inema-topic="modulo-3-2#topico-4" id="topico-4">
+<section class="mb-16" data-ARCKHÉ-topic="modulo-3-2#topico-4" id="topico-4">
 <div class="flex items-center justify-between gap-4 mb-6">
 <div class="flex items-center space-x-4"><span class="flex items-center justify-center w-12 h-12 rounded-full bg-purple-500/20 text-purple-400 font-bold text-xl flex-shrink-0">4</span><h2 class="text-2xl font-bold">🧠 Conocimiento en el humano</h2></div>
-<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm flex-shrink-0" data-inema-doubt-toggle="" title="Marcar una duda en este tema" type="button"><span aria-hidden="true">?</span><span class="hidden sm:inline">Tengo una duda</span></button>
+<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm flex-shrink-0" data-ARCKHÉ-doubt-toggle="" title="Marcar una duda en este tema" type="button"><span aria-hidden="true">?</span><span class="hidden sm:inline">Tengo una duda</span></button>
 </div>
 <div class="bg-primary/10 border border-primary/30 rounded-xl p-5 mb-6"><p class="text-neutral-200"><strong class="text-primary">🧠 Imagínalo así:</strong> un chef que conoce el menú de memoria. No pega un post-it con cada receta en el refrigerador del restaurante (para que todos lo vean) — él <em>sabe</em> cuando servir cada plato. El conocimiento está en su cabeza, no disperso por la cocina. Eso es lo que Pocock hace con las skills: el conocimiento de "cuándo usar" queda en ellas, sin filtrarse al modelo.</p></div>
-<p class="text-neutral-300 mb-4 leading-relaxed" data-inema-block="m3-2-t4-p1">Ocultar descriptions no es solo un ahorro técnico: es una <strong>filosofía de control</strong>. Pocock dice explícitamente: él <em>"oculta la mayoría de las descripciones de la IA y mantiene el conocimiento en manos del humano"</em>. La frase suya que lo resume todo: <em>"I know my skills, I don't want to delegate my thinking"</em> — conozco mis skills, no quiero delegar mi pensamiento. Él decide qué procedure ejecutar, no el modelo.</p>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m3-2-t4-p2">Por eso Pocock <strong>prefiere procedures a abilities</strong> (viste los dos tipos en el 3.1): quieres estar al volante. Aquí hay una diferencia interesante entre escuelas: el proyecto <em>Superpowers</em> ("Obra") prefiere lo contrario: dejar que el <strong>el modelo al mando</strong>, eligiendo skills por su cuenta. Ninguno está "mal"; son apuestas diferentes. El <strong>error común</strong> de quien está empezando es copiar a ciegas la configuración de otra persona sin darse cuenta de que incorpora una filosofía. Pregúntate: <em>¿quiero que la IA elija por mí o quiero elegir yo?</em> La respuesta cambia cuáles skills ocultas.</p>
+<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHÉ-block="m3-2-t4-p1">Ocultar descriptions no es solo un ahorro técnico: es una <strong>filosofía de control</strong>. Pocock dice explícitamente: él <em>"oculta la mayoría de las descripciones de la IA y mantiene el conocimiento en manos del humano"</em>. La frase suya que lo resume todo: <em>"I know my skills, I don't want to delegate my thinking"</em> — conozco mis skills, no quiero delegar mi pensamiento. Él decide qué procedure ejecutar, no el modelo.</p>
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m3-2-t4-p2">Por eso Pocock <strong>prefiere procedures a abilities</strong> (viste los dos tipos en el 3.1): quieres estar al volante. Aquí hay una diferencia interesante entre escuelas: el proyecto <em>Superpowers</em> ("Obra") prefiere lo contrario: dejar que el <strong>el modelo al mando</strong>, eligiendo skills por su cuenta. Ninguno está "mal"; son apuestas diferentes. El <strong>error común</strong> de quien está empezando es copiar a ciegas la configuración de otra persona sin darse cuenta de que incorpora una filosofía. Pregúntate: <em>¿quiero que la IA elija por mí o quiero elegir yo?</em> La respuesta cambia cuáles skills ocultas.</p>
 <img alt="Ilustración: una persona que sostiene las llaves del conocimiento mientras la IA trabaja bajo su guía; concepto de mantener el pensamiento en manos humanas" class="w-full h-auto rounded-xl mb-6" loading="lazy" src="../../../curso/trilha3/assets/img/m3-2-2.png"/>
 <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-6">
 <div class="bg-purple-900/20 rounded-xl border border-purple-500/30 p-6"><h4 class="font-bold text-purple-400 mb-4">🎛️ La persona al mando (Pocock)</h4><ul class="space-y-2 text-neutral-300 text-sm"><li>• Prefiere <strong>procedimientos</strong> — tú invocas.</li><li>• Oculta la mayoría de las descripciones.</li><li>• "No quiero delegar mi pensamiento."</li><li>• El contexto queda limpio de extras.</li></ul></div>
@@ -418,18 +418,18 @@ So depois que eu aprovar, volte a escrever codigo.</pre>
 </div>
 <div class="bg-dark-800/60 border-l-4 border-purple-500 rounded-r-lg p-4 mb-6"><p class="text-sm text-neutral-300"><strong class="text-purple-400">En 1 frase:</strong> ocultar skills mantiene el pensamiento en manos humanas — "No quiero delegar mi pensamiento".</p></div>
 <div class="flex justify-start mt-6">
-<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-purple-500/20 border border-purple-500/30 text-purple-400 hover:bg-purple-500/30 transition-colors" data-inema-read-toggle="" type="button"><span aria-hidden="true" class="inema-read-icon">○</span><span class="inema-read-label">Marcar como leído</span></button>
+<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-purple-500/20 border border-purple-500/30 text-purple-400 hover:bg-purple-500/30 transition-colors" data-ARCKHÉ-read-toggle="" type="button"><span aria-hidden="true" class="ARCKHÉ-read-icon">○</span><span class="ARCKHÉ-read-label">Marcar como leído</span></button>
 </div>
 </section>
 <!-- TÓPICO 5 -->
-<section class="mb-16" data-inema-topic="modulo-3-2#topico-5" id="topico-5">
+<section class="mb-16" data-ARCKHÉ-topic="modulo-3-2#topico-5" id="topico-5">
 <div class="flex items-center justify-between gap-4 mb-6">
 <div class="flex items-center space-x-4"><span class="flex items-center justify-center w-12 h-12 rounded-full bg-purple-500/20 text-purple-400 font-bold text-xl flex-shrink-0">5</span><h2 class="text-2xl font-bold">✂️ Skills concisas</h2></div>
-<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm flex-shrink-0" data-inema-doubt-toggle="" title="Marcar una duda en este tema" type="button"><span aria-hidden="true">?</span><span class="hidden sm:inline">Tengo una duda</span></button>
+<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm flex-shrink-0" data-ARCKHÉ-doubt-toggle="" title="Marcar una duda en este tema" type="button"><span aria-hidden="true">?</span><span class="hidden sm:inline">Tengo una duda</span></button>
 </div>
 <div class="bg-primary/10 border border-primary/30 rounded-xl p-5 mb-6"><p class="text-neutral-200"><strong class="text-primary">🧠 Imagínalo así:</strong> una mochila para una caminata. Cada gramo cuenta. No llevas «todo lo que podría ser útil»; llevas solo lo esencial, y tiene que ser ligero. Una skill sencilla es así: hace una sola cosa, con la description más corta posible para que la encuentren, y sin peso muerto.</p></div>
-<p class="text-neutral-300 mb-4 leading-relaxed" data-inema-block="m3-2-t5-p1">Si la description se filtra y cada palabra cuesta, la conclusión práctica es: <strong>escribe skills concisas</strong>. Esto tiene dos caras. Primero, la <strong>description corta</strong>: debe ser solo lo suficiente para que el modelo (o tú) sepa cuándo sirve la skill; las frases gigantes solo aumentan la filtración. La propia <span class="termo" title="Skill que convierte al modelo en un entrevistador adversarial para alinear antes de programar (Trilha 3.5).">grill-me</span> que verás más adelante es elogiada por ser "unreasonably effective" en apenas <em>4-5 frases</em>: el poder no se mide por el tamaño.</p>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m3-2-t5-p2">Segunda cara: <strong>evita el exceso de instrucciones</strong> dentro del cuerpo de la skill. Aquí va la advertencia central de Pocock sobre el contexto — <em>"todo el mundo llena su ventana de contexto con demasiadas cosas"</em>. Una skill concisa hace que <strong>algo muy</strong>; si se está convirtiendo en un monstruo de diez responsabilidades, divídelo en skills más pequeñas y encadenables (como <code>grill-me → two-PRD → to-issues</code>, que ves en el 3.6). El <strong>error común</strong> es tratar la skill como un "depósito de todo lo que sé sobre el tema". Una skill no es una wiki; es un procedimiento preciso.</p>
+<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHÉ-block="m3-2-t5-p1">Si la description se filtra y cada palabra cuesta, la conclusión práctica es: <strong>escribe skills concisas</strong>. Esto tiene dos caras. Primero, la <strong>description corta</strong>: debe ser solo lo suficiente para que el modelo (o tú) sepa cuándo sirve la skill; las frases gigantes solo aumentan la filtración. La propia <span class="termo" title="Skill que convierte al modelo en un entrevistador adversarial para alinear antes de programar (Trilha 3.5).">grill-me</span> que verás más adelante es elogiada por ser "unreasonably effective" en apenas <em>4-5 frases</em>: el poder no se mide por el tamaño.</p>
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m3-2-t5-p2">Segunda cara: <strong>evita el exceso de instrucciones</strong> dentro del cuerpo de la skill. Aquí va la advertencia central de Pocock sobre el contexto — <em>"todo el mundo llena su ventana de contexto con demasiadas cosas"</em>. Una skill concisa hace que <strong>algo muy</strong>; si se está convirtiendo en un monstruo de diez responsabilidades, divídelo en skills más pequeñas y encadenables (como <code>grill-me → two-PRD → to-issues</code>, que ves en el 3.6). El <strong>error común</strong> es tratar la skill como un "depósito de todo lo que sé sobre el tema". Una skill no es una wiki; es un procedimiento preciso.</p>
 <div class="rounded-2xl border border-purple-500/30 bg-dark-900/40 p-3 sm:p-4 mb-6 overflow-hidden">
 <svg aria-label="Dos skills lado a lado: una inflada y pesada, la otra ligera y ágil, para mostrar que la ligera consume menos contexto" class="w-full h-auto" role="img" viewbox="0 0 1000 200">
 <defs>
@@ -451,18 +451,18 @@ So depois que eu aprovar, volte a escrever codigo.</pre>
 <img alt="Ilustración: una skill ligera y precisa contrastada con una pila pesada de instrucciones innecesarias" class="w-full h-auto rounded-xl mb-6" loading="lazy" src="../../../curso/trilha3/assets/img/m3-2-3.png"/>
 <div class="bg-dark-800/60 border-l-4 border-purple-500 rounded-r-lg p-4 mb-6"><p class="text-sm text-neutral-300"><strong class="text-purple-400">En 1 frase:</strong> una buena skill hace una sola cosa con la description más corta posible: el poder no está en el tamaño.</p></div>
 <div class="flex justify-start mt-6">
-<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-purple-500/20 border border-purple-500/30 text-purple-400 hover:bg-purple-500/30 transition-colors" data-inema-read-toggle="" type="button"><span aria-hidden="true" class="inema-read-icon">○</span><span class="inema-read-label">Marcar como leído</span></button>
+<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-purple-500/20 border border-purple-500/30 text-purple-400 hover:bg-purple-500/30 transition-colors" data-ARCKHÉ-read-toggle="" type="button"><span aria-hidden="true" class="ARCKHÉ-read-icon">○</span><span class="ARCKHÉ-read-label">Marcar como leído</span></button>
 </div>
 </section>
 <!-- TÓPICO 6 -->
-<section class="mb-16" data-inema-topic="modulo-3-2#topico-6" id="topico-6">
+<section class="mb-16" data-ARCKHÉ-topic="modulo-3-2#topico-6" id="topico-6">
 <div class="flex items-center justify-between gap-4 mb-6">
 <div class="flex items-center space-x-4"><span class="flex items-center justify-center w-12 h-12 rounded-full bg-purple-500/20 text-purple-400 font-bold text-xl flex-shrink-0">6</span><h2 class="text-2xl font-bold">🔍 Auditar lo que se filtra</h2></div>
-<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm flex-shrink-0" data-inema-doubt-toggle="" title="Marcar una duda en este tema" type="button"><span aria-hidden="true">?</span><span class="hidden sm:inline">Tengo una duda</span></button>
+<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm flex-shrink-0" data-ARCKHÉ-doubt-toggle="" title="Marcar una duda en este tema" type="button"><span aria-hidden="true">?</span><span class="hidden sm:inline">Tengo una duda</span></button>
 </div>
 <div class="bg-primary/10 border border-primary/30 rounded-xl p-5 mb-6"><p class="text-neutral-200"><strong class="text-primary">🧠 Imagínalo así:</strong> limpieza de cajones. Tomas cada objeto y preguntas: «¿lo uso? ¿el modelo necesita verlo? ¿o lo guardo en el cajón de abajo?». Auditar tus skills es la misma limpieza: periódica, decisión por decisión.</p></div>
-<p class="text-neutral-300 mb-4 leading-relaxed" data-inema-block="m3-2-t6-p1">Al cerrar el módulo: convierte todo esto en un hábito. De vez en cuando, haz una <strong>auditoría de contexto</strong> de tus skills. La regla práctica es la del <span class="termo" title="La skill 'engineering zoom out' de Pocock, oculta al modelo precisamente para no consumir contexto.">engineering zoom out</span>: si es una <em>procedure</em> (siempre la invocas manualmente), ocúltala con <code>disable-model-invocation: true</code> y recupere el contexto; si es una <em>ability</em> de valor real (el modelo tiene que encontrarla por sí solo), déjala visible, pero entonces esfuérzate en escribir una description breve. El <strong>error común</strong> es no revisar nunca: instalas, te olvidas y, seis meses después, tienes 60 descriptions filtrándose sin recordar ni la mitad.</p>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m3-2-t6-p2">Usa la lista de verificación de abajo para depurar tus skills. Aplica, en orden, todo lo que vimos: identificar lo que se filtra, decidir por cada skill y medir el resultado. Cópiala dentro de tu proyecto.</p>
+<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHÉ-block="m3-2-t6-p1">Al cerrar el módulo: convierte todo esto en un hábito. De vez en cuando, haz una <strong>auditoría de contexto</strong> de tus skills. La regla práctica es la del <span class="termo" title="La skill 'engineering zoom out' de Pocock, oculta al modelo precisamente para no consumir contexto.">engineering zoom out</span>: si es una <em>procedure</em> (siempre la invocas manualmente), ocúltala con <code>disable-model-invocation: true</code> y recupere el contexto; si es una <em>ability</em> de valor real (el modelo tiene que encontrarla por sí solo), déjala visible, pero entonces esfuérzate en escribir una description breve. El <strong>error común</strong> es no revisar nunca: instalas, te olvidas y, seis meses después, tienes 60 descriptions filtrándose sin recordar ni la mitad.</p>
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m3-2-t6-p2">Usa la lista de verificación de abajo para depurar tus skills. Aplica, en orden, todo lo que vimos: identificar lo que se filtra, decidir por cada skill y medir el resultado. Cópiala dentro de tu proyecto.</p>
 <div class="copybox bg-dark-900 border border-purple-500/30 rounded-xl overflow-hidden mb-6">
 <div class="flex items-center justify-between px-4 py-2 bg-dark-800 border-b border-dark-600">
 <span class="text-xs text-purple-400 font-mono">auditoria-de-contexto.txt</span>
@@ -492,7 +492,7 @@ Meta: menos descriptions vazadas = mais janela pro raciocinio (e mais barato).</
 </div>
 <div class="bg-dark-800/60 border-l-4 border-purple-500 rounded-r-lg p-4 mb-6"><p class="text-sm text-neutral-300"><strong class="text-purple-400">En 1 frase:</strong> audita tus skills como quien hace limpieza: desinstala lo que ya no sirve, oculta las procedures y acorta el resto.</p></div>
 <div class="flex justify-start mt-6">
-<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-purple-500/20 border border-purple-500/30 text-purple-400 hover:bg-purple-500/30 transition-colors" data-inema-read-toggle="" type="button"><span aria-hidden="true" class="inema-read-icon">○</span><span class="inema-read-label">Marcar como leído</span></button>
+<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-purple-500/20 border border-purple-500/30 text-purple-400 hover:bg-purple-500/30 transition-colors" data-ARCKHÉ-read-toggle="" type="button"><span aria-hidden="true" class="ARCKHÉ-read-icon">○</span><span class="ARCKHÉ-read-label">Marcar como leído</span></button>
 </div>
 </section>
 <!-- RESUMO -->
@@ -513,10 +513,10 @@ Meta: menos descriptions vazadas = mais janela pro raciocinio (e mais barato).</
 </main>
 </div>
 </div>
-<footer class="border-t border-dark-600 py-8 mt-16"><div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 text-center text-neutral-500 text-sm"><p>HARNESS — Ingeniería agéntica · el método Matt Pocock · <a class="text-sky-400 hover:text-sky-300" href="https://inema.club" target="_blank">INEMA.CLUB</a></p></div></footer>
+<footer class="border-t border-dark-600 py-8 mt-16"><div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 text-center text-neutral-500 text-sm"><p>HARNESS — Ingeniería agéntica · el método Matt Pocock · <a class="text-sky-400 hover:text-sky-300" href="https://ARCKHÉ AI" target="_blank">ARCKHÉ AI</a></p></div></footer>
 <script>
     function toggleTopic(button){ const ti=button.closest('.topic-item'); if(!ti)return; const e=ti.querySelector('.topic-explanation'); if(e){e.classList.toggle('active'); button.setAttribute('aria-expanded', e.classList.contains('active'));} }
-    (function(){ const tt=document.getElementById('theme-toggle'),di=document.getElementById('theme-toggle-dark-icon'),li=document.getElementById('theme-toggle-light-icon'),h=document.documentElement; function s(){ if(h.classList.contains('dark')){li.classList.remove('hidden');di.classList.add('hidden');}else{di.classList.remove('hidden');li.classList.add('hidden');} } s(); tt&&tt.addEventListener('click',function(){h.classList.toggle('dark');var d=h.classList.contains('dark');h.style.colorScheme=d?'dark':'light';try{var p=JSON.parse(localStorage.getItem('inema.prefs')||'{}');p.theme=d?'inema-dark':'claro';localStorage.setItem('inema.prefs',JSON.stringify(p));localStorage.setItem('theme',d?'dark':'light');}catch(e){}s();}); })();
+    (function(){ const tt=document.getElementById('theme-toggle'),di=document.getElementById('theme-toggle-dark-icon'),li=document.getElementById('theme-toggle-light-icon'),h=document.documentElement; function s(){ if(h.classList.contains('dark')){li.classList.remove('hidden');di.classList.add('hidden');}else{di.classList.remove('hidden');li.classList.add('hidden');} } s(); tt&&tt.addEventListener('click',function(){h.classList.toggle('dark');var d=h.classList.contains('dark');h.style.colorScheme=d?'dark':'light';try{var p=JSON.parse(localStorage.getItem('ARCKHÉ.prefs')||'{}');p.theme=d?'ARCKHÉ-dark':'claro';localStorage.setItem('ARCKHÉ.prefs',JSON.stringify(p));localStorage.setItem('theme',d?'dark':'light');}catch(e){}s();}); })();
     function openModal(id){var m=document.getElementById(id);if(m){m.classList.remove('hidden');document.body.style.overflow='hidden';}}
     function closeModal(){document.querySelectorAll('.modal').forEach(function(m){m.classList.add('hidden');});document.body.style.overflow='auto';}
     document.addEventListener('keydown',function(e){if(e.key==='Escape')closeModal();});
@@ -525,10 +525,10 @@ Meta: menos descriptions vazadas = mais janela pro raciocinio (e mais barato).</
 <script src="../../../assets/learn.js"></script>
 <script>
     document.addEventListener('DOMContentLoaded', function () {
-      if (window.INEMA && typeof INEMA.init === 'function') INEMA.init();
-      if (window.INEMA && INEMA.registerCheck) {
-        INEMA.registerCheck('modulo-3-2#q1', { answer: 1, explain: { 0: 'Custa sim: cada description vaza no contexto a cada turno.', 1: 'Isso! 100 descriptions vazadas enchem a janela — mais caro e o modelo raciocina pior.', 2: 'O custo não é disco; é a janela de contexto do modelo.' } });
-        INEMA.registerCheck('modulo-3-2#q2', { answer: 1, explain: { 0: 'Não apaga nada do disco; a skill continua lá.', 1: 'Exato: só o humano invoca e a description para de vazar no contexto.', 2: 'É o contrário — ela tira do modelo a capacidade de invocar sozinho.' } });
+      if (window.ARCKHÉ && typeof ARCKHÉ.init === 'function') ARCKHÉ.init();
+      if (window.ARCKHÉ && ARCKHÉ.registerCheck) {
+        ARCKHÉ.registerCheck('modulo-3-2#q1', { answer: 1, explain: { 0: 'Custa sim: cada description vaza no contexto a cada turno.', 1: 'Isso! 100 descriptions vazadas enchem a janela — mais caro e o modelo raciocina pior.', 2: 'O custo não é disco; é a janela de contexto do modelo.' } });
+        ARCKHÉ.registerCheck('modulo-3-2#q2', { answer: 1, explain: { 0: 'Não apaga nada do disco; a skill continua lá.', 1: 'Exato: só o humano invoca e a description para de vazar no contexto.', 2: 'É o contrário — ela tira do modelo a capacidade de invocar sozinho.' } });
       }
     });
   </script>

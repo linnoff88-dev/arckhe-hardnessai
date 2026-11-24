@@ -4,28 +4,28 @@
 <head>
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
-<meta content="harness" name="inema-course"/>
+<meta content="harness" name="ARCKHÉ-course"/>
 <title>1.1 Motor × Chasis | HARNESS</title>
 <script>
   (function () {
     try {
       var html = document.documentElement;
-      var DEF = { theme: 'inema-dark', font: 'inter', fontScale: 100, lineWidth: 68, leading: 1.7, accent: 'emerald' };
+      var DEF = { theme: 'ARCKHÉ-dark', font: 'inter', fontScale: 100, lineWidth: 68, leading: 1.7, accent: 'emerald' };
       function clone(o){var r={};for(var x in o)r[x]=o[x];return r;}
       var p = clone(DEF);
       try {
-        var raw = localStorage.getItem('inema.prefs');
+        var raw = localStorage.getItem('ARCKHÉ.prefs');
         if (raw) { var parsed = JSON.parse(raw); if (parsed && typeof parsed==='object'){ for (var k in DEF) if (parsed[k]!=null) p[k]=parsed[k]; } }
-        else { var legacy = localStorage.getItem('theme'); if (legacy==='light') p.theme='claro'; else if (legacy==='dark') p.theme='inema-dark'; }
+        else { var legacy = localStorage.getItem('theme'); if (legacy==='light') p.theme='claro'; else if (legacy==='dark') p.theme='ARCKHÉ-dark'; }
       } catch (e) { p = clone(DEF); }
-      var THEMES = { 'inema-dark':{dark:true,attr:null,cs:'dark'},'claro':{dark:false,attr:null,cs:'light'},'sepia':{dark:false,attr:'sepia',cs:'light'},'foco':{dark:null,attr:'foco',cs:null},'contraste':{dark:true,attr:'contraste',cs:'dark'} };
-      var t = THEMES[p.theme] || THEMES['inema-dark'];
+      var THEMES = { 'ARCKHÉ-dark':{dark:true,attr:null,cs:'dark'},'claro':{dark:false,attr:null,cs:'light'},'sepia':{dark:false,attr:'sepia',cs:'light'},'foco':{dark:null,attr:'foco',cs:null},'contraste':{dark:true,attr:'contraste',cs:'dark'} };
+      var t = THEMES[p.theme] || THEMES['ARCKHÉ-dark'];
       if (t.dark===true) html.classList.add('dark'); else if (t.dark===false) html.classList.remove('dark');
       if (t.attr) html.setAttribute('data-theme', t.attr); else html.removeAttribute('data-theme');
       html.style.colorScheme = (t.cs ? t.cs : (html.classList.contains('dark')?'dark':'light'));
       html.setAttribute('data-font', p.font||'inter'); html.setAttribute('data-accent', p.accent||'emerald');
       var s = html.style, scale=(+p.fontScale||100);
-      s.setProperty('--inema-font-scale',(scale/100).toString()); s.setProperty('font-size',scale+'%');
+      s.setProperty('--ARCKHÉ-font-scale',(scale/100).toString()); s.setProperty('font-size',scale+'%');
       s.setProperty('--measure',(+p.lineWidth||68)+'ch'); s.setProperty('--lh-body',(+p.leading||1.7).toString());
     } catch (err) { try { document.documentElement.classList.add('dark'); document.documentElement.style.colorScheme='dark'; } catch(e){} }
   })();
@@ -36,7 +36,7 @@
   </script>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
 <link href="../../../assets/learn.css" rel="stylesheet"/>
-<script data-inema-manifest="" type="application/json">
+<script data-ARCKHÉ-manifest="" type="application/json">
 {
   "course": "harness",
   "tracks": [
@@ -128,8 +128,8 @@
     .dark .divide-dark-600 > :not([hidden]) ~ :not([hidden]) { border-color: #374151; }
     html:not(.dark) svg[role="img"] { filter: saturate(0.82) brightness(0.96); }
   </style>
-<link href="https://inematds.github.io/hardnessai/curso/trilha1/modulo-1-1.html" hreflang="pt-BR" rel="alternate"/><link href="https://inematds.github.io/hardnessai/en/curso/trilha1/modulo-1-1.html" hreflang="en" rel="alternate"/><link href="https://inematds.github.io/hardnessai/es/curso/trilha1/modulo-1-1.html" hreflang="es" rel="alternate"/></head>
-<body class="bg-dark-900 text-neutral-100 min-h-screen"><div class="inema-lang" style="position:fixed;right:14px;bottom:14px;z-index:9999;display:flex;gap:2px;padding:4px;border-radius:10px;background:rgba(12,12,16,.82);border:1px solid rgba(226,162,59,.45);font:600 12px/1 Sora,Inter,system-ui,sans-serif;backdrop-filter:blur(8px)" translate="no"><a href="../../../curso/trilha1/modulo-1-1.html" hreflang="pt-BR" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">PT</a><a href="../../../en/curso/trilha1/modulo-1-1.html" hreflang="en" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">EN</a><a href="modulo-1-1.html" hreflang="es" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#1a1206;background:#E2A23B">ES</a></div>
+<link href="https://linnoff88-dev.github.io/ hreflang="pt-BR" rel="alternate"/><link href="https://linnoff88-dev.github.io/ hreflang="en" rel="alternate"/><link href="https://linnoff88-dev.github.io/ hreflang="es" rel="alternate"/></head>
+<body class="bg-dark-900 text-neutral-100 min-h-screen"><div class="ARCKHÉ-lang" style="position:fixed;right:14px;bottom:14px;z-index:9999;display:flex;gap:2px;padding:4px;border-radius:10px;background:rgba(12,12,16,.82);border:1px solid rgba(226,162,59,.45);font:600 12px/1 Sora,Inter,system-ui,sans-serif;backdrop-filter:blur(8px)" translate="no"><a href="../../../curso/trilha1/modulo-1-1.html" hreflang="pt-BR" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">PT</a><a href="../../../en/curso/trilha1/modulo-1-1.html" hreflang="en" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">EN</a><a href="modulo-1-1.html" hreflang="es" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#1a1206;background:#E2A23B">ES</a></div>
 <a class="sr-only focus:not-sr-only focus:absolute focus:z-50 focus:top-2 focus:left-2 focus:px-4 focus:py-2 focus:bg-dark-800 focus:text-emerald-400 focus:rounded-lg" href="#conteudo">Saltar al contenido</a>
 <nav class="sticky top-0 z-50 bg-dark-900/95 backdrop-blur-sm border-b border-dark-600">
 <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -137,7 +137,7 @@
 <div class="flex items-center space-x-4">
 <a class="flex items-center space-x-2 text-yellow-400 hover:text-yellow-300" href="../../index.html"><span class="text-2xl">🏎️</span><span class="font-bold text-lg hidden sm:inline">HARNESS</span></a>
 <span class="text-neutral-600">|</span>
-<a class="text-sky-400 hover:text-sky-300 text-sm font-medium" href="https://inema.club" target="_blank">INEMA.CLUB</a>
+<a class="text-sky-400 hover:text-sky-300 text-sm font-medium" href="https://ARCKHÉ AI" target="_blank">ARCKHÉ AI</a>
 </div>
 <div class="flex items-center space-x-1 sm:space-x-2">
 <a class="px-3 py-1.5 rounded-lg text-sm font-semibold text-emerald-400 bg-emerald-500/10" href="index.html"><span class="sm:hidden">T1</span><span class="hidden sm:inline">Harness</span></a>
@@ -145,7 +145,7 @@
 <a class="px-3 py-1.5 rounded-lg text-sm font-semibold text-neutral-400 hover:text-purple-400 hover:bg-purple-500/10 transition-colors" href="../trilha3/index.html"><span class="sm:hidden">T3</span><span class="hidden sm:inline">Skills</span></a>
 <a class="px-3 py-1.5 rounded-lg text-sm font-semibold text-neutral-400 hover:text-amber-400 hover:bg-amber-500/10 transition-colors" href="../trilha4/index.html"><span class="sm:hidden">T4</span><span class="hidden sm:inline">Avanzado</span></a>
 <a class="px-3 py-1.5 rounded-lg text-sm font-semibold text-neutral-400 hover:text-teal-400 hover:bg-teal-500/10 transition-colors" href="../trilha5/index.html"><span class="sm:hidden">T5</span><span class="hidden sm:inline">Soluciones</span></a>
-<button class="hidden sm:inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg text-sm text-neutral-300 hover:text-neutral-100 hover:bg-dark-700 transition-colors ml-1" data-inema-journey-open="" type="button"><span aria-hidden="true">◷</span><span>Mi recorrido</span><span aria-hidden="true" class="inema-journey-badge hidden"></span></button>
+<button class="hidden sm:inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg text-sm text-neutral-300 hover:text-neutral-100 hover:bg-dark-700 transition-colors ml-1" data-ARCKHÉ-journey-open="" type="button"><span aria-hidden="true">◷</span><span>Mi recorrido</span><span aria-hidden="true" class="ARCKHÉ-journey-badge hidden"></span></button>
 <button aria-label="Cambiar tema" class="p-2 rounded-lg bg-dark-700 hover:bg-dark-600 transition-colors ml-1" id="theme-toggle">
 <svg class="hidden w-5 h-5 text-neutral-300" fill="currentColor" id="theme-toggle-dark-icon" viewbox="0 0 20 20"><path d="M17.293 13.293A8 8 0 016.707 2.707a8.001 8.001 0 1010.586 10.586z"></path></svg>
 <svg class="hidden w-5 h-5 text-neutral-300" fill="currentColor" id="theme-toggle-light-icon" viewbox="0 0 20 20"><path clip-rule="evenodd" d="M10 2a1 1 0 011 1v1a1 1 0 11-2 0V3a1 1 0 011-1zm4 8a4 4 0 11-8 0 4 4 0 018 0zm-.464 4.95l.707.707a1 1 0 001.414-1.414l-.707-.707a1 1 0 00-1.414 1.414zm2.12-10.607a1 1 0 010 1.414l-.706.707a1 1 0 11-1.414-1.414l.707-.707a1 1 0 011.414 0zM17 11a1 1 0 100-2h-1a1 1 0 100 2h1zm-7 4a1 1 0 011 1v1a1 1 0 11-2 0v-1a1 1 0 011-1zM5.05 6.464A1 1 0 106.465 5.05l-.708-.707a1 1 0 00-1.414 1.414l.707.707zm1.414 8.486l-.707.707a1 1 0 01-1.414-1.414l.707-.707a1 1 0 011.414 1.414zM4 11a1 1 0 100-2H3a1 1 0 000 2h1z" fill-rule="evenodd"></path></svg>
@@ -173,28 +173,28 @@
 <div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600"><div class="text-xl font-bold text-emerald-400">Teoría</div><div class="text-xs text-neutral-400">Tipo</div></div>
 </div>
 <div class="mt-6 max-w-2xl">
-<div aria-label="Progreso del módulo 1.1" aria-valuemax="100" aria-valuemin="0" class="inema-meter flex items-center gap-3" data-inema-meter="modulo:1-1" role="progressbar">
+<div aria-label="Progreso del módulo 1.1" aria-valuemax="100" aria-valuemin="0" class="ARCKHÉ-meter flex items-center gap-3" data-ARCKHÉ-meter="modulo:1-1" role="progressbar">
 <span class="text-sm text-neutral-400">Progreso:</span>
-<span class="inema-meter-pct text-emerald-400 font-bold text-sm">0%</span>
-<span class="inema-meter-count text-xs text-neutral-500">0 de 6</span>
+<span class="ARCKHÉ-meter-pct text-emerald-400 font-bold text-sm">0%</span>
+<span class="ARCKHÉ-meter-count text-xs text-neutral-500">0 de 6</span>
 </div>
 </div>
 </div>
 </header>
 <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
 <div class="lg:grid lg:grid-cols-[230px_1fr] lg:gap-10">
-<nav aria-label="Índice de la página" class="hidden lg:block sticky top-24 self-start" data-inema-toc="">
-<p class="text-sm text-neutral-400 mb-3">Sección <span class="inema-toc-pos">1</span> de <span class="inema-toc-total">6</span></p>
+<nav aria-label="Índice de la página" class="hidden lg:block sticky top-24 self-start" data-ARCKHÉ-toc="">
+<p class="text-sm text-neutral-400 mb-3">Sección <span class="ARCKHÉ-toc-pos">1</span> de <span class="ARCKHÉ-toc-total">6</span></p>
 <ul class="space-y-1 text-sm">
-<li><a class="inema-toc-link block px-3 py-1.5 rounded-lg text-neutral-400 hover:text-emerald-400 hover:bg-emerald-500/10" href="#topico-1">1. Qué es el harness</a></li>
-<li><a class="inema-toc-link block px-3 py-1.5 rounded-lg text-neutral-400 hover:text-emerald-400 hover:bg-emerald-500/10" href="#topico-2">2. La analogía de la Fórmula 1</a></li>
-<li><a class="inema-toc-link block px-3 py-1.5 rounded-lg text-neutral-400 hover:text-emerald-400 hover:bg-emerald-500/10" href="#topico-3">3. Por qué tú controlas el harness</a></li>
-<li><a class="inema-toc-link block px-3 py-1.5 rounded-lg text-neutral-400 hover:text-emerald-400 hover:bg-emerald-500/10" href="#topico-4">4. El error de enfocarse en el modelo</a></li>
-<li><a class="inema-toc-link block px-3 py-1.5 rounded-lg text-neutral-400 hover:text-emerald-400 hover:bg-emerald-500/10" href="#topico-5">5. El modelo y el harness están 50/50</a></li>
-<li><a class="inema-toc-link block px-3 py-1.5 rounded-lg text-neutral-400 hover:text-emerald-400 hover:bg-emerald-500/10" href="#topico-6">6. Dónde está tu palanca</a></li>
+<li><a class="ARCKHÉ-toc-link block px-3 py-1.5 rounded-lg text-neutral-400 hover:text-emerald-400 hover:bg-emerald-500/10" href="#topico-1">1. Qué es el harness</a></li>
+<li><a class="ARCKHÉ-toc-link block px-3 py-1.5 rounded-lg text-neutral-400 hover:text-emerald-400 hover:bg-emerald-500/10" href="#topico-2">2. La analogía de la Fórmula 1</a></li>
+<li><a class="ARCKHÉ-toc-link block px-3 py-1.5 rounded-lg text-neutral-400 hover:text-emerald-400 hover:bg-emerald-500/10" href="#topico-3">3. Por qué tú controlas el harness</a></li>
+<li><a class="ARCKHÉ-toc-link block px-3 py-1.5 rounded-lg text-neutral-400 hover:text-emerald-400 hover:bg-emerald-500/10" href="#topico-4">4. El error de enfocarse en el modelo</a></li>
+<li><a class="ARCKHÉ-toc-link block px-3 py-1.5 rounded-lg text-neutral-400 hover:text-emerald-400 hover:bg-emerald-500/10" href="#topico-5">5. El modelo y el harness están 50/50</a></li>
+<li><a class="ARCKHÉ-toc-link block px-3 py-1.5 rounded-lg text-neutral-400 hover:text-emerald-400 hover:bg-emerald-500/10" href="#topico-6">6. Dónde está tu palanca</a></li>
 </ul>
 </nav>
-<main class="inema-prose min-w-0" id="conteudo">
+<main class="ARCKHÉ-prose min-w-0" id="conteudo">
 <!-- GLOSSÁRIO VIVO -->
 <div class="bg-dark-800 border border-emerald-500/30 rounded-xl p-6 mb-12">
 <h2 class="text-lg font-bold text-emerald-400 mb-2 flex items-center"><span class="mr-2">📖</span> Glosario vivo (lee antes — vuelve siempre que lo necesites)</h2>
@@ -209,16 +209,16 @@
 </div>
 </div>
 <!-- TÓPICO 1 -->
-<section class="mb-16" data-inema-topic="modulo-1-1#topico-1" id="topico-1">
+<section class="mb-16" data-ARCKHÉ-topic="modulo-1-1#topico-1" id="topico-1">
 <div class="flex items-center justify-between gap-4 mb-6">
 <div class="flex items-center space-x-4"><span class="flex items-center justify-center w-12 h-12 rounded-full bg-emerald-500/20 text-emerald-400 font-bold text-xl flex-shrink-0">1</span><h2 class="text-2xl font-bold">⚙️ Qué es el harness</h2></div>
-<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm flex-shrink-0" data-inema-doubt-toggle="" title="Marcar una duda en este tema" type="button"><span aria-hidden="true">?</span><span class="hidden sm:inline">Tengo una duda</span></button>
+<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm flex-shrink-0" data-ARCKHÉ-doubt-toggle="" title="Marcar una duda en este tema" type="button"><span aria-hidden="true">?</span><span class="hidden sm:inline">Tengo una duda</span></button>
 </div>
 <div class="bg-primary/10 border border-primary/30 rounded-xl p-5 mb-6">
 <p class="text-neutral-200"><strong class="text-primary">🧠 Imagínalo así:</strong> tú contrataste a un conductor de carreras genial. Conduce mejor que cualquiera. Pero ¿gana la carrera por sí solo? No: depende del <em>auto</em>, del <em>mapa</em>, de las <em>herramientas en el box</em>. Con la IA pasa lo mismo: la IA es quien conduce; el resto del auto es lo que tú construyes.</p>
 </div>
-<p class="text-neutral-300 mb-4 leading-relaxed" data-inema-block="m1-1-t1-p1">Cuando se habla de "usar IA para programar", casi todo el mundo piensa solo en el <span class="termo" title="La inteligencia en sí: un modelo de lenguaje como Claude/GPT/Gemini.">modelo</span> — la IA propiamente dicha, un <span class="termo" title="Large Language Model — modelo de lenguaje grande.">modelo de lenguaje (LLM)</span> como Claude o GPT. Pero el modelo es solo una pieza. Todo lo que le agregas <em>alrededor</em> de él tiene un nombre: <strong class="text-emerald-400">harness</strong> (se pronuncia «ârnes»; en inglés es el arnés/chasis que sostiene todo).</p>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m1-1-t1-p2">El harness consta de cuatro cosas que <strong>tú</strong> controla: (1) los <span class="termo" title="El texto/instrucción que le envías al modelo.">prompts</span> que escribes; (2) las <span class="termo" title="Procedimientos reutilizables que le das al agente.">skills</span> que le das al agente; (3) el <strong>entorno</strong> (las herramientas y los permisos que tiene); y (4) el <span class="termo" title="Los archivos de tu proyecto: el código.">codebase</span> donde trabaja. En palabras del propio Matt Pocock: <em>"el modelo es útil, pero el harness requiere la misma cantidad de trabajo, y tienes mucho más control sobre el harness que sobre el modelo."</em></p>
+<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHÉ-block="m1-1-t1-p1">Cuando se habla de "usar IA para programar", casi todo el mundo piensa solo en el <span class="termo" title="La inteligencia en sí: un modelo de lenguaje como Claude/GPT/Gemini.">modelo</span> — la IA propiamente dicha, un <span class="termo" title="Large Language Model — modelo de lenguaje grande.">modelo de lenguaje (LLM)</span> como Claude o GPT. Pero el modelo es solo una pieza. Todo lo que le agregas <em>alrededor</em> de él tiene un nombre: <strong class="text-emerald-400">harness</strong> (se pronuncia «ârnes»; en inglés es el arnés/chasis que sostiene todo).</p>
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m1-1-t1-p2">El harness consta de cuatro cosas que <strong>tú</strong> controla: (1) los <span class="termo" title="El texto/instrucción que le envías al modelo.">prompts</span> que escribes; (2) las <span class="termo" title="Procedimientos reutilizables que le das al agente.">skills</span> que le das al agente; (3) el <strong>entorno</strong> (las herramientas y los permisos que tiene); y (4) el <span class="termo" title="Los archivos de tu proyecto: el código.">codebase</span> donde trabaja. En palabras del propio Matt Pocock: <em>"el modelo es útil, pero el harness requiere la misma cantidad de trabajo, y tienes mucho más control sobre el harness que sobre el modelo."</em></p>
 <div class="rounded-2xl border border-emerald-500/30 bg-dark-900/40 p-3 sm:p-4 mb-6 overflow-hidden">
 <svg aria-label="El harness es una caja grande que contiene el modelo (una caja pequeña con brillo) y canaliza prompts, skills, entorno y codebase" class="w-full h-auto" role="img" viewbox="0 0 1000 250">
 <defs>
@@ -255,20 +255,20 @@
 <p class="text-sm text-neutral-300 mt-3">En inglés, <em>harness</em> es el arnés que sujeta y dirige la fuerza de un caballo, o el chasis o estructura que sostiene un sistema. En la comunidad de IA, se convirtió en el nombre de todo lo que «enjaeza» el modelo: el entorno, las herramientas y las instrucciones que transforman un modelo suelto en una herramienta útil y controlable.</p>
 </details>
 <div class="flex justify-start mt-6">
-<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-emerald-500/20 border border-emerald-500/30 text-emerald-400 hover:bg-emerald-500/30 transition-colors" data-inema-read-toggle="" type="button"><span aria-hidden="true" class="inema-read-icon">○</span><span class="inema-read-label">Marcar como leído</span></button>
+<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-emerald-500/20 border border-emerald-500/30 text-emerald-400 hover:bg-emerald-500/30 transition-colors" data-ARCKHÉ-read-toggle="" type="button"><span aria-hidden="true" class="ARCKHÉ-read-icon">○</span><span class="ARCKHÉ-read-label">Marcar como leído</span></button>
 </div>
 </section>
 <!-- TÓPICO 2 -->
-<section class="mb-16" data-inema-topic="modulo-1-1#topico-2" id="topico-2">
+<section class="mb-16" data-ARCKHÉ-topic="modulo-1-1#topico-2" id="topico-2">
 <div class="flex items-center justify-between gap-4 mb-6">
 <div class="flex items-center space-x-4"><span class="flex items-center justify-center w-12 h-12 rounded-full bg-emerald-500/20 text-emerald-400 font-bold text-xl flex-shrink-0">2</span><h2 class="text-2xl font-bold">🏎️ La analogía de la Fórmula 1</h2></div>
-<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm flex-shrink-0" data-inema-doubt-toggle="" title="Marcar una duda en este tema" type="button"><span aria-hidden="true">?</span><span class="hidden sm:inline">Tengo una duda</span></button>
+<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm flex-shrink-0" data-ARCKHÉ-doubt-toggle="" title="Marcar una duda en este tema" type="button"><span aria-hidden="true">?</span><span class="hidden sm:inline">Tengo una duda</span></button>
 </div>
 <div class="bg-primary/10 border border-primary/30 rounded-xl p-5 mb-6">
 <p class="text-neutral-200"><strong class="text-primary">🧠 Imagínalo así:</strong> dos autos de Fórmula 1 con el <em>igual</em> motor. Uno gana, el otro queda último. ¿La diferencia? Chasis, aerodinámica, neumáticos, estrategia de boxes. El motor importa — pero es solo una parte de lo que hace ganar.</p>
 </div>
-<p class="text-neutral-300 mb-4 leading-relaxed" data-inema-block="m1-1-t2-p1">Esta es la imagen central del método Pocock. Todo el mundo es <strong>obsesionado con el motor</strong> (el modelo): «salió un modelo nuevo, ¿es mejor?». Pero los pilotos e ingenieros de F1 saben que el auto es un <em>sistema</em>. El motor por sí solo no corta el aire, no toma las curvas ni cambia la llanta en el momento adecuado.</p>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m1-1-t2-p2">Dicho en nuestro lenguaje: cambiar de modelo es cambiar el motor. Puede dar un impulso, pero si el <strong class="text-emerald-400">chasis</strong> (tu harness) es malo, no ganas la carrera. Y hay un detalle que lo cambia todo: prácticamente <strong>no controla</strong> el motor (quien entrena el modelo es OpenAI, Anthropic…), pero controla el chasis <strong>casi 100%</strong>. Por eso el esfuerzo inteligente se destina al chasis.</p>
+<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHÉ-block="m1-1-t2-p1">Esta es la imagen central del método Pocock. Todo el mundo es <strong>obsesionado con el motor</strong> (el modelo): «salió un modelo nuevo, ¿es mejor?». Pero los pilotos e ingenieros de F1 saben que el auto es un <em>sistema</em>. El motor por sí solo no corta el aire, no toma las curvas ni cambia la llanta en el momento adecuado.</p>
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m1-1-t2-p2">Dicho en nuestro lenguaje: cambiar de modelo es cambiar el motor. Puede dar un impulso, pero si el <strong class="text-emerald-400">chasis</strong> (tu harness) es malo, no ganas la carrera. Y hay un detalle que lo cambia todo: prácticamente <strong>no controla</strong> el motor (quien entrena el modelo es OpenAI, Anthropic…), pero controla el chasis <strong>casi 100%</strong>. Por eso el esfuerzo inteligente se destina al chasis.</p>
 <div class="rounded-2xl border border-emerald-500/30 bg-dark-900/40 p-3 sm:p-4 mb-6 overflow-hidden">
 <svg aria-label="Un auto de Fórmula 1: el motor es una pieza pequeña y brillante; todo el chasis representa el harness, mucho más grande" class="w-full h-auto" role="img" viewbox="0 0 1000 240">
 <defs>
@@ -288,29 +288,29 @@
 <text fill="#9ca3af" font-family="Inter,sans-serif" font-size="12.5" text-anchor="middle" x="500" y="222">El mismo motor, distintos chasis = distintas carreras.</text>
 </svg>
 </div>
-<div class="inema-check mb-6 bg-dark-800 border border-dark-600 rounded-xl p-6" data-inema-check="modulo-1-1#q1">
+<div class="ARCKHÉ-check mb-6 bg-dark-800 border border-dark-600 rounded-xl p-6" data-ARCKHÉ-check="modulo-1-1#q1">
 <p class="font-medium mb-4">Recuperación rápida: en la analogía, ¿qué es el «chasis»?</p>
-<div class="inema-check-options space-y-2">
-<button class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm" data-inema-check-option="0" type="button">El modelo de IA (Claude, GPT…).</button>
-<button class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm" data-inema-check-option="1" type="button">El harness: prompts, skills, entorno y codebase alrededor de la IA.</button>
-<button class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm" data-inema-check-option="2" type="button">La empresa que entrena el modelo.</button>
+<div class="ARCKHÉ-check-options space-y-2">
+<button class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm" data-ARCKHÉ-check-option="0" type="button">El modelo de IA (Claude, GPT…).</button>
+<button class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm" data-ARCKHÉ-check-option="1" type="button">El harness: prompts, skills, entorno y codebase alrededor de la IA.</button>
+<button class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm" data-ARCKHÉ-check-option="2" type="button">La empresa que entrena el modelo.</button>
 </div>
-<div aria-live="polite" class="mt-4 text-sm" data-inema-check-feedback="" role="status"></div>
+<div aria-live="polite" class="mt-4 text-sm" data-ARCKHÉ-check-feedback="" role="status"></div>
 </div>
 <div class="bg-dark-800/60 border-l-4 border-emerald-500 rounded-r-lg p-4 mb-6"><p class="text-sm text-neutral-300"><strong class="text-emerald-400">En 1 frase:</strong> el motor (modelo) es una pieza; el auto completo (harness) es lo que gana la carrera.</p></div>
 <div class="flex justify-start mt-6">
-<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-emerald-500/20 border border-emerald-500/30 text-emerald-400 hover:bg-emerald-500/30 transition-colors" data-inema-read-toggle="" type="button"><span aria-hidden="true" class="inema-read-icon">○</span><span class="inema-read-label">Marcar como leído</span></button>
+<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-emerald-500/20 border border-emerald-500/30 text-emerald-400 hover:bg-emerald-500/30 transition-colors" data-ARCKHÉ-read-toggle="" type="button"><span aria-hidden="true" class="ARCKHÉ-read-icon">○</span><span class="ARCKHÉ-read-label">Marcar como leído</span></button>
 </div>
 </section>
 <!-- TÓPICO 3 -->
-<section class="mb-16" data-inema-topic="modulo-1-1#topico-3" id="topico-3">
+<section class="mb-16" data-ARCKHÉ-topic="modulo-1-1#topico-3" id="topico-3">
 <div class="flex items-center justify-between gap-4 mb-6">
 <div class="flex items-center space-x-4"><span class="flex items-center justify-center w-12 h-12 rounded-full bg-emerald-500/20 text-emerald-400 font-bold text-xl flex-shrink-0">3</span><h2 class="text-2xl font-bold">🎛️ Por qué tú controlas el harness</h2></div>
-<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm flex-shrink-0" data-inema-doubt-toggle="" title="Marcar una duda en este tema" type="button"><span aria-hidden="true">?</span><span class="hidden sm:inline">Tengo una duda</span></button>
+<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm flex-shrink-0" data-ARCKHÉ-doubt-toggle="" title="Marcar una duda en este tema" type="button"><span aria-hidden="true">?</span><span class="hidden sm:inline">Tengo una duda</span></button>
 </div>
 <div class="bg-primary/10 border border-primary/30 rounded-xl p-5 mb-6"><p class="text-neutral-200"><strong class="text-primary">🧠 Imagínalo así:</strong> no puedes cambiarle el cerebro a tu empleado, pero puedes darle un mejor manual, mejores herramientas y un escritorio organizado. El resultado se dispara y el «cerebro» sigue siendo el mismo.</p></div>
-<p class="text-neutral-300 mb-4 leading-relaxed" data-inema-block="m1-1-t3-p1">El modelo es una caja negra que no entrenaste. En cambio, el harness está <strong>completamente en tus manos</strong> — y tienes tres palancas que puedes accionar hoy, sin esperar ningún lanzamiento:</p>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m1-1-t3-p2">Pocock resume el motivo en una sola frase: <em>"tienes mucho más control sobre el harness que sobre el modelo."</em> Vale la pena desglosar lo que esto significa en la práctica, porque es fácil estar de acuerdo y aun así no actuar. Del lado del <strong>modelo</strong>, tus opciones son muy pocas: elegir cuál usar y quizá ajustar algún detalle. No decides cómo piensa, no corriges sus sesgos ni aceleras el próximo lanzamiento: te quedas esperando. Del lado del <strong>harness</strong>, el menú es enorme e inmediato: reescribir un prompt para que sea específico, guardar una skill con el estándar de tu proyecto, habilitar o quitar una herramienta, renombrar archivos para que la IA encuentre las cosas. Cada uno de estos cambios cabe en un solo día de trabajo y el efecto se nota en la siguiente respuesta —sin release, sin pedirle nada a nadie. Por eso tiene sentido dedicar aquí casi toda tu atención: es el único lado donde hacer cambios realmente altera el resultado.</p>
+<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHÉ-block="m1-1-t3-p1">El modelo es una caja negra que no entrenaste. En cambio, el harness está <strong>completamente en tus manos</strong> — y tienes tres palancas que puedes accionar hoy, sin esperar ningún lanzamiento:</p>
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m1-1-t3-p2">Pocock resume el motivo en una sola frase: <em>"tienes mucho más control sobre el harness que sobre el modelo."</em> Vale la pena desglosar lo que esto significa en la práctica, porque es fácil estar de acuerdo y aun así no actuar. Del lado del <strong>modelo</strong>, tus opciones son muy pocas: elegir cuál usar y quizá ajustar algún detalle. No decides cómo piensa, no corriges sus sesgos ni aceleras el próximo lanzamiento: te quedas esperando. Del lado del <strong>harness</strong>, el menú es enorme e inmediato: reescribir un prompt para que sea específico, guardar una skill con el estándar de tu proyecto, habilitar o quitar una herramienta, renombrar archivos para que la IA encuentre las cosas. Cada uno de estos cambios cabe en un solo día de trabajo y el efecto se nota en la siguiente respuesta —sin release, sin pedirle nada a nadie. Por eso tiene sentido dedicar aquí casi toda tu atención: es el único lado donde hacer cambios realmente altera el resultado.</p>
 <div class="rounded-2xl border border-emerald-500/30 bg-dark-900/40 p-3 sm:p-4 mb-6 overflow-hidden">
 <svg aria-label="Tres palancas que controlas: prompts y skills, entorno, codebase" class="w-full h-auto" role="img" viewbox="0 0 1000 200">
 <defs><pattern height="32" id="v11c-grid" patternunits="userSpaceOnUse" width="32"><circle cx="1.3" cy="1.3" fill="#10b981" opacity="0.12" r="1.3"></circle></pattern><filter height="180%" id="v11c-glow" width="180%" x="-40%" y="-40%"><fegaussianblur result="b" stddeviation="1.8"></fegaussianblur><femerge><femergenode in="b"></femergenode><femergenode in="SourceGraphic"></femergenode></femerge></filter></defs>
@@ -339,18 +339,18 @@
 </div>
 <div class="bg-dark-800/60 border-l-4 border-emerald-500 rounded-r-lg p-4 mb-6"><p class="text-sm text-neutral-300"><strong class="text-emerald-400">En 1 frase:</strong> tú no cambias el cerebro de la IA, pero sí el manual, las herramientas y la mesa, y eso ya determina el resultado.</p></div>
 <div class="flex justify-start mt-6">
-<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-emerald-500/20 border border-emerald-500/30 text-emerald-400 hover:bg-emerald-500/30 transition-colors" data-inema-read-toggle="" type="button"><span aria-hidden="true" class="inema-read-icon">○</span><span class="inema-read-label">Marcar como leído</span></button>
+<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-emerald-500/20 border border-emerald-500/30 text-emerald-400 hover:bg-emerald-500/30 transition-colors" data-ARCKHÉ-read-toggle="" type="button"><span aria-hidden="true" class="ARCKHÉ-read-icon">○</span><span class="ARCKHÉ-read-label">Marcar como leído</span></button>
 </div>
 </section>
 <!-- TÓPICO 4 -->
-<section class="mb-16" data-inema-topic="modulo-1-1#topico-4" id="topico-4">
+<section class="mb-16" data-ARCKHÉ-topic="modulo-1-1#topico-4" id="topico-4">
 <div class="flex items-center justify-between gap-4 mb-6">
 <div class="flex items-center space-x-4"><span class="flex items-center justify-center w-12 h-12 rounded-full bg-emerald-500/20 text-emerald-400 font-bold text-xl flex-shrink-0">4</span><h2 class="text-2xl font-bold">⚠️ El error de enfocarse en el modelo</h2></div>
-<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm flex-shrink-0" data-inema-doubt-toggle="" title="Marcar una duda en este tema" type="button"><span aria-hidden="true">?</span><span class="hidden sm:inline">Tengo una duda</span></button>
+<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm flex-shrink-0" data-ARCKHÉ-doubt-toggle="" title="Marcar una duda en este tema" type="button"><span aria-hidden="true">?</span><span class="hidden sm:inline">Tengo una duda</span></button>
 </div>
 <div class="bg-primary/10 border border-primary/30 rounded-xl p-5 mb-6"><p class="text-neutral-200"><strong class="text-primary">🧠 Imagínalo así:</strong> alguien que cambia de auto cada semana buscando el «motor perfecto», pero nunca aprende a conducir. Nunca ganará una carrera.</p></div>
-<p class="text-neutral-300 mb-4 leading-relaxed" data-inema-block="m1-1-t4-p1">Pocock llama a esto "mirar lo que no corresponde: el juguete nuevo y brillante". El ejemplo extremo es el <span class="termo" title="Persona que crea apps con IA sin entender los fundamentos de programación.">vibe coder</span> que salta de una herramienta a otra (¿salió un modelo nuevo? Lo cambia; ¿salió una app nueva? La cambia) y <strong>nunca aprende ningún fundamento</strong>. Siempre se mantiene en la superficie.</p>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m1-1-t4-p2">El problema práctico: si atas todo a un modelo específico, cuando cambia (o aparece uno más barato), se rompe toda tu configuración. Y peor aún: no desarrollaste las habilidades que <em>de verdad</em> crecen. Centrarse en el modelo es alquilar; centrarse en el harness es construir patrimonio.</p>
+<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHÉ-block="m1-1-t4-p1">Pocock llama a esto "mirar lo que no corresponde: el juguete nuevo y brillante". El ejemplo extremo es el <span class="termo" title="Persona que crea apps con IA sin entender los fundamentos de programación.">vibe coder</span> que salta de una herramienta a otra (¿salió un modelo nuevo? Lo cambia; ¿salió una app nueva? La cambia) y <strong>nunca aprende ningún fundamento</strong>. Siempre se mantiene en la superficie.</p>
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m1-1-t4-p2">El problema práctico: si atas todo a un modelo específico, cuando cambia (o aparece uno más barato), se rompe toda tu configuración. Y peor aún: no desarrollaste las habilidades que <em>de verdad</em> crecen. Centrarse en el modelo es alquilar; centrarse en el harness es construir patrimonio.</p>
 <img alt="Ilustración: un desarrollador rodeado de muchas herramientas que cambia caóticamente entre ellas" class="w-full h-auto rounded-xl mb-6" loading="lazy" src="../../../curso/trilha1/assets/img/m11-vibecoder.png"/>
 <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-6">
 <div class="bg-emerald-900/20 rounded-xl border border-emerald-500/30 p-6"><h4 class="font-bold text-emerald-400 mb-4">✓ Pensar desde el harness</h4><ul class="space-y-2 text-neutral-300 text-sm"><li>• Aprender fundamentos que perduran.</li><li>• Mejorar la configuración un poco cada día.</li><li>• Usar el mejor modelo, sin depender solo de él.</li></ul></div>
@@ -358,19 +358,19 @@
 </div>
 <div class="bg-dark-800/60 border-l-4 border-emerald-500 rounded-r-lg p-4 mb-6"><p class="text-sm text-neutral-300"><strong class="text-emerald-400">En 1 frase:</strong> perseguir el modelo es alquilar; invertir en el harness es construir patrimonio.</p></div>
 <div class="flex justify-start mt-6">
-<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-emerald-500/20 border border-emerald-500/30 text-emerald-400 hover:bg-emerald-500/30 transition-colors" data-inema-read-toggle="" type="button"><span aria-hidden="true" class="inema-read-icon">○</span><span class="inema-read-label">Marcar como leído</span></button>
+<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-emerald-500/20 border border-emerald-500/30 text-emerald-400 hover:bg-emerald-500/30 transition-colors" data-ARCKHÉ-read-toggle="" type="button"><span aria-hidden="true" class="ARCKHÉ-read-icon">○</span><span class="ARCKHÉ-read-label">Marcar como leído</span></button>
 </div>
 </section>
 <!-- TÓPICO 5 -->
-<section class="mb-16" data-inema-topic="modulo-1-1#topico-5" id="topico-5">
+<section class="mb-16" data-ARCKHÉ-topic="modulo-1-1#topico-5" id="topico-5">
 <div class="flex items-center justify-between gap-4 mb-6">
 <div class="flex items-center space-x-4"><span class="flex items-center justify-center w-12 h-12 rounded-full bg-emerald-500/20 text-emerald-400 font-bold text-xl flex-shrink-0">5</span><h2 class="text-2xl font-bold">⚖️ El modelo y el harness son 50/50</h2></div>
-<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm flex-shrink-0" data-inema-doubt-toggle="" title="Marcar una duda en este tema" type="button"><span aria-hidden="true">?</span><span class="hidden sm:inline">Tengo una duda</span></button>
+<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm flex-shrink-0" data-ARCKHÉ-doubt-toggle="" title="Marcar una duda en este tema" type="button"><span aria-hidden="true">?</span><span class="hidden sm:inline">Tengo una duda</span></button>
 </div>
 <div class="bg-primary/10 border border-primary/30 rounded-xl p-5 mb-6"><p class="text-neutral-200"><strong class="text-primary">🧠 Imagínalo así:</strong> una balanza. De un lado, el motor; del otro, el chasis. La mayoría cree que pesa 90% motor / 10% resto. Pocock lo equilibra: 50/50.</p></div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m1-1-t5-p1">La mayoría trata al modelo como el 90 % del resultado y la optimización del harness como el 10 %. Pocock invierte la proporción: piensa en <strong class="text-emerald-400">50/50</strong>. El modelo importa de verdad, pero el harness tiene el mismo peso y es el lado que tú controlas. Una consecuencia práctica enorme: <em>mitad</em> de tu resultado está en algo que puedes mejorar hoy. Y hay un beneficio extra: con un harness mejor, un modelo más barato ofrece el mismo resultado (verás esto en el módulo 1.5, "Economía de tokens").</p>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m1-1-t5-p2">Fíjate en la asimetría que esconde ese 50/50: es la frase de Pocock que vale oro: <em>"el modelo es útil, pero el harness requiere la misma cantidad de trabajo, y tienes mucho más control sobre el harness que sobre el modelo."</em> Los dos lados tienen el mismo peso, pero <strong class="text-emerald-400">solo uno de ellos te obedece</strong>. El motor es prácticamente fijo: no entrenas a Claude ni a GPT, no eliges sus datos ni cambias cómo razonan por dentro. El chasis, en cambio, lo ajustas línea por línea: reescribes el prompt, guardas una skill, organizas un archivo, habilitas o bloqueas una herramienta. Así que piensa en el esfuerzo en términos de <em>respuesta</em>: impulsar el lado del motor es casi como empujar una pared (solo puedes esperar a la próxima versión); impulsar el lado del harness cambia el equilibrio de inmediato. Por eso, cuando la mitad del peso está bajo tu control directo y la otra mitad está bloqueada, el camino racional es obvio: invertir donde la palanca responde.</p>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m1-1-t5-p3">Un ejemplo concreto para fijar la idea. Imagina que tomas la tarea «refactorizar este módulo de pagos» y la IA entrega algo confuso. La lectura «90% modelo» dice: <em>"el modelo es débil, voy a esperar al próximo lanzamiento"</em> — y te quedas quieto. La lectura 50/50 dice: <em>"la mitad del problema es mía"</em> — y entonces actúas: divides el pedido en pasos más pequeños, agregas una skill con los patrones de pago del proyecto, señalas las pruebas que ya existen y despejas el archivo que se había convertido en un laberinto. El <strong>igual</strong> el modelo, ese mismo día, empieza a entregar resultados correctos. No fue el motor lo que cambió — fue el chasis. Ese es exactamente el punto: no esperaste a nadie; te hiciste cargo de la mitad que te correspondía.</p>
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m1-1-t5-p1">La mayoría trata al modelo como el 90 % del resultado y la optimización del harness como el 10 %. Pocock invierte la proporción: piensa en <strong class="text-emerald-400">50/50</strong>. El modelo importa de verdad, pero el harness tiene el mismo peso y es el lado que tú controlas. Una consecuencia práctica enorme: <em>mitad</em> de tu resultado está en algo que puedes mejorar hoy. Y hay un beneficio extra: con un harness mejor, un modelo más barato ofrece el mismo resultado (verás esto en el módulo 1.5, "Economía de tokens").</p>
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m1-1-t5-p2">Fíjate en la asimetría que esconde ese 50/50: es la frase de Pocock que vale oro: <em>"el modelo es útil, pero el harness requiere la misma cantidad de trabajo, y tienes mucho más control sobre el harness que sobre el modelo."</em> Los dos lados tienen el mismo peso, pero <strong class="text-emerald-400">solo uno de ellos te obedece</strong>. El motor es prácticamente fijo: no entrenas a Claude ni a GPT, no eliges sus datos ni cambias cómo razonan por dentro. El chasis, en cambio, lo ajustas línea por línea: reescribes el prompt, guardas una skill, organizas un archivo, habilitas o bloqueas una herramienta. Así que piensa en el esfuerzo en términos de <em>respuesta</em>: impulsar el lado del motor es casi como empujar una pared (solo puedes esperar a la próxima versión); impulsar el lado del harness cambia el equilibrio de inmediato. Por eso, cuando la mitad del peso está bajo tu control directo y la otra mitad está bloqueada, el camino racional es obvio: invertir donde la palanca responde.</p>
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m1-1-t5-p3">Un ejemplo concreto para fijar la idea. Imagina que tomas la tarea «refactorizar este módulo de pagos» y la IA entrega algo confuso. La lectura «90% modelo» dice: <em>"el modelo es débil, voy a esperar al próximo lanzamiento"</em> — y te quedas quieto. La lectura 50/50 dice: <em>"la mitad del problema es mía"</em> — y entonces actúas: divides el pedido en pasos más pequeños, agregas una skill con los patrones de pago del proyecto, señalas las pruebas que ya existen y despejas el archivo que se había convertido en un laberinto. El <strong>igual</strong> el modelo, ese mismo día, empieza a entregar resultados correctos. No fue el motor lo que cambió — fue el chasis. Ese es exactamente el punto: no esperaste a nadie; te hiciste cargo de la mitad que te correspondía.</p>
 <div class="bg-blue-900/20 border border-blue-500/30 rounded-xl p-5 mb-6">
 <h3 class="font-semibold text-blue-400 mb-2">📊 La cuenta que cambia tu semana</h3>
 <p class="text-neutral-300 text-sm">Si el resultado es <strong>50% modelo + 50% harness</strong> y tú solo controlas el harness, entonces <strong>cada</strong> tu margen de mejora está de un solo lado. El lado del modelo queda en espera; en el lado del harness puedes trabajar. Quien piensa "90/10" desperdicia casi todo el esfuerzo detrás del 10% equivocado — y además queda a merced del calendario de lanzamientos de los labs. Quien piensa "50/50" invierte su energía donde rinde: en la mitad que responde hoy.</p>
@@ -388,16 +388,16 @@
 <img alt="Ilustración: balanza equilibrada con el motor de un lado y el chasis del otro" class="w-full h-auto rounded-xl mb-6" loading="lazy" src="../../../curso/trilha1/assets/img/m11-balance.png"/>
 <div class="bg-dark-800/60 border-l-4 border-emerald-500 rounded-r-lg p-4 mb-6"><p class="text-sm text-neutral-300"><strong class="text-emerald-400">En 1 frase:</strong> la mitad del resultado está en tus manos — no delegues esa mitad.</p></div>
 <div class="flex justify-start mt-6">
-<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-emerald-500/20 border border-emerald-500/30 text-emerald-400 hover:bg-emerald-500/30 transition-colors" data-inema-read-toggle="" type="button"><span aria-hidden="true" class="inema-read-icon">○</span><span class="inema-read-label">Marcar como leído</span></button>
+<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-emerald-500/20 border border-emerald-500/30 text-emerald-400 hover:bg-emerald-500/30 transition-colors" data-ARCKHÉ-read-toggle="" type="button"><span aria-hidden="true" class="ARCKHÉ-read-icon">○</span><span class="ARCKHÉ-read-label">Marcar como leído</span></button>
 </div>
 </section>
 <!-- TÓPICO 6 -->
-<section class="mb-16" data-inema-topic="modulo-1-1#topico-6" id="topico-6">
+<section class="mb-16" data-ARCKHÉ-topic="modulo-1-1#topico-6" id="topico-6">
 <div class="flex items-center justify-between gap-4 mb-6">
 <div class="flex items-center space-x-4"><span class="flex items-center justify-center w-12 h-12 rounded-full bg-emerald-500/20 text-emerald-400 font-bold text-xl flex-shrink-0">6</span><h2 class="text-2xl font-bold">🎯 Dónde está tu palanca</h2></div>
-<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm flex-shrink-0" data-inema-doubt-toggle="" title="Marcar una duda en este tema" type="button"><span aria-hidden="true">?</span><span class="hidden sm:inline">Tengo una duda</span></button>
+<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm flex-shrink-0" data-ARCKHÉ-doubt-toggle="" title="Marcar una duda en este tema" type="button"><span aria-hidden="true">?</span><span class="hidden sm:inline">Tengo una duda</span></button>
 </div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m1-1-t6-p1">Para cerrar: cada vez que vayas a «mejorar la IA», tradúcelo en <strong class="text-emerald-400">mejorar el harness</strong>. Antes de culpar al modelo por un mal resultado, ejecuta el diagnóstico de abajo: es el resumen práctico de todo lo que vimos. Cópialo y pégalo cuando te atasques:</p>
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m1-1-t6-p1">Para cerrar: cada vez que vayas a «mejorar la IA», tradúcelo en <strong class="text-emerald-400">mejorar el harness</strong>. Antes de culpar al modelo por un mal resultado, ejecuta el diagnóstico de abajo: es el resumen práctico de todo lo que vimos. Cópialo y pégalo cuando te atasques:</p>
 <div class="copybox bg-dark-900 border border-emerald-500/30 rounded-xl overflow-hidden mb-6">
 <div class="flex items-center justify-between px-4 py-2 bg-dark-800 border-b border-dark-600">
 <span class="text-xs text-emerald-400 font-mono">diagnóstico-do-harness.txt</span>
@@ -426,7 +426,7 @@ Se 3+ falharam, o problema é o chassi — não o motor.</pre>
 </div>
 <div class="bg-dark-800/60 border-l-4 border-emerald-500 rounded-r-lg p-4 mb-6"><p class="text-sm text-neutral-300"><strong class="text-emerald-400">En 1 frase:</strong> "mejorar la IA" casi siempre significa "ajustar el harness": empieza por ahí.</p></div>
 <div class="flex justify-start mt-6">
-<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-emerald-500/20 border border-emerald-500/30 text-emerald-400 hover:bg-emerald-500/30 transition-colors" data-inema-read-toggle="" type="button"><span aria-hidden="true" class="inema-read-icon">○</span><span class="inema-read-label">Marcar como leído</span></button>
+<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-emerald-500/20 border border-emerald-500/30 text-emerald-400 hover:bg-emerald-500/30 transition-colors" data-ARCKHÉ-read-toggle="" type="button"><span aria-hidden="true" class="ARCKHÉ-read-icon">○</span><span class="ARCKHÉ-read-label">Marcar como leído</span></button>
 </div>
 </section>
 <!-- RESUMO -->
@@ -446,10 +446,10 @@ Se 3+ falharam, o problema é o chassi — não o motor.</pre>
 </main>
 </div>
 </div>
-<footer class="border-t border-dark-600 py-8 mt-16"><div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 text-center text-neutral-500 text-sm"><p>HARNESS — Ingeniería agéntica · el método Matt Pocock · <a class="text-sky-400 hover:text-sky-300" href="https://inema.club" target="_blank">INEMA.CLUB</a></p></div></footer>
+<footer class="border-t border-dark-600 py-8 mt-16"><div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 text-center text-neutral-500 text-sm"><p>HARNESS — Ingeniería agéntica · el método Matt Pocock · <a class="text-sky-400 hover:text-sky-300" href="https://ARCKHÉ AI" target="_blank">ARCKHÉ AI</a></p></div></footer>
 <script>
     function toggleTopic(button){ const ti=button.closest('.topic-item'); if(!ti)return; const e=ti.querySelector('.topic-explanation'); if(e){e.classList.toggle('active'); button.setAttribute('aria-expanded', e.classList.contains('active'));} }
-    (function(){ const tt=document.getElementById('theme-toggle'),di=document.getElementById('theme-toggle-dark-icon'),li=document.getElementById('theme-toggle-light-icon'),h=document.documentElement; function s(){ if(h.classList.contains('dark')){li.classList.remove('hidden');di.classList.add('hidden');}else{di.classList.remove('hidden');li.classList.add('hidden');} } s(); tt&&tt.addEventListener('click',function(){h.classList.toggle('dark');var d=h.classList.contains('dark');h.style.colorScheme=d?'dark':'light';try{var p=JSON.parse(localStorage.getItem('inema.prefs')||'{}');p.theme=d?'inema-dark':'claro';localStorage.setItem('inema.prefs',JSON.stringify(p));localStorage.setItem('theme',d?'dark':'light');}catch(e){}s();}); })();
+    (function(){ const tt=document.getElementById('theme-toggle'),di=document.getElementById('theme-toggle-dark-icon'),li=document.getElementById('theme-toggle-light-icon'),h=document.documentElement; function s(){ if(h.classList.contains('dark')){li.classList.remove('hidden');di.classList.add('hidden');}else{di.classList.remove('hidden');li.classList.add('hidden');} } s(); tt&&tt.addEventListener('click',function(){h.classList.toggle('dark');var d=h.classList.contains('dark');h.style.colorScheme=d?'dark':'light';try{var p=JSON.parse(localStorage.getItem('ARCKHÉ.prefs')||'{}');p.theme=d?'ARCKHÉ-dark':'claro';localStorage.setItem('ARCKHÉ.prefs',JSON.stringify(p));localStorage.setItem('theme',d?'dark':'light');}catch(e){}s();}); })();
     function openModal(id){var m=document.getElementById(id);if(m){m.classList.remove('hidden');document.body.style.overflow='hidden';}}
     function closeModal(){document.querySelectorAll('.modal').forEach(function(m){m.classList.add('hidden');});document.body.style.overflow='auto';}
     document.addEventListener('keydown',function(e){if(e.key==='Escape')closeModal();});
@@ -458,9 +458,9 @@ Se 3+ falharam, o problema é o chassi — não o motor.</pre>
 <script src="../../../assets/learn.js"></script>
 <script>
     document.addEventListener('DOMContentLoaded', function () {
-      if (window.INEMA && typeof INEMA.init === 'function') INEMA.init();
-      if (window.INEMA && INEMA.registerCheck) {
-        INEMA.registerCheck('modulo-1-1#q1', { answer: 1, explain: { 0: 'Esse é o motor (o modelo) — não o chassi.', 1: 'Isso! O chassi é o harness: tudo que você monta em volta da IA.', 2: 'Essa é quem treina o motor; você não controla isso.' } });
+      if (window.ARCKHÉ && typeof ARCKHÉ.init === 'function') ARCKHÉ.init();
+      if (window.ARCKHÉ && ARCKHÉ.registerCheck) {
+        ARCKHÉ.registerCheck('modulo-1-1#q1', { answer: 1, explain: { 0: 'Esse é o motor (o modelo) — não o chassi.', 1: 'Isso! O chassi é o harness: tudo que você monta em volta da IA.', 2: 'Essa é quem treina o motor; você não controla isso.' } });
       }
     });
   </script>

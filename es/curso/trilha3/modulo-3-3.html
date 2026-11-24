@@ -4,28 +4,28 @@
 <head>
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
-<meta content="harness" name="inema-course"/>
+<meta content="harness" name="ARCKHÉ-course"/>
 <title>3.3 La Teach skill por dentro (modo de enseñanza) | HARNESS</title>
 <script>
   (function () {
     try {
       var html = document.documentElement;
-      var DEF = { theme: 'inema-dark', font: 'inter', fontScale: 100, lineWidth: 68, leading: 1.7, accent: 'purple' };
+      var DEF = { theme: 'ARCKHÉ-dark', font: 'inter', fontScale: 100, lineWidth: 68, leading: 1.7, accent: 'purple' };
       function clone(o){var r={};for(var x in o)r[x]=o[x];return r;}
       var p = clone(DEF);
       try {
-        var raw = localStorage.getItem('inema.prefs');
+        var raw = localStorage.getItem('ARCKHÉ.prefs');
         if (raw) { var parsed = JSON.parse(raw); if (parsed && typeof parsed==='object'){ for (var k in DEF) if (parsed[k]!=null) p[k]=parsed[k]; } }
-        else { var legacy = localStorage.getItem('theme'); if (legacy==='light') p.theme='claro'; else if (legacy==='dark') p.theme='inema-dark'; }
+        else { var legacy = localStorage.getItem('theme'); if (legacy==='light') p.theme='claro'; else if (legacy==='dark') p.theme='ARCKHÉ-dark'; }
       } catch (e) { p = clone(DEF); }
-      var THEMES = { 'inema-dark':{dark:true,attr:null,cs:'dark'},'claro':{dark:false,attr:null,cs:'light'},'sepia':{dark:false,attr:'sepia',cs:'light'},'foco':{dark:null,attr:'foco',cs:null},'contraste':{dark:true,attr:'contraste',cs:'dark'} };
-      var t = THEMES[p.theme] || THEMES['inema-dark'];
+      var THEMES = { 'ARCKHÉ-dark':{dark:true,attr:null,cs:'dark'},'claro':{dark:false,attr:null,cs:'light'},'sepia':{dark:false,attr:'sepia',cs:'light'},'foco':{dark:null,attr:'foco',cs:null},'contraste':{dark:true,attr:'contraste',cs:'dark'} };
+      var t = THEMES[p.theme] || THEMES['ARCKHÉ-dark'];
       if (t.dark===true) html.classList.add('dark'); else if (t.dark===false) html.classList.remove('dark');
       if (t.attr) html.setAttribute('data-theme', t.attr); else html.removeAttribute('data-theme');
       html.style.colorScheme = (t.cs ? t.cs : (html.classList.contains('dark')?'dark':'light'));
       html.setAttribute('data-font', p.font||'inter'); html.setAttribute('data-accent', p.accent||'purple');
       var s = html.style, scale=(+p.fontScale||100);
-      s.setProperty('--inema-font-scale',(scale/100).toString()); s.setProperty('font-size',scale+'%');
+      s.setProperty('--ARCKHÉ-font-scale',(scale/100).toString()); s.setProperty('font-size',scale+'%');
       s.setProperty('--measure',(+p.lineWidth||68)+'ch'); s.setProperty('--lh-body',(+p.leading||1.7).toString());
     } catch (err) { try { document.documentElement.classList.add('dark'); document.documentElement.style.colorScheme='dark'; } catch(e){} }
   })();
@@ -36,7 +36,7 @@
   </script>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
 <link href="../../../assets/learn.css" rel="stylesheet"/>
-<script data-inema-manifest="" type="application/json">
+<script data-ARCKHÉ-manifest="" type="application/json">
 {
   "course": "harness",
   "tracks": [
@@ -128,8 +128,8 @@
     .dark .divide-dark-600 > :not([hidden]) ~ :not([hidden]) { border-color: #374151; }
     html:not(.dark) svg[role="img"] { filter: saturate(0.82) brightness(0.96); }
   </style>
-<link href="https://inematds.github.io/hardnessai/curso/trilha3/modulo-3-3.html" hreflang="pt-BR" rel="alternate"/><link href="https://inematds.github.io/hardnessai/en/curso/trilha3/modulo-3-3.html" hreflang="en" rel="alternate"/><link href="https://inematds.github.io/hardnessai/es/curso/trilha3/modulo-3-3.html" hreflang="es" rel="alternate"/></head>
-<body class="bg-dark-900 text-neutral-100 min-h-screen"><div class="inema-lang" style="position:fixed;right:14px;bottom:14px;z-index:9999;display:flex;gap:2px;padding:4px;border-radius:10px;background:rgba(12,12,16,.82);border:1px solid rgba(226,162,59,.45);font:600 12px/1 Sora,Inter,system-ui,sans-serif;backdrop-filter:blur(8px)" translate="no"><a href="../../../curso/trilha3/modulo-3-3.html" hreflang="pt-BR" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">PT</a><a href="../../../en/curso/trilha3/modulo-3-3.html" hreflang="en" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">EN</a><a href="modulo-3-3.html" hreflang="es" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#1a1206;background:#E2A23B">ES</a></div>
+<link href="https://linnoff88-dev.github.io/ hreflang="pt-BR" rel="alternate"/><link href="https://linnoff88-dev.github.io/ hreflang="en" rel="alternate"/><link href="https://linnoff88-dev.github.io/ hreflang="es" rel="alternate"/></head>
+<body class="bg-dark-900 text-neutral-100 min-h-screen"><div class="ARCKHÉ-lang" style="position:fixed;right:14px;bottom:14px;z-index:9999;display:flex;gap:2px;padding:4px;border-radius:10px;background:rgba(12,12,16,.82);border:1px solid rgba(226,162,59,.45);font:600 12px/1 Sora,Inter,system-ui,sans-serif;backdrop-filter:blur(8px)" translate="no"><a href="../../../curso/trilha3/modulo-3-3.html" hreflang="pt-BR" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">PT</a><a href="../../../en/curso/trilha3/modulo-3-3.html" hreflang="en" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">EN</a><a href="modulo-3-3.html" hreflang="es" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#1a1206;background:#E2A23B">ES</a></div>
 <a class="sr-only focus:not-sr-only focus:absolute focus:z-50 focus:top-2 focus:left-2 focus:px-4 focus:py-2 focus:bg-dark-800 focus:text-purple-400 focus:rounded-lg" href="#conteudo">Saltar al contenido</a>
 <nav class="sticky top-0 z-50 bg-dark-900/95 backdrop-blur-sm border-b border-dark-600">
 <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -137,7 +137,7 @@
 <div class="flex items-center space-x-4">
 <a class="flex items-center space-x-2 text-yellow-400 hover:text-yellow-300" href="../../index.html"><span class="text-2xl">🏎️</span><span class="font-bold text-lg hidden sm:inline">HARNESS</span></a>
 <span class="text-neutral-600">|</span>
-<a class="text-sky-400 hover:text-sky-300 text-sm font-medium" href="https://inema.club" target="_blank">INEMA.CLUB</a>
+<a class="text-sky-400 hover:text-sky-300 text-sm font-medium" href="https://ARCKHÉ AI" target="_blank">ARCKHÉ AI</a>
 </div>
 <div class="flex items-center space-x-1 sm:space-x-2">
 <a class="px-3 py-1.5 rounded-lg text-sm font-semibold text-neutral-400 hover:text-emerald-400 hover:bg-emerald-500/10 transition-colors" href="../trilha1/index.html"><span class="sm:hidden">T1</span><span class="hidden sm:inline">Harness</span></a>
@@ -145,7 +145,7 @@
 <a class="px-3 py-1.5 rounded-lg text-sm font-semibold text-purple-400 bg-purple-500/10" href="index.html"><span class="sm:hidden">T3</span><span class="hidden sm:inline">Skills</span></a>
 <a class="px-3 py-1.5 rounded-lg text-sm font-semibold text-neutral-400 hover:text-amber-400 hover:bg-amber-500/10 transition-colors" href="../trilha4/index.html"><span class="sm:hidden">T4</span><span class="hidden sm:inline">Avanzado</span></a>
 <a class="px-3 py-1.5 rounded-lg text-sm font-semibold text-neutral-400 hover:text-teal-400 hover:bg-teal-500/10 transition-colors" href="../trilha5/index.html"><span class="sm:hidden">T5</span><span class="hidden sm:inline">Soluciones</span></a>
-<button class="hidden sm:inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg text-sm text-neutral-300 hover:text-neutral-100 hover:bg-dark-700 transition-colors ml-1" data-inema-journey-open="" type="button"><span aria-hidden="true">◷</span><span>Mi recorrido</span><span aria-hidden="true" class="inema-journey-badge hidden"></span></button>
+<button class="hidden sm:inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg text-sm text-neutral-300 hover:text-neutral-100 hover:bg-dark-700 transition-colors ml-1" data-ARCKHÉ-journey-open="" type="button"><span aria-hidden="true">◷</span><span>Mi recorrido</span><span aria-hidden="true" class="ARCKHÉ-journey-badge hidden"></span></button>
 <button aria-label="Cambiar tema" class="p-2 rounded-lg bg-dark-700 hover:bg-dark-600 transition-colors ml-1" id="theme-toggle">
 <svg class="hidden w-5 h-5 text-neutral-300" fill="currentColor" id="theme-toggle-dark-icon" viewbox="0 0 20 20"><path d="M17.293 13.293A8 8 0 016.707 2.707a8.001 8.001 0 1010.586 10.586z"></path></svg>
 <svg class="hidden w-5 h-5 text-neutral-300" fill="currentColor" id="theme-toggle-light-icon" viewbox="0 0 20 20"><path clip-rule="evenodd" d="M10 2a1 1 0 011 1v1a1 1 0 11-2 0V3a1 1 0 011-1zm4 8a4 4 0 11-8 0 4 4 0 018 0zm-.464 4.95l.707.707a1 1 0 001.414-1.414l-.707-.707a1 1 0 00-1.414 1.414zm2.12-10.607a1 1 0 010 1.414l-.706.707a1 1 0 11-1.414-1.414l.707-.707a1 1 0 011.414 0zM17 11a1 1 0 100-2h-1a1 1 0 100 2h1zm-7 4a1 1 0 011 1v1a1 1 0 11-2 0v-1a1 1 0 011-1zM5.05 6.464A1 1 0 106.465 5.05l-.708-.707a1 1 0 00-1.414 1.414l.707.707zm1.414 8.486l-.707.707a1 1 0 01-1.414-1.414l.707-.707a1 1 0 011.414 1.414zM4 11a1 1 0 100-2H3a1 1 0 000 2h1z" fill-rule="evenodd"></path></svg>
@@ -173,28 +173,28 @@
 <div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600"><div class="text-xl font-bold text-purple-400">Estudio de caso</div><div class="text-xs text-neutral-400">Tipo</div></div>
 </div>
 <div class="mt-6 max-w-2xl">
-<div aria-label="Progreso del módulo 3.3" aria-valuemax="100" aria-valuemin="0" class="inema-meter flex items-center gap-3" data-inema-meter="modulo:3-3" role="progressbar">
+<div aria-label="Progreso del módulo 3.3" aria-valuemax="100" aria-valuemin="0" class="ARCKHÉ-meter flex items-center gap-3" data-ARCKHÉ-meter="modulo:3-3" role="progressbar">
 <span class="text-sm text-neutral-400">Progreso:</span>
-<span class="inema-meter-pct text-purple-400 font-bold text-sm">0%</span>
-<span class="inema-meter-count text-xs text-neutral-500">0 de 6</span>
+<span class="ARCKHÉ-meter-pct text-purple-400 font-bold text-sm">0%</span>
+<span class="ARCKHÉ-meter-count text-xs text-neutral-500">0 de 6</span>
 </div>
 </div>
 </div>
 </header>
 <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
 <div class="lg:grid lg:grid-cols-[230px_1fr] lg:gap-10">
-<nav aria-label="Índice de la página" class="hidden lg:block sticky top-24 self-start" data-inema-toc="">
-<p class="text-sm text-neutral-400 mb-3">Sección <span class="inema-toc-pos">1</span> de <span class="inema-toc-total">6</span></p>
+<nav aria-label="Índice de la página" class="hidden lg:block sticky top-24 self-start" data-ARCKHÉ-toc="">
+<p class="text-sm text-neutral-400 mb-3">Sección <span class="ARCKHÉ-toc-pos">1</span> de <span class="ARCKHÉ-toc-total">6</span></p>
 <ul class="space-y-1 text-sm">
-<li><a class="inema-toc-link block px-3 py-1.5 rounded-lg text-neutral-400 hover:text-purple-400 hover:bg-purple-500/10" href="#topico-1">1. Stateful × stateless</a></li>
-<li><a class="inema-toc-link block px-3 py-1.5 rounded-lg text-neutral-400 hover:text-purple-400 hover:bg-purple-500/10" href="#topico-2">2. El mission.md</a></li>
-<li><a class="inema-toc-link block px-3 py-1.5 rounded-lg text-neutral-400 hover:text-purple-400 hover:bg-purple-500/10" href="#topico-3">3. El learning record</a></li>
-<li><a class="inema-toc-link block px-3 py-1.5 rounded-lg text-neutral-400 hover:text-purple-400 hover:bg-purple-500/10" href="#topico-4">4. Lecciones en HTML</a></li>
-<li><a class="inema-toc-link block px-3 py-1.5 rounded-lg text-neutral-400 hover:text-purple-400 hover:bg-purple-500/10" href="#topico-5">5. Estado local que recuerda</a></li>
-<li><a class="inema-toc-link block px-3 py-1.5 rounded-lg text-neutral-400 hover:text-purple-400 hover:bg-purple-500/10" href="#topico-6">6. Recrear el concepto</a></li>
+<li><a class="ARCKHÉ-toc-link block px-3 py-1.5 rounded-lg text-neutral-400 hover:text-purple-400 hover:bg-purple-500/10" href="#topico-1">1. Stateful × stateless</a></li>
+<li><a class="ARCKHÉ-toc-link block px-3 py-1.5 rounded-lg text-neutral-400 hover:text-purple-400 hover:bg-purple-500/10" href="#topico-2">2. El mission.md</a></li>
+<li><a class="ARCKHÉ-toc-link block px-3 py-1.5 rounded-lg text-neutral-400 hover:text-purple-400 hover:bg-purple-500/10" href="#topico-3">3. El learning record</a></li>
+<li><a class="ARCKHÉ-toc-link block px-3 py-1.5 rounded-lg text-neutral-400 hover:text-purple-400 hover:bg-purple-500/10" href="#topico-4">4. Lecciones en HTML</a></li>
+<li><a class="ARCKHÉ-toc-link block px-3 py-1.5 rounded-lg text-neutral-400 hover:text-purple-400 hover:bg-purple-500/10" href="#topico-5">5. Estado local que recuerda</a></li>
+<li><a class="ARCKHÉ-toc-link block px-3 py-1.5 rounded-lg text-neutral-400 hover:text-purple-400 hover:bg-purple-500/10" href="#topico-6">6. Recrear el concepto</a></li>
 </ul>
 </nav>
-<main class="inema-prose min-w-0" id="conteudo">
+<main class="ARCKHÉ-prose min-w-0" id="conteudo">
 <!-- GLOSSÁRIO VIVO -->
 <div class="bg-dark-800 border border-purple-500/30 rounded-xl p-6 mb-12">
 <h2 class="text-lg font-bold text-purple-400 mb-2 flex items-center"><span class="mr-2">📖</span> Glosario vivo (lee antes — vuelve siempre que lo necesites)</h2>
@@ -209,16 +209,16 @@
 </div>
 </div>
 <!-- TÓPICO 1 -->
-<section class="mb-16" data-inema-topic="modulo-3-3#topico-1" id="topico-1">
+<section class="mb-16" data-ARCKHÉ-topic="modulo-3-3#topico-1" id="topico-1">
 <div class="flex items-center justify-between gap-4 mb-6">
 <div class="flex items-center space-x-4"><span class="flex items-center justify-center w-12 h-12 rounded-full bg-purple-500/20 text-purple-400 font-bold text-xl flex-shrink-0">1</span><h2 class="text-2xl font-bold">🧠 Stateful × stateless</h2></div>
-<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm flex-shrink-0" data-inema-doubt-toggle="" title="Marcar una duda en este tema" type="button"><span aria-hidden="true">?</span><span class="hidden sm:inline">Tengo una duda</span></button>
+<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm flex-shrink-0" data-ARCKHÉ-doubt-toggle="" title="Marcar una duda en este tema" type="button"><span aria-hidden="true">?</span><span class="hidden sm:inline">Tengo una duda</span></button>
 </div>
 <div class="bg-primary/10 border border-primary/30 rounded-xl p-5 mb-6">
 <p class="text-neutral-200"><strong class="text-primary">🧠 Imagínalo así:</strong> dos profesores. El primero te da una clase perfecta y, al día siguiente, no tiene idea de quién eres: empieza desde cero cada vez. El segundo tiene un <em>cuaderno</em> sobre ti: sabe lo que ya aprendiste, dónde te trabaste y qué sigue. El segundo profesor es <strong>stateful</strong>. Es lo que imita la Teach skill.</p>
 </div>
-<p class="text-neutral-300 mb-4 leading-relaxed" data-inema-block="m3-3-t1-p1">La mayoría de las skills que viste hasta aquí es <span class="termo" title="Sin memoria: hace la tarea y la olvida. Cada ejecución empieza desde cero.">stateless</span> — sin memoria. La grill-me, por ejemplo: te entrevista, llega a un entendimiento y listo; la próxima vez empieza desde cero. Eso es excelente para tareas puntuales. Pero <strong class="text-purple-400">enseñar</strong> es diferente: nadie aprende desde cero en cada clase. Por eso la Teach skill es <span class="termo" title="Tiene memoria: guarda archivos y, la próxima vez, lee lo que pasó antes.">stateful</span> — ella guarda <span class="termo" title="Información que el agente guarda entre conversaciones y almacena en archivos en el disco.">estado</span> en un <span class="termo" title="La carpeta de trabajo donde la skill guarda mission.md, learning record y lecciones.">espacio de trabajo</span> (una carpeta de trabajo) para recordar lo que hiciste.</p>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m3-3-t1-p2">En palabras de Pocock, la skill Teach <em>"se ejecuta en un workspace — allí guarda el estado"</em>. Esta es la clave técnica del módulo: el «recordar» no es magia del modelo (el modelo olvida todo al final de cada conversación); es <strong>archivo guardado en el disco</strong>. La skill escribe lo que aprendió sobre ti y, en la próxima sesión <em>lee</em> estos archivos de vuelta. <strong>Error común:</strong> creer que el agente "recuerda" por sí solo. No: sin un estado guardado, no hay memoria. Lo especial que hace la skill Teach es convertir la memoria en <em>archivos</em> que sobreviven al reinicio de la conversación.</p>
+<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHÉ-block="m3-3-t1-p1">La mayoría de las skills que viste hasta aquí es <span class="termo" title="Sin memoria: hace la tarea y la olvida. Cada ejecución empieza desde cero.">stateless</span> — sin memoria. La grill-me, por ejemplo: te entrevista, llega a un entendimiento y listo; la próxima vez empieza desde cero. Eso es excelente para tareas puntuales. Pero <strong class="text-purple-400">enseñar</strong> es diferente: nadie aprende desde cero en cada clase. Por eso la Teach skill es <span class="termo" title="Tiene memoria: guarda archivos y, la próxima vez, lee lo que pasó antes.">stateful</span> — ella guarda <span class="termo" title="Información que el agente guarda entre conversaciones y almacena en archivos en el disco.">estado</span> en un <span class="termo" title="La carpeta de trabajo donde la skill guarda mission.md, learning record y lecciones.">espacio de trabajo</span> (una carpeta de trabajo) para recordar lo que hiciste.</p>
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m3-3-t1-p2">En palabras de Pocock, la skill Teach <em>"se ejecuta en un workspace — allí guarda el estado"</em>. Esta es la clave técnica del módulo: el «recordar» no es magia del modelo (el modelo olvida todo al final de cada conversación); es <strong>archivo guardado en el disco</strong>. La skill escribe lo que aprendió sobre ti y, en la próxima sesión <em>lee</em> estos archivos de vuelta. <strong>Error común:</strong> creer que el agente "recuerda" por sí solo. No: sin un estado guardado, no hay memoria. Lo especial que hace la skill Teach es convertir la memoria en <em>archivos</em> que sobreviven al reinicio de la conversación.</p>
 <div class="rounded-2xl border border-purple-500/30 bg-dark-900/40 p-3 sm:p-4 mb-6 overflow-hidden">
 <svg aria-label="Dos skills lado a lado: la stateless empieza desde cero en cada sesión; la stateful lee y escribe en un workspace que persiste entre sesiones" class="w-full h-auto" role="img" viewbox="0 0 1000 250">
 <defs>
@@ -262,21 +262,21 @@
 <p class="text-sm text-neutral-300 mt-3">No. El estado tiene un costo: la skill necesita una carpeta, reglas sobre dónde guardar las cosas y cuidado para no «recordar» algo equivocado. La mayoría de las skills son stateless a propósito: más simples y previsibles. El estado solo vale la pena cuando la tarea <em>continúa en el tiempo</em>: enseñar, acompañar un proyecto largo, llevar un diario de decisiones. Pocock contrasta la Teach (stateful) precisamente con skills como grill-me (stateless), que no necesitan estado local.</p>
 </details>
 <div class="flex justify-start mt-6">
-<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-purple-500/20 border border-purple-500/30 text-purple-400 hover:bg-purple-500/30 transition-colors" data-inema-read-toggle="" type="button"><span aria-hidden="true" class="inema-read-icon">○</span><span class="inema-read-label">Marcar como leído</span></button>
+<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-purple-500/20 border border-purple-500/30 text-purple-400 hover:bg-purple-500/30 transition-colors" data-ARCKHÉ-read-toggle="" type="button"><span aria-hidden="true" class="ARCKHÉ-read-icon">○</span><span class="ARCKHÉ-read-label">Marcar como leído</span></button>
 </div>
 </section>
 <!-- TÓPICO 2 -->
-<section class="mb-16" data-inema-topic="modulo-3-3#topico-2" id="topico-2">
+<section class="mb-16" data-ARCKHÉ-topic="modulo-3-3#topico-2" id="topico-2">
 <div class="flex items-center justify-between gap-4 mb-6">
 <div class="flex items-center space-x-4"><span class="flex items-center justify-center w-12 h-12 rounded-full bg-purple-500/20 text-purple-400 font-bold text-xl flex-shrink-0">2</span><h2 class="text-2xl font-bold">🎯 El mission.md</h2></div>
-<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm flex-shrink-0" data-inema-doubt-toggle="" title="Marcar una duda en este tema" type="button"><span aria-hidden="true">?</span><span class="hidden sm:inline">Tengo una duda</span></button>
+<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm flex-shrink-0" data-ARCKHÉ-doubt-toggle="" title="Marcar una duda en este tema" type="button"><span aria-hidden="true">?</span><span class="hidden sm:inline">Tengo una duda</span></button>
 </div>
 <div class="bg-primary/10 border border-primary/30 rounded-xl p-5 mb-6">
 <p class="text-neutral-200"><strong class="text-primary">🧠 Imagínalo así:</strong> un buen entrenador personal no pregunta "¿qué ejercicio quieres hacer?". Pregunta "<em>¿a dónde quieres llegar?</em>". Si dices "quiero correr un maratón", arma todo a partir de eso. El <code>mission.md</code> es esta conversación, escrita en un archivo.</p>
 </div>
-<p class="text-neutral-300 mb-4 leading-relaxed" data-inema-block="m3-3-t2-p1">Antes de enseñar cualquier cosa, la Teach skill hace algo contraintuitivo: <strong>no pregunta sobre el tema</strong>. Te pregunta por tu <span class="termo" title="Lo que quieres lograr — no el tema, sino el objetivo concreto.">misión</span>. Pocock describe la demo: un <span class="termo" title="Persona que crea software con IA sin dominar los fundamentos de programación.">vibe coder</span> quiere "llenar los vacíos". Su prompt es simple, en inglés claro, y habla de la <em>misión</em> (lo que quieres lograr), no del tema. En sus palabras: <em>"talking to a teacher; the agent is my teacher."</em> La skill entonces se alinea con lo que quieres y crea el <span class="termo" title="Archivo que registra quién eres, qué quieres construir, por qué importa y cómo se ve el éxito.">mission.md</span>.</p>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m3-3-t2-p2">O <code>mission.md</code> tiene cuatro preguntas clave: <strong>quién eres tú</strong>, <strong>lo que quieres construir</strong>, <strong>por qué importa</strong> e <strong>cómo es el éxito</strong>. Pocock cita ejemplos de las preguntas que hace la skill: «¿qué estás construyendo?», «¿qué <em>ship better software</em> significa para ti?", "¿cuál es el proyecto concreto?". Detrás de esto hay una definición sólida de enseñanza: <em>"teaching = not getting info into your head but orienting you in the world"</em> — enseñar no es volcar información en tu cabeza, es <strong>orientarse en el mundo</strong>. Por eso la misión va antes que el contenido: sin saber adónde vas, cualquier clase es genérica.</p>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m3-3-t2-p3">Abajo está un <code>mission.md</code> de ejemplo, en el formato que la skill Teach produciría para ese mismo vibe coder. Fíjate en que es breve y concreto: es el «norte» que guiará todas las lecciones. <strong>Copia y adapta</strong> el tuyo:</p>
+<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHÉ-block="m3-3-t2-p1">Antes de enseñar cualquier cosa, la Teach skill hace algo contraintuitivo: <strong>no pregunta sobre el tema</strong>. Te pregunta por tu <span class="termo" title="Lo que quieres lograr — no el tema, sino el objetivo concreto.">misión</span>. Pocock describe la demo: un <span class="termo" title="Persona que crea software con IA sin dominar los fundamentos de programación.">vibe coder</span> quiere "llenar los vacíos". Su prompt es simple, en inglés claro, y habla de la <em>misión</em> (lo que quieres lograr), no del tema. En sus palabras: <em>"talking to a teacher; the agent is my teacher."</em> La skill entonces se alinea con lo que quieres y crea el <span class="termo" title="Archivo que registra quién eres, qué quieres construir, por qué importa y cómo se ve el éxito.">mission.md</span>.</p>
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m3-3-t2-p2">O <code>mission.md</code> tiene cuatro preguntas clave: <strong>quién eres tú</strong>, <strong>lo que quieres construir</strong>, <strong>por qué importa</strong> e <strong>cómo es el éxito</strong>. Pocock cita ejemplos de las preguntas que hace la skill: «¿qué estás construyendo?», «¿qué <em>ship better software</em> significa para ti?", "¿cuál es el proyecto concreto?". Detrás de esto hay una definición sólida de enseñanza: <em>"teaching = not getting info into your head but orienting you in the world"</em> — enseñar no es volcar información en tu cabeza, es <strong>orientarse en el mundo</strong>. Por eso la misión va antes que el contenido: sin saber adónde vas, cualquier clase es genérica.</p>
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m3-3-t2-p3">Abajo está un <code>mission.md</code> de ejemplo, en el formato que la skill Teach produciría para ese mismo vibe coder. Fíjate en que es breve y concreto: es el «norte» que guiará todas las lecciones. <strong>Copia y adapta</strong> el tuyo:</p>
 <div class="copybox bg-dark-900 border border-purple-500/30 rounded-xl overflow-hidden mb-6">
 <div class="flex items-center justify-between px-4 py-2 bg-dark-800 border-b border-dark-600">
 <span class="text-xs text-purple-400 font-mono">mission.md</span>
@@ -326,29 +326,29 @@ entregar sem medo de quebrar o que ja funciona.
 <text fill="#d8b4fe" font-family="Inter,sans-serif" font-size="12" text-anchor="middle" x="790" y="122">el norte de todas las lecciones</text>
 </svg>
 </div>
-<div class="inema-check mb-6 bg-dark-800 border border-dark-600 rounded-xl p-6" data-inema-check="modulo-3-3#q1">
+<div class="ARCKHÉ-check mb-6 bg-dark-800 border border-dark-600 rounded-xl p-6" data-ARCKHÉ-check="modulo-3-3#q1">
 <p class="font-medium mb-4">Recuperación rápida: ¿por qué la Teach skill pregunta sobre la <strong>misión</strong> ¿antes del tema?</p>
-<div class="inema-check-options space-y-2">
-<button class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm" data-inema-check-option="0" type="button">Porque el tema no importa, solo el nivel del estudiante.</button>
-<button class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm" data-inema-check-option="1" type="button">Porque enseñar es orientarte en el mundo: sin saber adónde vas, la clase queda genérica.</button>
-<button class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm" data-inema-check-option="2" type="button">Porque el modelo no puede enseñar temas técnicos directamente.</button>
+<div class="ARCKHÉ-check-options space-y-2">
+<button class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm" data-ARCKHÉ-check-option="0" type="button">Porque el tema no importa, solo el nivel del estudiante.</button>
+<button class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm" data-ARCKHÉ-check-option="1" type="button">Porque enseñar es orientarte en el mundo: sin saber adónde vas, la clase queda genérica.</button>
+<button class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm" data-ARCKHÉ-check-option="2" type="button">Porque el modelo no puede enseñar temas técnicos directamente.</button>
 </div>
-<div aria-live="polite" class="mt-4 text-sm" data-inema-check-feedback="" role="status"></div>
+<div aria-live="polite" class="mt-4 text-sm" data-ARCKHÉ-check-feedback="" role="status"></div>
 </div>
 <div class="bg-dark-800/60 border-l-4 border-purple-500 rounded-r-lg p-4 mb-6"><p class="text-sm text-neutral-300"><strong class="text-purple-400">En 1 frase:</strong> el mission.md captura adónde quieres llegar, porque enseñar es orientar, no volcar información.</p></div>
 <div class="flex justify-start mt-6">
-<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-purple-500/20 border border-purple-500/30 text-purple-400 hover:bg-purple-500/30 transition-colors" data-inema-read-toggle="" type="button"><span aria-hidden="true" class="inema-read-icon">○</span><span class="inema-read-label">Marcar como leído</span></button>
+<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-purple-500/20 border border-purple-500/30 text-purple-400 hover:bg-purple-500/30 transition-colors" data-ARCKHÉ-read-toggle="" type="button"><span aria-hidden="true" class="ARCKHÉ-read-icon">○</span><span class="ARCKHÉ-read-label">Marcar como leído</span></button>
 </div>
 </section>
 <!-- TÓPICO 3 -->
-<section class="mb-16" data-inema-topic="modulo-3-3#topico-3" id="topico-3">
+<section class="mb-16" data-ARCKHÉ-topic="modulo-3-3#topico-3" id="topico-3">
 <div class="flex items-center justify-between gap-4 mb-6">
 <div class="flex items-center space-x-4"><span class="flex items-center justify-center w-12 h-12 rounded-full bg-purple-500/20 text-purple-400 font-bold text-xl flex-shrink-0">3</span><h2 class="text-2xl font-bold">📒 El registro de aprendizaje</h2></div>
-<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm flex-shrink-0" data-inema-doubt-toggle="" title="Marcar una duda en este tema" type="button"><span aria-hidden="true">?</span><span class="hidden sm:inline">Tengo una duda</span></button>
+<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm flex-shrink-0" data-ARCKHÉ-doubt-toggle="" title="Marcar una duda en este tema" type="button"><span aria-hidden="true">?</span><span class="hidden sm:inline">Tengo una duda</span></button>
 </div>
 <div class="bg-primary/10 border border-primary/30 rounded-xl p-5 mb-6"><p class="text-neutral-200"><strong class="text-primary">🧠 Imagínalo así:</strong> la cartilla de salud de un niño. Ningún médico memoriza a cada paciente — abre la cartilla y ve el historial: qué vacunas recibió, cuáles faltan, qué alergias tiene. La <em>registro de aprendizaje</em> es el cuaderno de tu aprendizaje.</p></div>
-<p class="text-neutral-300 mb-4 leading-relaxed" data-inema-block="m3-3-t3-p1">Si el <code>mission.md</code> é o <em>destino</em>, o <span class="termo" title="Registro vivo del progreso: misión, punto de partida, decisiones, estimaciones y lecciones aprendidas.">registro de aprendizaje</span> é o <em>diario del viaje</em>. Pocock enumera lo que guarda: la <strong>misión</strong>, o <strong>punto de partida</strong>, las <strong>decisiones</strong> tomadas y las <strong>estimaciones</strong> (cuánto falta, qué viene después). La skill lee este archivo al inicio de cada sesión para responder a la pregunta «¿dónde nos quedamos?». Sin él, la skill sería una stateless más — daría la misma clase introductoria para siempre.</p>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m3-3-t3-p2">¿Dónde empieza Teach skill, según la demo? Es <strong>personalizada</strong>: ya revisó la configuración de tu máquina (por ejemplo, si git está instalado) y usa esa información para decidir por dónde empezar. Para quien programa con vibe coding, empieza por <strong>git</strong> (el «botón de deshacer»), después <strong>leer errores</strong>, <strong>debugging</strong>, <strong>cómo se entrega el software</strong> e <strong>pruebas</strong>. Cada uno de esos pasos se convierte en una decisión registrada en el learning record. <strong>Por qué esto importa:</strong> el registro transforma a un profesor genérico en un profesor <em>tu</em> — que sabe que ya aprendiste git y que la próxima lección es debugging.</p>
+<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHÉ-block="m3-3-t3-p1">Si el <code>mission.md</code> é o <em>destino</em>, o <span class="termo" title="Registro vivo del progreso: misión, punto de partida, decisiones, estimaciones y lecciones aprendidas.">registro de aprendizaje</span> é o <em>diario del viaje</em>. Pocock enumera lo que guarda: la <strong>misión</strong>, o <strong>punto de partida</strong>, las <strong>decisiones</strong> tomadas y las <strong>estimaciones</strong> (cuánto falta, qué viene después). La skill lee este archivo al inicio de cada sesión para responder a la pregunta «¿dónde nos quedamos?». Sin él, la skill sería una stateless más — daría la misma clase introductoria para siempre.</p>
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m3-3-t3-p2">¿Dónde empieza Teach skill, según la demo? Es <strong>personalizada</strong>: ya revisó la configuración de tu máquina (por ejemplo, si git está instalado) y usa esa información para decidir por dónde empezar. Para quien programa con vibe coding, empieza por <strong>git</strong> (el «botón de deshacer»), después <strong>leer errores</strong>, <strong>debugging</strong>, <strong>cómo se entrega el software</strong> e <strong>pruebas</strong>. Cada uno de esos pasos se convierte en una decisión registrada en el learning record. <strong>Por qué esto importa:</strong> el registro transforma a un profesor genérico en un profesor <em>tu</em> — que sabe que ya aprendiste git y que la próxima lección es debugging.</p>
 <div class="rounded-2xl border border-purple-500/30 bg-dark-900/40 p-3 sm:p-4 mb-6 overflow-hidden">
 <svg aria-label="El learning record como una línea de tiempo: git completado, lectura de errores completada, debugging en curso, envío de software y pruebas pendientes" class="w-full h-auto" role="img" viewbox="0 0 1000 200">
 <defs>
@@ -378,18 +378,18 @@ entregar sem medo de quebrar o que ja funciona.
 </div>
 <div class="bg-dark-800/60 border-l-4 border-purple-500 rounded-r-lg p-4 mb-6"><p class="text-sm text-neutral-300"><strong class="text-purple-400">En 1 frase:</strong> el learning record es la libreta que responde «¿dónde nos quedamos?»: es lo que hace que la skill sea <em>tu</em>.</p></div>
 <div class="flex justify-start mt-6">
-<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-purple-500/20 border border-purple-500/30 text-purple-400 hover:bg-purple-500/30 transition-colors" data-inema-read-toggle="" type="button"><span aria-hidden="true" class="inema-read-icon">○</span><span class="inema-read-label">Marcar como leído</span></button>
+<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-purple-500/20 border border-purple-500/30 text-purple-400 hover:bg-purple-500/30 transition-colors" data-ARCKHÉ-read-toggle="" type="button"><span aria-hidden="true" class="ARCKHÉ-read-icon">○</span><span class="ARCKHÉ-read-label">Marcar como leído</span></button>
 </div>
 </section>
 <!-- TÓPICO 4 -->
-<section class="mb-16" data-inema-topic="modulo-3-3#topico-4" id="topico-4">
+<section class="mb-16" data-ARCKHÉ-topic="modulo-3-3#topico-4" id="topico-4">
 <div class="flex items-center justify-between gap-4 mb-6">
 <div class="flex items-center space-x-4"><span class="flex items-center justify-center w-12 h-12 rounded-full bg-purple-500/20 text-purple-400 font-bold text-xl flex-shrink-0">4</span><h2 class="text-2xl font-bold">🖥️ Lecciones en HTML</h2></div>
-<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm flex-shrink-0" data-inema-doubt-toggle="" title="Marcar una duda en este tema" type="button"><span aria-hidden="true">?</span><span class="hidden sm:inline">Tengo una duda</span></button>
+<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm flex-shrink-0" data-ARCKHÉ-doubt-toggle="" title="Marcar una duda en este tema" type="button"><span aria-hidden="true">?</span><span class="hidden sm:inline">Tengo una duda</span></button>
 </div>
 <div class="bg-primary/10 border border-primary/30 rounded-xl p-5 mb-6"><p class="text-neutral-200"><strong class="text-primary">🧠 Imagínalo así:</strong> la diferencia entre recibir una receta garabateada en un papel y abrir un libro de cocina ilustrado, con fotos y pasos numerados. El contenido puede ser el mismo — pero el segundo te enseña mucho mejor. La Teach skill elige el «libro ilustrado».</p></div>
-<p class="text-neutral-300 mb-4 leading-relaxed" data-inema-block="m3-3-t4-p1">La Teach skill no vuelca la clase en el <span class="termo" title="La ventana negra donde escribes comandos; texto plano, sin imágenes.">terminal</span>. Crea un <strong>guía de referencia rápida</strong> (una "guía de referencia") y la <strong>primera lección en HTML</strong>, que <em>abre en el navegador</em>. ¿Por qué? Porque, en palabras de Pocock, el HTML es <em>"más completo que la terminal"</em> — admite títulos, imágenes, colores y bloques de código resaltados. Es la misma lógica que hace que <em>este</em> el curso usa HTML en vez de un archivo de texto: lees mejor, recuerdas mejor.</p>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m3-3-t4-p2">Y hay un segundo ingrediente: la lección es <strong>personalizada</strong>. La skill ya revisó la configuración de tu máquina; por eso no te dice "instala git" si git ya está instalado. Dentro de las lecciones hay <span class="termo" title="Preguntas cortas para que respondas; obligan a recuperar la memoria.">quizzes</span> e <strong>ejercicios reales en la terminal</strong>. Sobre los cuestionarios, Pocock es enfático: <em>"quizzes are unreasonably effective"</em> — ellos aumentan la <span class="termo" title="Cuánto tiempo queda registrada una información y qué tan fácil es recordarla después.">storage strength</span> (fuerza de almacenamiento). En vez de solo leer, te ves obligado a <em>recuperar</em> lo que aprendiste — y recuperar es lo que fija el aprendizaje. <strong>Error común:</strong> creer que basta con "volver a leer"; la retención real viene de que te pongan a prueba. Verás la teoría detrás de esto en el módulo 3.4.</p>
+<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHÉ-block="m3-3-t4-p1">La Teach skill no vuelca la clase en el <span class="termo" title="La ventana negra donde escribes comandos; texto plano, sin imágenes.">terminal</span>. Crea un <strong>guía de referencia rápida</strong> (una "guía de referencia") y la <strong>primera lección en HTML</strong>, que <em>abre en el navegador</em>. ¿Por qué? Porque, en palabras de Pocock, el HTML es <em>"más completo que la terminal"</em> — admite títulos, imágenes, colores y bloques de código resaltados. Es la misma lógica que hace que <em>este</em> el curso usa HTML en vez de un archivo de texto: lees mejor, recuerdas mejor.</p>
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m3-3-t4-p2">Y hay un segundo ingrediente: la lección es <strong>personalizada</strong>. La skill ya revisó la configuración de tu máquina; por eso no te dice "instala git" si git ya está instalado. Dentro de las lecciones hay <span class="termo" title="Preguntas cortas para que respondas; obligan a recuperar la memoria.">quizzes</span> e <strong>ejercicios reales en la terminal</strong>. Sobre los cuestionarios, Pocock es enfático: <em>"quizzes are unreasonably effective"</em> — ellos aumentan la <span class="termo" title="Cuánto tiempo queda registrada una información y qué tan fácil es recordarla después.">storage strength</span> (fuerza de almacenamiento). En vez de solo leer, te ves obligado a <em>recuperar</em> lo que aprendiste — y recuperar es lo que fija el aprendizaje. <strong>Error común:</strong> creer que basta con "volver a leer"; la retención real viene de que te pongan a prueba. Verás la teoría detrás de esto en el módulo 3.4.</p>
 <div class="rounded-2xl border border-purple-500/30 bg-dark-900/40 p-3 sm:p-4 mb-6 overflow-hidden">
 <svg aria-label="Comparación: lección en la terminal sin formato a la izquierda frente a lección en HTML enriquecido en el navegador, con título, imagen, código y cuestionario, a la derecha" class="w-full h-auto" role="img" viewbox="0 0 1000 230">
 <defs>
@@ -417,18 +417,18 @@ entregar sem medo de quebrar o que ja funciona.
 </details>
 <div class="bg-dark-800/60 border-l-4 border-purple-500 rounded-r-lg p-4 mb-6"><p class="text-sm text-neutral-300"><strong class="text-purple-400">En 1 frase:</strong> lecciones en HTML (más completas que la terminal) + cuestionarios que fuerzan la recuperación = clases que realmente se te quedan.</p></div>
 <div class="flex justify-start mt-6">
-<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-purple-500/20 border border-purple-500/30 text-purple-400 hover:bg-purple-500/30 transition-colors" data-inema-read-toggle="" type="button"><span aria-hidden="true" class="inema-read-icon">○</span><span class="inema-read-label">Marcar como leído</span></button>
+<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-purple-500/20 border border-purple-500/30 text-purple-400 hover:bg-purple-500/30 transition-colors" data-ARCKHÉ-read-toggle="" type="button"><span aria-hidden="true" class="ARCKHÉ-read-icon">○</span><span class="ARCKHÉ-read-label">Marcar como leído</span></button>
 </div>
 </section>
 <!-- TÓPICO 5 -->
-<section class="mb-16" data-inema-topic="modulo-3-3#topico-5" id="topico-5">
+<section class="mb-16" data-ARCKHÉ-topic="modulo-3-3#topico-5" id="topico-5">
 <div class="flex items-center justify-between gap-4 mb-6">
 <div class="flex items-center space-x-4"><span class="flex items-center justify-center w-12 h-12 rounded-full bg-purple-500/20 text-purple-400 font-bold text-xl flex-shrink-0">5</span><h2 class="text-2xl font-bold">💾 Estado local que recuerda</h2></div>
-<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm flex-shrink-0" data-inema-doubt-toggle="" title="Marcar una duda en este tema" type="button"><span aria-hidden="true">?</span><span class="hidden sm:inline">Tengo una duda</span></button>
+<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm flex-shrink-0" data-ARCKHÉ-doubt-toggle="" title="Marcar una duda en este tema" type="button"><span aria-hidden="true">?</span><span class="hidden sm:inline">Tengo una duda</span></button>
 </div>
 <div class="bg-primary/10 border border-primary/30 rounded-xl p-5 mb-6"><p class="text-neutral-200"><strong class="text-primary">🧠 Imagínalo así:</strong> un juego que guarda tu progreso en un «save file». Cierras el juego, vuelves semanas después, cargas la partida y estás exactamente donde te quedaste. El workspace de Teach skill es ese save file.</p></div>
-<p class="text-neutral-300 mb-4 leading-relaxed" data-inema-block="m3-3-t5-p1">Al juntar todo: el <strong>estado local</strong> de la Teach skill vive en un workspace y se compone de tres piezas que ya conoces: el <code>mission.md</code> (el destino), el <strong>registro de aprendizaje</strong> (el diario) y los <strong>lecciones en HTML</strong> ya generadas. Pocock resume el ciclo: la skill te indica que <strong>leer la fuente primaria</strong> (en el caso de git, el <em>Libro de Pro Git</em>), te invita a <strong>hacer preguntas</strong> e a <strong>crear la próxima lección</strong>. Cada una de estas acciones actualiza el estado: el save file crece en cada sesión.</p>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m3-3-t5-p2">Aquí está la definición que cierra el módulo, directamente de Pocock: <em>"skill con estado (recuerda lo que hiciste) × sin estado (no necesita estado local)."</em> La Teach skill es el caso poco común en el que vale la pena cargar estado, porque el <strong>el aprendizaje es continuo</strong> — no cabe en una sesión. Un detalle de implementación importante: cómo la skill es <em>agnóstica del agente</em>, este estado en archivos hace que funcione en Claude Code, Codex y similares (lo instalas con <code>npx skills latest add</code> y elige la teach skill — lo veremos en el módulo 3.6). El estado vive en <em>tu</em> disco, no atado a una herramienta.</p>
+<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHÉ-block="m3-3-t5-p1">Al juntar todo: el <strong>estado local</strong> de la Teach skill vive en un workspace y se compone de tres piezas que ya conoces: el <code>mission.md</code> (el destino), el <strong>registro de aprendizaje</strong> (el diario) y los <strong>lecciones en HTML</strong> ya generadas. Pocock resume el ciclo: la skill te indica que <strong>leer la fuente primaria</strong> (en el caso de git, el <em>Libro de Pro Git</em>), te invita a <strong>hacer preguntas</strong> e a <strong>crear la próxima lección</strong>. Cada una de estas acciones actualiza el estado: el save file crece en cada sesión.</p>
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m3-3-t5-p2">Aquí está la definición que cierra el módulo, directamente de Pocock: <em>"skill con estado (recuerda lo que hiciste) × sin estado (no necesita estado local)."</em> La Teach skill es el caso poco común en el que vale la pena cargar estado, porque el <strong>el aprendizaje es continuo</strong> — no cabe en una sesión. Un detalle de implementación importante: cómo la skill es <em>agnóstica del agente</em>, este estado en archivos hace que funcione en Claude Code, Codex y similares (lo instalas con <code>npx skills latest add</code> y elige la teach skill — lo veremos en el módulo 3.6). El estado vive en <em>tu</em> disco, no atado a una herramienta.</p>
 <div class="rounded-2xl border border-purple-500/30 bg-dark-900/40 p-3 sm:p-4 mb-6 overflow-hidden">
 <svg aria-label="El workspace como archivo de guardado que contiene mission.md, el registro de aprendizaje y lecciones en HTML, y alimenta un ciclo de leer la fuente, hacer preguntas y crear la siguiente lección" class="w-full h-auto" role="img" viewbox="0 0 1000 220">
 <defs>
@@ -456,17 +456,17 @@ entregar sem medo de quebrar o que ja funciona.
 </div>
 <div class="bg-dark-800/60 border-l-4 border-purple-500 rounded-r-lg p-4 mb-6"><p class="text-sm text-neutral-300"><strong class="text-purple-400">En 1 frase:</strong> mission + record + lecciones forman un archivo de guardado en tu disco — eso es lo que hace que la skill Teach tenga estado y sea portátil.</p></div>
 <div class="flex justify-start mt-6">
-<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-purple-500/20 border border-purple-500/30 text-purple-400 hover:bg-purple-500/30 transition-colors" data-inema-read-toggle="" type="button"><span aria-hidden="true" class="inema-read-icon">○</span><span class="inema-read-label">Marcar como leído</span></button>
+<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-purple-500/20 border border-purple-500/30 text-purple-400 hover:bg-purple-500/30 transition-colors" data-ARCKHÉ-read-toggle="" type="button"><span aria-hidden="true" class="ARCKHÉ-read-icon">○</span><span class="ARCKHÉ-read-label">Marcar como leído</span></button>
 </div>
 </section>
 <!-- TÓPICO 6 -->
-<section class="mb-16" data-inema-topic="modulo-3-3#topico-6" id="topico-6">
+<section class="mb-16" data-ARCKHÉ-topic="modulo-3-3#topico-6" id="topico-6">
 <div class="flex items-center justify-between gap-4 mb-6">
 <div class="flex items-center space-x-4"><span class="flex items-center justify-center w-12 h-12 rounded-full bg-purple-500/20 text-purple-400 font-bold text-xl flex-shrink-0">6</span><h2 class="text-2xl font-bold">🛠️ Recrear el concepto</h2></div>
-<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm flex-shrink-0" data-inema-doubt-toggle="" title="Marcar una duda en este tema" type="button"><span aria-hidden="true">?</span><span class="hidden sm:inline">Tengo una duda</span></button>
+<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm flex-shrink-0" data-ARCKHÉ-doubt-toggle="" title="Marcar una duda en este tema" type="button"><span aria-hidden="true">?</span><span class="hidden sm:inline">Tengo una duda</span></button>
 </div>
 <div class="bg-primary/10 border border-primary/30 rounded-xl p-5 mb-6"><p class="text-neutral-200"><strong class="text-primary">🧠 Imagínalo así:</strong> no necesitas comprar la fábrica de bicicletas para tener una bicicleta: aprendes cómo se arma y montas la tuya. El concepto de Teach skill es lo bastante simple para que tú <em>recrear</em> una versión de ti.</p></div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m3-3-t6-p1">Para cerrar: Teach skill no es magia, sino un patrón. Pocock cuenta que aprendió a resolver el cubo mágico con ella y lo resuelve de memoria; lo llama <em>"extremely effective"</em>. Pero lo que la hace buena no es el modelo: es el <strong>patrón de skill stateful</strong>. Y puedes reutilizar este patrón para cualquier aprendizaje continuo: un <em>espacio de trabajo</em> + <code>mission.md</code> (destino) + learning record (diario) + lecciones detalladas con quiz. Por cierto, Pocock da un consejo directo en esa línea: al corregir errores repetidos, <em>pídele al agente que genere un HTML «tipo teach skill»</em> con los patrones de tus errores. El concepto se puede trasladar. Usa el esqueleto de abajo para armar tu versión:</p>
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m3-3-t6-p1">Para cerrar: Teach skill no es magia, sino un patrón. Pocock cuenta que aprendió a resolver el cubo mágico con ella y lo resuelve de memoria; lo llama <em>"extremely effective"</em>. Pero lo que la hace buena no es el modelo: es el <strong>patrón de skill stateful</strong>. Y puedes reutilizar este patrón para cualquier aprendizaje continuo: un <em>espacio de trabajo</em> + <code>mission.md</code> (destino) + learning record (diario) + lecciones detalladas con quiz. Por cierto, Pocock da un consejo directo en esa línea: al corregir errores repetidos, <em>pídele al agente que genere un HTML «tipo teach skill»</em> con los patrones de tus errores. El concepto se puede trasladar. Usa el esqueleto de abajo para armar tu versión:</p>
 <div class="copybox bg-dark-900 border border-purple-500/30 rounded-xl overflow-hidden mb-6">
 <div class="flex items-center justify-between px-4 py-2 bg-dark-800 border-b border-dark-600">
 <span class="text-xs text-purple-400 font-mono">teach-skill-minima.txt</span>
@@ -492,18 +492,18 @@ entregar sem medo de quebrar o que ja funciona.
 5) AO FIM: convide perguntas + crie a proxima licao + atualize o record.
 Regra: voce ESQUECE entre sessoes; so o que estiver em arquivo sobrevive.</pre>
 </div>
-<div class="inema-check mb-6 bg-dark-800 border border-dark-600 rounded-xl p-6" data-inema-check="modulo-3-3#q2">
+<div class="ARCKHÉ-check mb-6 bg-dark-800 border border-dark-600 rounded-xl p-6" data-ARCKHÉ-check="modulo-3-3#q2">
 <p class="font-medium mb-4">Recuperación rápida: qué hace que la Teach skill <strong>stateful</strong>, en la práctica?</p>
-<div class="inema-check-options space-y-2">
-<button class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm" data-inema-check-option="0" type="button">El modelo es lo bastante grande como para recordarlo todo por sí solo.</button>
-<button class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm" data-inema-check-option="1" type="button">Guarda mission.md, learning record y lecciones en un workspace en el disco, y vuelve a leerlos.</button>
-<button class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm" data-inema-check-option="2" type="button">Mantiene abierta la ventana de contexto para siempre.</button>
+<div class="ARCKHÉ-check-options space-y-2">
+<button class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm" data-ARCKHÉ-check-option="0" type="button">El modelo es lo bastante grande como para recordarlo todo por sí solo.</button>
+<button class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm" data-ARCKHÉ-check-option="1" type="button">Guarda mission.md, learning record y lecciones en un workspace en el disco, y vuelve a leerlos.</button>
+<button class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm" data-ARCKHÉ-check-option="2" type="button">Mantiene abierta la ventana de contexto para siempre.</button>
 </div>
-<div aria-live="polite" class="mt-4 text-sm" data-inema-check-feedback="" role="status"></div>
+<div aria-live="polite" class="mt-4 text-sm" data-ARCKHÉ-check-feedback="" role="status"></div>
 </div>
 <div class="bg-dark-800/60 border-l-4 border-purple-500 rounded-r-lg p-4 mb-6"><p class="text-sm text-neutral-300"><strong class="text-purple-400">En 1 frase:</strong> la Teach skill es un patrón (workspace + misión + record + lecciones) que puedes recrear para cualquier aprendizaje continuo.</p></div>
 <div class="flex justify-start mt-6">
-<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-purple-500/20 border border-purple-500/30 text-purple-400 hover:bg-purple-500/30 transition-colors" data-inema-read-toggle="" type="button"><span aria-hidden="true" class="inema-read-icon">○</span><span class="inema-read-label">Marcar como leído</span></button>
+<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-purple-500/20 border border-purple-500/30 text-purple-400 hover:bg-purple-500/30 transition-colors" data-ARCKHÉ-read-toggle="" type="button"><span aria-hidden="true" class="ARCKHÉ-read-icon">○</span><span class="ARCKHÉ-read-label">Marcar como leído</span></button>
 </div>
 </section>
 <!-- RESUMO -->
@@ -524,10 +524,10 @@ Regra: voce ESQUECE entre sessoes; so o que estiver em arquivo sobrevive.</pre>
 </main>
 </div>
 </div>
-<footer class="border-t border-dark-600 py-8 mt-16"><div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 text-center text-neutral-500 text-sm"><p>HARNESS — Ingeniería agéntica · el método Matt Pocock · <a class="text-sky-400 hover:text-sky-300" href="https://inema.club" target="_blank">INEMA.CLUB</a></p></div></footer>
+<footer class="border-t border-dark-600 py-8 mt-16"><div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 text-center text-neutral-500 text-sm"><p>HARNESS — Ingeniería agéntica · el método Matt Pocock · <a class="text-sky-400 hover:text-sky-300" href="https://ARCKHÉ AI" target="_blank">ARCKHÉ AI</a></p></div></footer>
 <script>
     function toggleTopic(button){ const ti=button.closest('.topic-item'); if(!ti)return; const e=ti.querySelector('.topic-explanation'); if(e){e.classList.toggle('active'); button.setAttribute('aria-expanded', e.classList.contains('active'));} }
-    (function(){ const tt=document.getElementById('theme-toggle'),di=document.getElementById('theme-toggle-dark-icon'),li=document.getElementById('theme-toggle-light-icon'),h=document.documentElement; function s(){ if(h.classList.contains('dark')){li.classList.remove('hidden');di.classList.add('hidden');}else{di.classList.remove('hidden');li.classList.add('hidden');} } s(); tt&&tt.addEventListener('click',function(){h.classList.toggle('dark');var d=h.classList.contains('dark');h.style.colorScheme=d?'dark':'light';try{var p=JSON.parse(localStorage.getItem('inema.prefs')||'{}');p.theme=d?'inema-dark':'claro';localStorage.setItem('inema.prefs',JSON.stringify(p));localStorage.setItem('theme',d?'dark':'light');}catch(e){}s();}); })();
+    (function(){ const tt=document.getElementById('theme-toggle'),di=document.getElementById('theme-toggle-dark-icon'),li=document.getElementById('theme-toggle-light-icon'),h=document.documentElement; function s(){ if(h.classList.contains('dark')){li.classList.remove('hidden');di.classList.add('hidden');}else{di.classList.remove('hidden');li.classList.add('hidden');} } s(); tt&&tt.addEventListener('click',function(){h.classList.toggle('dark');var d=h.classList.contains('dark');h.style.colorScheme=d?'dark':'light';try{var p=JSON.parse(localStorage.getItem('ARCKHÉ.prefs')||'{}');p.theme=d?'ARCKHÉ-dark':'claro';localStorage.setItem('ARCKHÉ.prefs',JSON.stringify(p));localStorage.setItem('theme',d?'dark':'light');}catch(e){}s();}); })();
     function openModal(id){var m=document.getElementById(id);if(m){m.classList.remove('hidden');document.body.style.overflow='hidden';}}
     function closeModal(){document.querySelectorAll('.modal').forEach(function(m){m.classList.add('hidden');});document.body.style.overflow='auto';}
     document.addEventListener('keydown',function(e){if(e.key==='Escape')closeModal();});
@@ -536,10 +536,10 @@ Regra: voce ESQUECE entre sessoes; so o que estiver em arquivo sobrevive.</pre>
 <script src="../../../assets/learn.js"></script>
 <script>
     document.addEventListener('DOMContentLoaded', function () {
-      if (window.INEMA && typeof INEMA.init === 'function') INEMA.init();
-      if (window.INEMA && INEMA.registerCheck) {
-        INEMA.registerCheck('modulo-3-3#q1', { answer: 1, explain: { 0: 'O assunto importa — mas a missão vem primeiro porque define o rumo.', 1: 'Isso! Ensinar é orientar no mundo: a missão dá direção a todas as lições.', 2: 'O modelo ensina técnico sim; a missão só garante que a aula seja sua.' } });
-        INEMA.registerCheck('modulo-3-3#q2', { answer: 1, explain: { 0: 'O modelo esquece ao fim da conversa — não é ele que lembra.', 1: 'Exato! Estado salvo em arquivos no workspace é o que faz a skill lembrar.', 2: 'Contexto não fica aberto pra sempre; sem arquivo, a memória some no reset.' } });
+      if (window.ARCKHÉ && typeof ARCKHÉ.init === 'function') ARCKHÉ.init();
+      if (window.ARCKHÉ && ARCKHÉ.registerCheck) {
+        ARCKHÉ.registerCheck('modulo-3-3#q1', { answer: 1, explain: { 0: 'O assunto importa — mas a missão vem primeiro porque define o rumo.', 1: 'Isso! Ensinar é orientar no mundo: a missão dá direção a todas as lições.', 2: 'O modelo ensina técnico sim; a missão só garante que a aula seja sua.' } });
+        ARCKHÉ.registerCheck('modulo-3-3#q2', { answer: 1, explain: { 0: 'O modelo esquece ao fim da conversa — não é ele que lembra.', 1: 'Exato! Estado salvo em arquivos no workspace é o que faz a skill lembrar.', 2: 'Contexto não fica aberto pra sempre; sem arquivo, a memória some no reset.' } });
       }
     });
   </script>

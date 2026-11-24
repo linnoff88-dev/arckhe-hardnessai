@@ -4,28 +4,28 @@
 <head>
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
-<meta content="harness" name="inema-course"/>
+<meta content="harness" name="ARCKHÉ-course"/>
 <title>1.2 Bitter Lesson | HARNESS</title>
 <script>
   (function () {
     try {
       var html = document.documentElement;
-      var DEF = { theme: 'inema-dark', font: 'inter', fontScale: 100, lineWidth: 68, leading: 1.7, accent: 'emerald' };
+      var DEF = { theme: 'ARCKHÉ-dark', font: 'inter', fontScale: 100, lineWidth: 68, leading: 1.7, accent: 'emerald' };
       function clone(o){var r={};for(var x in o)r[x]=o[x];return r;}
       var p = clone(DEF);
       try {
-        var raw = localStorage.getItem('inema.prefs');
+        var raw = localStorage.getItem('ARCKHÉ.prefs');
         if (raw) { var parsed = JSON.parse(raw); if (parsed && typeof parsed==='object'){ for (var k in DEF) if (parsed[k]!=null) p[k]=parsed[k]; } }
-        else { var legacy = localStorage.getItem('theme'); if (legacy==='light') p.theme='claro'; else if (legacy==='dark') p.theme='inema-dark'; }
+        else { var legacy = localStorage.getItem('theme'); if (legacy==='light') p.theme='claro'; else if (legacy==='dark') p.theme='ARCKHÉ-dark'; }
       } catch (e) { p = clone(DEF); }
-      var THEMES = { 'inema-dark':{dark:true,attr:null,cs:'dark'},'claro':{dark:false,attr:null,cs:'light'},'sepia':{dark:false,attr:'sepia',cs:'light'},'foco':{dark:null,attr:'foco',cs:null},'contraste':{dark:true,attr:'contraste',cs:'dark'} };
-      var t = THEMES[p.theme] || THEMES['inema-dark'];
+      var THEMES = { 'ARCKHÉ-dark':{dark:true,attr:null,cs:'dark'},'claro':{dark:false,attr:null,cs:'light'},'sepia':{dark:false,attr:'sepia',cs:'light'},'foco':{dark:null,attr:'foco',cs:null},'contraste':{dark:true,attr:'contraste',cs:'dark'} };
+      var t = THEMES[p.theme] || THEMES['ARCKHÉ-dark'];
       if (t.dark===true) html.classList.add('dark'); else if (t.dark===false) html.classList.remove('dark');
       if (t.attr) html.setAttribute('data-theme', t.attr); else html.removeAttribute('data-theme');
       html.style.colorScheme = (t.cs ? t.cs : (html.classList.contains('dark')?'dark':'light'));
       html.setAttribute('data-font', p.font||'inter'); html.setAttribute('data-accent', p.accent||'emerald');
       var s = html.style, scale=(+p.fontScale||100);
-      s.setProperty('--inema-font-scale',(scale/100).toString()); s.setProperty('font-size',scale+'%');
+      s.setProperty('--ARCKHÉ-font-scale',(scale/100).toString()); s.setProperty('font-size',scale+'%');
       s.setProperty('--measure',(+p.lineWidth||68)+'ch'); s.setProperty('--lh-body',(+p.leading||1.7).toString());
     } catch (err) { try { document.documentElement.classList.add('dark'); document.documentElement.style.colorScheme='dark'; } catch(e){} }
   })();
@@ -36,7 +36,7 @@
   </script>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
 <link href="../../../assets/learn.css" rel="stylesheet"/>
-<script data-inema-manifest="" type="application/json">
+<script data-ARCKHÉ-manifest="" type="application/json">
 {
   "course": "harness",
   "tracks": [
@@ -128,8 +128,8 @@
     .dark .divide-dark-600 > :not([hidden]) ~ :not([hidden]) { border-color: #374151; }
     html:not(.dark) svg[role="img"] { filter: saturate(0.82) brightness(0.96); }
   </style>
-<link href="https://inematds.github.io/hardnessai/curso/trilha1/modulo-1-2.html" hreflang="pt-BR" rel="alternate"/><link href="https://inematds.github.io/hardnessai/en/curso/trilha1/modulo-1-2.html" hreflang="en" rel="alternate"/><link href="https://inematds.github.io/hardnessai/es/curso/trilha1/modulo-1-2.html" hreflang="es" rel="alternate"/></head>
-<body class="bg-dark-900 text-neutral-100 min-h-screen"><div class="inema-lang" style="position:fixed;right:14px;bottom:14px;z-index:9999;display:flex;gap:2px;padding:4px;border-radius:10px;background:rgba(12,12,16,.82);border:1px solid rgba(226,162,59,.45);font:600 12px/1 Sora,Inter,system-ui,sans-serif;backdrop-filter:blur(8px)" translate="no"><a href="../../../curso/trilha1/modulo-1-2.html" hreflang="pt-BR" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">PT</a><a href="../../../en/curso/trilha1/modulo-1-2.html" hreflang="en" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">EN</a><a href="modulo-1-2.html" hreflang="es" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#1a1206;background:#E2A23B">ES</a></div>
+<link href="https://linnoff88-dev.github.io/ hreflang="pt-BR" rel="alternate"/><link href="https://linnoff88-dev.github.io/ hreflang="en" rel="alternate"/><link href="https://linnoff88-dev.github.io/ hreflang="es" rel="alternate"/></head>
+<body class="bg-dark-900 text-neutral-100 min-h-screen"><div class="ARCKHÉ-lang" style="position:fixed;right:14px;bottom:14px;z-index:9999;display:flex;gap:2px;padding:4px;border-radius:10px;background:rgba(12,12,16,.82);border:1px solid rgba(226,162,59,.45);font:600 12px/1 Sora,Inter,system-ui,sans-serif;backdrop-filter:blur(8px)" translate="no"><a href="../../../curso/trilha1/modulo-1-2.html" hreflang="pt-BR" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">PT</a><a href="../../../en/curso/trilha1/modulo-1-2.html" hreflang="en" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">EN</a><a href="modulo-1-2.html" hreflang="es" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#1a1206;background:#E2A23B">ES</a></div>
 <a class="sr-only focus:not-sr-only focus:absolute focus:z-50 focus:top-2 focus:left-2 focus:px-4 focus:py-2 focus:bg-dark-800 focus:text-emerald-400 focus:rounded-lg" href="#conteudo">Saltar al contenido</a>
 <nav class="sticky top-0 z-50 bg-dark-900/95 backdrop-blur-sm border-b border-dark-600">
 <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -137,7 +137,7 @@
 <div class="flex items-center space-x-4">
 <a class="flex items-center space-x-2 text-yellow-400 hover:text-yellow-300" href="../../index.html"><span class="text-2xl">🏎️</span><span class="font-bold text-lg hidden sm:inline">HARNESS</span></a>
 <span class="text-neutral-600">|</span>
-<a class="text-sky-400 hover:text-sky-300 text-sm font-medium" href="https://inema.club" target="_blank">INEMA.CLUB</a>
+<a class="text-sky-400 hover:text-sky-300 text-sm font-medium" href="https://ARCKHÉ AI" target="_blank">ARCKHÉ AI</a>
 </div>
 <div class="flex items-center space-x-1 sm:space-x-2">
 <a class="px-3 py-1.5 rounded-lg text-sm font-semibold text-emerald-400 bg-emerald-500/10" href="index.html"><span class="sm:hidden">T1</span><span class="hidden sm:inline">Harness</span></a>
@@ -145,7 +145,7 @@
 <a class="px-3 py-1.5 rounded-lg text-sm font-semibold text-neutral-400 hover:text-purple-400 hover:bg-purple-500/10 transition-colors" href="../trilha3/index.html"><span class="sm:hidden">T3</span><span class="hidden sm:inline">Skills</span></a>
 <a class="px-3 py-1.5 rounded-lg text-sm font-semibold text-neutral-400 hover:text-amber-400 hover:bg-amber-500/10 transition-colors" href="../trilha4/index.html"><span class="sm:hidden">T4</span><span class="hidden sm:inline">Avanzado</span></a>
 <a class="px-3 py-1.5 rounded-lg text-sm font-semibold text-neutral-400 hover:text-teal-400 hover:bg-teal-500/10 transition-colors" href="../trilha5/index.html"><span class="sm:hidden">T5</span><span class="hidden sm:inline">Soluciones</span></a>
-<button class="hidden sm:inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg text-sm text-neutral-300 hover:text-neutral-100 hover:bg-dark-700 transition-colors ml-1" data-inema-journey-open="" type="button"><span aria-hidden="true">◷</span><span>Mi recorrido</span><span aria-hidden="true" class="inema-journey-badge hidden"></span></button>
+<button class="hidden sm:inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg text-sm text-neutral-300 hover:text-neutral-100 hover:bg-dark-700 transition-colors ml-1" data-ARCKHÉ-journey-open="" type="button"><span aria-hidden="true">◷</span><span>Mi recorrido</span><span aria-hidden="true" class="ARCKHÉ-journey-badge hidden"></span></button>
 <button aria-label="Cambiar tema" class="p-2 rounded-lg bg-dark-700 hover:bg-dark-600 transition-colors ml-1" id="theme-toggle">
 <svg class="hidden w-5 h-5 text-neutral-300" fill="currentColor" id="theme-toggle-dark-icon" viewbox="0 0 20 20"><path d="M17.293 13.293A8 8 0 016.707 2.707a8.001 8.001 0 1010.586 10.586z"></path></svg>
 <svg class="hidden w-5 h-5 text-neutral-300" fill="currentColor" id="theme-toggle-light-icon" viewbox="0 0 20 20"><path clip-rule="evenodd" d="M10 2a1 1 0 011 1v1a1 1 0 11-2 0V3a1 1 0 011-1zm4 8a4 4 0 11-8 0 4 4 0 018 0zm-.464 4.95l.707.707a1 1 0 001.414-1.414l-.707-.707a1 1 0 00-1.414 1.414zm2.12-10.607a1 1 0 010 1.414l-.706.707a1 1 0 11-1.414-1.414l.707-.707a1 1 0 011.414 0zM17 11a1 1 0 100-2h-1a1 1 0 100 2h1zm-7 4a1 1 0 011 1v1a1 1 0 11-2 0v-1a1 1 0 011-1zM5.05 6.464A1 1 0 106.465 5.05l-.708-.707a1 1 0 00-1.414 1.414l.707.707zm1.414 8.486l-.707.707a1 1 0 01-1.414-1.414l.707-.707a1 1 0 011.414 1.414zM4 11a1 1 0 100-2H3a1 1 0 000 2h1z" fill-rule="evenodd"></path></svg>
@@ -173,28 +173,28 @@
 <div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600"><div class="text-xl font-bold text-emerald-400">Teoría</div><div class="text-xs text-neutral-400">Tipo</div></div>
 </div>
 <div class="mt-6 max-w-2xl">
-<div aria-label="Progreso del módulo 1.2" aria-valuemax="100" aria-valuemin="0" class="inema-meter flex items-center gap-3" data-inema-meter="modulo:1-2" role="progressbar">
+<div aria-label="Progreso del módulo 1.2" aria-valuemax="100" aria-valuemin="0" class="ARCKHÉ-meter flex items-center gap-3" data-ARCKHÉ-meter="modulo:1-2" role="progressbar">
 <span class="text-sm text-neutral-400">Progreso:</span>
-<span class="inema-meter-pct text-emerald-400 font-bold text-sm">0%</span>
-<span class="inema-meter-count text-xs text-neutral-500">0 de 6</span>
+<span class="ARCKHÉ-meter-pct text-emerald-400 font-bold text-sm">0%</span>
+<span class="ARCKHÉ-meter-count text-xs text-neutral-500">0 de 6</span>
 </div>
 </div>
 </div>
 </header>
 <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
 <div class="lg:grid lg:grid-cols-[230px_1fr] lg:gap-10">
-<nav aria-label="Índice de la página" class="hidden lg:block sticky top-24 self-start" data-inema-toc="">
-<p class="text-sm text-neutral-400 mb-3">Sección <span class="inema-toc-pos">1</span> de <span class="inema-toc-total">6</span></p>
+<nav aria-label="Índice de la página" class="hidden lg:block sticky top-24 self-start" data-ARCKHÉ-toc="">
+<p class="text-sm text-neutral-400 mb-3">Sección <span class="ARCKHÉ-toc-pos">1</span> de <span class="ARCKHÉ-toc-total">6</span></p>
 <ul class="space-y-1 text-sm">
-<li><a class="inema-toc-link block px-3 py-1.5 rounded-lg text-neutral-400 hover:text-emerald-400 hover:bg-emerald-500/10" href="#topico-1">1. Qué es Bitter Lesson</a></li>
-<li><a class="inema-toc-link block px-3 py-1.5 rounded-lg text-neutral-400 hover:text-emerald-400 hover:bg-emerald-500/10" href="#topico-2">2. La tentación de esperar a la AGI</a></li>
-<li><a class="inema-toc-link block px-3 py-1.5 rounded-lg text-neutral-400 hover:text-emerald-400 hover:bg-emerald-500/10" href="#topico-3">3. El cómputo vence a la optimización</a></li>
-<li><a class="inema-toc-link block px-3 py-1.5 rounded-lg text-neutral-400 hover:text-emerald-400 hover:bg-emerald-500/10" href="#topico-4">4. Por qué actuar ahora</a></li>
-<li><a class="inema-toc-link block px-3 py-1.5 rounded-lg text-neutral-400 hover:text-emerald-400 hover:bg-emerald-500/10" href="#topico-5">5. El equilibrio de Pocock</a></li>
-<li><a class="inema-toc-link block px-3 py-1.5 rounded-lg text-neutral-400 hover:text-emerald-400 hover:bg-emerald-500/10" href="#topico-6">6. Aplicar sin caer en la trampa</a></li>
+<li><a class="ARCKHÉ-toc-link block px-3 py-1.5 rounded-lg text-neutral-400 hover:text-emerald-400 hover:bg-emerald-500/10" href="#topico-1">1. Qué es Bitter Lesson</a></li>
+<li><a class="ARCKHÉ-toc-link block px-3 py-1.5 rounded-lg text-neutral-400 hover:text-emerald-400 hover:bg-emerald-500/10" href="#topico-2">2. La tentación de esperar a la AGI</a></li>
+<li><a class="ARCKHÉ-toc-link block px-3 py-1.5 rounded-lg text-neutral-400 hover:text-emerald-400 hover:bg-emerald-500/10" href="#topico-3">3. El cómputo vence a la optimización</a></li>
+<li><a class="ARCKHÉ-toc-link block px-3 py-1.5 rounded-lg text-neutral-400 hover:text-emerald-400 hover:bg-emerald-500/10" href="#topico-4">4. Por qué actuar ahora</a></li>
+<li><a class="ARCKHÉ-toc-link block px-3 py-1.5 rounded-lg text-neutral-400 hover:text-emerald-400 hover:bg-emerald-500/10" href="#topico-5">5. El equilibrio de Pocock</a></li>
+<li><a class="ARCKHÉ-toc-link block px-3 py-1.5 rounded-lg text-neutral-400 hover:text-emerald-400 hover:bg-emerald-500/10" href="#topico-6">6. Aplicar sin caer en la trampa</a></li>
 </ul>
 </nav>
-<main class="inema-prose min-w-0" id="conteudo">
+<main class="ARCKHÉ-prose min-w-0" id="conteudo">
 <!-- GLOSSÁRIO VIVO -->
 <div class="bg-dark-800 border border-emerald-500/30 rounded-xl p-6 mb-12">
 <h2 class="text-lg font-bold text-emerald-400 mb-2 flex items-center"><span class="mr-2">📖</span> Glosario vivo (lee antes — vuelve siempre que lo necesites)</h2>
@@ -209,16 +209,16 @@
 </div>
 </div>
 <!-- TÓPICO 1 -->
-<section class="mb-16" data-inema-topic="modulo-1-2#topico-1" id="topico-1">
+<section class="mb-16" data-ARCKHÉ-topic="modulo-1-2#topico-1" id="topico-1">
 <div class="flex items-center justify-between gap-4 mb-6">
 <div class="flex items-center space-x-4"><span class="flex items-center justify-center w-12 h-12 rounded-full bg-emerald-500/20 text-emerald-400 font-bold text-xl flex-shrink-0">1</span><h2 class="text-2xl font-bold">⏳ Qué es la Bitter Lesson</h2></div>
-<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm flex-shrink-0" data-inema-doubt-toggle="" title="Marcar una duda en este tema" type="button"><span aria-hidden="true">?</span><span class="hidden sm:inline">Tengo una duda</span></button>
+<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm flex-shrink-0" data-ARCKHÉ-doubt-toggle="" title="Marcar una duda en este tema" type="button"><span aria-hidden="true">?</span><span class="hidden sm:inline">Tengo una duda</span></button>
 </div>
 <div class="bg-primary/10 border border-primary/30 rounded-xl p-5 mb-6">
 <p class="text-neutral-200"><strong class="text-primary">🧠 Imagínalo así:</strong> dos equipos de ajedrez. El equipo A pasa años enseñando a mano reglas ingeniosas ("en esta posición, haz esto"). El equipo B simplemente enciende una computadora gigante que juega millones de partidas contra sí misma. Al principio gana el equipo A. Pero la computadora se vuelve más fuerte cada año y, con el tiempo, arrasa con todas las reglas humanas. <em>Esa</em> es la lección amarga.</p>
 </div>
-<p class="text-neutral-300 mb-4 leading-relaxed" data-inema-block="m1-2-t1-p1">En 2019, el investigador <span class="termo" title="Rich Sutton — pionero del aprendizaje por refuerzo; autor del ensayo The Bitter Lesson (2019).">Rich Sutton</span> escribió un breve ensayo llamado <strong class="text-emerald-400">"The Bitter Lesson"</strong> (la Lección Amarga). La tesis: a lo largo de décadas de <span class="termo" title="Aprendizaje automático: la computadora aprende patrones a partir de datos.">machine learning (ML)</span>, siempre que los investigadores intentaron integrar el «conocimiento humano inteligente» en el sistema, perdieron —a largo plazo— frente a enfoques sencillos que solo añadían más <span class="termo" title="Poder de procesamiento: cálculos, GPU, datos, tiempo.">compute</span> en el problema. Ajedrez, Go, reconocimiento de voz, visión: en todos, la fuerza bruta de cálculo superó las optimizaciones artesanales.</p>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m1-2-t1-p2">¿Por qué «amarga»? Porque es humillante para alguien inteligente. Nosotros <em>quiere</em> que la astucia humana prevalezca. Pero el motor detrás de la lección es simple e implacable: el cómputo <strong>crece muy rápido y se vuelve más barato</strong> año tras año. Sus optimizaciones manuales son fijas; el compute es una marea que no deja de subir. Como resume Pocock en el video, la lección es «<em>confía en que lo que hay debajo va a mejorar</em>" — el modelo se volverá más potente por sí solo, así que no vale tanto la pena adornarlo a mano. <strong>Error común:</strong> creer que la Lección Amarga es una ley mágica que se aplica a todo, siempre y sin límites. No lo es: habla de <em>una</em> dimensión (el cerebro del modelo). Guarda esta salvedad: el resto del módulo trata precisamente sobre dónde ella <em>no</em> se aplica.</p>
+<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHÉ-block="m1-2-t1-p1">En 2019, el investigador <span class="termo" title="Rich Sutton — pionero del aprendizaje por refuerzo; autor del ensayo The Bitter Lesson (2019).">Rich Sutton</span> escribió un breve ensayo llamado <strong class="text-emerald-400">"The Bitter Lesson"</strong> (la Lección Amarga). La tesis: a lo largo de décadas de <span class="termo" title="Aprendizaje automático: la computadora aprende patrones a partir de datos.">machine learning (ML)</span>, siempre que los investigadores intentaron integrar el «conocimiento humano inteligente» en el sistema, perdieron —a largo plazo— frente a enfoques sencillos que solo añadían más <span class="termo" title="Poder de procesamiento: cálculos, GPU, datos, tiempo.">compute</span> en el problema. Ajedrez, Go, reconocimiento de voz, visión: en todos, la fuerza bruta de cálculo superó las optimizaciones artesanales.</p>
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m1-2-t1-p2">¿Por qué «amarga»? Porque es humillante para alguien inteligente. Nosotros <em>quiere</em> que la astucia humana prevalezca. Pero el motor detrás de la lección es simple e implacable: el cómputo <strong>crece muy rápido y se vuelve más barato</strong> año tras año. Sus optimizaciones manuales son fijas; el compute es una marea que no deja de subir. Como resume Pocock en el video, la lección es «<em>confía en que lo que hay debajo va a mejorar</em>" — el modelo se volverá más potente por sí solo, así que no vale tanto la pena adornarlo a mano. <strong>Error común:</strong> creer que la Lección Amarga es una ley mágica que se aplica a todo, siempre y sin límites. No lo es: habla de <em>una</em> dimensión (el cerebro del modelo). Guarda esta salvedad: el resto del módulo trata precisamente sobre dónde ella <em>no</em> se aplica.</p>
 <div class="rounded-2xl border border-emerald-500/30 bg-dark-900/40 p-3 sm:p-4 mb-6 overflow-hidden">
 <svg aria-label="Gráfico: a lo largo del tiempo, la línea de compute sube con fuerza y supera la línea de optimización humana, que se mantiene casi recta" class="w-full h-auto" role="img" viewbox="0 0 1000 250">
 <defs>
@@ -253,20 +253,20 @@
 <p class="text-sm text-neutral-300 mt-3">Rich Sutton es uno de los padres del <em>reinforcement learning</em> (aprendizaje por refuerzo), la técnica que enseñó a las máquinas a vencer a los humanos en Go y en videojuegos. Vivió la lección en carne propia: vio cómo métodos artesanales brillantes eran reemplazados por modelos más grandes. Su ensayo casi se convirtió en un meme de la industria — todo inversor ya citó "Bitter Lesson" para justificar "solo hay que esperar a que el modelo mejore". Nuestro curso no niega la lección; muestra <em>los límites</em> de ella para quienes usan IA en el día a día.</p>
 </details>
 <div class="flex justify-start mt-6">
-<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-emerald-500/20 border border-emerald-500/30 text-emerald-400 hover:bg-emerald-500/30 transition-colors" data-inema-read-toggle="" type="button"><span aria-hidden="true" class="inema-read-icon">○</span><span class="inema-read-label">Marcar como leído</span></button>
+<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-emerald-500/20 border border-emerald-500/30 text-emerald-400 hover:bg-emerald-500/30 transition-colors" data-ARCKHÉ-read-toggle="" type="button"><span aria-hidden="true" class="ARCKHÉ-read-icon">○</span><span class="ARCKHÉ-read-label">Marcar como leído</span></button>
 </div>
 </section>
 <!-- TÓPICO 2 -->
-<section class="mb-16" data-inema-topic="modulo-1-2#topico-2" id="topico-2">
+<section class="mb-16" data-ARCKHÉ-topic="modulo-1-2#topico-2" id="topico-2">
 <div class="flex items-center justify-between gap-4 mb-6">
 <div class="flex items-center space-x-4"><span class="flex items-center justify-center w-12 h-12 rounded-full bg-emerald-500/20 text-emerald-400 font-bold text-xl flex-shrink-0">2</span><h2 class="text-2xl font-bold">🛋️ La tentación de esperar a la AGI</h2></div>
-<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm flex-shrink-0" data-inema-doubt-toggle="" title="Marcar una duda en este tema" type="button"><span aria-hidden="true">?</span><span class="hidden sm:inline">Tengo una duda</span></button>
+<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm flex-shrink-0" data-ARCKHÉ-doubt-toggle="" title="Marcar una duda en este tema" type="button"><span aria-hidden="true">?</span><span class="hidden sm:inline">Tengo una duda</span></button>
 </div>
 <div class="bg-primary/10 border border-primary/30 rounded-xl p-5 mb-6">
 <p class="text-neutral-200"><strong class="text-primary">🧠 Imagínalo así:</strong> quieres hablar inglés. Alguien te dice: «no estudies; dentro de unos años tendrás un traductor perfecto en el oído, espéralo». Pasan los años y el traductor mágico nunca llega <em>tan</em> perfecto así, y sigues sin hablar inglés. Quien estudió un poco cada día ya está conversando.</p>
 </div>
-<p class="text-neutral-300 mb-4 leading-relaxed" data-inema-block="m1-2-t2-p1">De la Lección Amarga nace una tentación peligrosa: «si el modelo va a mejorar por sí solo, ¿para qué esforzarme? Basta con <strong>esperar a <span class="termo" title="Inteligencia Artificial General: IA hipotética tan capaz como un ser humano en todo. No existe hoy.">AGI</span></strong> llegar y resolver todo en mi lugar». Pocock es directo al respecto en el video: <em>"quedarse esperando a la AGI sin hacer nada fue una idea muy tonta."</em> La frase es contundente a propósito: él mismo confiesa que coqueteó con esa actitud y se dio cuenta de que estaba perdiendo tiempo.</p>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m1-2-t2-p2">El problema de la espera tiene tres capas. Primera: la AGI <strong>puede que no llegue cuando lo prometen</strong> — las promesas de IA se retrasan todo el tiempo. Segundo: aunque llegue un modelo mucho mejor, él <strong>no arregla tu codebase desordenado ni tu prompt vago</strong> — esas partes (el harness) siguen siendo tu responsabilidad. Tercera, y la más cruel: mientras esperas, tú <strong>no desarrolla ninguna habilidad</strong>. Quien actuó durante la espera llega al «futuro» con los fundamentos afilados; quien solo esperó, llega en cero. Esperar parece la opción inteligente (dejar que la máquina lo haga), pero es la que más cuesta.</p>
+<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHÉ-block="m1-2-t2-p1">De la Lección Amarga nace una tentación peligrosa: «si el modelo va a mejorar por sí solo, ¿para qué esforzarme? Basta con <strong>esperar a <span class="termo" title="Inteligencia Artificial General: IA hipotética tan capaz como un ser humano en todo. No existe hoy.">AGI</span></strong> llegar y resolver todo en mi lugar». Pocock es directo al respecto en el video: <em>"quedarse esperando a la AGI sin hacer nada fue una idea muy tonta."</em> La frase es contundente a propósito: él mismo confiesa que coqueteó con esa actitud y se dio cuenta de que estaba perdiendo tiempo.</p>
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m1-2-t2-p2">El problema de la espera tiene tres capas. Primera: la AGI <strong>puede que no llegue cuando lo prometen</strong> — las promesas de IA se retrasan todo el tiempo. Segundo: aunque llegue un modelo mucho mejor, él <strong>no arregla tu codebase desordenado ni tu prompt vago</strong> — esas partes (el harness) siguen siendo tu responsabilidad. Tercera, y la más cruel: mientras esperas, tú <strong>no desarrolla ninguna habilidad</strong>. Quien actuó durante la espera llega al «futuro» con los fundamentos afilados; quien solo esperó, llega en cero. Esperar parece la opción inteligente (dejar que la máquina lo haga), pero es la que más cuesta.</p>
 <div class="rounded-2xl border border-emerald-500/30 bg-dark-900/40 p-3 sm:p-4 mb-6 overflow-hidden">
 <svg aria-label="Dos personas en la línea de tiempo: la que esperó llega al futuro sin nada; la que actuó llega con habilidades acumuladas" class="w-full h-auto" role="img" viewbox="0 0 1000 220">
 <defs>
@@ -284,29 +284,29 @@
 <text fill="#9ca3af" font-family="Inter,sans-serif" font-size="12.5" text-anchor="middle" x="500" y="115">el mismo futuro, modelos iguales — lo que TÚ acumulaste en el camino es lo que cambia</text>
 </svg>
 </div>
-<div class="inema-check mb-6 bg-dark-800 border border-dark-600 rounded-xl p-6" data-inema-check="modulo-1-2#q1">
+<div class="ARCKHÉ-check mb-6 bg-dark-800 border border-dark-600 rounded-xl p-6" data-ARCKHÉ-check="modulo-1-2#q1">
 <p class="font-medium mb-4">Recuperación rápida: según Pocock, ¿cuál es el problema de "solo esperar a la AGI"?</p>
-<div class="inema-check-options space-y-2">
-<button class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm" data-inema-check-option="0" type="button">La AGI ya llegó, así que esperar es redundante.</button>
-<button class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm" data-inema-check-option="1" type="button">Puede que no llegue a tiempo, no arregla tu harness y tú no desarrollas ninguna habilidad mientras esperas.</button>
-<button class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm" data-inema-check-option="2" type="button">Esperar es la estrategia más segura y económica.</button>
+<div class="ARCKHÉ-check-options space-y-2">
+<button class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm" data-ARCKHÉ-check-option="0" type="button">La AGI ya llegó, así que esperar es redundante.</button>
+<button class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm" data-ARCKHÉ-check-option="1" type="button">Puede que no llegue a tiempo, no arregla tu harness y tú no desarrollas ninguna habilidad mientras esperas.</button>
+<button class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm" data-ARCKHÉ-check-option="2" type="button">Esperar es la estrategia más segura y económica.</button>
 </div>
-<div aria-live="polite" class="mt-4 text-sm" data-inema-check-feedback="" role="status"></div>
+<div aria-live="polite" class="mt-4 text-sm" data-ARCKHÉ-check-feedback="" role="status"></div>
 </div>
 <div class="bg-dark-800/60 border-l-4 border-emerald-500 rounded-r-lg p-4 mb-6"><p class="text-sm text-neutral-300"><strong class="text-emerald-400">En 1 frase:</strong> esperar a que la AGI "lo haga por ti" es, en palabras de Pocock, "una idea muy tonta" — la IA ya está aquí; el juego es ahora.</p></div>
 <div class="flex justify-start mt-6">
-<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-emerald-500/20 border border-emerald-500/30 text-emerald-400 hover:bg-emerald-500/30 transition-colors" data-inema-read-toggle="" type="button"><span aria-hidden="true" class="inema-read-icon">○</span><span class="inema-read-label">Marcar como leído</span></button>
+<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-emerald-500/20 border border-emerald-500/30 text-emerald-400 hover:bg-emerald-500/30 transition-colors" data-ARCKHÉ-read-toggle="" type="button"><span aria-hidden="true" class="ARCKHÉ-read-icon">○</span><span class="ARCKHÉ-read-label">Marcar como leído</span></button>
 </div>
 </section>
 <!-- TÓPICO 3 -->
-<section class="mb-16" data-inema-topic="modulo-1-2#topico-3" id="topico-3">
+<section class="mb-16" data-ARCKHÉ-topic="modulo-1-2#topico-3" id="topico-3">
 <div class="flex items-center justify-between gap-4 mb-6">
 <div class="flex items-center space-x-4"><span class="flex items-center justify-center w-12 h-12 rounded-full bg-emerald-500/20 text-emerald-400 font-bold text-xl flex-shrink-0">3</span><h2 class="text-2xl font-bold">⚡ El cómputo supera a la optimización (y el límite)</h2></div>
-<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm flex-shrink-0" data-inema-doubt-toggle="" title="Marcar una duda en este tema" type="button"><span aria-hidden="true">?</span><span class="hidden sm:inline">Tengo una duda</span></button>
+<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm flex-shrink-0" data-ARCKHÉ-doubt-toggle="" title="Marcar una duda en este tema" type="button"><span aria-hidden="true">?</span><span class="hidden sm:inline">Tengo una duda</span></button>
 </div>
 <div class="bg-primary/10 border border-primary/30 rounded-xl p-5 mb-6"><p class="text-neutral-200"><strong class="text-primary">🧠 Imagínalo así:</strong> echarle más compute al <em>modelo</em> es como ponerle un motor más potente al auto: mejora todo el auto de una vez. Pero el motor potente no estaciona solo, no elige el camino ni cambia una llanta. Hay partes del problema que <em>ninguno</em> compute lo resuelve: son las tuyas, fuera del motor.</p></div>
-<p class="text-neutral-300 mb-4 leading-relaxed" data-inema-block="m1-2-t3-p1">Dónde está la Lección Amarga <strong>verdadera</strong>: en el cerebro del modelo. Entrenar un modelo más grande, con más datos y más GPUs, realmente ofrece mejoras que ningún ajuste manual puede alcanzar. Por eso David, en la entrevista, hace la pregunta obvia: <em>"¿por qué no ambas cosas? Cambiar el motor mejora todo al instante."</em> Él tiene razón: un modelo mejor <strong>sube toda la marea</strong>: cada tarea se vuelve un poco más fácil sin que muevas un dedo. Negarlo sería una tontería.</p>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m1-2-t3-p2">Dónde ella <strong>tiene límite</strong>: el compute mejora lo que está <em>dentro</em> del modelo. Él <strong>no</strong> mejora lo que está fuera: tu prompt impreciso, tu codebase laberíntico, la falta de una skill, los permisos incorrectos. Esas partes del harness no reciben GPU; solo mejoran cuando <strong>tú</strong> los mejora. Y hay un detalle que cambia todo, que Pocock usa todo el tiempo: un harness bien hecho hace que un modelo <strong>más barato</strong> entregar el mismo trabajo — <em>"ten un codebase más fácil de modificar y podrás usar un modelo menos inteligente para hacer el mismo trabajo"</em>. Es decir: mejorar el harness es la forma de <em>recopilar</em> el beneficio del compute sin pagar por el modelo más caro. Ambos lados se suman; no compiten.</p>
+<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHÉ-block="m1-2-t3-p1">Dónde está la Lección Amarga <strong>verdadera</strong>: en el cerebro del modelo. Entrenar un modelo más grande, con más datos y más GPUs, realmente ofrece mejoras que ningún ajuste manual puede alcanzar. Por eso David, en la entrevista, hace la pregunta obvia: <em>"¿por qué no ambas cosas? Cambiar el motor mejora todo al instante."</em> Él tiene razón: un modelo mejor <strong>sube toda la marea</strong>: cada tarea se vuelve un poco más fácil sin que muevas un dedo. Negarlo sería una tontería.</p>
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m1-2-t3-p2">Dónde ella <strong>tiene límite</strong>: el compute mejora lo que está <em>dentro</em> del modelo. Él <strong>no</strong> mejora lo que está fuera: tu prompt impreciso, tu codebase laberíntico, la falta de una skill, los permisos incorrectos. Esas partes del harness no reciben GPU; solo mejoran cuando <strong>tú</strong> los mejora. Y hay un detalle que cambia todo, que Pocock usa todo el tiempo: un harness bien hecho hace que un modelo <strong>más barato</strong> entregar el mismo trabajo — <em>"ten un codebase más fácil de modificar y podrás usar un modelo menos inteligente para hacer el mismo trabajo"</em>. Es decir: mejorar el harness es la forma de <em>recopilar</em> el beneficio del compute sin pagar por el modelo más caro. Ambos lados se suman; no compiten.</p>
 <div class="rounded-2xl border border-emerald-500/30 bg-dark-900/40 p-3 sm:p-4 mb-6 overflow-hidden">
 <svg aria-label="Diagrama: el compute mejora el interior del modelo; el exterior (prompt, codebase, skills, permisos) solo mejora con la intervención humana" class="w-full h-auto" role="img" viewbox="0 0 1000 230">
 <defs>
@@ -341,18 +341,18 @@
 </div>
 <div class="bg-dark-800/60 border-l-4 border-emerald-500 rounded-r-lg p-4 mb-6"><p class="text-sm text-neutral-300"><strong class="text-emerald-400">En 1 frase:</strong> el compute mejora el cerebro del modelo, pero todo lo que está FUERA de él (su harness) solo mejora con tus manos, y un buen harness permite que un modelo barato rinda como uno caro.</p></div>
 <div class="flex justify-start mt-6">
-<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-emerald-500/20 border border-emerald-500/30 text-emerald-400 hover:bg-emerald-500/30 transition-colors" data-inema-read-toggle="" type="button"><span aria-hidden="true" class="inema-read-icon">○</span><span class="inema-read-label">Marcar como leído</span></button>
+<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-emerald-500/20 border border-emerald-500/30 text-emerald-400 hover:bg-emerald-500/30 transition-colors" data-ARCKHÉ-read-toggle="" type="button"><span aria-hidden="true" class="ARCKHÉ-read-icon">○</span><span class="ARCKHÉ-read-label">Marcar como leído</span></button>
 </div>
 </section>
 <!-- TÓPICO 4 -->
-<section class="mb-16" data-inema-topic="modulo-1-2#topico-4" id="topico-4">
+<section class="mb-16" data-ARCKHÉ-topic="modulo-1-2#topico-4" id="topico-4">
 <div class="flex items-center justify-between gap-4 mb-6">
 <div class="flex items-center space-x-4"><span class="flex items-center justify-center w-12 h-12 rounded-full bg-emerald-500/20 text-emerald-400 font-bold text-xl flex-shrink-0">4</span><h2 class="text-2xl font-bold">🏗️ Por qué actuar ahora</h2></div>
-<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm flex-shrink-0" data-inema-doubt-toggle="" title="Marcar una duda en este tema" type="button"><span aria-hidden="true">?</span><span class="hidden sm:inline">Tengo una duda</span></button>
+<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm flex-shrink-0" data-ARCKHÉ-doubt-toggle="" title="Marcar una duda en este tema" type="button"><span aria-hidden="true">?</span><span class="hidden sm:inline">Tengo una duda</span></button>
 </div>
 <div class="bg-primary/10 border border-primary/30 rounded-xl p-5 mb-6"><p class="text-neutral-200"><strong class="text-primary">🧠 Imagínalo así:</strong> un gimnasio. Esperar «el mejor equipo del mundo» para recién entonces entrenar es una excusa. Quien entra hoy y entrena con el equipo que tiene ya se está poniendo fuerte; cuando llegue el nuevo, lo aprovechará mucho mejor que quien se quedó esperando en la recepción.</p></div>
-<p class="text-neutral-300 mb-4 leading-relaxed" data-inema-block="m1-2-t4-p1">La salida de la trampa tiene nombre: <strong class="text-emerald-400">fundamentos</strong>. Pocock insiste: <em>"las personas se enfocan en lo equivocado —el juguete nuevo y brillante— cuando deberían enfocarse en lo que ha funcionado durante 30-40 años."</em> Organizar el código, escribir una solicitud clara, escribir pruebas y documentar bien: nada de eso queda obsoleto cuando sale un modelo nuevo. Al contrario: cuanto mejor es el modelo, más aprovecha un harness bien cuidado. Los fundamentos son el <span class="termo" title="Algo cuyo valor crece con el tiempo, no disminuye: lo opuesto a una moda pasajera.">activo que se valoriza</span>; la moda del modelo de la semana es lo que se evapora.</p>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m1-2-t4-p2">Hay otro motivo práctico y poderoso para actuar ahora: el setup <span class="termo" title="Agnóstico al agente: no depende de un modelo específico; sobrevive al cambio de modelo.">agent-agnostic</span>. Si construyes tus prompts, skills y base de código de forma que <strong>no lo ata a un solo modelo</strong>, así que —cuando el modelo mejore— tu trabajo de hoy <em>sigue siendo válido</em> y hasta mejora. Es lo mejor de ambos mundos: obtienes la ventaja de Bitter Lesson (llega un modelo más potente) <strong>sin</strong> haber estado esperando sin hacer nada. Pocock termina con humildad: <em>"no soy un gurú/comentarista: estoy haciendo lo mejor que puedo con lo que tengo ahora."</em> Este es el espíritu: trabajar con lo que existe hoy, en vez de apostarlo todo a un mañana incierto.</p>
+<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHÉ-block="m1-2-t4-p1">La salida de la trampa tiene nombre: <strong class="text-emerald-400">fundamentos</strong>. Pocock insiste: <em>"las personas se enfocan en lo equivocado —el juguete nuevo y brillante— cuando deberían enfocarse en lo que ha funcionado durante 30-40 años."</em> Organizar el código, escribir una solicitud clara, escribir pruebas y documentar bien: nada de eso queda obsoleto cuando sale un modelo nuevo. Al contrario: cuanto mejor es el modelo, más aprovecha un harness bien cuidado. Los fundamentos son el <span class="termo" title="Algo cuyo valor crece con el tiempo, no disminuye: lo opuesto a una moda pasajera.">activo que se valoriza</span>; la moda del modelo de la semana es lo que se evapora.</p>
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m1-2-t4-p2">Hay otro motivo práctico y poderoso para actuar ahora: el setup <span class="termo" title="Agnóstico al agente: no depende de un modelo específico; sobrevive al cambio de modelo.">agent-agnostic</span>. Si construyes tus prompts, skills y base de código de forma que <strong>no lo ata a un solo modelo</strong>, así que —cuando el modelo mejore— tu trabajo de hoy <em>sigue siendo válido</em> y hasta mejora. Es lo mejor de ambos mundos: obtienes la ventaja de Bitter Lesson (llega un modelo más potente) <strong>sin</strong> haber estado esperando sin hacer nada. Pocock termina con humildad: <em>"no soy un gurú/comentarista: estoy haciendo lo mejor que puedo con lo que tengo ahora."</em> Este es el espíritu: trabajar con lo que existe hoy, en vez de apostarlo todo a un mañana incierto.</p>
 <img alt="Ilustración: una persona que construye una estructura sólida sobre fundamentos firmes mientras otras esperan inmóviles bajo un reloj" class="w-full h-auto rounded-xl mb-6" loading="lazy" src="../../../curso/trilha1/assets/img/m1-2-3.png"/>
 <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-6">
 <div class="bg-emerald-900/20 rounded-xl border border-emerald-500/30 p-6"><h4 class="font-bold text-emerald-400 mb-4">✓ Actuar ahora (fundamentos)</h4><ul class="space-y-2 text-neutral-300 text-sm"><li>• Mejorar la configuración un poco cada día.</li><li>• Aprender lo que durará 30-40 años.</li><li>• Mantener todo agent-agnostic.</li><li>• Usar el mejor modelo disponible <em>hoy</em>.</li></ul></div>
@@ -360,18 +360,18 @@
 </div>
 <div class="bg-dark-800/60 border-l-4 border-emerald-500 rounded-r-lg p-4 mb-6"><p class="text-sm text-neutral-300"><strong class="text-emerald-400">En 1 frase:</strong> actúa ahora sobre los fundamentos y mantén todo agnóstico del agente; así aprovecharás el mejor modelo del futuro sin haber desperdiciado el presente.</p></div>
 <div class="flex justify-start mt-6">
-<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-emerald-500/20 border border-emerald-500/30 text-emerald-400 hover:bg-emerald-500/30 transition-colors" data-inema-read-toggle="" type="button"><span aria-hidden="true" class="inema-read-icon">○</span><span class="inema-read-label">Marcar como leído</span></button>
+<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-emerald-500/20 border border-emerald-500/30 text-emerald-400 hover:bg-emerald-500/30 transition-colors" data-ARCKHÉ-read-toggle="" type="button"><span aria-hidden="true" class="ARCKHÉ-read-icon">○</span><span class="ARCKHÉ-read-label">Marcar como leído</span></button>
 </div>
 </section>
 <!-- TÓPICO 5 -->
-<section class="mb-16" data-inema-topic="modulo-1-2#topico-5" id="topico-5">
+<section class="mb-16" data-ARCKHÉ-topic="modulo-1-2#topico-5" id="topico-5">
 <div class="flex items-center justify-between gap-4 mb-6">
 <div class="flex items-center space-x-4"><span class="flex items-center justify-center w-12 h-12 rounded-full bg-emerald-500/20 text-emerald-400 font-bold text-xl flex-shrink-0">5</span><h2 class="text-2xl font-bold">⚖️ El equilibrio de Pocock</h2></div>
-<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm flex-shrink-0" data-inema-doubt-toggle="" title="Marcar una duda en este tema" type="button"><span aria-hidden="true">?</span><span class="hidden sm:inline">Tengo una duda</span></button>
+<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm flex-shrink-0" data-ARCKHÉ-doubt-toggle="" title="Marcar una duda en este tema" type="button"><span aria-hidden="true">?</span><span class="hidden sm:inline">Tengo una duda</span></button>
 </div>
 <div class="bg-primary/10 border border-primary/30 rounded-xl p-5 mb-6"><p class="text-neutral-200"><strong class="text-primary">🧠 Imagínalo así:</strong> un corredor que cambia de zapatillas nuevas cada semana buscando las "zapatillas perfectas" y nunca corre — frente a un corredor que entrena todos los días Y compra unas buenas zapatillas cuando las encuentra. El segundo gana el maratón. Pocock no es "anti-modelo"; es "buen modelo + entrenamiento constante".</p></div>
-<p class="text-neutral-300 mb-4 leading-relaxed" data-inema-block="m1-2-t5-p1">Aquí está el corazón del módulo y el punto en que mucha gente malinterpreta a Pocock. Él <strong>no</strong> dice "ignora el modelo, solo modifica el harness". Dice que es <strong class="text-emerald-400">50/50</strong> (y no 90% modelo / 10% optimización, como piensa la mayoría). Cuando David provoca — "usa los dos: el mejor modelo Y el mejor harness" — Pocock termina estando de acuerdo: <em>"es 50/50; el problema es pensar primero por el modelo."</em> El orden importa. Si empiezas por el modelo, pierdes de vista los fundamentos: <em>"si me enfoco demasiado en optimizar para un modelo, pierdo de vista los fundamentos."</em></p>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m1-2-t5-p2">Fíjate en el matiz: Pocock admite que <strong>él mismo</strong> puede que estés cayendo en la Lección Amarga al gastar tanta energía en el harness en vez de confiar simplemente en que el modelo mejorará. No oculta ese riesgo, y esa honestidad es lo que hace que el equilibrio sea confiable. La síntesis práctica que se desprende de ahí: <strong>mejora tu harness ahora</strong> (tú tienes el control, es la mitad del juego) <strong>y usa el mejor modelo disponible</strong> (es la otra mitad, y la obtienes gratis como beneficio cuando cambias). David describe exactamente esa postura: mejora activamente la configuración todos los días <em>e</em> usa el modelo más potente que existe. No es «o», es «y». Caer en la trampa es tratarlo como un «o».</p>
+<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHÉ-block="m1-2-t5-p1">Aquí está el corazón del módulo y el punto en que mucha gente malinterpreta a Pocock. Él <strong>no</strong> dice "ignora el modelo, solo modifica el harness". Dice que es <strong class="text-emerald-400">50/50</strong> (y no 90% modelo / 10% optimización, como piensa la mayoría). Cuando David provoca — "usa los dos: el mejor modelo Y el mejor harness" — Pocock termina estando de acuerdo: <em>"es 50/50; el problema es pensar primero por el modelo."</em> El orden importa. Si empiezas por el modelo, pierdes de vista los fundamentos: <em>"si me enfoco demasiado en optimizar para un modelo, pierdo de vista los fundamentos."</em></p>
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m1-2-t5-p2">Fíjate en el matiz: Pocock admite que <strong>él mismo</strong> puede que estés cayendo en la Lección Amarga al gastar tanta energía en el harness en vez de confiar simplemente en que el modelo mejorará. No oculta ese riesgo, y esa honestidad es lo que hace que el equilibrio sea confiable. La síntesis práctica que se desprende de ahí: <strong>mejora tu harness ahora</strong> (tú tienes el control, es la mitad del juego) <strong>y usa el mejor modelo disponible</strong> (es la otra mitad, y la obtienes gratis como beneficio cuando cambias). David describe exactamente esa postura: mejora activamente la configuración todos los días <em>e</em> usa el modelo más potente que existe. No es «o», es «y». Caer en la trampa es tratarlo como un «o».</p>
 <div class="rounded-2xl border border-emerald-500/30 bg-dark-900/40 p-3 sm:p-4 mb-6 overflow-hidden">
 <svg aria-label="Balanza equilibrada: el mejor modelo de un lado, el mejor harness del otro, ambos al 50 por ciento, con la regla de empezar por el harness" class="w-full h-auto" role="img" viewbox="0 0 1000 200">
 <defs><lineargradient id="v12e-grad" x1="0" x2="1" y1="0" y2="1"><stop offset="0" stop-color="#34d399"></stop><stop offset="1" stop-color="#10b981"></stop></lineargradient><filter height="180%" id="v12e-glow" width="180%" x="-40%" y="-40%"><fegaussianblur result="b" stddeviation="1.8"></fegaussianblur><femerge><femergenode in="b"></femergenode><femergenode in="SourceGraphic"></femergenode></femerge></filter><pattern height="32" id="v12e-grid" patternunits="userSpaceOnUse" width="32"><circle cx="1.3" cy="1.3" fill="#10b981" opacity="0.12" r="1.3"></circle></pattern></defs>
@@ -385,17 +385,17 @@
 </div>
 <div class="bg-dark-800/60 border-l-4 border-emerald-500 rounded-r-lg p-4 mb-6"><p class="text-sm text-neutral-300"><strong class="text-emerald-400">En 1 frase:</strong> es 50/50: usa el mejor modelo Y mejora el harness; el error es pensar primero en el modelo.</p></div>
 <div class="flex justify-start mt-6">
-<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-emerald-500/20 border border-emerald-500/30 text-emerald-400 hover:bg-emerald-500/30 transition-colors" data-inema-read-toggle="" type="button"><span aria-hidden="true" class="inema-read-icon">○</span><span class="inema-read-label">Marcar como leído</span></button>
+<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-emerald-500/20 border border-emerald-500/30 text-emerald-400 hover:bg-emerald-500/30 transition-colors" data-ARCKHÉ-read-toggle="" type="button"><span aria-hidden="true" class="ARCKHÉ-read-icon">○</span><span class="ARCKHÉ-read-label">Marcar como leído</span></button>
 </div>
 </section>
 <!-- TÓPICO 6 -->
-<section class="mb-16" data-inema-topic="modulo-1-2#topico-6" id="topico-6">
+<section class="mb-16" data-ARCKHÉ-topic="modulo-1-2#topico-6" id="topico-6">
 <div class="flex items-center justify-between gap-4 mb-6">
 <div class="flex items-center space-x-4"><span class="flex items-center justify-center w-12 h-12 rounded-full bg-emerald-500/20 text-emerald-400 font-bold text-xl flex-shrink-0">6</span><h2 class="text-2xl font-bold">🎯 Aplicar sin caer en la trampa</h2></div>
-<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm flex-shrink-0" data-inema-doubt-toggle="" title="Marcar una duda en este tema" type="button"><span aria-hidden="true">?</span><span class="hidden sm:inline">Tengo una duda</span></button>
+<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm flex-shrink-0" data-ARCKHÉ-doubt-toggle="" title="Marcar una duda en este tema" type="button"><span aria-hidden="true">?</span><span class="hidden sm:inline">Tengo una duda</span></button>
 </div>
 <div class="bg-primary/10 border border-primary/30 rounded-xl p-5 mb-6"><p class="text-neutral-200"><strong class="text-primary">🧠 Imagínalo así:</strong> cada vez que pienses "voy a esperar a que el modelo nuevo resuelva esto", cambia la frase por una pregunta: "qué puedo ajustar de mi lado <em>hoy</em>?". Este simple reflejo ya te saca de la trampa de Bitter Lesson.</p></div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m1-2-t6-p1">Al cerrar el módulo de forma práctica: la Lección Amarga es real, pero como principio de <em>entrenamiento de IA</em> — no como excusa para quedarte quieto. Siempre que te tiente «esperar», pasa la decisión por el filtro de abajo. Convierte el miedo a «¿estoy cayendo en la Bitter Lesson?» en una comprobación objetiva. Copia y pega esto cuando te descubras esperando:</p>
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m1-2-t6-p1">Al cerrar el módulo de forma práctica: la Lección Amarga es real, pero como principio de <em>entrenamiento de IA</em> — no como excusa para quedarte quieto. Siempre que te tiente «esperar», pasa la decisión por el filtro de abajo. Convierte el miedo a «¿estoy cayendo en la Bitter Lesson?» en una comprobación objetiva. Copia y pega esto cuando te descubras esperando:</p>
 <div class="copybox bg-dark-900 border border-emerald-500/30 rounded-xl overflow-hidden mb-6">
 <div class="flex items-center justify-between px-4 py-2 bg-dark-800 border-b border-dark-600">
 <span class="text-xs text-emerald-400 font-mono">filtro-bitter-lesson.txt</span>
@@ -422,14 +422,14 @@ Regra: pense pelo HARNESS primeiro. E "E" (modelo + harness), nunca "so esperar"
 </g>
 </svg>
 </div>
-<div class="inema-check mb-6 bg-dark-800 border border-dark-600 rounded-xl p-6" data-inema-check="modulo-1-2#q2">
+<div class="ARCKHÉ-check mb-6 bg-dark-800 border border-dark-600 rounded-xl p-6" data-ARCKHÉ-check="modulo-1-2#q2">
 <p class="font-medium mb-4">Recuperación rápida: ¿cuál es el equilibrio que defiende Pocock?</p>
-<div class="inema-check-options space-y-2">
-<button class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm" data-inema-check-option="0" type="button">Ignorar el modelo y modificar solo el harness.</button>
-<button class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm" data-inema-check-option="1" type="button">Esperar al mejor modelo y empezar solo entonces.</button>
-<button class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm" data-inema-check-option="2" type="button">50/50: mejorar el harness ahora Y usar el mejor modelo — pensando primero desde el harness.</button>
+<div class="ARCKHÉ-check-options space-y-2">
+<button class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm" data-ARCKHÉ-check-option="0" type="button">Ignorar el modelo y modificar solo el harness.</button>
+<button class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm" data-ARCKHÉ-check-option="1" type="button">Esperar al mejor modelo y empezar solo entonces.</button>
+<button class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm" data-ARCKHÉ-check-option="2" type="button">50/50: mejorar el harness ahora Y usar el mejor modelo — pensando primero desde el harness.</button>
 </div>
-<div aria-live="polite" class="mt-4 text-sm" data-inema-check-feedback="" role="status"></div>
+<div aria-live="polite" class="mt-4 text-sm" data-ARCKHÉ-check-feedback="" role="status"></div>
 </div>
 <details class="mb-6 bg-dark-800 border border-dark-600 rounded-lg p-4">
 <summary class="cursor-pointer font-medium text-emerald-400">Para profundizar (opcional): «compra el candado» — la Bitter Lesson aplicada</summary>
@@ -437,7 +437,7 @@ Regra: pense pelo HARNESS primeiro. E "E" (modelo + harness), nunca "so esperar"
 </details>
 <div class="bg-dark-800/60 border-l-4 border-emerald-500 rounded-r-lg p-4 mb-6"><p class="text-sm text-neutral-300"><strong class="text-emerald-400">En 1 frase:</strong> siempre que pienses "voy a esperar al modelo", pregúntate "¿qué puedo ajustar hoy en mi harness?" y actúa.</p></div>
 <div class="flex justify-start mt-6">
-<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-emerald-500/20 border border-emerald-500/30 text-emerald-400 hover:bg-emerald-500/30 transition-colors" data-inema-read-toggle="" type="button"><span aria-hidden="true" class="inema-read-icon">○</span><span class="inema-read-label">Marcar como leído</span></button>
+<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-emerald-500/20 border border-emerald-500/30 text-emerald-400 hover:bg-emerald-500/30 transition-colors" data-ARCKHÉ-read-toggle="" type="button"><span aria-hidden="true" class="ARCKHÉ-read-icon">○</span><span class="ARCKHÉ-read-label">Marcar como leído</span></button>
 </div>
 </section>
 <!-- RESUMO -->
@@ -457,10 +457,10 @@ Regra: pense pelo HARNESS primeiro. E "E" (modelo + harness), nunca "so esperar"
 </main>
 </div>
 </div>
-<footer class="border-t border-dark-600 py-8 mt-16"><div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 text-center text-neutral-500 text-sm"><p>HARNESS — Ingeniería agéntica · el método Matt Pocock · <a class="text-sky-400 hover:text-sky-300" href="https://inema.club" target="_blank">INEMA.CLUB</a></p></div></footer>
+<footer class="border-t border-dark-600 py-8 mt-16"><div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 text-center text-neutral-500 text-sm"><p>HARNESS — Ingeniería agéntica · el método Matt Pocock · <a class="text-sky-400 hover:text-sky-300" href="https://ARCKHÉ AI" target="_blank">ARCKHÉ AI</a></p></div></footer>
 <script>
     function toggleTopic(button){ const ti=button.closest('.topic-item'); if(!ti)return; const e=ti.querySelector('.topic-explanation'); if(e){e.classList.toggle('active'); button.setAttribute('aria-expanded', e.classList.contains('active'));} }
-    (function(){ const tt=document.getElementById('theme-toggle'),di=document.getElementById('theme-toggle-dark-icon'),li=document.getElementById('theme-toggle-light-icon'),h=document.documentElement; function s(){ if(h.classList.contains('dark')){li.classList.remove('hidden');di.classList.add('hidden');}else{di.classList.remove('hidden');li.classList.add('hidden');} } s(); tt&&tt.addEventListener('click',function(){h.classList.toggle('dark');var d=h.classList.contains('dark');h.style.colorScheme=d?'dark':'light';try{var p=JSON.parse(localStorage.getItem('inema.prefs')||'{}');p.theme=d?'inema-dark':'claro';localStorage.setItem('inema.prefs',JSON.stringify(p));localStorage.setItem('theme',d?'dark':'light');}catch(e){}s();}); })();
+    (function(){ const tt=document.getElementById('theme-toggle'),di=document.getElementById('theme-toggle-dark-icon'),li=document.getElementById('theme-toggle-light-icon'),h=document.documentElement; function s(){ if(h.classList.contains('dark')){li.classList.remove('hidden');di.classList.add('hidden');}else{di.classList.remove('hidden');li.classList.add('hidden');} } s(); tt&&tt.addEventListener('click',function(){h.classList.toggle('dark');var d=h.classList.contains('dark');h.style.colorScheme=d?'dark':'light';try{var p=JSON.parse(localStorage.getItem('ARCKHÉ.prefs')||'{}');p.theme=d?'ARCKHÉ-dark':'claro';localStorage.setItem('ARCKHÉ.prefs',JSON.stringify(p));localStorage.setItem('theme',d?'dark':'light');}catch(e){}s();}); })();
     function openModal(id){var m=document.getElementById(id);if(m){m.classList.remove('hidden');document.body.style.overflow='hidden';}}
     function closeModal(){document.querySelectorAll('.modal').forEach(function(m){m.classList.add('hidden');});document.body.style.overflow='auto';}
     document.addEventListener('keydown',function(e){if(e.key==='Escape')closeModal();});
@@ -469,10 +469,10 @@ Regra: pense pelo HARNESS primeiro. E "E" (modelo + harness), nunca "so esperar"
 <script src="../../../assets/learn.js"></script>
 <script>
     document.addEventListener('DOMContentLoaded', function () {
-      if (window.INEMA && typeof INEMA.init === 'function') INEMA.init();
-      if (window.INEMA && INEMA.registerCheck) {
-        INEMA.registerCheck('modulo-1-2#q1', { answer: 1, explain: { 0: 'Não — a AGI ainda não existe; "esperar por ela" é justamente o problema.', 1: 'Isso! Pode atrasar, não conserta seu harness, e você não desenvolve habilidade nenhuma esperando.', 2: 'Ao contrário: esperar é o que mais custa — você chega ao futuro sem fundamentos.' } });
-        INEMA.registerCheck('modulo-1-2#q2', { answer: 2, explain: { 0: 'Não — Pocock valoriza o modelo; ele só quer que você não pense PELO modelo primeiro.', 1: 'Esperar é a armadilha — o jogo é agora.', 2: 'Exato: 50/50, harness agora + melhor modelo, pensando pelo harness primeiro.' } });
+      if (window.ARCKHÉ && typeof ARCKHÉ.init === 'function') ARCKHÉ.init();
+      if (window.ARCKHÉ && ARCKHÉ.registerCheck) {
+        ARCKHÉ.registerCheck('modulo-1-2#q1', { answer: 1, explain: { 0: 'Não — a AGI ainda não existe; "esperar por ela" é justamente o problema.', 1: 'Isso! Pode atrasar, não conserta seu harness, e você não desenvolve habilidade nenhuma esperando.', 2: 'Ao contrário: esperar é o que mais custa — você chega ao futuro sem fundamentos.' } });
+        ARCKHÉ.registerCheck('modulo-1-2#q2', { answer: 2, explain: { 0: 'Não — Pocock valoriza o modelo; ele só quer que você não pense PELO modelo primeiro.', 1: 'Esperar é a armadilha — o jogo é agora.', 2: 'Exato: 50/50, harness agora + melhor modelo, pensando pelo harness primeiro.' } });
       }
     });
   </script>

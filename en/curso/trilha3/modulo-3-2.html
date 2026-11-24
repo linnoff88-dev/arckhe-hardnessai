@@ -4,28 +4,28 @@
 <head>
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
-<meta content="harness" name="inema-course"/>
+<meta content="harness" name="ARCKHÉ-course"/>
 <title>3.2 Skill context cost (teaching mode) | HARNESS</title>
 <script>
   (function () {
     try {
       var html = document.documentElement;
-      var DEF = { theme: 'inema-dark', font: 'inter', fontScale: 100, lineWidth: 68, leading: 1.7, accent: 'purple' };
+      var DEF = { theme: 'ARCKHÉ-dark', font: 'inter', fontScale: 100, lineWidth: 68, leading: 1.7, accent: 'purple' };
       function clone(o){var r={};for(var x in o)r[x]=o[x];return r;}
       var p = clone(DEF);
       try {
-        var raw = localStorage.getItem('inema.prefs');
+        var raw = localStorage.getItem('ARCKHÉ.prefs');
         if (raw) { var parsed = JSON.parse(raw); if (parsed && typeof parsed==='object'){ for (var k in DEF) if (parsed[k]!=null) p[k]=parsed[k]; } }
-        else { var legacy = localStorage.getItem('theme'); if (legacy==='light') p.theme='claro'; else if (legacy==='dark') p.theme='inema-dark'; }
+        else { var legacy = localStorage.getItem('theme'); if (legacy==='light') p.theme='claro'; else if (legacy==='dark') p.theme='ARCKHÉ-dark'; }
       } catch (e) { p = clone(DEF); }
-      var THEMES = { 'inema-dark':{dark:true,attr:null,cs:'dark'},'claro':{dark:false,attr:null,cs:'light'},'sepia':{dark:false,attr:'sepia',cs:'light'},'foco':{dark:null,attr:'foco',cs:null},'contraste':{dark:true,attr:'contraste',cs:'dark'} };
-      var t = THEMES[p.theme] || THEMES['inema-dark'];
+      var THEMES = { 'ARCKHÉ-dark':{dark:true,attr:null,cs:'dark'},'claro':{dark:false,attr:null,cs:'light'},'sepia':{dark:false,attr:'sepia',cs:'light'},'foco':{dark:null,attr:'foco',cs:null},'contraste':{dark:true,attr:'contraste',cs:'dark'} };
+      var t = THEMES[p.theme] || THEMES['ARCKHÉ-dark'];
       if (t.dark===true) html.classList.add('dark'); else if (t.dark===false) html.classList.remove('dark');
       if (t.attr) html.setAttribute('data-theme', t.attr); else html.removeAttribute('data-theme');
       html.style.colorScheme = (t.cs ? t.cs : (html.classList.contains('dark')?'dark':'light'));
       html.setAttribute('data-font', p.font||'inter'); html.setAttribute('data-accent', p.accent||'purple');
       var s = html.style, scale=(+p.fontScale||100);
-      s.setProperty('--inema-font-scale',(scale/100).toString()); s.setProperty('font-size',scale+'%');
+      s.setProperty('--ARCKHÉ-font-scale',(scale/100).toString()); s.setProperty('font-size',scale+'%');
       s.setProperty('--measure',(+p.lineWidth||68)+'ch'); s.setProperty('--lh-body',(+p.leading||1.7).toString());
     } catch (err) { try { document.documentElement.classList.add('dark'); document.documentElement.style.colorScheme='dark'; } catch(e){} }
   })();
@@ -36,7 +36,7 @@
   </script>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
 <link href="../../../assets/learn.css" rel="stylesheet"/>
-<script data-inema-manifest="" type="application/json">
+<script data-ARCKHÉ-manifest="" type="application/json">
 {
   "course": "harness",
   "tracks": [
@@ -128,8 +128,8 @@
     .dark .divide-dark-600 > :not([hidden]) ~ :not([hidden]) { border-color: #374151; }
     html:not(.dark) svg[role="img"] { filter: saturate(0.82) brightness(0.96); }
   </style>
-<link href="https://inematds.github.io/hardnessai/curso/trilha3/modulo-3-2.html" hreflang="pt-BR" rel="alternate"/><link href="https://inematds.github.io/hardnessai/en/curso/trilha3/modulo-3-2.html" hreflang="en" rel="alternate"/><link href="https://inematds.github.io/hardnessai/es/curso/trilha3/modulo-3-2.html" hreflang="es" rel="alternate"/></head>
-<body class="bg-dark-900 text-neutral-100 min-h-screen"><div class="inema-lang" style="position:fixed;right:14px;bottom:14px;z-index:9999;display:flex;gap:2px;padding:4px;border-radius:10px;background:rgba(12,12,16,.82);border:1px solid rgba(226,162,59,.45);font:600 12px/1 Sora,Inter,system-ui,sans-serif;backdrop-filter:blur(8px)" translate="no"><a href="../../../curso/trilha3/modulo-3-2.html" hreflang="pt-BR" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">PT</a><a href="modulo-3-2.html" hreflang="en" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#1a1206;background:#E2A23B">EN</a><a href="../../../es/curso/trilha3/modulo-3-2.html" hreflang="es" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">ES</a></div>
+<link href="https://linnoff88-dev.github.io/ hreflang="pt-BR" rel="alternate"/><link href="https://linnoff88-dev.github.io/ hreflang="en" rel="alternate"/><link href="https://linnoff88-dev.github.io/ hreflang="es" rel="alternate"/></head>
+<body class="bg-dark-900 text-neutral-100 min-h-screen"><div class="ARCKHÉ-lang" style="position:fixed;right:14px;bottom:14px;z-index:9999;display:flex;gap:2px;padding:4px;border-radius:10px;background:rgba(12,12,16,.82);border:1px solid rgba(226,162,59,.45);font:600 12px/1 Sora,Inter,system-ui,sans-serif;backdrop-filter:blur(8px)" translate="no"><a href="../../../curso/trilha3/modulo-3-2.html" hreflang="pt-BR" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">PT</a><a href="modulo-3-2.html" hreflang="en" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#1a1206;background:#E2A23B">EN</a><a href="../../../es/curso/trilha3/modulo-3-2.html" hreflang="es" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">ES</a></div>
 <a class="sr-only focus:not-sr-only focus:absolute focus:z-50 focus:top-2 focus:left-2 focus:px-4 focus:py-2 focus:bg-dark-800 focus:text-purple-400 focus:rounded-lg" href="#conteudo">Skip to content</a>
 <nav class="sticky top-0 z-50 bg-dark-900/95 backdrop-blur-sm border-b border-dark-600">
 <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -137,7 +137,7 @@
 <div class="flex items-center space-x-4">
 <a class="flex items-center space-x-2 text-yellow-400 hover:text-yellow-300" href="../../index.html"><span class="text-2xl">🏎️</span><span class="font-bold text-lg hidden sm:inline">HARNESS</span></a>
 <span class="text-neutral-600">|</span>
-<a class="text-sky-400 hover:text-sky-300 text-sm font-medium" href="https://inema.club" target="_blank">INEMA.CLUB</a>
+<a class="text-sky-400 hover:text-sky-300 text-sm font-medium" href="https://ARCKHÉ AI" target="_blank">ARCKHÉ AI</a>
 </div>
 <div class="flex items-center space-x-1 sm:space-x-2">
 <a class="px-3 py-1.5 rounded-lg text-sm font-semibold text-neutral-400 hover:text-emerald-400 hover:bg-emerald-500/10 transition-colors" href="../trilha1/index.html"><span class="sm:hidden">T1</span><span class="hidden sm:inline">Harness</span></a>
@@ -145,7 +145,7 @@
 <a class="px-3 py-1.5 rounded-lg text-sm font-semibold text-purple-400 bg-purple-500/10" href="index.html"><span class="sm:hidden">T3</span><span class="hidden sm:inline">Skills</span></a>
 <a class="px-3 py-1.5 rounded-lg text-sm font-semibold text-neutral-400 hover:text-amber-400 hover:bg-amber-500/10 transition-colors" href="../trilha4/index.html"><span class="sm:hidden">T4</span><span class="hidden sm:inline">Advanced</span></a>
 <a class="px-3 py-1.5 rounded-lg text-sm font-semibold text-neutral-400 hover:text-teal-400 hover:bg-teal-500/10 transition-colors" href="../trilha5/index.html"><span class="sm:hidden">T5</span><span class="hidden sm:inline">Solutions</span></a>
-<button class="hidden sm:inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg text-sm text-neutral-300 hover:text-neutral-100 hover:bg-dark-700 transition-colors ml-1" data-inema-journey-open="" type="button"><span aria-hidden="true">◷</span><span>My journey</span><span aria-hidden="true" class="inema-journey-badge hidden"></span></button>
+<button class="hidden sm:inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg text-sm text-neutral-300 hover:text-neutral-100 hover:bg-dark-700 transition-colors ml-1" data-ARCKHÉ-journey-open="" type="button"><span aria-hidden="true">◷</span><span>My journey</span><span aria-hidden="true" class="ARCKHÉ-journey-badge hidden"></span></button>
 <button aria-label="Switch theme" class="p-2 rounded-lg bg-dark-700 hover:bg-dark-600 transition-colors ml-1" id="theme-toggle">
 <svg class="hidden w-5 h-5 text-neutral-300" fill="currentColor" id="theme-toggle-dark-icon" viewbox="0 0 20 20"><path d="M17.293 13.293A8 8 0 016.707 2.707a8.001 8.001 0 1010.586 10.586z"></path></svg>
 <svg class="hidden w-5 h-5 text-neutral-300" fill="currentColor" id="theme-toggle-light-icon" viewbox="0 0 20 20"><path clip-rule="evenodd" d="M10 2a1 1 0 011 1v1a1 1 0 11-2 0V3a1 1 0 011-1zm4 8a4 4 0 11-8 0 4 4 0 018 0zm-.464 4.95l.707.707a1 1 0 001.414-1.414l-.707-.707a1 1 0 00-1.414 1.414zm2.12-10.607a1 1 0 010 1.414l-.706.707a1 1 0 11-1.414-1.414l.707-.707a1 1 0 011.414 0zM17 11a1 1 0 100-2h-1a1 1 0 100 2h1zm-7 4a1 1 0 011 1v1a1 1 0 11-2 0v-1a1 1 0 011-1zM5.05 6.464A1 1 0 106.465 5.05l-.708-.707a1 1 0 00-1.414 1.414l.707.707zm1.414 8.486l-.707.707a1 1 0 01-1.414-1.414l.707-.707a1 1 0 011.414 1.414zM4 11a1 1 0 100-2H3a1 1 0 000 2h1z" fill-rule="evenodd"></path></svg>
@@ -173,28 +173,28 @@
 <div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600"><div class="text-xl font-bold text-purple-400">Practice</div><div class="text-xs text-neutral-400">Type</div></div>
 </div>
 <div class="mt-6 max-w-2xl">
-<div aria-label="Module 3.2 progress" aria-valuemax="100" aria-valuemin="0" class="inema-meter flex items-center gap-3" data-inema-meter="modulo:3-2" role="progressbar">
+<div aria-label="Module 3.2 progress" aria-valuemax="100" aria-valuemin="0" class="ARCKHÉ-meter flex items-center gap-3" data-ARCKHÉ-meter="modulo:3-2" role="progressbar">
 <span class="text-sm text-neutral-400">Progress:</span>
-<span class="inema-meter-pct text-purple-400 font-bold text-sm">0%</span>
-<span class="inema-meter-count text-xs text-neutral-500">0 of 6</span>
+<span class="ARCKHÉ-meter-pct text-purple-400 font-bold text-sm">0%</span>
+<span class="ARCKHÉ-meter-count text-xs text-neutral-500">0 of 6</span>
 </div>
 </div>
 </div>
 </header>
 <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
 <div class="lg:grid lg:grid-cols-[230px_1fr] lg:gap-10">
-<nav aria-label="Page index" class="hidden lg:block sticky top-24 self-start" data-inema-toc="">
-<p class="text-sm text-neutral-400 mb-3">Section <span class="inema-toc-pos">1</span> of <span class="inema-toc-total">6</span></p>
+<nav aria-label="Page index" class="hidden lg:block sticky top-24 self-start" data-ARCKHÉ-toc="">
+<p class="text-sm text-neutral-400 mb-3">Section <span class="ARCKHÉ-toc-pos">1</span> of <span class="ARCKHÉ-toc-total">6</span></p>
 <ul class="space-y-1 text-sm">
-<li><a class="inema-toc-link block px-3 py-1.5 rounded-lg text-neutral-400 hover:text-purple-400 hover:bg-purple-500/10" href="#topico-1">1. The description leaks</a></li>
-<li><a class="inema-toc-link block px-3 py-1.5 rounded-lg text-neutral-400 hover:text-purple-400 hover:bg-purple-500/10" href="#topico-2">2. 100 skills, 100 descriptions</a></li>
-<li><a class="inema-toc-link block px-3 py-1.5 rounded-lg text-neutral-400 hover:text-purple-400 hover:bg-purple-500/10" href="#topico-3">3. disable model invocation</a></li>
-<li><a class="inema-toc-link block px-3 py-1.5 rounded-lg text-neutral-400 hover:text-purple-400 hover:bg-purple-500/10" href="#topico-4">4. Knowledge in the human</a></li>
-<li><a class="inema-toc-link block px-3 py-1.5 rounded-lg text-neutral-400 hover:text-purple-400 hover:bg-purple-500/10" href="#topico-5">5. Lean skills</a></li>
-<li><a class="inema-toc-link block px-3 py-1.5 rounded-lg text-neutral-400 hover:text-purple-400 hover:bg-purple-500/10" href="#topico-6">6. Audit What Leaks</a></li>
+<li><a class="ARCKHÉ-toc-link block px-3 py-1.5 rounded-lg text-neutral-400 hover:text-purple-400 hover:bg-purple-500/10" href="#topico-1">1. The description leaks</a></li>
+<li><a class="ARCKHÉ-toc-link block px-3 py-1.5 rounded-lg text-neutral-400 hover:text-purple-400 hover:bg-purple-500/10" href="#topico-2">2. 100 skills, 100 descriptions</a></li>
+<li><a class="ARCKHÉ-toc-link block px-3 py-1.5 rounded-lg text-neutral-400 hover:text-purple-400 hover:bg-purple-500/10" href="#topico-3">3. disable model invocation</a></li>
+<li><a class="ARCKHÉ-toc-link block px-3 py-1.5 rounded-lg text-neutral-400 hover:text-purple-400 hover:bg-purple-500/10" href="#topico-4">4. Knowledge in the human</a></li>
+<li><a class="ARCKHÉ-toc-link block px-3 py-1.5 rounded-lg text-neutral-400 hover:text-purple-400 hover:bg-purple-500/10" href="#topico-5">5. Lean skills</a></li>
+<li><a class="ARCKHÉ-toc-link block px-3 py-1.5 rounded-lg text-neutral-400 hover:text-purple-400 hover:bg-purple-500/10" href="#topico-6">6. Audit What Leaks</a></li>
 </ul>
 </nav>
-<main class="inema-prose min-w-0" id="conteudo">
+<main class="ARCKHÉ-prose min-w-0" id="conteudo">
 <!-- GLOSSÁRIO VIVO -->
 <div class="bg-dark-800 border border-purple-500/30 rounded-xl p-6 mb-12">
 <h2 class="text-lg font-bold text-purple-400 mb-2 flex items-center"><span class="mr-2">📖</span> Living glossary (read first — come back whenever you need to)</h2>
@@ -211,16 +211,16 @@
 </div>
 </div>
 <!-- TÓPICO 1 -->
-<section class="mb-16" data-inema-topic="modulo-3-2#topico-1" id="topico-1">
+<section class="mb-16" data-ARCKHÉ-topic="modulo-3-2#topico-1" id="topico-1">
 <div class="flex items-center justify-between gap-4 mb-6">
 <div class="flex items-center space-x-4"><span class="flex items-center justify-center w-12 h-12 rounded-full bg-purple-500/20 text-purple-400 font-bold text-xl flex-shrink-0">1</span><h2 class="text-2xl font-bold">💧 The description leaks</h2></div>
-<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm flex-shrink-0" data-inema-doubt-toggle="" title="Mark this topic as a question" type="button"><span aria-hidden="true">?</span><span class="hidden sm:inline">I have a question</span></button>
+<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm flex-shrink-0" data-ARCKHÉ-doubt-toggle="" title="Mark this topic as a question" type="button"><span aria-hidden="true">?</span><span class="hidden sm:inline">I have a question</span></button>
 </div>
 <div class="bg-primary/10 border border-primary/30 rounded-xl p-5 mb-6">
 <p class="text-neutral-200"><strong class="text-primary">🧠 Imagine it this way:</strong> imagine a bunch of keys in your pocket. Each key has a little label ("front door," "car," "closet"). You rarely use the closet key — but its label takes up space on the key ring <em>all the time</em>. Skill descriptions are exactly these labels: they’re always there, weighing on the context, even when you don’t open that door.</p>
 </div>
-<p class="text-neutral-300 mb-4 leading-relaxed" data-inema-block="m3-2-t1-p1">In module 3.1, you learned what a <span class="termo" title="Reusable procedure that you give the agent.">skill</span> and that it has a <span class="termo" title="The skill header, with its name and description, before the body of instructions.">frontmatter</span> with a <span class="termo" title="The line that says what the skill is for; the model uses it to decide whether to use it.">description</span>. Now here’s the part almost nobody notices: in Matt Pocock’s words, <em>"every skill leaks your" <code>description</code> in the context window"</em>. In other words: as soon as you install a skill, the phrase that describes it starts taking up space in the <span class="termo" title="The model’s working memory, measured in tokens; it’s finite.">context window</span> of the model—every turn, whether you’re using that skill or not.</p>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m3-2-t1-p2">Why does it leak? Because that’s how the model <strong>discovers</strong> that the skill exists. For it to decide “oh, I could use skill X for this task,” it needs to have read X’s description first. So the system injects all the descriptions at the very beginning. The <strong>why it matters</strong>: the context window is finite and measured in <span class="termo" title="A small piece of text; the model counts everything in tokens.">tokens</span>; every leaked description means less room for what really matters (your code, your request). The <strong>common mistake</strong> is installing a skill “because it’s nice to have”—each one charges a silent toll, even when idle.</p>
+<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHÉ-block="m3-2-t1-p1">In module 3.1, you learned what a <span class="termo" title="Reusable procedure that you give the agent.">skill</span> and that it has a <span class="termo" title="The skill header, with its name and description, before the body of instructions.">frontmatter</span> with a <span class="termo" title="The line that says what the skill is for; the model uses it to decide whether to use it.">description</span>. Now here’s the part almost nobody notices: in Matt Pocock’s words, <em>"every skill leaks your" <code>description</code> in the context window"</em>. In other words: as soon as you install a skill, the phrase that describes it starts taking up space in the <span class="termo" title="The model’s working memory, measured in tokens; it’s finite.">context window</span> of the model—every turn, whether you’re using that skill or not.</p>
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m3-2-t1-p2">Why does it leak? Because that’s how the model <strong>discovers</strong> that the skill exists. For it to decide “oh, I could use skill X for this task,” it needs to have read X’s description first. So the system injects all the descriptions at the very beginning. The <strong>why it matters</strong>: the context window is finite and measured in <span class="termo" title="A small piece of text; the model counts everything in tokens.">tokens</span>; every leaked description means less room for what really matters (your code, your request). The <strong>common mistake</strong> is installing a skill “because it’s nice to have”—each one charges a silent toll, even when idle.</p>
 <div class="rounded-2xl border border-purple-500/30 bg-dark-900/40 p-3 sm:p-4 mb-6 overflow-hidden">
 <svg aria-label="The context window is a box; each installed skill injects its description, taking up space even when it isn’t used" class="w-full h-auto" role="img" viewbox="0 0 1000 250">
 <defs>
@@ -256,20 +256,20 @@
 <p class="text-sm text-neutral-300 mt-3">The model doesn’t have a magical “skills menu” it can consult for free. It only knows what’s written in the context window at that moment. For it to decide “this task matches skill X,” the sentence describing X has to be visible to it <em>before</em> to decide. It's a trade-off: visibility (the model can choose on its own) costs context; hiding saves context but removes that automatic choice—which is exactly what the <code>disable model invocation</code> does (topic 3).</p>
 </details>
 <div class="flex justify-start mt-6">
-<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-purple-500/20 border border-purple-500/30 text-purple-400 hover:bg-purple-500/30 transition-colors" data-inema-read-toggle="" type="button"><span aria-hidden="true" class="inema-read-icon">○</span><span class="inema-read-label">Mark as read</span></button>
+<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-purple-500/20 border border-purple-500/30 text-purple-400 hover:bg-purple-500/30 transition-colors" data-ARCKHÉ-read-toggle="" type="button"><span aria-hidden="true" class="ARCKHÉ-read-icon">○</span><span class="ARCKHÉ-read-label">Mark as read</span></button>
 </div>
 </section>
 <!-- TÓPICO 2 -->
-<section class="mb-16" data-inema-topic="modulo-3-2#topico-2" id="topico-2">
+<section class="mb-16" data-ARCKHÉ-topic="modulo-3-2#topico-2" id="topico-2">
 <div class="flex items-center justify-between gap-4 mb-6">
 <div class="flex items-center space-x-4"><span class="flex items-center justify-center w-12 h-12 rounded-full bg-purple-500/20 text-purple-400 font-bold text-xl flex-shrink-0">2</span><h2 class="text-2xl font-bold">📚 100 skills, 100 descriptions</h2></div>
-<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm flex-shrink-0" data-inema-doubt-toggle="" title="Mark this topic as a question" type="button"><span aria-hidden="true">?</span><span class="hidden sm:inline">I have a question</span></button>
+<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm flex-shrink-0" data-ARCKHÉ-doubt-toggle="" title="Mark this topic as a question" type="button"><span aria-hidden="true">?</span><span class="hidden sm:inline">I have a question</span></button>
 </div>
 <div class="bg-primary/10 border border-primary/30 rounded-xl p-5 mb-6">
 <p class="text-neutral-200"><strong class="text-primary">🧠 Imagine it this way:</strong> a worktable. One ruler on it? Fine. But 100 rulers, 100 pens, 100 manuals piled up—you can’t even see where the paper you need to write on is anymore. The clutter doesn’t help; it gets in your way. Too many visible skills do that to the model’s mind.</p>
 </div>
-<p class="text-neutral-300 mb-4 leading-relaxed" data-inema-block="m3-2-t2-p1">A skill leaks very little — maybe one or two sentences. “So what’s the problem?” you ask. The problem is the <strong>multiplication</strong>. As Pocock puts it plainly: <em>"100 skills = 100 descriptions in context"</em>. Add that to your CLAUDE.md, open files, and conversation history — and suddenly a good part of the window has already been used up <em>even before</em> before the model starts thinking about your task.</p>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m3-2-t2-p2">This ties directly to the concept of <span class="termo" title="Context bloat: filling the window until little room is left for reasoning.">context bloat</span>. When the window fills up, two bad effects show up: it gets more <strong>expensive</strong> (you pay for tokens) and it becomes more <strong>dumb</strong> — with too many things competing for attention, the model “gets lost” and reasons worse about what actually matters. The <strong>common mistake</strong> here is the collector mindset: “I installed 80 skills from the repository, so now I’m productive.” In practice, you’ve just filled your desk with rulers. Fewer skills <em>visible</em> usually pays off more.</p>
+<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHÉ-block="m3-2-t2-p1">A skill leaks very little — maybe one or two sentences. “So what’s the problem?” you ask. The problem is the <strong>multiplication</strong>. As Pocock puts it plainly: <em>"100 skills = 100 descriptions in context"</em>. Add that to your CLAUDE.md, open files, and conversation history — and suddenly a good part of the window has already been used up <em>even before</em> before the model starts thinking about your task.</p>
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m3-2-t2-p2">This ties directly to the concept of <span class="termo" title="Context bloat: filling the window until little room is left for reasoning.">context bloat</span>. When the window fills up, two bad effects show up: it gets more <strong>expensive</strong> (you pay for tokens) and it becomes more <strong>dumb</strong> — with too many things competing for attention, the model “gets lost” and reasons worse about what actually matters. The <strong>common mistake</strong> here is the collector mindset: “I installed 80 skills from the repository, so now I’m productive.” In practice, you’ve just filled your desk with rulers. Fewer skills <em>visible</em> usually pays off more.</p>
 <div class="rounded-2xl border border-purple-500/30 bg-dark-900/40 p-3 sm:p-4 mb-6 overflow-hidden">
 <svg aria-label="Comparison: a window with 3 skills has plenty of room; a window with 100 skills is almost full just from their descriptions" class="w-full h-auto" role="img" viewbox="0 0 1000 230">
 <defs>
@@ -288,29 +288,29 @@
 <text fill="#f87171" font-family="Inter,sans-serif" font-size="12" text-anchor="middle" x="750" y="182">little is left → more expensive + dumber</text>
 </svg>
 </div>
-<div class="inema-check mb-6 bg-dark-800 border border-dark-600 rounded-xl p-6" data-inema-check="modulo-3-2#q1">
+<div class="ARCKHÉ-check mb-6 bg-dark-800 border border-dark-600 rounded-xl p-6" data-ARCKHÉ-check="modulo-3-2#q1">
 <p class="font-medium mb-4">Quick recall: why are 100 installed skills a problem, even if you only use 2 per day?</p>
-<div class="inema-check-options space-y-2">
-<button class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm" data-inema-check-option="0" type="button">That’s not a problem: an unused skill takes up no space.</button>
-<button class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm" data-inema-check-option="1" type="button">The 100 descriptions leak into the context, filling the window (bloat)—which costs more and makes the model reason worse.</button>
-<button class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm" data-inema-check-option="2" type="button">The problem is only disk space on your computer.</button>
+<div class="ARCKHÉ-check-options space-y-2">
+<button class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm" data-ARCKHÉ-check-option="0" type="button">That’s not a problem: an unused skill takes up no space.</button>
+<button class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm" data-ARCKHÉ-check-option="1" type="button">The 100 descriptions leak into the context, filling the window (bloat)—which costs more and makes the model reason worse.</button>
+<button class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm" data-ARCKHÉ-check-option="2" type="button">The problem is only disk space on your computer.</button>
 </div>
-<div aria-live="polite" class="mt-4 text-sm" data-inema-check-feedback="" role="status"></div>
+<div aria-live="polite" class="mt-4 text-sm" data-ARCKHÉ-check-feedback="" role="status"></div>
 </div>
 <div class="bg-dark-800/60 border-l-4 border-purple-500 rounded-r-lg p-4 mb-6"><p class="text-sm text-neutral-300"><strong class="text-purple-400">In one sentence:</strong> 100 skills = 100 leaked descriptions; the cost isn't per skill, it's the sum.</p></div>
 <div class="flex justify-start mt-6">
-<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-purple-500/20 border border-purple-500/30 text-purple-400 hover:bg-purple-500/30 transition-colors" data-inema-read-toggle="" type="button"><span aria-hidden="true" class="inema-read-icon">○</span><span class="inema-read-label">Mark as read</span></button>
+<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-purple-500/20 border border-purple-500/30 text-purple-400 hover:bg-purple-500/30 transition-colors" data-ARCKHÉ-read-toggle="" type="button"><span aria-hidden="true" class="ARCKHÉ-read-icon">○</span><span class="ARCKHÉ-read-label">Mark as read</span></button>
 </div>
 </section>
 <!-- TÓPICO 3 -->
-<section class="mb-16" data-inema-topic="modulo-3-2#topico-3" id="topico-3">
+<section class="mb-16" data-ARCKHÉ-topic="modulo-3-2#topico-3" id="topico-3">
 <div class="flex items-center justify-between gap-4 mb-6">
 <div class="flex items-center space-x-4"><span class="flex items-center justify-center w-12 h-12 rounded-full bg-purple-500/20 text-purple-400 font-bold text-xl flex-shrink-0">3</span><h2 class="text-2xl font-bold">🙈 disable model invocation</h2></div>
-<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm flex-shrink-0" data-inema-doubt-toggle="" title="Mark this topic as a question" type="button"><span aria-hidden="true">?</span><span class="hidden sm:inline">I have a question</span></button>
+<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm flex-shrink-0" data-ARCKHÉ-doubt-toggle="" title="Mark this topic as a question" type="button"><span aria-hidden="true">?</span><span class="hidden sm:inline">I have a question</span></button>
 </div>
 <div class="bg-primary/10 border border-primary/30 rounded-xl p-5 mb-6"><p class="text-neutral-200"><strong class="text-primary">🧠 Imagine it this way:</strong> a tool in your workshop that <em>only you</em> knows how to use it. You take its label off and put it in a drawer. The apprentice (the model) doesn’t even know it exists — so it doesn’t try to grab it, and its label no longer takes up space on the workbench. When you need it, you open the drawer and use it. That’s exactly what <code>disable model invocation</code>.</p></div>
-<p class="text-neutral-300 mb-4 leading-relaxed" data-inema-block="m3-2-t3-p1">Here's the button that solves the problem from topics 1 and 2. The skill's frontmatter has the key <code class="text-purple-400">disable-model-invocation: true</code>. When you turn it on, two things happen, in Pocock’s words: <em>"only the user invokes [the skill], and the description DOESN'T leak"</em>. In plain English: (1) the <strong>model can no longer call</strong> that skill on its own—it becomes a <span class="termo" title="A skill that only a human triggers, never the model automatically.">procedure</span> pure, triggered only by you; and (2) because the model no longer needs to "know" about the skill to decide to use it, the <strong>description stops leaking</strong> in context. You get that space back.</p>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m3-2-t3-p2">The example Pocock gives is the skill <strong class="text-purple-400">"engineering zoom out"</strong>: it’s one of its procedures, which it invokes whenever it wants; it doesn’t make sense for the model to decide to use it on its own, so it hides it with <code>disable-model-invocation: true</code>. O <strong>reason</strong> is straightforward: you trade the “convenience” of letting the model choose the skill automatically for <strong>cleaner context</strong> — and, for procedures, you were going to trigger the skill manually anyway. The <strong>common mistake</strong> is connecting this to a <em>ability</em> (a skill whose value lies in the model pulling it in on its own, like "coding standards"): then you break exactly what made it useful.</p>
+<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHÉ-block="m3-2-t3-p1">Here's the button that solves the problem from topics 1 and 2. The skill's frontmatter has the key <code class="text-purple-400">disable-model-invocation: true</code>. When you turn it on, two things happen, in Pocock’s words: <em>"only the user invokes [the skill], and the description DOESN'T leak"</em>. In plain English: (1) the <strong>model can no longer call</strong> that skill on its own—it becomes a <span class="termo" title="A skill that only a human triggers, never the model automatically.">procedure</span> pure, triggered only by you; and (2) because the model no longer needs to "know" about the skill to decide to use it, the <strong>description stops leaking</strong> in context. You get that space back.</p>
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m3-2-t3-p2">The example Pocock gives is the skill <strong class="text-purple-400">"engineering zoom out"</strong>: it’s one of its procedures, which it invokes whenever it wants; it doesn’t make sense for the model to decide to use it on its own, so it hides it with <code>disable-model-invocation: true</code>. O <strong>reason</strong> is straightforward: you trade the “convenience” of letting the model choose the skill automatically for <strong>cleaner context</strong> — and, for procedures, you were going to trigger the skill manually anyway. The <strong>common mistake</strong> is connecting this to a <em>ability</em> (a skill whose value lies in the model pulling it in on its own, like "coding standards"): then you break exactly what made it useful.</p>
 <div class="copybox bg-dark-900 border border-purple-500/30 rounded-xl overflow-hidden mb-6">
 <div class="flex items-center justify-between px-4 py-2 bg-dark-800 border-b border-dark-600">
 <span class="text-xs text-purple-400 font-mono">.claude/skills/engineering-zoom-out/SKILL.md</span>
@@ -355,29 +355,29 @@ So depois que eu aprovar, volte a escrever codigo.</pre>
 <text fill="#d8b4fe" font-family="Inter,sans-serif" font-size="11" text-anchor="middle" x="495" y="106">disable</text>
 </svg>
 </div>
-<div class="inema-check mb-6 bg-dark-800 border border-dark-600 rounded-xl p-6" data-inema-check="modulo-3-2#q2">
+<div class="ARCKHÉ-check mb-6 bg-dark-800 border border-dark-600 rounded-xl p-6" data-ARCKHÉ-check="modulo-3-2#q2">
 <p class="font-medium mb-4">Quick recall: what <code>disable-model-invocation: true</code> does it?</p>
-<div class="inema-check-options space-y-2">
-<button class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm" data-inema-check-option="0" type="button">Delete the skill from disk.</button>
-<button class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm" data-inema-check-option="1" type="button">Make only the human able to invoke the skill—and the description stops leaking into the context.</button>
-<button class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm" data-inema-check-option="2" type="button">Have the model invoke the skill more often.</button>
+<div class="ARCKHÉ-check-options space-y-2">
+<button class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm" data-ARCKHÉ-check-option="0" type="button">Delete the skill from disk.</button>
+<button class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm" data-ARCKHÉ-check-option="1" type="button">Make only the human able to invoke the skill—and the description stops leaking into the context.</button>
+<button class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm" data-ARCKHÉ-check-option="2" type="button">Have the model invoke the skill more often.</button>
 </div>
-<div aria-live="polite" class="mt-4 text-sm" data-inema-check-feedback="" role="status"></div>
+<div aria-live="polite" class="mt-4 text-sm" data-ARCKHÉ-check-feedback="" role="status"></div>
 </div>
 <div class="bg-dark-800/60 border-l-4 border-purple-500 rounded-r-lg p-4 mb-6"><p class="text-sm text-neutral-300"><strong class="text-purple-400">In one sentence:</strong> <code>disable-model-invocation: true</code> hides the model’s skill (only you call it) and stops the description from leaking.</p></div>
 <div class="flex justify-start mt-6">
-<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-purple-500/20 border border-purple-500/30 text-purple-400 hover:bg-purple-500/30 transition-colors" data-inema-read-toggle="" type="button"><span aria-hidden="true" class="inema-read-icon">○</span><span class="inema-read-label">Mark as read</span></button>
+<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-purple-500/20 border border-purple-500/30 text-purple-400 hover:bg-purple-500/30 transition-colors" data-ARCKHÉ-read-toggle="" type="button"><span aria-hidden="true" class="ARCKHÉ-read-icon">○</span><span class="ARCKHÉ-read-label">Mark as read</span></button>
 </div>
 </section>
 <!-- TÓPICO 4 -->
-<section class="mb-16" data-inema-topic="modulo-3-2#topico-4" id="topico-4">
+<section class="mb-16" data-ARCKHÉ-topic="modulo-3-2#topico-4" id="topico-4">
 <div class="flex items-center justify-between gap-4 mb-6">
 <div class="flex items-center space-x-4"><span class="flex items-center justify-center w-12 h-12 rounded-full bg-purple-500/20 text-purple-400 font-bold text-xl flex-shrink-0">4</span><h2 class="text-2xl font-bold">🧠 Knowledge in the human</h2></div>
-<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm flex-shrink-0" data-inema-doubt-toggle="" title="Mark this topic as a question" type="button"><span aria-hidden="true">?</span><span class="hidden sm:inline">I have a question</span></button>
+<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm flex-shrink-0" data-ARCKHÉ-doubt-toggle="" title="Mark this topic as a question" type="button"><span aria-hidden="true">?</span><span class="hidden sm:inline">I have a question</span></button>
 </div>
 <div class="bg-primary/10 border border-primary/30 rounded-xl p-5 mb-6"><p class="text-neutral-200"><strong class="text-primary">🧠 Imagine it this way:</strong> a chef who knows the menu by heart. They don't stick a post-it for each recipe on the restaurant fridge (for everyone to see) — they <em>knows</em> when to pull each dish. The knowledge lives in its head, not scattered around the kitchen. That’s what Pocock does with skills: the knowledge of “when to use” them stays in the skill, not leaked to the model.</p></div>
-<p class="text-neutral-300 mb-4 leading-relaxed" data-inema-block="m3-2-t4-p1">Hiding descriptions isn’t just a technical cost-saving measure — it’s a <strong>control philosophy</strong>. Pocock says explicitly: he <em>"hides most of the AI's descriptions and keeps the knowledge with the human"</em>. His sentence that sums it all up: <em>"I know my skills, I don't want to delegate my thinking"</em> — I know my skills; I don't want to delegate my thinking. He's the one who decides which procedure to run, not the model.</p>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m3-2-t4-p2">That’s why Pocock <strong>prefers procedures over abilities</strong> (you saw both types in 3.1): you want to be in the driver's seat. Here's an interesting difference in approach—the project <em>Superpowers</em> ("Work") prefers the opposite: let the <strong>model in control</strong>, choosing skills on its own. Neither is "wrong"; they’re different bets. The <strong>common mistake</strong> for beginners is to blindly copy someone else’s setup without realizing it embodies a philosophy. Ask yourself: <em>Do I want AI to choose for me, or do I want to choose?</em> The answer changes which skills you hide.</p>
+<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHÉ-block="m3-2-t4-p1">Hiding descriptions isn’t just a technical cost-saving measure — it’s a <strong>control philosophy</strong>. Pocock says explicitly: he <em>"hides most of the AI's descriptions and keeps the knowledge with the human"</em>. His sentence that sums it all up: <em>"I know my skills, I don't want to delegate my thinking"</em> — I know my skills; I don't want to delegate my thinking. He's the one who decides which procedure to run, not the model.</p>
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m3-2-t4-p2">That’s why Pocock <strong>prefers procedures over abilities</strong> (you saw both types in 3.1): you want to be in the driver's seat. Here's an interesting difference in approach—the project <em>Superpowers</em> ("Work") prefers the opposite: let the <strong>model in control</strong>, choosing skills on its own. Neither is "wrong"; they’re different bets. The <strong>common mistake</strong> for beginners is to blindly copy someone else’s setup without realizing it embodies a philosophy. Ask yourself: <em>Do I want AI to choose for me, or do I want to choose?</em> The answer changes which skills you hide.</p>
 <img alt="Illustration: a person holding the keys to knowledge while AI works under their guidance, a concept of keeping the thinking human" class="w-full h-auto rounded-xl mb-6" loading="lazy" src="../../../curso/trilha3/assets/img/m3-2-2.png"/>
 <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-6">
 <div class="bg-purple-900/20 rounded-xl border border-purple-500/30 p-6"><h4 class="font-bold text-purple-400 mb-4">🎛️ Human in control (Pocock)</h4><ul class="space-y-2 text-neutral-300 text-sm"><li>• Prefer <strong>procedures</strong> — you invoke it.</li><li>• Hide most descriptions.</li><li>• “I don’t want to delegate my thinking.”</li><li>• Context stays clear of bonus clutter.</li></ul></div>
@@ -418,18 +418,18 @@ So depois que eu aprovar, volte a escrever codigo.</pre>
 </div>
 <div class="bg-dark-800/60 border-l-4 border-purple-500 rounded-r-lg p-4 mb-6"><p class="text-sm text-neutral-300"><strong class="text-purple-400">In one sentence:</strong> hiding skills keeps the thinking with the human — "I don't want to delegate my thinking".</p></div>
 <div class="flex justify-start mt-6">
-<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-purple-500/20 border border-purple-500/30 text-purple-400 hover:bg-purple-500/30 transition-colors" data-inema-read-toggle="" type="button"><span aria-hidden="true" class="inema-read-icon">○</span><span class="inema-read-label">Mark as read</span></button>
+<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-purple-500/20 border border-purple-500/30 text-purple-400 hover:bg-purple-500/30 transition-colors" data-ARCKHÉ-read-toggle="" type="button"><span aria-hidden="true" class="ARCKHÉ-read-icon">○</span><span class="ARCKHÉ-read-label">Mark as read</span></button>
 </div>
 </section>
 <!-- TÓPICO 5 -->
-<section class="mb-16" data-inema-topic="modulo-3-2#topico-5" id="topico-5">
+<section class="mb-16" data-ARCKHÉ-topic="modulo-3-2#topico-5" id="topico-5">
 <div class="flex items-center justify-between gap-4 mb-6">
 <div class="flex items-center space-x-4"><span class="flex items-center justify-center w-12 h-12 rounded-full bg-purple-500/20 text-purple-400 font-bold text-xl flex-shrink-0">5</span><h2 class="text-2xl font-bold">✂️ Lean skills</h2></div>
-<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm flex-shrink-0" data-inema-doubt-toggle="" title="Mark this topic as a question" type="button"><span aria-hidden="true">?</span><span class="hidden sm:inline">I have a question</span></button>
+<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm flex-shrink-0" data-ARCKHÉ-doubt-toggle="" title="Mark this topic as a question" type="button"><span aria-hidden="true">?</span><span class="hidden sm:inline">I have a question</span></button>
 </div>
 <div class="bg-primary/10 border border-primary/30 rounded-xl p-5 mb-6"><p class="text-neutral-200"><strong class="text-primary">🧠 Imagine it this way:</strong> a backpack for a hike. Every gram counts. You don’t bring “everything that might be useful”; you bring only the essentials, and they have to be lightweight. A lean skill is like that: it does one thing, with the shortest possible description so it can be found, and no dead weight.</p></div>
-<p class="text-neutral-300 mb-4 leading-relaxed" data-inema-block="m3-2-t5-p1">If the description leaks and every word costs, the practical conclusion is: <strong>write lean skills</strong>. This has two sides. First, the <strong>short description</strong>: it only needs to be detailed enough for the model (or you) to know when the skill applies—long sentences just add to the leakage. The <span class="termo" title="Skill that turns the model into an adversarial interviewer to align before coding (Track 3.5).">grill-me</span> that you’ll see later is praised as “unreasonably effective” in just <em>4–5 sentences</em>: power isn’t size.</p>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m3-2-t5-p2">Second face: <strong>avoid instruction bloat</strong> inside the skill body. Here’s Pocock’s central warning about context— <em>"everyone bloats their context window with too much stuff"</em>. A lean skill makes <strong>a very</strong>; if it’s turning into a monster with ten responsibilities, break it into smaller, chainable skills (like <code>grill-me → two-PRD → to-issues</code>, which you see in 3.6). The <strong>common mistake</strong> is treating the skill as a "dumping ground for everything I know about the subject." A skill isn’t a wiki; it’s a sharp procedure.</p>
+<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHÉ-block="m3-2-t5-p1">If the description leaks and every word costs, the practical conclusion is: <strong>write lean skills</strong>. This has two sides. First, the <strong>short description</strong>: it only needs to be detailed enough for the model (or you) to know when the skill applies—long sentences just add to the leakage. The <span class="termo" title="Skill that turns the model into an adversarial interviewer to align before coding (Track 3.5).">grill-me</span> that you’ll see later is praised as “unreasonably effective” in just <em>4–5 sentences</em>: power isn’t size.</p>
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m3-2-t5-p2">Second face: <strong>avoid instruction bloat</strong> inside the skill body. Here’s Pocock’s central warning about context— <em>"everyone bloats their context window with too much stuff"</em>. A lean skill makes <strong>a very</strong>; if it’s turning into a monster with ten responsibilities, break it into smaller, chainable skills (like <code>grill-me → two-PRD → to-issues</code>, which you see in 3.6). The <strong>common mistake</strong> is treating the skill as a "dumping ground for everything I know about the subject." A skill isn’t a wiki; it’s a sharp procedure.</p>
 <div class="rounded-2xl border border-purple-500/30 bg-dark-900/40 p-3 sm:p-4 mb-6 overflow-hidden">
 <svg aria-label="Two skills side by side: one bloated and bulky, the other lean and light, showing that the lean one uses less context" class="w-full h-auto" role="img" viewbox="0 0 1000 200">
 <defs>
@@ -451,18 +451,18 @@ So depois que eu aprovar, volte a escrever codigo.</pre>
 <img alt="Illustration: a lightweight, sharp skill contrasted with a heavy pile of unnecessary instructions" class="w-full h-auto rounded-xl mb-6" loading="lazy" src="../../../curso/trilha3/assets/img/m3-2-3.png"/>
 <div class="bg-dark-800/60 border-l-4 border-purple-500 rounded-r-lg p-4 mb-6"><p class="text-sm text-neutral-300"><strong class="text-purple-400">In one sentence:</strong> a good skill does one thing with the shortest possible description — power isn't about size.</p></div>
 <div class="flex justify-start mt-6">
-<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-purple-500/20 border border-purple-500/30 text-purple-400 hover:bg-purple-500/30 transition-colors" data-inema-read-toggle="" type="button"><span aria-hidden="true" class="inema-read-icon">○</span><span class="inema-read-label">Mark as read</span></button>
+<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-purple-500/20 border border-purple-500/30 text-purple-400 hover:bg-purple-500/30 transition-colors" data-ARCKHÉ-read-toggle="" type="button"><span aria-hidden="true" class="ARCKHÉ-read-icon">○</span><span class="ARCKHÉ-read-label">Mark as read</span></button>
 </div>
 </section>
 <!-- TÓPICO 6 -->
-<section class="mb-16" data-inema-topic="modulo-3-2#topico-6" id="topico-6">
+<section class="mb-16" data-ARCKHÉ-topic="modulo-3-2#topico-6" id="topico-6">
 <div class="flex items-center justify-between gap-4 mb-6">
 <div class="flex items-center space-x-4"><span class="flex items-center justify-center w-12 h-12 rounded-full bg-purple-500/20 text-purple-400 font-bold text-xl flex-shrink-0">6</span><h2 class="text-2xl font-bold">🔍 Audit what leaks</h2></div>
-<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm flex-shrink-0" data-inema-doubt-toggle="" title="Mark this topic as a question" type="button"><span aria-hidden="true">?</span><span class="hidden sm:inline">I have a question</span></button>
+<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm flex-shrink-0" data-ARCKHÉ-doubt-toggle="" title="Mark this topic as a question" type="button"><span aria-hidden="true">?</span><span class="hidden sm:inline">I have a question</span></button>
 </div>
 <div class="bg-primary/10 border border-primary/30 rounded-xl p-5 mb-6"><p class="text-neutral-200"><strong class="text-primary">🧠 Imagine it this way:</strong> cleaning out a drawer. You pick up each item and ask: “Do I use this? Does the model need to see this? Or should I put it in the bottom drawer?” Auditing your skills is the same kind of cleanup—periodic, one decision at a time.</p></div>
-<p class="text-neutral-300 mb-4 leading-relaxed" data-inema-block="m3-2-t6-p1">Wrapping up the module: turn all this into a habit. From time to time, do a <strong>context audit</strong> of your skills. The rule of thumb is the one from <span class="termo" title="Pocock’s “engineering zoom out” skill, hidden from the model specifically to save context.">engineering zoom out</span>: if it’s a <em>procedure</em> (you always invoke manually), hide it with <code>disable-model-invocation: true</code> and recover the context; if it’s a <em>ability</em> real value (the model needs to find it on its own), make it visible—but then write a concise description. The <strong>common mistake</strong> is never reviewing: you install, forget, and six months later have 60 descriptions leaking without remembering half of them.</p>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m3-2-t6-p2">Use the checklist below to clean up your skills. It applies, in order, everything we’ve covered: identify what leaks, decide what should become a skill, and measure the result. Copy it into your project.</p>
+<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHÉ-block="m3-2-t6-p1">Wrapping up the module: turn all this into a habit. From time to time, do a <strong>context audit</strong> of your skills. The rule of thumb is the one from <span class="termo" title="Pocock’s “engineering zoom out” skill, hidden from the model specifically to save context.">engineering zoom out</span>: if it’s a <em>procedure</em> (you always invoke manually), hide it with <code>disable-model-invocation: true</code> and recover the context; if it’s a <em>ability</em> real value (the model needs to find it on its own), make it visible—but then write a concise description. The <strong>common mistake</strong> is never reviewing: you install, forget, and six months later have 60 descriptions leaking without remembering half of them.</p>
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m3-2-t6-p2">Use the checklist below to clean up your skills. It applies, in order, everything we’ve covered: identify what leaks, decide what should become a skill, and measure the result. Copy it into your project.</p>
 <div class="copybox bg-dark-900 border border-purple-500/30 rounded-xl overflow-hidden mb-6">
 <div class="flex items-center justify-between px-4 py-2 bg-dark-800 border-b border-dark-600">
 <span class="text-xs text-purple-400 font-mono">context-audit.txt</span>
@@ -492,7 +492,7 @@ Meta: menos descriptions vazadas = mais janela pro raciocinio (e mais barato).</
 </div>
 <div class="bg-dark-800/60 border-l-4 border-purple-500 rounded-r-lg p-4 mb-6"><p class="text-sm text-neutral-300"><strong class="text-purple-400">In one sentence:</strong> audit your skills like you're cleaning house—uninstall the dead ones, hide the procedures, and shorten the rest.</p></div>
 <div class="flex justify-start mt-6">
-<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-purple-500/20 border border-purple-500/30 text-purple-400 hover:bg-purple-500/30 transition-colors" data-inema-read-toggle="" type="button"><span aria-hidden="true" class="inema-read-icon">○</span><span class="inema-read-label">Mark as read</span></button>
+<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-purple-500/20 border border-purple-500/30 text-purple-400 hover:bg-purple-500/30 transition-colors" data-ARCKHÉ-read-toggle="" type="button"><span aria-hidden="true" class="ARCKHÉ-read-icon">○</span><span class="ARCKHÉ-read-label">Mark as read</span></button>
 </div>
 </section>
 <!-- RESUMO -->
@@ -513,10 +513,10 @@ Meta: menos descriptions vazadas = mais janela pro raciocinio (e mais barato).</
 </main>
 </div>
 </div>
-<footer class="border-t border-dark-600 py-8 mt-16"><div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 text-center text-neutral-500 text-sm"><p>HARNESS — Agentic Engineering · the Matt Pocock method · <a class="text-sky-400 hover:text-sky-300" href="https://inema.club" target="_blank">INEMA.CLUB</a></p></div></footer>
+<footer class="border-t border-dark-600 py-8 mt-16"><div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 text-center text-neutral-500 text-sm"><p>HARNESS — Agentic Engineering · the Matt Pocock method · <a class="text-sky-400 hover:text-sky-300" href="https://ARCKHÉ AI" target="_blank">ARCKHÉ AI</a></p></div></footer>
 <script>
     function toggleTopic(button){ const ti=button.closest('.topic-item'); if(!ti)return; const e=ti.querySelector('.topic-explanation'); if(e){e.classList.toggle('active'); button.setAttribute('aria-expanded', e.classList.contains('active'));} }
-    (function(){ const tt=document.getElementById('theme-toggle'),di=document.getElementById('theme-toggle-dark-icon'),li=document.getElementById('theme-toggle-light-icon'),h=document.documentElement; function s(){ if(h.classList.contains('dark')){li.classList.remove('hidden');di.classList.add('hidden');}else{di.classList.remove('hidden');li.classList.add('hidden');} } s(); tt&&tt.addEventListener('click',function(){h.classList.toggle('dark');var d=h.classList.contains('dark');h.style.colorScheme=d?'dark':'light';try{var p=JSON.parse(localStorage.getItem('inema.prefs')||'{}');p.theme=d?'inema-dark':'claro';localStorage.setItem('inema.prefs',JSON.stringify(p));localStorage.setItem('theme',d?'dark':'light');}catch(e){}s();}); })();
+    (function(){ const tt=document.getElementById('theme-toggle'),di=document.getElementById('theme-toggle-dark-icon'),li=document.getElementById('theme-toggle-light-icon'),h=document.documentElement; function s(){ if(h.classList.contains('dark')){li.classList.remove('hidden');di.classList.add('hidden');}else{di.classList.remove('hidden');li.classList.add('hidden');} } s(); tt&&tt.addEventListener('click',function(){h.classList.toggle('dark');var d=h.classList.contains('dark');h.style.colorScheme=d?'dark':'light';try{var p=JSON.parse(localStorage.getItem('ARCKHÉ.prefs')||'{}');p.theme=d?'ARCKHÉ-dark':'claro';localStorage.setItem('ARCKHÉ.prefs',JSON.stringify(p));localStorage.setItem('theme',d?'dark':'light');}catch(e){}s();}); })();
     function openModal(id){var m=document.getElementById(id);if(m){m.classList.remove('hidden');document.body.style.overflow='hidden';}}
     function closeModal(){document.querySelectorAll('.modal').forEach(function(m){m.classList.add('hidden');});document.body.style.overflow='auto';}
     document.addEventListener('keydown',function(e){if(e.key==='Escape')closeModal();});
@@ -525,10 +525,10 @@ Meta: menos descriptions vazadas = mais janela pro raciocinio (e mais barato).</
 <script src="../../../assets/learn.js"></script>
 <script>
     document.addEventListener('DOMContentLoaded', function () {
-      if (window.INEMA && typeof INEMA.init === 'function') INEMA.init();
-      if (window.INEMA && INEMA.registerCheck) {
-        INEMA.registerCheck('modulo-3-2#q1', { answer: 1, explain: { 0: 'Custa sim: cada description vaza no contexto a cada turno.', 1: 'Isso! 100 descriptions vazadas enchem a janela — mais caro e o modelo raciocina pior.', 2: 'O custo não é disco; é a janela de contexto do modelo.' } });
-        INEMA.registerCheck('modulo-3-2#q2', { answer: 1, explain: { 0: 'Não apaga nada do disco; a skill continua lá.', 1: 'Exato: só o humano invoca e a description para de vazar no contexto.', 2: 'É o contrário — ela tira do modelo a capacidade de invocar sozinho.' } });
+      if (window.ARCKHÉ && typeof ARCKHÉ.init === 'function') ARCKHÉ.init();
+      if (window.ARCKHÉ && ARCKHÉ.registerCheck) {
+        ARCKHÉ.registerCheck('modulo-3-2#q1', { answer: 1, explain: { 0: 'Custa sim: cada description vaza no contexto a cada turno.', 1: 'Isso! 100 descriptions vazadas enchem a janela — mais caro e o modelo raciocina pior.', 2: 'O custo não é disco; é a janela de contexto do modelo.' } });
+        ARCKHÉ.registerCheck('modulo-3-2#q2', { answer: 1, explain: { 0: 'Não apaga nada do disco; a skill continua lá.', 1: 'Exato: só o humano invoca e a description para de vazar no contexto.', 2: 'É o contrário — ela tira do modelo a capacidade de invocar sozinho.' } });
       }
     });
   </script>

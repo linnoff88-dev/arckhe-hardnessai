@@ -4,28 +4,28 @@
 <head>
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
-<meta content="harness" name="inema-course"/>
+<meta content="harness" name="ARCKHÉ-course"/>
 <title>4.6 Checkpoints &amp; smooth review | HARNESS</title>
 <script>
   (function () {
     try {
       var html = document.documentElement;
-      var DEF = { theme: 'inema-dark', font: 'inter', fontScale: 100, lineWidth: 68, leading: 1.7, accent: 'amber' };
+      var DEF = { theme: 'ARCKHÉ-dark', font: 'inter', fontScale: 100, lineWidth: 68, leading: 1.7, accent: 'amber' };
       function clone(o){var r={};for(var x in o)r[x]=o[x];return r;}
       var p = clone(DEF);
       try {
-        var raw = localStorage.getItem('inema.prefs');
+        var raw = localStorage.getItem('ARCKHÉ.prefs');
         if (raw) { var parsed = JSON.parse(raw); if (parsed && typeof parsed==='object'){ for (var k in DEF) if (parsed[k]!=null) p[k]=parsed[k]; } }
-        else { var legacy = localStorage.getItem('theme'); if (legacy==='light') p.theme='claro'; else if (legacy==='dark') p.theme='inema-dark'; }
+        else { var legacy = localStorage.getItem('theme'); if (legacy==='light') p.theme='claro'; else if (legacy==='dark') p.theme='ARCKHÉ-dark'; }
       } catch (e) { p = clone(DEF); }
-      var THEMES = { 'inema-dark':{dark:true,attr:null,cs:'dark'},'claro':{dark:false,attr:null,cs:'light'},'sepia':{dark:false,attr:'sepia',cs:'light'},'foco':{dark:null,attr:'foco',cs:null},'contraste':{dark:true,attr:'contraste',cs:'dark'} };
-      var t = THEMES[p.theme] || THEMES['inema-dark'];
+      var THEMES = { 'ARCKHÉ-dark':{dark:true,attr:null,cs:'dark'},'claro':{dark:false,attr:null,cs:'light'},'sepia':{dark:false,attr:'sepia',cs:'light'},'foco':{dark:null,attr:'foco',cs:null},'contraste':{dark:true,attr:'contraste',cs:'dark'} };
+      var t = THEMES[p.theme] || THEMES['ARCKHÉ-dark'];
       if (t.dark===true) html.classList.add('dark'); else if (t.dark===false) html.classList.remove('dark');
       if (t.attr) html.setAttribute('data-theme', t.attr); else html.removeAttribute('data-theme');
       html.style.colorScheme = (t.cs ? t.cs : (html.classList.contains('dark')?'dark':'light'));
       html.setAttribute('data-font', p.font||'inter'); html.setAttribute('data-accent', p.accent||'amber');
       var s = html.style, scale=(+p.fontScale||100);
-      s.setProperty('--inema-font-scale',(scale/100).toString()); s.setProperty('font-size',scale+'%');
+      s.setProperty('--ARCKHÉ-font-scale',(scale/100).toString()); s.setProperty('font-size',scale+'%');
       s.setProperty('--measure',(+p.lineWidth||68)+'ch'); s.setProperty('--lh-body',(+p.leading||1.7).toString());
     } catch (err) { try { document.documentElement.classList.add('dark'); document.documentElement.style.colorScheme='dark'; } catch(e){} }
   })();
@@ -36,7 +36,7 @@
   </script>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
 <link href="../../../assets/learn.css" rel="stylesheet"/>
-<script data-inema-manifest="" type="application/json">
+<script data-ARCKHÉ-manifest="" type="application/json">
 {
   "course": "harness",
   "tracks": [
@@ -128,8 +128,8 @@
     .dark .divide-dark-600 > :not([hidden]) ~ :not([hidden]) { border-color: #374151; }
     html:not(.dark) svg[role="img"] { filter: saturate(0.82) brightness(0.96); }
   </style>
-<link href="https://inematds.github.io/hardnessai/curso/trilha4/modulo-4-6.html" hreflang="pt-BR" rel="alternate"/><link href="https://inematds.github.io/hardnessai/en/curso/trilha4/modulo-4-6.html" hreflang="en" rel="alternate"/><link href="https://inematds.github.io/hardnessai/es/curso/trilha4/modulo-4-6.html" hreflang="es" rel="alternate"/></head>
-<body class="bg-dark-900 text-neutral-100 min-h-screen"><div class="inema-lang" style="position:fixed;right:14px;bottom:14px;z-index:9999;display:flex;gap:2px;padding:4px;border-radius:10px;background:rgba(12,12,16,.82);border:1px solid rgba(226,162,59,.45);font:600 12px/1 Sora,Inter,system-ui,sans-serif;backdrop-filter:blur(8px)" translate="no"><a href="../../../curso/trilha4/modulo-4-6.html" hreflang="pt-BR" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">PT</a><a href="modulo-4-6.html" hreflang="en" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#1a1206;background:#E2A23B">EN</a><a href="../../../es/curso/trilha4/modulo-4-6.html" hreflang="es" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">ES</a></div>
+<link href="https://linnoff88-dev.github.io/ hreflang="pt-BR" rel="alternate"/><link href="https://linnoff88-dev.github.io/ hreflang="en" rel="alternate"/><link href="https://linnoff88-dev.github.io/ hreflang="es" rel="alternate"/></head>
+<body class="bg-dark-900 text-neutral-100 min-h-screen"><div class="ARCKHÉ-lang" style="position:fixed;right:14px;bottom:14px;z-index:9999;display:flex;gap:2px;padding:4px;border-radius:10px;background:rgba(12,12,16,.82);border:1px solid rgba(226,162,59,.45);font:600 12px/1 Sora,Inter,system-ui,sans-serif;backdrop-filter:blur(8px)" translate="no"><a href="../../../curso/trilha4/modulo-4-6.html" hreflang="pt-BR" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">PT</a><a href="modulo-4-6.html" hreflang="en" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#1a1206;background:#E2A23B">EN</a><a href="../../../es/curso/trilha4/modulo-4-6.html" hreflang="es" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">ES</a></div>
 <a class="sr-only focus:not-sr-only focus:absolute focus:z-50 focus:top-2 focus:left-2 focus:px-4 focus:py-2 focus:bg-dark-800 focus:text-amber-400 focus:rounded-lg" href="#conteudo">Skip to content</a>
 <nav class="sticky top-0 z-50 bg-dark-900/95 backdrop-blur-sm border-b border-dark-600">
 <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -137,7 +137,7 @@
 <div class="flex items-center space-x-4">
 <a class="flex items-center space-x-2 text-yellow-400 hover:text-yellow-300" href="../../index.html"><span class="text-2xl">🏎️</span><span class="font-bold text-lg hidden sm:inline">HARNESS</span></a>
 <span class="text-neutral-600">|</span>
-<a class="text-sky-400 hover:text-sky-300 text-sm font-medium" href="https://inema.club" target="_blank">INEMA.CLUB</a>
+<a class="text-sky-400 hover:text-sky-300 text-sm font-medium" href="https://ARCKHÉ AI" target="_blank">ARCKHÉ AI</a>
 </div>
 <div class="flex items-center space-x-1 sm:space-x-2">
 <a class="px-3 py-1.5 rounded-lg text-sm font-semibold text-neutral-400 hover:text-emerald-400 hover:bg-emerald-500/10 transition-colors" href="../trilha1/index.html"><span class="sm:hidden">T1</span><span class="hidden sm:inline">Harness</span></a>
@@ -145,7 +145,7 @@
 <a class="px-3 py-1.5 rounded-lg text-sm font-semibold text-neutral-400 hover:text-purple-400 hover:bg-purple-500/10 transition-colors" href="../trilha3/index.html"><span class="sm:hidden">T3</span><span class="hidden sm:inline">Skills</span></a>
 <a class="px-3 py-1.5 rounded-lg text-sm font-semibold text-amber-400 bg-amber-500/10" href="index.html"><span class="sm:hidden">T4</span><span class="hidden sm:inline">Advanced</span></a>
 <a class="px-3 py-1.5 rounded-lg text-sm font-semibold text-neutral-400 hover:text-teal-400 hover:bg-teal-500/10 transition-colors" href="../trilha5/index.html"><span class="sm:hidden">T5</span><span class="hidden sm:inline">Solutions</span></a>
-<button class="hidden sm:inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg text-sm text-neutral-300 hover:text-neutral-100 hover:bg-dark-700 transition-colors ml-1" data-inema-journey-open="" type="button"><span aria-hidden="true">◷</span><span>My journey</span><span aria-hidden="true" class="inema-journey-badge hidden"></span></button>
+<button class="hidden sm:inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg text-sm text-neutral-300 hover:text-neutral-100 hover:bg-dark-700 transition-colors ml-1" data-ARCKHÉ-journey-open="" type="button"><span aria-hidden="true">◷</span><span>My journey</span><span aria-hidden="true" class="ARCKHÉ-journey-badge hidden"></span></button>
 <button aria-label="Switch theme" class="p-2 rounded-lg bg-dark-700 hover:bg-dark-600 transition-colors ml-1" id="theme-toggle">
 <svg class="hidden w-5 h-5 text-neutral-300" fill="currentColor" id="theme-toggle-dark-icon" viewbox="0 0 20 20"><path d="M17.293 13.293A8 8 0 016.707 2.707a8.001 8.001 0 1010.586 10.586z"></path></svg>
 <svg class="hidden w-5 h-5 text-neutral-300" fill="currentColor" id="theme-toggle-light-icon" viewbox="0 0 20 20"><path clip-rule="evenodd" d="M10 2a1 1 0 011 1v1a1 1 0 11-2 0V3a1 1 0 011-1zm4 8a4 4 0 11-8 0 4 4 0 018 0zm-.464 4.95l.707.707a1 1 0 001.414-1.414l-.707-.707a1 1 0 00-1.414 1.414zm2.12-10.607a1 1 0 010 1.414l-.706.707a1 1 0 11-1.414-1.414l.707-.707a1 1 0 011.414 0zM17 11a1 1 0 100-2h-1a1 1 0 100 2h1zm-7 4a1 1 0 011 1v1a1 1 0 11-2 0v-1a1 1 0 011-1zM5.05 6.464A1 1 0 106.465 5.05l-.708-.707a1 1 0 00-1.414 1.414l.707.707zm1.414 8.486l-.707.707a1 1 0 01-1.414-1.414l.707-.707a1 1 0 011.414 1.414zM4 11a1 1 0 100-2H3a1 1 0 000 2h1z" fill-rule="evenodd"></path></svg>
@@ -173,28 +173,28 @@
 <div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600"><div class="text-xl font-bold text-amber-400">End</div><div class="text-xs text-neutral-400">From the track</div></div>
 </div>
 <div class="mt-6 max-w-2xl">
-<div aria-label="Module 4.6 progress" aria-valuemax="100" aria-valuemin="0" class="inema-meter flex items-center gap-3" data-inema-meter="modulo:4-6" role="progressbar">
+<div aria-label="Module 4.6 progress" aria-valuemax="100" aria-valuemin="0" class="ARCKHÉ-meter flex items-center gap-3" data-ARCKHÉ-meter="modulo:4-6" role="progressbar">
 <span class="text-sm text-neutral-400">Progress:</span>
-<span class="inema-meter-pct text-amber-400 font-bold text-sm">0%</span>
-<span class="inema-meter-count text-xs text-neutral-500">0 of 6</span>
+<span class="ARCKHÉ-meter-pct text-amber-400 font-bold text-sm">0%</span>
+<span class="ARCKHÉ-meter-count text-xs text-neutral-500">0 of 6</span>
 </div>
 </div>
 </div>
 </header>
 <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
 <div class="lg:grid lg:grid-cols-[230px_1fr] lg:gap-10">
-<nav aria-label="Page index" class="hidden lg:block sticky top-24 self-start" data-inema-toc="">
-<p class="text-sm text-neutral-400 mb-3">Section <span class="inema-toc-pos">1</span> of <span class="inema-toc-total">6</span></p>
+<nav aria-label="Page index" class="hidden lg:block sticky top-24 self-start" data-ARCKHÉ-toc="">
+<p class="text-sm text-neutral-400 mb-3">Section <span class="ARCKHÉ-toc-pos">1</span> of <span class="ARCKHÉ-toc-total">6</span></p>
 <ul class="space-y-1 text-sm">
-<li><a class="inema-toc-link block px-3 py-1.5 rounded-lg text-neutral-400 hover:text-amber-400 hover:bg-amber-500/10" href="#topico-1">1. What the review gives you</a></li>
-<li><a class="inema-toc-link block px-3 py-1.5 rounded-lg text-neutral-400 hover:text-amber-400 hover:bg-amber-500/10" href="#topico-2">2. Push the checkpoint to the right</a></li>
-<li><a class="inema-toc-link block px-3 py-1.5 rounded-lg text-neutral-400 hover:text-amber-400 hover:bg-amber-500/10" href="#topico-3">3. When to remove the human</a></li>
-<li><a class="inema-toc-link block px-3 py-1.5 rounded-lg text-neutral-400 hover:text-amber-400 hover:bg-amber-500/10" href="#topico-4">4. Who reviews the agent</a></li>
-<li><a class="inema-toc-link block px-3 py-1.5 rounded-lg text-neutral-400 hover:text-amber-400 hover:bg-amber-500/10" href="#topico-5">5. Video Walkthrough + TTS</a></li>
-<li><a class="inema-toc-link block px-3 py-1.5 rounded-lg text-neutral-400 hover:text-amber-400 hover:bg-amber-500/10" href="#topico-6">6. Faster Reviews with AI</a></li>
+<li><a class="ARCKHÉ-toc-link block px-3 py-1.5 rounded-lg text-neutral-400 hover:text-amber-400 hover:bg-amber-500/10" href="#topico-1">1. What the review gives you</a></li>
+<li><a class="ARCKHÉ-toc-link block px-3 py-1.5 rounded-lg text-neutral-400 hover:text-amber-400 hover:bg-amber-500/10" href="#topico-2">2. Push the checkpoint to the right</a></li>
+<li><a class="ARCKHÉ-toc-link block px-3 py-1.5 rounded-lg text-neutral-400 hover:text-amber-400 hover:bg-amber-500/10" href="#topico-3">3. When to remove the human</a></li>
+<li><a class="ARCKHÉ-toc-link block px-3 py-1.5 rounded-lg text-neutral-400 hover:text-amber-400 hover:bg-amber-500/10" href="#topico-4">4. Who reviews the agent</a></li>
+<li><a class="ARCKHÉ-toc-link block px-3 py-1.5 rounded-lg text-neutral-400 hover:text-amber-400 hover:bg-amber-500/10" href="#topico-5">5. Video Walkthrough + TTS</a></li>
+<li><a class="ARCKHÉ-toc-link block px-3 py-1.5 rounded-lg text-neutral-400 hover:text-amber-400 hover:bg-amber-500/10" href="#topico-6">6. Faster Reviews with AI</a></li>
 </ul>
 </nav>
-<main class="inema-prose min-w-0" id="conteudo">
+<main class="ARCKHÉ-prose min-w-0" id="conteudo">
 <!-- GLOSSÁRIO VIVO -->
 <div class="bg-dark-800 border border-amber-500/30 rounded-xl p-6 mb-12">
 <h2 class="text-lg font-bold text-amber-400 mb-2 flex items-center"><span class="mr-2">📖</span> Living glossary (read first — come back whenever you need to)</h2>
@@ -211,16 +211,16 @@
 </div>
 </div>
 <!-- TÓPICO 1 -->
-<section class="mb-16" data-inema-topic="modulo-4-6#topico-1" id="topico-1">
+<section class="mb-16" data-ARCKHÉ-topic="modulo-4-6#topico-1" id="topico-1">
 <div class="flex items-center justify-between gap-4 mb-6">
 <div class="flex items-center space-x-4"><span class="flex items-center justify-center w-12 h-12 rounded-full bg-amber-500/20 text-amber-400 font-bold text-xl flex-shrink-0">1</span><h2 class="text-2xl font-bold">🔍 What the review gives you</h2></div>
-<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm flex-shrink-0" data-inema-doubt-toggle="" title="Mark this topic as a question" type="button"><span aria-hidden="true">?</span><span class="hidden sm:inline">I have a question</span></button>
+<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm flex-shrink-0" data-ARCKHÉ-doubt-toggle="" title="Mark this topic as a question" type="button"><span aria-hidden="true">?</span><span class="hidden sm:inline">I have a question</span></button>
 </div>
 <div class="bg-primary/10 border border-primary/30 rounded-xl p-5 mb-6">
 <p class="text-neutral-200"><strong class="text-primary">🧠 Imagine it this way:</strong> you’re a newspaper editor. Reading the reporter's copy before publication isn't just about "catching errors" — it's also about helping you <em>understand</em> how that reporter thinks, where they tend to stumble, and how to improve the next assignment. The review has two functions, not one.</p>
 </div>
-<p class="text-neutral-300 mb-4 leading-relaxed" data-inema-block="m4-6-t1-p1">When the agent works alone—in <span class="termo" title="Away From Keyboard: the agent works while you’re away from the keyboard.">AFK</span>, in <span class="termo" title="Pull Request: the package of changes the agent proposes on GitHub.">PRs</span>, in task queues—one question remains: what is the <span class="termo" title="The moment you look at what the agent produced and approve or reject it.">review</span>? Matt Pocock gives a two-part answer. The first function is obvious: the review is a <strong class="text-amber-400">gate for dangerous things</strong> — leaked secrets, security holes, changes that could, for example, expose Claude Code’s own source code. Here, the review is a protective barrier, and it matters.</p>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m4-6-t1-p2">But there’s a second function almost everyone misses—and Pocock insists on it: the review gives you <strong class="text-amber-400">insight in your own system</strong>. When you watch the agent work, you discover how your <span class="termo" title="Everything involving the model: prompts, skills, environment, and codebase.">harness</span> (the plumbing that produces the code) behaves in practice. It’s <span class="termo" title="Your ability to see inside how the system is working.">observability</span>: you improve the harness over time, and to do that you need to <em>see</em> what's happening. In his words: <em>"we're reviewing not just the code, but the system that produces the code."</em> O <strong>common mistake</strong> is treating review only as bug hunting and, anxious to move faster, cutting everything — you save time and go blind. Without observability, you delegate blindly and never tune the engine that produces everything.</p>
+<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHÉ-block="m4-6-t1-p1">When the agent works alone—in <span class="termo" title="Away From Keyboard: the agent works while you’re away from the keyboard.">AFK</span>, in <span class="termo" title="Pull Request: the package of changes the agent proposes on GitHub.">PRs</span>, in task queues—one question remains: what is the <span class="termo" title="The moment you look at what the agent produced and approve or reject it.">review</span>? Matt Pocock gives a two-part answer. The first function is obvious: the review is a <strong class="text-amber-400">gate for dangerous things</strong> — leaked secrets, security holes, changes that could, for example, expose Claude Code’s own source code. Here, the review is a protective barrier, and it matters.</p>
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m4-6-t1-p2">But there’s a second function almost everyone misses—and Pocock insists on it: the review gives you <strong class="text-amber-400">insight in your own system</strong>. When you watch the agent work, you discover how your <span class="termo" title="Everything involving the model: prompts, skills, environment, and codebase.">harness</span> (the plumbing that produces the code) behaves in practice. It’s <span class="termo" title="Your ability to see inside how the system is working.">observability</span>: you improve the harness over time, and to do that you need to <em>see</em> what's happening. In his words: <em>"we're reviewing not just the code, but the system that produces the code."</em> O <strong>common mistake</strong> is treating review only as bug hunting and, anxious to move faster, cutting everything — you save time and go blind. Without observability, you delegate blindly and never tune the engine that produces everything.</p>
 <div class="rounded-2xl border border-amber-500/30 bg-dark-900/40 p-3 sm:p-4 mb-6 overflow-hidden">
 <svg aria-label="Review has two outcomes: a gate that blocks what’s dangerous and an observability window that gives you insight into the system" class="w-full h-auto" role="img" viewbox="0 0 1000 250">
 <defs>
@@ -263,18 +263,18 @@
 <p class="text-sm text-neutral-300 mt-3">When the agent runs inside your environment, it has access to sensitive files—API keys, production secrets, and, in some setups, parts of the harness itself. A poorly reviewed PR could accidentally paste a secret into a public file or open a vulnerability. That’s why the security gate is the checkpoint you cut <em>last</em>: the cost of a mistake here is too high.</p>
 </details>
 <div class="flex justify-start mt-6">
-<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-amber-500/20 border border-amber-500/30 text-amber-400 hover:bg-amber-500/30 transition-colors" data-inema-read-toggle="" type="button"><span aria-hidden="true" class="inema-read-icon">○</span><span class="inema-read-label">Mark as read</span></button>
+<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-amber-500/20 border border-amber-500/30 text-amber-400 hover:bg-amber-500/30 transition-colors" data-ARCKHÉ-read-toggle="" type="button"><span aria-hidden="true" class="ARCKHÉ-read-icon">○</span><span class="ARCKHÉ-read-label">Mark as read</span></button>
 </div>
 </section>
 <!-- TÓPICO 2 -->
-<section class="mb-16" data-inema-topic="modulo-4-6#topico-2" id="topico-2">
+<section class="mb-16" data-ARCKHÉ-topic="modulo-4-6#topico-2" id="topico-2">
 <div class="flex items-center justify-between gap-4 mb-6">
 <div class="flex items-center space-x-4"><span class="flex items-center justify-center w-12 h-12 rounded-full bg-amber-500/20 text-amber-400 font-bold text-xl flex-shrink-0">2</span><h2 class="text-2xl font-bold">➡️ Push the checkpoint to the right</h2></div>
-<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm flex-shrink-0" data-inema-doubt-toggle="" title="Mark this topic as a question" type="button"><span aria-hidden="true">?</span><span class="hidden sm:inline">I have a question</span></button>
+<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm flex-shrink-0" data-ARCKHÉ-doubt-toggle="" title="Mark this topic as a question" type="button"><span aria-hidden="true">?</span><span class="hidden sm:inline">I have a question</span></button>
 </div>
 <div class="bg-primary/10 border border-primary/30 rounded-xl p-5 mb-6"><p class="text-neutral-200"><strong class="text-primary">🧠 Imagine it this way:</strong> A factory conveyor belt. Before, an inspector stopped EVERY part to check it. Expensive and slow. The solution wasn’t to remove the inspector — it was to <em>move it to the end of the conveyor</em>, where it checks the finished product. The piece flows; control happens as close to the output as possible.</p></div>
-<p class="text-neutral-300 mb-4 leading-relaxed" data-inema-block="m4-6-t2-p1">Imagine the timeline of a task: telemetry detects a bug → it becomes a <span class="termo" title="Work item recorded in GitHub.">issue</span> → the agent investigates → proposes the fix → opens the PR → gets into the code (<span class="termo" title="Merge the change into the main codebase.">merge</span>). At each of these arrows, you <em>could</em> add a <span class="termo" title="Stopping point where the work waits for human approval.">checkpoint</span> human. Pocock’s question is: <strong>where</strong> does it deliver more? The answer is the key phrase of the learning path: <em>"push human-in-the-loop checkpoints further toward the final output"</em> — push the human approval points <strong class="text-amber-400">farther and farther to the right</strong>, toward the final output.</p>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m4-6-t2-p2">Why? Because a checkpoint in the <em>start</em> holds up everything else: nothing moves without you. The later the checkpoint, the more work the AI has already done on its own by the time it reaches you — and the more each minute of yours is worth. The <span class="termo" title="The slowest point in a process, which holds everything else back.">bottleneck</span> stops being you. The <strong>common mistake</strong> is the opposite: people who review every micro-step (every command, every file) and, without realizing it, rebuild the manual work they wanted to delegate. Remember the queue from module 4.4: you’re the king who prioritizes and approves the result—not the soldier checking every move.</p>
+<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHÉ-block="m4-6-t2-p1">Imagine the timeline of a task: telemetry detects a bug → it becomes a <span class="termo" title="Work item recorded in GitHub.">issue</span> → the agent investigates → proposes the fix → opens the PR → gets into the code (<span class="termo" title="Merge the change into the main codebase.">merge</span>). At each of these arrows, you <em>could</em> add a <span class="termo" title="Stopping point where the work waits for human approval.">checkpoint</span> human. Pocock’s question is: <strong>where</strong> does it deliver more? The answer is the key phrase of the learning path: <em>"push human-in-the-loop checkpoints further toward the final output"</em> — push the human approval points <strong class="text-amber-400">farther and farther to the right</strong>, toward the final output.</p>
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m4-6-t2-p2">Why? Because a checkpoint in the <em>start</em> holds up everything else: nothing moves without you. The later the checkpoint, the more work the AI has already done on its own by the time it reaches you — and the more each minute of yours is worth. The <span class="termo" title="The slowest point in a process, which holds everything else back.">bottleneck</span> stops being you. The <strong>common mistake</strong> is the opposite: people who review every micro-step (every command, every file) and, without realizing it, rebuild the manual work they wanted to delegate. Remember the queue from module 4.4: you’re the king who prioritizes and approves the result—not the soldier checking every move.</p>
 <div class="rounded-2xl border border-amber-500/30 bg-dark-900/40 p-3 sm:p-4 mb-6 overflow-hidden">
 <svg aria-label="Timeline of a task with the human checkpoint pushed from left to right, close to the final output" class="w-full h-auto" role="img" viewbox="0 0 1000 220">
 <defs>
@@ -299,29 +299,29 @@
 <text fill="#9ca3af" font-family="Inter,sans-serif" font-size="12.5" text-anchor="middle" x="500" y="208">The farther to the right the checkpoint, the more the AI can do on its own and the less you become the bottleneck.</text>
 </svg>
 </div>
-<div class="inema-check mb-6 bg-dark-800 border border-dark-600 rounded-xl p-6" data-inema-check="modulo-4-6#q1">
+<div class="ARCKHÉ-check mb-6 bg-dark-800 border border-dark-600 rounded-xl p-6" data-ARCKHÉ-check="modulo-4-6#q1">
 <p class="font-medium mb-4">Quick recall: "push the checkpoint to the right" means…</p>
-<div class="inema-check-options space-y-2">
-<button class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm" data-inema-check-option="0" type="button">Review every agent step as early as possible, at the start of the task.</button>
-<button class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm" data-inema-check-option="1" type="button">Move the human approval point closer to the final output, letting AI get ahead first.</button>
-<button class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm" data-inema-check-option="2" type="button">Remove every review step from the process.</button>
+<div class="ARCKHÉ-check-options space-y-2">
+<button class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm" data-ARCKHÉ-check-option="0" type="button">Review every agent step as early as possible, at the start of the task.</button>
+<button class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm" data-ARCKHÉ-check-option="1" type="button">Move the human approval point closer to the final output, letting AI get ahead first.</button>
+<button class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm" data-ARCKHÉ-check-option="2" type="button">Remove every review step from the process.</button>
 </div>
-<div aria-live="polite" class="mt-4 text-sm" data-inema-check-feedback="" role="status"></div>
+<div aria-live="polite" class="mt-4 text-sm" data-ARCKHÉ-check-feedback="" role="status"></div>
 </div>
 <div class="bg-dark-800/60 border-l-4 border-amber-500 rounded-r-lg p-4 mb-6"><p class="text-sm text-neutral-300"><strong class="text-amber-400">In one sentence:</strong> move your checkpoints to the right (near the output) so you’re no longer the bottleneck—while still approving the result.</p></div>
 <div class="flex justify-start mt-6">
-<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-amber-500/20 border border-amber-500/30 text-amber-400 hover:bg-amber-500/30 transition-colors" data-inema-read-toggle="" type="button"><span aria-hidden="true" class="inema-read-icon">○</span><span class="inema-read-label">Mark as read</span></button>
+<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-amber-500/20 border border-amber-500/30 text-amber-400 hover:bg-amber-500/30 transition-colors" data-ARCKHÉ-read-toggle="" type="button"><span aria-hidden="true" class="ARCKHÉ-read-icon">○</span><span class="ARCKHÉ-read-label">Mark as read</span></button>
 </div>
 </section>
 <!-- TÓPICO 3 -->
-<section class="mb-16" data-inema-topic="modulo-4-6#topico-3" id="topico-3">
+<section class="mb-16" data-ARCKHÉ-topic="modulo-4-6#topico-3" id="topico-3">
 <div class="flex items-center justify-between gap-4 mb-6">
 <div class="flex items-center space-x-4"><span class="flex items-center justify-center w-12 h-12 rounded-full bg-amber-500/20 text-amber-400 font-bold text-xl flex-shrink-0">3</span><h2 class="text-2xl font-bold">✂️ When to remove the human</h2></div>
-<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm flex-shrink-0" data-inema-doubt-toggle="" title="Mark this topic as a question" type="button"><span aria-hidden="true">?</span><span class="hidden sm:inline">I have a question</span></button>
+<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm flex-shrink-0" data-ARCKHÉ-doubt-toggle="" title="Mark this topic as a question" type="button"><span aria-hidden="true">?</span><span class="hidden sm:inline">I have a question</span></button>
 </div>
 <div class="bg-primary/10 border border-primary/30 rounded-xl p-5 mb-6"><p class="text-neutral-200"><strong class="text-primary">🧠 Imagine it this way:</strong> changing the coffee brand in the company break room doesn't need to go through the CEO. Changing the layoff policy does. The secret is matching the approval level to the size of the risk — not checking everything the same way.</p></div>
-<p class="text-neutral-300 mb-4 leading-relaxed" data-inema-block="m4-6-t3-p1">The goal, Pocock says, is to <strong class="text-amber-400">remove checkpoints wherever possible — carefully</strong>. Not every change deserves the same scrutiny. His example is clear: a PR that’s just a <span class="termo" title="Reorganize the code internally without changing what the user sees.">refactoring</span> internal — reorganizes the code, but <em>doesn't change the behavior</em> visible — a natural candidate for having the checkpoint removed. The AI itself can evaluate and say: <em>"this doesn't need human review; it's just internal cleanup."</em></p>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m4-6-t3-p2">The practical rule is to classify by <strong>blast radius</strong>. Low risk (a refactor that doesn’t change behavior, a text tweak, a safe dependency update) → a good candidate for <span class="termo" title="The change goes in automatically, without you pressing the button.">auto-merge</span>. High risk (anything that touches security, user data, money, or changes behavior the customer can see) → keep the human involved. The <strong>common mistake</strong> is binary: either review everything (a bottleneck) or nothing (dangerous). The way forward is <em>gradient</em>: start by reviewing a lot, then loosen the rules for low-risk items as you gain confidence in the system. This connects to module 4.5 (telemetry → issue → fix → auto-merge tag or ping the human): the “auto-merge or human” decision is exactly this risk judgment.</p>
+<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHÉ-block="m4-6-t3-p1">The goal, Pocock says, is to <strong class="text-amber-400">remove checkpoints wherever possible — carefully</strong>. Not every change deserves the same scrutiny. His example is clear: a PR that’s just a <span class="termo" title="Reorganize the code internally without changing what the user sees.">refactoring</span> internal — reorganizes the code, but <em>doesn't change the behavior</em> visible — a natural candidate for having the checkpoint removed. The AI itself can evaluate and say: <em>"this doesn't need human review; it's just internal cleanup."</em></p>
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m4-6-t3-p2">The practical rule is to classify by <strong>blast radius</strong>. Low risk (a refactor that doesn’t change behavior, a text tweak, a safe dependency update) → a good candidate for <span class="termo" title="The change goes in automatically, without you pressing the button.">auto-merge</span>. High risk (anything that touches security, user data, money, or changes behavior the customer can see) → keep the human involved. The <strong>common mistake</strong> is binary: either review everything (a bottleneck) or nothing (dangerous). The way forward is <em>gradient</em>: start by reviewing a lot, then loosen the rules for low-risk items as you gain confidence in the system. This connects to module 4.5 (telemetry → issue → fix → auto-merge tag or ping the human): the “auto-merge or human” decision is exactly this risk judgment.</p>
 <img alt="Illustration: two PR conveyor belts, one low-risk belt going straight to automatic merge and another high-risk belt stopping at a human checkpoint" class="w-full h-auto rounded-xl mb-6" loading="lazy" src="../../../curso/trilha4/assets/img/m4-6-2.png"/>
 <div class="grid grid-cols-1 md:grid-cols-2 gap-6 mb-6">
 <div class="bg-amber-900/20 rounded-xl border border-amber-500/30 p-6"><h4 class="font-bold text-amber-400 mb-4">✓ Let it run (auto-merge)</h4><ul class="space-y-2 text-neutral-300 text-sm"><li>• Internal refactor (doesn’t change behavior).</li><li>• Text edits, formatting, comments.</li><li>• Dependency bump tested by CI.</li><li>• Change covered by passing tests.</li></ul></div>
@@ -362,18 +362,18 @@
 </div>
 <div class="bg-dark-800/60 border-l-4 border-amber-500 rounded-r-lg p-4 mb-6"><p class="text-sm text-neutral-300"><strong class="text-amber-400">In one sentence:</strong> remove the checkpoint where risk is low (refactoring without changing behavior); keep it where risk is high.</p></div>
 <div class="flex justify-start mt-6">
-<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-amber-500/20 border border-amber-500/30 text-amber-400 hover:bg-amber-500/30 transition-colors" data-inema-read-toggle="" type="button"><span aria-hidden="true" class="inema-read-icon">○</span><span class="inema-read-label">Mark as read</span></button>
+<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-amber-500/20 border border-amber-500/30 text-amber-400 hover:bg-amber-500/30 transition-colors" data-ARCKHÉ-read-toggle="" type="button"><span aria-hidden="true" class="ARCKHÉ-read-icon">○</span><span class="ARCKHÉ-read-label">Mark as read</span></button>
 </div>
 </section>
 <!-- TÓPICO 4 -->
-<section class="mb-16" data-inema-topic="modulo-4-6#topico-4" id="topico-4">
+<section class="mb-16" data-ARCKHÉ-topic="modulo-4-6#topico-4" id="topico-4">
 <div class="flex items-center justify-between gap-4 mb-6">
 <div class="flex items-center space-x-4"><span class="flex items-center justify-center w-12 h-12 rounded-full bg-amber-500/20 text-amber-400 font-bold text-xl flex-shrink-0">4</span><h2 class="text-2xl font-bold">🛡️ Who reviews the agent</h2></div>
-<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm flex-shrink-0" data-inema-doubt-toggle="" title="Mark this topic as a question" type="button"><span aria-hidden="true">?</span><span class="hidden sm:inline">I have a question</span></button>
+<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm flex-shrink-0" data-ARCKHÉ-doubt-toggle="" title="Mark this topic as a question" type="button"><span aria-hidden="true">?</span><span class="hidden sm:inline">I have a question</span></button>
 </div>
 <div class="bg-primary/10 border border-primary/30 rounded-xl p-5 mb-6"><p class="text-neutral-200"><strong class="text-primary">🧠 Imagine it this way:</strong> A student who grades their own test and says, “I got a 10.” Maybe they did. But you can’t trust them blindly — you need to sample a few tests to calibrate whether their “10” matches a “real 10.”</p></div>
-<p class="text-neutral-300 mb-4 leading-relaxed" data-inema-block="m4-6-t4-p1">Here's the paradox Pocock raises in a sharp phrase: <em>"who reviews the AI that says it's fine?"</em> — who reviews the AI that says everything is fine? If you let the AI itself decide that a PR “doesn’t need review,” you’ve created a judge that judges its own work. You can’t trust that blindly. The solution isn’t to turn off self-evaluation—it’s to <strong class="text-amber-400">audit a sample</strong>. You still need to check <em>some</em> of the PRs the agent declared okay, and keep improving that judgment over time.</p>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m4-6-t4-p2">It’s the same idea from topic 1, now in action: <em>"we're reviewing not just the code, but the SYSTEM that produces the code."</em> You're not just checking that specific PR—you're calibrating the <strong>judgment system</strong> of the agent. Every time you catch an "it’s fine" that actually wasn’t, you adjust the skill, prompt, or auto-merge rule to get it right next time. The <strong>common mistake</strong> is the leap of faith: giving <span class="termo" title="The change goes in automatically, with no human approval.">auto-merge</span> total without ever sampling. Without sampling, you can't know whether the agent is calibrated — you only find out after a serious error has slipped through.</p>
+<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHÉ-block="m4-6-t4-p1">Here's the paradox Pocock raises in a sharp phrase: <em>"who reviews the AI that says it's fine?"</em> — who reviews the AI that says everything is fine? If you let the AI itself decide that a PR “doesn’t need review,” you’ve created a judge that judges its own work. You can’t trust that blindly. The solution isn’t to turn off self-evaluation—it’s to <strong class="text-amber-400">audit a sample</strong>. You still need to check <em>some</em> of the PRs the agent declared okay, and keep improving that judgment over time.</p>
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m4-6-t4-p2">It’s the same idea from topic 1, now in action: <em>"we're reviewing not just the code, but the SYSTEM that produces the code."</em> You're not just checking that specific PR—you're calibrating the <strong>judgment system</strong> of the agent. Every time you catch an "it’s fine" that actually wasn’t, you adjust the skill, prompt, or auto-merge rule to get it right next time. The <strong>common mistake</strong> is the leap of faith: giving <span class="termo" title="The change goes in automatically, with no human approval.">auto-merge</span> total without ever sampling. Without sampling, you can't know whether the agent is calibrated — you only find out after a serious error has slipped through.</p>
 <div class="rounded-2xl border border-amber-500/30 bg-dark-900/40 p-3 sm:p-4 mb-6 overflow-hidden">
 <svg aria-label="A batch of PRs marked okay by the AI; a sample is pulled for human auditing, which feeds back into and calibrates the system" class="w-full h-auto" role="img" viewbox="0 0 1000 230">
 <defs>
@@ -404,18 +404,18 @@
 </div>
 <div class="bg-dark-800/60 border-l-4 border-amber-500 rounded-r-lg p-4 mb-6"><p class="text-sm text-neutral-300"><strong class="text-amber-400">In one sentence:</strong> the AI may say "looks good," but you still sample some of these PRs — to review the system, not just the code.</p></div>
 <div class="flex justify-start mt-6">
-<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-amber-500/20 border border-amber-500/30 text-amber-400 hover:bg-amber-500/30 transition-colors" data-inema-read-toggle="" type="button"><span aria-hidden="true" class="inema-read-icon">○</span><span class="inema-read-label">Mark as read</span></button>
+<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-amber-500/20 border border-amber-500/30 text-amber-400 hover:bg-amber-500/30 transition-colors" data-ARCKHÉ-read-toggle="" type="button"><span aria-hidden="true" class="ARCKHÉ-read-icon">○</span><span class="ARCKHÉ-read-label">Mark as read</span></button>
 </div>
 </section>
 <!-- TÓPICO 5 -->
-<section class="mb-16" data-inema-topic="modulo-4-6#topico-5" id="topico-5">
+<section class="mb-16" data-ARCKHÉ-topic="modulo-4-6#topico-5" id="topico-5">
 <div class="flex items-center justify-between gap-4 mb-6">
 <div class="flex items-center space-x-4"><span class="flex items-center justify-center w-12 h-12 rounded-full bg-amber-500/20 text-amber-400 font-bold text-xl flex-shrink-0">5</span><h2 class="text-2xl font-bold">🎥 Video walkthrough + TTS</h2></div>
-<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm flex-shrink-0" data-inema-doubt-toggle="" title="Mark this topic as a question" type="button"><span aria-hidden="true">?</span><span class="hidden sm:inline">I have a question</span></button>
+<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm flex-shrink-0" data-ARCKHÉ-doubt-toggle="" title="Mark this topic as a question" type="button"><span aria-hidden="true">?</span><span class="hidden sm:inline">I have a question</span></button>
 </div>
 <div class="bg-primary/10 border border-primary/30 rounded-xl p-5 mb-6"><p class="text-neutral-200"><strong class="text-primary">🧠 Imagine it this way:</strong> instead of getting an architecture blueprint full of numbers to decipher, you get a 40-second video: someone walks through the rooms of the house and narrates, “here’s the kitchen; notice that the sink has moved.” In seconds, you understand—without reading anything.</p></div>
-<p class="text-neutral-300 mb-4 leading-relaxed" data-inema-block="m4-6-t5-p1">This is Pocock’s favorite trick for making review <em>enjoyable</em>, and it applies to any change to <span class="termo" title="The visual part of the application, what the user sees on screen.">front end</span>. The idea: instead of handing you a PR with 30 changed files for you to read line by line, the AI itself records a <span class="termo" title="A guided video walkthrough of the change in action.">video walkthrough</span> — it <strong class="text-amber-400">moves through the change</strong> using the actual application (clicks the buttons, navigates the new screens, shows the before and after). Then it calls a <span class="termo" title="Text-to-Speech: software that reads text aloud.">TTS</span> e <strong>narrates over it</strong>, explaining what changed. The PR now has a video of it working attached.</p>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m4-6-t5-p2">Why is this so powerful? Because your brain processes a narrated video much faster than a <span class="termo" title="The list of added and removed lines shown in the PR.">diff</span> of code. You check the <em>behavior</em> (does it work? does it look good? is it what I asked for?) in seconds, instead of inferring its behavior from the code. Pocock sums up the spirit of all this: <em>"optimize for human review, make it faster — we're scratching the surface."</em> Optimize for human review and make it faster—we’re only scratching the surface of what’s possible. The <strong>common mistake</strong> is thinking this is fluff: in practice, it’s what keeps you able to approve many PRs a day without burning out.</p>
+<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHÉ-block="m4-6-t5-p1">This is Pocock’s favorite trick for making review <em>enjoyable</em>, and it applies to any change to <span class="termo" title="The visual part of the application, what the user sees on screen.">front end</span>. The idea: instead of handing you a PR with 30 changed files for you to read line by line, the AI itself records a <span class="termo" title="A guided video walkthrough of the change in action.">video walkthrough</span> — it <strong class="text-amber-400">moves through the change</strong> using the actual application (clicks the buttons, navigates the new screens, shows the before and after). Then it calls a <span class="termo" title="Text-to-Speech: software that reads text aloud.">TTS</span> e <strong>narrates over it</strong>, explaining what changed. The PR now has a video of it working attached.</p>
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m4-6-t5-p2">Why is this so powerful? Because your brain processes a narrated video much faster than a <span class="termo" title="The list of added and removed lines shown in the PR.">diff</span> of code. You check the <em>behavior</em> (does it work? does it look good? is it what I asked for?) in seconds, instead of inferring its behavior from the code. Pocock sums up the spirit of all this: <em>"optimize for human review, make it faster — we're scratching the surface."</em> Optimize for human review and make it faster—we’re only scratching the surface of what’s possible. The <strong>common mistake</strong> is thinking this is fluff: in practice, it’s what keeps you able to approve many PRs a day without burning out.</p>
 <img alt="Illustration: a Pull Request with an attached video player showing the agent navigating the interface and narrating the change" class="w-full h-auto rounded-xl mb-6" loading="lazy" src="../../../curso/trilha4/assets/img/m4-6-3.png"/>
 <div class="rounded-2xl border border-amber-500/30 bg-dark-900/40 p-3 sm:p-4 mb-6 overflow-hidden">
 <svg aria-label="AI makes the change, records a screen video, generates TTS narration, and attaches the narrated video to the Pull Request" class="w-full h-auto" role="img" viewbox="0 0 1000 230">
@@ -455,18 +455,18 @@
 <p class="text-sm text-neutral-300 mt-3">Usually through a browser automation tool (such as Playwright) that the agent controls: it starts the application, opens a "headless" browser, runs a scripted series of clicks through the affected screens, and records the screen as a video. In parallel, it generates a narration script based on what changed in the PR and passes that text through TTS to produce the audio track. Finally, it combines the video and audio (e.g., with ffmpeg) and attaches them to the PR. Pocock calls this "fluid review" and says we’re only "scratching the surface" — there’s much more you can do.</p>
 </details>
 <div class="flex justify-start mt-6">
-<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-amber-500/20 border border-amber-500/30 text-amber-400 hover:bg-amber-500/30 transition-colors" data-inema-read-toggle="" type="button"><span aria-hidden="true" class="inema-read-icon">○</span><span class="inema-read-label">Mark as read</span></button>
+<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-amber-500/20 border border-amber-500/30 text-amber-400 hover:bg-amber-500/30 transition-colors" data-ARCKHÉ-read-toggle="" type="button"><span aria-hidden="true" class="ARCKHÉ-read-icon">○</span><span class="ARCKHÉ-read-label">Mark as read</span></button>
 </div>
 </section>
 <!-- TÓPICO 6 -->
-<section class="mb-16" data-inema-topic="modulo-4-6#topico-6" id="topico-6">
+<section class="mb-16" data-ARCKHÉ-topic="modulo-4-6#topico-6" id="topico-6">
 <div class="flex items-center justify-between gap-4 mb-6">
 <div class="flex items-center space-x-4"><span class="flex items-center justify-center w-12 h-12 rounded-full bg-amber-500/20 text-amber-400 font-bold text-xl flex-shrink-0">6</span><h2 class="text-2xl font-bold">⚡ Faster review with AI</h2></div>
-<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm flex-shrink-0" data-inema-doubt-toggle="" title="Mark this topic as a question" type="button"><span aria-hidden="true">?</span><span class="hidden sm:inline">I have a question</span></button>
+<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm flex-shrink-0" data-ARCKHÉ-doubt-toggle="" title="Mark this topic as a question" type="button"><span aria-hidden="true">?</span><span class="hidden sm:inline">I have a question</span></button>
 </div>
 <div class="bg-primary/10 border border-primary/30 rounded-xl p-5 mb-6"><p class="text-neutral-200"><strong class="text-primary">🧠 Imagine it this way:</strong> instead of the teacher grading 20 identical tests one by one, they read them all and write <em>a</em> handout: "these were the 3 most common mistakes — study this." You improve the whole class at once, and yourself as a teacher.</p></div>
-<p class="text-neutral-300 mb-4 leading-relaxed" data-inema-block="m4-6-t6-p1">The last piece is optimizing the human review itself — because, as Pocock says, <em>"GitHub wasn't built for the agentic era"</em>. The tool was designed for a few large PRs from humans, not dozens of small PRs from agents. The smart move: instead of reviewing <strong>20 small fixes</strong> One at a time, ask the AI to generate a <strong class="text-amber-400">"teach skill"-style HTML</strong> (remember track 3?) that distills the <em>common patterns</em> of those bugs—what repeated, what the root cause was, what to learn. You review the summary, not the 20 pages.</p>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m4-6-t6-p2">Notice what this does: the goal is <em>"optimize so you can improve yourself and the system"</em>. You don’t just approve faster — you learn the pattern behind the errors and adjust the harness so they don’t happen again. That closes the loop on Topic 1: review the system, not just the code. The <strong>common mistake</strong> is treating review as a mindless, repetitive task; here it becomes a tool for continuous improvement. Use the diagnosis below to decide how to speed up your review for any batch of PRs — copy and paste it when the backlog fills up:</p>
+<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHÉ-block="m4-6-t6-p1">The last piece is optimizing the human review itself — because, as Pocock says, <em>"GitHub wasn't built for the agentic era"</em>. The tool was designed for a few large PRs from humans, not dozens of small PRs from agents. The smart move: instead of reviewing <strong>20 small fixes</strong> One at a time, ask the AI to generate a <strong class="text-amber-400">"teach skill"-style HTML</strong> (remember track 3?) that distills the <em>common patterns</em> of those bugs—what repeated, what the root cause was, what to learn. You review the summary, not the 20 pages.</p>
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m4-6-t6-p2">Notice what this does: the goal is <em>"optimize so you can improve yourself and the system"</em>. You don’t just approve faster — you learn the pattern behind the errors and adjust the harness so they don’t happen again. That closes the loop on Topic 1: review the system, not just the code. The <strong>common mistake</strong> is treating review as a mindless, repetitive task; here it becomes a tool for continuous improvement. Use the diagnosis below to decide how to speed up your review for any batch of PRs — copy and paste it when the backlog fills up:</p>
 <div class="copybox bg-dark-900 border border-amber-500/30 rounded-xl overflow-hidden mb-6">
 <div class="flex items-center justify-between px-4 py-2 bg-dark-800 border-b border-dark-600">
 <span class="text-xs text-amber-400 font-mono">review-fluido.txt</span>
@@ -494,17 +494,17 @@
    [ ] ajuste skill/prompt/regra de merge -&gt; revise o SISTEMA, nao so o codigo</pre>
 </div>
 <div class="bg-dark-800/60 border-l-4 border-amber-500 rounded-r-lg p-4 mb-6"><p class="text-sm text-neutral-300"><strong class="text-amber-400">In one sentence:</strong> use AI to aggregate and narrate what needs reviewing—that way you approve faster and also improve the system that produces the code.</p></div>
-<div class="inema-check mb-6 bg-dark-800 border border-dark-600 rounded-xl p-6" data-inema-check="modulo-4-6#q2">
+<div class="ARCKHÉ-check mb-6 bg-dark-800 border border-dark-600 rounded-xl p-6" data-ARCKHÉ-check="modulo-4-6#q2">
 <p class="font-medium mb-4">Quick recall: to review 20 small fixes from the agent without burning out, Pocock suggests…</p>
-<div class="inema-check-options space-y-2">
-<button class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm" data-inema-check-option="0" type="button">Open and read all 20 full diffs, one by one, on GitHub.</button>
-<button class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm" data-inema-check-option="1" type="button">Ask for an HTML "teach skill" that distills common bug patterns, then review the summary.</button>
-<button class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm" data-inema-check-option="2" type="button">Auto-merge all 20 without looking at any of them.</button>
+<div class="ARCKHÉ-check-options space-y-2">
+<button class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm" data-ARCKHÉ-check-option="0" type="button">Open and read all 20 full diffs, one by one, on GitHub.</button>
+<button class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm" data-ARCKHÉ-check-option="1" type="button">Ask for an HTML "teach skill" that distills common bug patterns, then review the summary.</button>
+<button class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm" data-ARCKHÉ-check-option="2" type="button">Auto-merge all 20 without looking at any of them.</button>
 </div>
-<div aria-live="polite" class="mt-4 text-sm" data-inema-check-feedback="" role="status"></div>
+<div aria-live="polite" class="mt-4 text-sm" data-ARCKHÉ-check-feedback="" role="status"></div>
 </div>
 <div class="flex justify-start mt-6">
-<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-amber-500/20 border border-amber-500/30 text-amber-400 hover:bg-amber-500/30 transition-colors" data-inema-read-toggle="" type="button"><span aria-hidden="true" class="inema-read-icon">○</span><span class="inema-read-label">Mark as read</span></button>
+<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-amber-500/20 border border-amber-500/30 text-amber-400 hover:bg-amber-500/30 transition-colors" data-ARCKHÉ-read-toggle="" type="button"><span aria-hidden="true" class="ARCKHÉ-read-icon">○</span><span class="ARCKHÉ-read-label">Mark as read</span></button>
 </div>
 </section>
 <!-- RESUMO -->
@@ -525,10 +525,10 @@
 </main>
 </div>
 </div>
-<footer class="border-t border-dark-600 py-8 mt-16"><div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 text-center text-neutral-500 text-sm"><p>HARNESS — Agentic Engineering · the Matt Pocock method · <a class="text-sky-400 hover:text-sky-300" href="https://inema.club" target="_blank">INEMA.CLUB</a></p></div></footer>
+<footer class="border-t border-dark-600 py-8 mt-16"><div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 text-center text-neutral-500 text-sm"><p>HARNESS — Agentic Engineering · the Matt Pocock method · <a class="text-sky-400 hover:text-sky-300" href="https://ARCKHÉ AI" target="_blank">ARCKHÉ AI</a></p></div></footer>
 <script>
     function toggleTopic(button){ const ti=button.closest('.topic-item'); if(!ti)return; const e=ti.querySelector('.topic-explanation'); if(e){e.classList.toggle('active'); button.setAttribute('aria-expanded', e.classList.contains('active'));} }
-    (function(){ const tt=document.getElementById('theme-toggle'),di=document.getElementById('theme-toggle-dark-icon'),li=document.getElementById('theme-toggle-light-icon'),h=document.documentElement; function s(){ if(h.classList.contains('dark')){li.classList.remove('hidden');di.classList.add('hidden');}else{di.classList.remove('hidden');li.classList.add('hidden');} } s(); tt&&tt.addEventListener('click',function(){h.classList.toggle('dark');var d=h.classList.contains('dark');h.style.colorScheme=d?'dark':'light';try{var p=JSON.parse(localStorage.getItem('inema.prefs')||'{}');p.theme=d?'inema-dark':'claro';localStorage.setItem('inema.prefs',JSON.stringify(p));localStorage.setItem('theme',d?'dark':'light');}catch(e){}s();}); })();
+    (function(){ const tt=document.getElementById('theme-toggle'),di=document.getElementById('theme-toggle-dark-icon'),li=document.getElementById('theme-toggle-light-icon'),h=document.documentElement; function s(){ if(h.classList.contains('dark')){li.classList.remove('hidden');di.classList.add('hidden');}else{di.classList.remove('hidden');li.classList.add('hidden');} } s(); tt&&tt.addEventListener('click',function(){h.classList.toggle('dark');var d=h.classList.contains('dark');h.style.colorScheme=d?'dark':'light';try{var p=JSON.parse(localStorage.getItem('ARCKHÉ.prefs')||'{}');p.theme=d?'ARCKHÉ-dark':'claro';localStorage.setItem('ARCKHÉ.prefs',JSON.stringify(p));localStorage.setItem('theme',d?'dark':'light');}catch(e){}s();}); })();
     function openModal(id){var m=document.getElementById(id);if(m){m.classList.remove('hidden');document.body.style.overflow='hidden';}}
     function closeModal(){document.querySelectorAll('.modal').forEach(function(m){m.classList.add('hidden');});document.body.style.overflow='auto';}
     document.addEventListener('keydown',function(e){if(e.key==='Escape')closeModal();});
@@ -537,10 +537,10 @@
 <script src="../../../assets/learn.js"></script>
 <script>
     document.addEventListener('DOMContentLoaded', function () {
-      if (window.INEMA && typeof INEMA.init === 'function') INEMA.init();
-      if (window.INEMA && INEMA.registerCheck) {
-        INEMA.registerCheck('modulo-4-6#q1', { answer: 1, explain: { 0: 'Isso é o oposto — revisar cedo demais te transforma no gargalo.', 1: 'Isso! Empurrar pra direita = aprovar perto da saída, deixando a IA adiantar.', 2: 'Não — o objetivo é mover o checkpoint, não eliminar o review por completo.' } });
-        INEMA.registerCheck('modulo-4-6#q2', { answer: 1, explain: { 0: 'Lento e cansativo — é justamente o que Pocock quer evitar.', 1: 'Isso! Agregar num HTML tipo teach skill destila os padrões e acelera o review.', 2: 'Perigoso — auto-merge cego sem amostrar é o erro do tópico 4 (quem revisa a IA?).' } });
+      if (window.ARCKHÉ && typeof ARCKHÉ.init === 'function') ARCKHÉ.init();
+      if (window.ARCKHÉ && ARCKHÉ.registerCheck) {
+        ARCKHÉ.registerCheck('modulo-4-6#q1', { answer: 1, explain: { 0: 'Isso é o oposto — revisar cedo demais te transforma no gargalo.', 1: 'Isso! Empurrar pra direita = aprovar perto da saída, deixando a IA adiantar.', 2: 'Não — o objetivo é mover o checkpoint, não eliminar o review por completo.' } });
+        ARCKHÉ.registerCheck('modulo-4-6#q2', { answer: 1, explain: { 0: 'Lento e cansativo — é justamente o que Pocock quer evitar.', 1: 'Isso! Agregar num HTML tipo teach skill destila os padrões e acelera o review.', 2: 'Perigoso — auto-merge cego sem amostrar é o erro do tópico 4 (quem revisa a IA?).' } });
       }
     });
   </script>

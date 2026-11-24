@@ -4,28 +4,28 @@
 <head>
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
-<meta content="harness" name="inema-course"/>
+<meta content="harness" name="ARCKHÉ-course"/>
 <title>3.6 Encadear skills + DRY humano | HARNESS</title>
 <script>
   (function () {
     try {
       var html = document.documentElement;
-      var DEF = { theme: 'inema-dark', font: 'inter', fontScale: 100, lineWidth: 68, leading: 1.7, accent: 'purple' };
+      var DEF = { theme: 'ARCKHÉ-dark', font: 'inter', fontScale: 100, lineWidth: 68, leading: 1.7, accent: 'purple' };
       function clone(o){var r={};for(var x in o)r[x]=o[x];return r;}
       var p = clone(DEF);
       try {
-        var raw = localStorage.getItem('inema.prefs');
+        var raw = localStorage.getItem('ARCKHÉ.prefs');
         if (raw) { var parsed = JSON.parse(raw); if (parsed && typeof parsed==='object'){ for (var k in DEF) if (parsed[k]!=null) p[k]=parsed[k]; } }
-        else { var legacy = localStorage.getItem('theme'); if (legacy==='light') p.theme='claro'; else if (legacy==='dark') p.theme='inema-dark'; }
+        else { var legacy = localStorage.getItem('theme'); if (legacy==='light') p.theme='claro'; else if (legacy==='dark') p.theme='ARCKHÉ-dark'; }
       } catch (e) { p = clone(DEF); }
-      var THEMES = { 'inema-dark':{dark:true,attr:null,cs:'dark'},'claro':{dark:false,attr:null,cs:'light'},'sepia':{dark:false,attr:'sepia',cs:'light'},'foco':{dark:null,attr:'foco',cs:null},'contraste':{dark:true,attr:'contraste',cs:'dark'} };
-      var t = THEMES[p.theme] || THEMES['inema-dark'];
+      var THEMES = { 'ARCKHÉ-dark':{dark:true,attr:null,cs:'dark'},'claro':{dark:false,attr:null,cs:'light'},'sepia':{dark:false,attr:'sepia',cs:'light'},'foco':{dark:null,attr:'foco',cs:null},'contraste':{dark:true,attr:'contraste',cs:'dark'} };
+      var t = THEMES[p.theme] || THEMES['ARCKHÉ-dark'];
       if (t.dark===true) html.classList.add('dark'); else if (t.dark===false) html.classList.remove('dark');
       if (t.attr) html.setAttribute('data-theme', t.attr); else html.removeAttribute('data-theme');
       html.style.colorScheme = (t.cs ? t.cs : (html.classList.contains('dark')?'dark':'light'));
       html.setAttribute('data-font', p.font||'inter'); html.setAttribute('data-accent', p.accent||'purple');
       var s = html.style, scale=(+p.fontScale||100);
-      s.setProperty('--inema-font-scale',(scale/100).toString()); s.setProperty('font-size',scale+'%');
+      s.setProperty('--ARCKHÉ-font-scale',(scale/100).toString()); s.setProperty('font-size',scale+'%');
       s.setProperty('--measure',(+p.lineWidth||68)+'ch'); s.setProperty('--lh-body',(+p.leading||1.7).toString());
     } catch (err) { try { document.documentElement.classList.add('dark'); document.documentElement.style.colorScheme='dark'; } catch(e){} }
   })();
@@ -36,7 +36,7 @@
   </script>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
 <link href="../../assets/learn.css" rel="stylesheet"/>
-<script data-inema-manifest="" type="application/json">
+<script data-ARCKHÉ-manifest="" type="application/json">
 {
   "course": "harness",
   "tracks": [
@@ -128,8 +128,8 @@
     .dark .divide-dark-600 > :not([hidden]) ~ :not([hidden]) { border-color: #374151; }
     html:not(.dark) svg[role="img"] { filter: saturate(0.82) brightness(0.96); }
   </style>
-<link href="https://inematds.github.io/hardnessai/curso/trilha3/modulo-3-6.html" hreflang="pt-BR" rel="alternate"/><link href="https://inematds.github.io/hardnessai/en/curso/trilha3/modulo-3-6.html" hreflang="en" rel="alternate"/><link href="https://inematds.github.io/hardnessai/es/curso/trilha3/modulo-3-6.html" hreflang="es" rel="alternate"/></head>
-<body class="bg-dark-900 text-neutral-100 min-h-screen"><div class="inema-lang" style="position:fixed;right:14px;bottom:14px;z-index:9999;display:flex;gap:2px;padding:4px;border-radius:10px;background:rgba(12,12,16,.82);border:1px solid rgba(226,162,59,.45);font:600 12px/1 Sora,Inter,system-ui,sans-serif;backdrop-filter:blur(8px)" translate="no"><a href="modulo-3-6.html" hreflang="pt-BR" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#1a1206;background:#E2A23B">PT</a><a href="../../en/curso/trilha3/modulo-3-6.html" hreflang="en" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">EN</a><a href="../../es/curso/trilha3/modulo-3-6.html" hreflang="es" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">ES</a></div>
+<link href="https://linnoff88-dev.github.io/ hreflang="pt-BR" rel="alternate"/><link href="https://linnoff88-dev.github.io/ hreflang="en" rel="alternate"/><link href="https://linnoff88-dev.github.io/ hreflang="es" rel="alternate"/></head>
+<body class="bg-dark-900 text-neutral-100 min-h-screen"><div class="ARCKHÉ-lang" style="position:fixed;right:14px;bottom:14px;z-index:9999;display:flex;gap:2px;padding:4px;border-radius:10px;background:rgba(12,12,16,.82);border:1px solid rgba(226,162,59,.45);font:600 12px/1 Sora,Inter,system-ui,sans-serif;backdrop-filter:blur(8px)" translate="no"><a href="modulo-3-6.html" hreflang="pt-BR" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#1a1206;background:#E2A23B">PT</a><a href="../../en/curso/trilha3/modulo-3-6.html" hreflang="en" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">EN</a><a href="../../es/curso/trilha3/modulo-3-6.html" hreflang="es" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">ES</a></div>
 <a class="sr-only focus:not-sr-only focus:absolute focus:z-50 focus:top-2 focus:left-2 focus:px-4 focus:py-2 focus:bg-dark-800 focus:text-purple-400 focus:rounded-lg" href="#conteudo">Pular para o conteúdo</a>
 <nav class="sticky top-0 z-50 bg-dark-900/95 backdrop-blur-sm border-b border-dark-600">
 <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -137,7 +137,7 @@
 <div class="flex items-center space-x-4">
 <a class="flex items-center space-x-2 text-yellow-400 hover:text-yellow-300" href="../../index.html"><span class="text-2xl">🏎️</span><span class="font-bold text-lg hidden sm:inline">HARNESS</span></a>
 <span class="text-neutral-600">|</span>
-<a class="text-sky-400 hover:text-sky-300 text-sm font-medium" href="https://inema.club" target="_blank">INEMA.CLUB</a>
+<a class="text-sky-400 hover:text-sky-300 text-sm font-medium" href="https://ARCKHÉ AI" target="_blank">ARCKHÉ AI</a>
 </div>
 <div class="flex items-center space-x-1 sm:space-x-2">
 <a class="px-3 py-1.5 rounded-lg text-sm font-semibold text-neutral-400 hover:text-emerald-400 hover:bg-emerald-500/10 transition-colors" href="../trilha1/index.html"><span class="sm:hidden">T1</span><span class="hidden sm:inline">Harness</span></a>
@@ -145,7 +145,7 @@
 <a class="px-3 py-1.5 rounded-lg text-sm font-semibold text-purple-400 bg-purple-500/10" href="index.html"><span class="sm:hidden">T3</span><span class="hidden sm:inline">Skills</span></a>
 <a class="px-3 py-1.5 rounded-lg text-sm font-semibold text-neutral-400 hover:text-amber-400 hover:bg-amber-500/10 transition-colors" href="../trilha4/index.html"><span class="sm:hidden">T4</span><span class="hidden sm:inline">Avançado</span></a>
 <a class="px-3 py-1.5 rounded-lg text-sm font-semibold text-neutral-400 hover:text-teal-400 hover:bg-teal-500/10 transition-colors" href="../trilha5/index.html"><span class="sm:hidden">T5</span><span class="hidden sm:inline">Soluções</span></a>
-<button class="hidden sm:inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg text-sm text-neutral-300 hover:text-neutral-100 hover:bg-dark-700 transition-colors ml-1" data-inema-journey-open="" type="button"><span aria-hidden="true">◷</span><span>Minha jornada</span><span aria-hidden="true" class="inema-journey-badge hidden"></span></button>
+<button class="hidden sm:inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg text-sm text-neutral-300 hover:text-neutral-100 hover:bg-dark-700 transition-colors ml-1" data-ARCKHÉ-journey-open="" type="button"><span aria-hidden="true">◷</span><span>Minha jornada</span><span aria-hidden="true" class="ARCKHÉ-journey-badge hidden"></span></button>
 <button aria-label="Alternar tema" class="p-2 rounded-lg bg-dark-700 hover:bg-dark-600 transition-colors ml-1" id="theme-toggle">
 <svg class="hidden w-5 h-5 text-neutral-300" fill="currentColor" id="theme-toggle-dark-icon" viewbox="0 0 20 20"><path d="M17.293 13.293A8 8 0 016.707 2.707a8.001 8.001 0 1010.586 10.586z"></path></svg>
 <svg class="hidden w-5 h-5 text-neutral-300" fill="currentColor" id="theme-toggle-light-icon" viewbox="0 0 20 20"><path clip-rule="evenodd" d="M10 2a1 1 0 011 1v1a1 1 0 11-2 0V3a1 1 0 011-1zm4 8a4 4 0 11-8 0 4 4 0 018 0zm-.464 4.95l.707.707a1 1 0 001.414-1.414l-.707-.707a1 1 0 00-1.414 1.414zm2.12-10.607a1 1 0 010 1.414l-.706.707a1 1 0 11-1.414-1.414l.707-.707a1 1 0 011.414 0zM17 11a1 1 0 100-2h-1a1 1 0 100 2h1zm-7 4a1 1 0 011 1v1a1 1 0 11-2 0v-1a1 1 0 011-1zM5.05 6.464A1 1 0 106.465 5.05l-.708-.707a1 1 0 00-1.414 1.414l.707.707zm1.414 8.486l-.707.707a1 1 0 01-1.414-1.414l.707-.707a1 1 0 011.414 1.414zM4 11a1 1 0 100-2H3a1 1 0 000 2h1z" fill-rule="evenodd"></path></svg>
@@ -173,28 +173,28 @@
 <div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600"><div class="text-xl font-bold text-purple-400">Prática</div><div class="text-xs text-neutral-400">Tipo</div></div>
 </div>
 <div class="mt-6 max-w-2xl">
-<div aria-label="Progresso do módulo 3.6" aria-valuemax="100" aria-valuemin="0" class="inema-meter flex items-center gap-3" data-inema-meter="modulo:3-6" role="progressbar">
+<div aria-label="Progresso do módulo 3.6" aria-valuemax="100" aria-valuemin="0" class="ARCKHÉ-meter flex items-center gap-3" data-ARCKHÉ-meter="modulo:3-6" role="progressbar">
 <span class="text-sm text-neutral-400">Progresso:</span>
-<span class="inema-meter-pct text-purple-400 font-bold text-sm">0%</span>
-<span class="inema-meter-count text-xs text-neutral-500">0 de 6</span>
+<span class="ARCKHÉ-meter-pct text-purple-400 font-bold text-sm">0%</span>
+<span class="ARCKHÉ-meter-count text-xs text-neutral-500">0 de 6</span>
 </div>
 </div>
 </div>
 </header>
 <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
 <div class="lg:grid lg:grid-cols-[230px_1fr] lg:gap-10">
-<nav aria-label="Índice da página" class="hidden lg:block sticky top-24 self-start" data-inema-toc="">
-<p class="text-sm text-neutral-400 mb-3">Seção <span class="inema-toc-pos">1</span> de <span class="inema-toc-total">6</span></p>
+<nav aria-label="Índice da página" class="hidden lg:block sticky top-24 self-start" data-ARCKHÉ-toc="">
+<p class="text-sm text-neutral-400 mb-3">Seção <span class="ARCKHÉ-toc-pos">1</span> de <span class="ARCKHÉ-toc-total">6</span></p>
 <ul class="space-y-1 text-sm">
-<li><a class="inema-toc-link block px-3 py-1.5 rounded-lg text-neutral-400 hover:text-purple-400 hover:bg-purple-500/10" href="#topico-1">1. grill-me → PRD → issues</a></li>
-<li><a class="inema-toc-link block px-3 py-1.5 rounded-lg text-neutral-400 hover:text-purple-400 hover:bg-purple-500/10" href="#topico-2">2. Procedures em sequência</a></li>
-<li><a class="inema-toc-link block px-3 py-1.5 rounded-lg text-neutral-400 hover:text-purple-400 hover:bg-purple-500/10" href="#topico-3">3. Você no volante</a></li>
-<li><a class="inema-toc-link block px-3 py-1.5 rounded-lg text-neutral-400 hover:text-purple-400 hover:bg-purple-500/10" href="#topico-4">4. Repetiu 3x? Vira skill</a></li>
-<li><a class="inema-toc-link block px-3 py-1.5 rounded-lg text-neutral-400 hover:text-purple-400 hover:bg-purple-500/10" href="#topico-5">5. Distribuir pro time</a></li>
-<li><a class="inema-toc-link block px-3 py-1.5 rounded-lg text-neutral-400 hover:text-purple-400 hover:bg-purple-500/10" href="#topico-6">6. Contribuir de volta</a></li>
+<li><a class="ARCKHÉ-toc-link block px-3 py-1.5 rounded-lg text-neutral-400 hover:text-purple-400 hover:bg-purple-500/10" href="#topico-1">1. grill-me → PRD → issues</a></li>
+<li><a class="ARCKHÉ-toc-link block px-3 py-1.5 rounded-lg text-neutral-400 hover:text-purple-400 hover:bg-purple-500/10" href="#topico-2">2. Procedures em sequência</a></li>
+<li><a class="ARCKHÉ-toc-link block px-3 py-1.5 rounded-lg text-neutral-400 hover:text-purple-400 hover:bg-purple-500/10" href="#topico-3">3. Você no volante</a></li>
+<li><a class="ARCKHÉ-toc-link block px-3 py-1.5 rounded-lg text-neutral-400 hover:text-purple-400 hover:bg-purple-500/10" href="#topico-4">4. Repetiu 3x? Vira skill</a></li>
+<li><a class="ARCKHÉ-toc-link block px-3 py-1.5 rounded-lg text-neutral-400 hover:text-purple-400 hover:bg-purple-500/10" href="#topico-5">5. Distribuir pro time</a></li>
+<li><a class="ARCKHÉ-toc-link block px-3 py-1.5 rounded-lg text-neutral-400 hover:text-purple-400 hover:bg-purple-500/10" href="#topico-6">6. Contribuir de volta</a></li>
 </ul>
 </nav>
-<main class="inema-prose min-w-0" id="conteudo">
+<main class="ARCKHÉ-prose min-w-0" id="conteudo">
 <!-- GLOSSÁRIO VIVO -->
 <div class="bg-dark-800 border border-purple-500/30 rounded-xl p-6 mb-12">
 <h2 class="text-lg font-bold text-purple-400 mb-2 flex items-center"><span class="mr-2">📖</span> Glossário vivo (leia antes — volte sempre que precisar)</h2>
@@ -211,16 +211,16 @@
 </div>
 </div>
 <!-- TÓPICO 1 -->
-<section class="mb-16" data-inema-topic="modulo-3-6#topico-1" id="topico-1">
+<section class="mb-16" data-ARCKHÉ-topic="modulo-3-6#topico-1" id="topico-1">
 <div class="flex items-center justify-between gap-4 mb-6">
 <div class="flex items-center space-x-4"><span class="flex items-center justify-center w-12 h-12 rounded-full bg-purple-500/20 text-purple-400 font-bold text-xl flex-shrink-0">1</span><h2 class="text-2xl font-bold">🔗 grill-me → PRD → issues</h2></div>
-<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm flex-shrink-0" data-inema-doubt-toggle="" title="Marcar dúvida neste tópico" type="button"><span aria-hidden="true">?</span><span class="hidden sm:inline">Tenho dúvida</span></button>
+<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm flex-shrink-0" data-ARCKHÉ-doubt-toggle="" title="Marcar dúvida neste tópico" type="button"><span aria-hidden="true">?</span><span class="hidden sm:inline">Tenho dúvida</span></button>
 </div>
 <div class="bg-primary/10 border border-primary/30 rounded-xl p-5 mb-6">
 <p class="text-neutral-200"><strong class="text-primary">🧠 Imagine assim:</strong> uma fábrica de móveis. A madeira bruta entra; passa pela serra, depois pela lixadeira, depois pelo verniz. Cada estação faz <em>uma</em> coisa bem feita e passa adiante. Ninguém tenta serrar, lixar e envernizar no mesmo movimento. O seu pensamento também vira uma linha de montagem: ideia crua → entrevista → documento → tarefas.</p>
 </div>
-<p class="text-neutral-300 mb-4 leading-relaxed" data-inema-block="m3-6-t1-p1">No módulo 3.5 você viu a <span class="termo" title="Skill que vira o modelo num entrevistador adversarial até vocês alinharem.">grill-me</span> — a skill que entrevista você até chegar a um <em>shared understanding</em> (entendimento compartilhado). Ela é poderosa sozinha, mas o Matt Pocock não para nela: ele a usa como <strong>primeira estação</strong> de uma linha. Nas palavras dele, ele <span class="termo" title="Rodar uma skill depois da outra, a saída de uma virando a entrada da próxima.">encadeia</span> três skills em sequência: <strong class="text-purple-400">grill-me → two-PRD → to-issues</strong>. É o que ele chama, na prática, de "pipeline de pensamento".</p>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m3-6-t1-p2">A lógica de cada estação: a <strong>grill-me</strong> tira a bagunça da sua cabeça e alinha a visão; a <span class="termo" title="two-PRD: a skill que transforma o alinhamento num Product Requirements Document.">two-PRD</span> pega esse alinhamento e escreve um <span class="termo" title="Product Requirements Document — documento do que construir e por quê.">PRD</span> (o documento de requisitos do produto); e a <span class="termo" title="to-issues: a skill que quebra o PRD em tarefas pequenas.">to-issues</span> quebra o PRD num backlog de <span class="termo" title="Cartões de tarefa pequenos no GitHub/Jira.">issues</span> prontas pra implementar. Você sai de uma ideia vaga na cabeça e chega a tarefas concretas no backlog — sem nunca escrever uma linha de código no caminho. O <strong>porquê</strong>: cada passo é pequeno e verificável, então é fácil corrigir antes que o erro se propague. O <strong>erro comum</strong> é pular direto da ideia pro código (pedir "implementa isso" no escuro) e descobrir, três horas depois, que a IA construiu a coisa errada.</p>
+<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHÉ-block="m3-6-t1-p1">No módulo 3.5 você viu a <span class="termo" title="Skill que vira o modelo num entrevistador adversarial até vocês alinharem.">grill-me</span> — a skill que entrevista você até chegar a um <em>shared understanding</em> (entendimento compartilhado). Ela é poderosa sozinha, mas o Matt Pocock não para nela: ele a usa como <strong>primeira estação</strong> de uma linha. Nas palavras dele, ele <span class="termo" title="Rodar uma skill depois da outra, a saída de uma virando a entrada da próxima.">encadeia</span> três skills em sequência: <strong class="text-purple-400">grill-me → two-PRD → to-issues</strong>. É o que ele chama, na prática, de "pipeline de pensamento".</p>
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m3-6-t1-p2">A lógica de cada estação: a <strong>grill-me</strong> tira a bagunça da sua cabeça e alinha a visão; a <span class="termo" title="two-PRD: a skill que transforma o alinhamento num Product Requirements Document.">two-PRD</span> pega esse alinhamento e escreve um <span class="termo" title="Product Requirements Document — documento do que construir e por quê.">PRD</span> (o documento de requisitos do produto); e a <span class="termo" title="to-issues: a skill que quebra o PRD em tarefas pequenas.">to-issues</span> quebra o PRD num backlog de <span class="termo" title="Cartões de tarefa pequenos no GitHub/Jira.">issues</span> prontas pra implementar. Você sai de uma ideia vaga na cabeça e chega a tarefas concretas no backlog — sem nunca escrever uma linha de código no caminho. O <strong>porquê</strong>: cada passo é pequeno e verificável, então é fácil corrigir antes que o erro se propague. O <strong>erro comum</strong> é pular direto da ideia pro código (pedir "implementa isso" no escuro) e descobrir, três horas depois, que a IA construiu a coisa errada.</p>
 <div class="rounded-2xl border border-purple-500/30 bg-dark-900/40 p-3 sm:p-4 mb-6 overflow-hidden">
 <svg aria-label="Pipeline em quatro estações: ideia crua entra na grill-me, sai um alinhamento, vai pra two-PRD, sai um PRD, vai pra to-issues, saem issues no backlog" class="w-full h-auto" role="img" viewbox="0 0 1000 220">
 <defs>
@@ -256,20 +256,20 @@
 <p class="text-sm text-neutral-300 mt-3">O nome sugere uma skill que produz o PRD em <em>duas passadas</em> — primeiro um rascunho amplo, depois uma versão refinada — em vez de tentar acertar tudo de uma vez. É o mesmo princípio do pipeline aplicado <em>dentro</em> de uma estação: passos pequenos e verificáveis quase sempre batem uma tacada gigante. O importante não é o nome exato da skill, e sim a ideia: cada estação faz um trabalho focado e entrega algo melhor do que recebeu.</p>
 </details>
 <div class="flex justify-start mt-6">
-<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-purple-500/20 border border-purple-500/30 text-purple-400 hover:bg-purple-500/30 transition-colors" data-inema-read-toggle="" type="button"><span aria-hidden="true" class="inema-read-icon">○</span><span class="inema-read-label">Marcar como lido</span></button>
+<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-purple-500/20 border border-purple-500/30 text-purple-400 hover:bg-purple-500/30 transition-colors" data-ARCKHÉ-read-toggle="" type="button"><span aria-hidden="true" class="ARCKHÉ-read-icon">○</span><span class="ARCKHÉ-read-label">Marcar como lido</span></button>
 </div>
 </section>
 <!-- TÓPICO 2 -->
-<section class="mb-16" data-inema-topic="modulo-3-6#topico-2" id="topico-2">
+<section class="mb-16" data-ARCKHÉ-topic="modulo-3-6#topico-2" id="topico-2">
 <div class="flex items-center justify-between gap-4 mb-6">
 <div class="flex items-center space-x-4"><span class="flex items-center justify-center w-12 h-12 rounded-full bg-purple-500/20 text-purple-400 font-bold text-xl flex-shrink-0">2</span><h2 class="text-2xl font-bold">⛓️ Procedures em sequência</h2></div>
-<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm flex-shrink-0" data-inema-doubt-toggle="" title="Marcar dúvida neste tópico" type="button"><span aria-hidden="true">?</span><span class="hidden sm:inline">Tenho dúvida</span></button>
+<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm flex-shrink-0" data-ARCKHÉ-doubt-toggle="" title="Marcar dúvida neste tópico" type="button"><span aria-hidden="true">?</span><span class="hidden sm:inline">Tenho dúvida</span></button>
 </div>
 <div class="bg-primary/10 border border-primary/30 rounded-xl p-5 mb-6">
 <p class="text-neutral-200"><strong class="text-primary">🧠 Imagine assim:</strong> uma receita de bolo com etapas numeradas. Você não joga ovo, farinha e fermento de qualquer jeito e torce — você bate as claras <em>primeiro</em>, depois mistura, depois assa. A ordem é a receita. Encadear procedures é exatamente isso: passos numerados que <em>você</em> dispara, um de cada vez.</p>
 </div>
-<p class="text-neutral-300 mb-4 leading-relaxed" data-inema-block="m3-6-t2-p1">Lembre da distinção da Trilha 3: existem <span class="termo" title="Skills que você invoca de propósito — você está no controle.">procedures</span> (você invoca) e <span class="termo" title="Skills que o modelo puxa sozinho quando acha relevante.">abilities</span> (o modelo invoca sozinho). O pipeline do Matt é feito de <strong>procedures</strong>: ele decide, em cada passo, qual skill rodar. Por isso "encadear" aqui não é mágica automática — é <em>você</em> chamando a grill-me, lendo o resultado, então chamando a two-PRD, lendo de novo, e só então a to-issues. Cada elo da corrente é uma decisão consciente sua.</p>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m3-6-t2-p2">Por que procedures e não uma "mega-skill" que faz tudo? Porque cada estação tem um <strong>ponto de checagem</strong>. Depois da grill-me você confere se o alinhamento bate com sua visão; depois do PRD você confere se os requisitos estão certos; só então deixa quebrar em issues. Se algo saiu torto, você corrige <em>ali</em>, barato, antes de propagar pro resto. O <strong>erro comum</strong> é querer que a IA faça ideia → código num único comando: aí não há onde parar e corrigir, e quando o erro aparece já contaminou tudo. Sequência com checkpoints é mais lenta por passo, mas muito mais rápida no total — porque você quase nunca refaz.</p>
+<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHÉ-block="m3-6-t2-p1">Lembre da distinção da Trilha 3: existem <span class="termo" title="Skills que você invoca de propósito — você está no controle.">procedures</span> (você invoca) e <span class="termo" title="Skills que o modelo puxa sozinho quando acha relevante.">abilities</span> (o modelo invoca sozinho). O pipeline do Matt é feito de <strong>procedures</strong>: ele decide, em cada passo, qual skill rodar. Por isso "encadear" aqui não é mágica automática — é <em>você</em> chamando a grill-me, lendo o resultado, então chamando a two-PRD, lendo de novo, e só então a to-issues. Cada elo da corrente é uma decisão consciente sua.</p>
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m3-6-t2-p2">Por que procedures e não uma "mega-skill" que faz tudo? Porque cada estação tem um <strong>ponto de checagem</strong>. Depois da grill-me você confere se o alinhamento bate com sua visão; depois do PRD você confere se os requisitos estão certos; só então deixa quebrar em issues. Se algo saiu torto, você corrige <em>ali</em>, barato, antes de propagar pro resto. O <strong>erro comum</strong> é querer que a IA faça ideia → código num único comando: aí não há onde parar e corrigir, e quando o erro aparece já contaminou tudo. Sequência com checkpoints é mais lenta por passo, mas muito mais rápida no total — porque você quase nunca refaz.</p>
 <div class="rounded-2xl border border-purple-500/30 bg-dark-900/40 p-3 sm:p-4 mb-6 overflow-hidden">
 <svg aria-label="Corrente de três elos numerados; entre cada elo há um ponto de checagem feito por uma pessoa antes de seguir" class="w-full h-auto" role="img" viewbox="0 0 1000 230">
 <defs>
@@ -294,29 +294,29 @@
 <text fill="#9ca3af" font-family="Inter,sans-serif" font-size="12.5" text-anchor="middle" x="500" y="205">Entre cada elo há um checkpoint: corrija barato antes de seguir.</text>
 </svg>
 </div>
-<div class="inema-check mb-6 bg-dark-800 border border-dark-600 rounded-xl p-6" data-inema-check="modulo-3-6#q1">
+<div class="ARCKHÉ-check mb-6 bg-dark-800 border border-dark-600 rounded-xl p-6" data-ARCKHÉ-check="modulo-3-6#q1">
 <p class="font-medium mb-4">Recuperação rápida: por que o Matt usa procedures encadeadas em vez de uma única "mega-skill" que faz tudo?</p>
-<div class="inema-check-options space-y-2">
-<button class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm" data-inema-check-option="0" type="button">Porque uma skill grande não cabe na janela de contexto.</button>
-<button class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm" data-inema-check-option="1" type="button">Porque entre cada elo há um checkpoint onde ele confere e corrige barato antes de propagar o erro.</button>
-<button class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm" data-inema-check-option="2" type="button">Porque procedures rodam mais rápido que abilities.</button>
+<div class="ARCKHÉ-check-options space-y-2">
+<button class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm" data-ARCKHÉ-check-option="0" type="button">Porque uma skill grande não cabe na janela de contexto.</button>
+<button class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm" data-ARCKHÉ-check-option="1" type="button">Porque entre cada elo há um checkpoint onde ele confere e corrige barato antes de propagar o erro.</button>
+<button class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm" data-ARCKHÉ-check-option="2" type="button">Porque procedures rodam mais rápido que abilities.</button>
 </div>
-<div aria-live="polite" class="mt-4 text-sm" data-inema-check-feedback="" role="status"></div>
+<div aria-live="polite" class="mt-4 text-sm" data-ARCKHÉ-check-feedback="" role="status"></div>
 </div>
 <div class="bg-dark-800/60 border-l-4 border-purple-500 rounded-r-lg p-4 mb-6"><p class="text-sm text-neutral-300"><strong class="text-purple-400">Em 1 frase:</strong> são procedures (você invoca), uma de cada vez, com um ponto de checagem entre cada elo da corrente.</p></div>
 <div class="flex justify-start mt-6">
-<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-purple-500/20 border border-purple-500/30 text-purple-400 hover:bg-purple-500/30 transition-colors" data-inema-read-toggle="" type="button"><span aria-hidden="true" class="inema-read-icon">○</span><span class="inema-read-label">Marcar como lido</span></button>
+<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-purple-500/20 border border-purple-500/30 text-purple-400 hover:bg-purple-500/30 transition-colors" data-ARCKHÉ-read-toggle="" type="button"><span aria-hidden="true" class="ARCKHÉ-read-icon">○</span><span class="ARCKHÉ-read-label">Marcar como lido</span></button>
 </div>
 </section>
 <!-- TÓPICO 3 -->
-<section class="mb-16" data-inema-topic="modulo-3-6#topico-3" id="topico-3">
+<section class="mb-16" data-ARCKHÉ-topic="modulo-3-6#topico-3" id="topico-3">
 <div class="flex items-center justify-between gap-4 mb-6">
 <div class="flex items-center space-x-4"><span class="flex items-center justify-center w-12 h-12 rounded-full bg-purple-500/20 text-purple-400 font-bold text-xl flex-shrink-0">3</span><h2 class="text-2xl font-bold">🎮 Você no volante</h2></div>
-<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm flex-shrink-0" data-inema-doubt-toggle="" title="Marcar dúvida neste tópico" type="button"><span aria-hidden="true">?</span><span class="hidden sm:inline">Tenho dúvida</span></button>
+<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm flex-shrink-0" data-ARCKHÉ-doubt-toggle="" title="Marcar dúvida neste tópico" type="button"><span aria-hidden="true">?</span><span class="hidden sm:inline">Tenho dúvida</span></button>
 </div>
 <div class="bg-primary/10 border border-primary/30 rounded-xl p-5 mb-6"><p class="text-neutral-200"><strong class="text-primary">🧠 Imagine assim:</strong> um carro com piloto automático. Você pode soltar o volante e deixar ele te levar — mas o Matt prefere manter as mãos no volante. O carro ajuda com a parte chata (manter a faixa), mas <em>ele</em> escolhe o destino e cada curva. O pensamento é dele; a IA é só a direção assistida.</p></div>
-<p class="text-neutral-300 mb-4 leading-relaxed" data-inema-block="m3-6-t3-p1">Aqui aparece a filosofia central do Matt, que veio na Trilha 3 e fecha agora: ele <strong>prefere procedures</strong> justamente porque quer estar no volante. Nas palavras dele: <em>"I know my skills, I don't want to delegate my thinking"</em> ("eu conheço minhas skills, não quero delegar o meu pensamento"). Ele esconde a maioria das descrições de skill do modelo (<span class="termo" title="disable model invocation: a skill só roda quando o humano chama; a description não vaza no contexto.">disable model invocation</span>) e mantém o <strong>conhecimento no humano</strong>. O pipeline grill-me → PRD → issues é a forma concreta disso: a IA executa cada estação, mas <em>quem dirige a corrente é você</em>.</p>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m3-6-t3-p2">Há aqui um contraste de escolas que vale conhecer. Outras pessoas (ex.: a abordagem <span class="termo" title="Conjunto de skills da Obra que prefere deixar o modelo decidir o que invocar.">Superpowers</span>, da Obra) preferem o oposto: deixar o <strong>modelo no controle</strong>, invocando skills sozinho. O Matt prefere o <strong>humano no controle</strong>. Não é que uma esteja certa e a outra errada — é uma decisão de quanto você quer delegar o <em>pensamento</em>. O <strong>porquê</strong> da escolha do Matt: o pensamento de produto e arquitetura é a parte que <em>de verdade</em> escala com você, então ele não terceiriza essa parte. O <strong>erro comum</strong> é confundir "deixar a IA fazer o trabalho braçal" com "deixar a IA tomar as decisões" — encadear procedures te dá o primeiro sem entregar o segundo.</p>
+<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHÉ-block="m3-6-t3-p1">Aqui aparece a filosofia central do Matt, que veio na Trilha 3 e fecha agora: ele <strong>prefere procedures</strong> justamente porque quer estar no volante. Nas palavras dele: <em>"I know my skills, I don't want to delegate my thinking"</em> ("eu conheço minhas skills, não quero delegar o meu pensamento"). Ele esconde a maioria das descrições de skill do modelo (<span class="termo" title="disable model invocation: a skill só roda quando o humano chama; a description não vaza no contexto.">disable model invocation</span>) e mantém o <strong>conhecimento no humano</strong>. O pipeline grill-me → PRD → issues é a forma concreta disso: a IA executa cada estação, mas <em>quem dirige a corrente é você</em>.</p>
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m3-6-t3-p2">Há aqui um contraste de escolas que vale conhecer. Outras pessoas (ex.: a abordagem <span class="termo" title="Conjunto de skills da Obra que prefere deixar o modelo decidir o que invocar.">Superpowers</span>, da Obra) preferem o oposto: deixar o <strong>modelo no controle</strong>, invocando skills sozinho. O Matt prefere o <strong>humano no controle</strong>. Não é que uma esteja certa e a outra errada — é uma decisão de quanto você quer delegar o <em>pensamento</em>. O <strong>porquê</strong> da escolha do Matt: o pensamento de produto e arquitetura é a parte que <em>de verdade</em> escala com você, então ele não terceiriza essa parte. O <strong>erro comum</strong> é confundir "deixar a IA fazer o trabalho braçal" com "deixar a IA tomar as decisões" — encadear procedures te dá o primeiro sem entregar o segundo.</p>
 <div class="rounded-2xl border border-purple-500/30 bg-dark-900/40 p-3 sm:p-4 mb-6 overflow-hidden">
 <svg aria-label="Comparação de duas escolas: humano no controle (procedures, Matt) versus modelo no controle (abilities, Superpowers)" class="w-full h-auto" role="img" viewbox="0 0 1000 210">
 <defs>
@@ -349,18 +349,18 @@
 </div>
 <div class="bg-dark-800/60 border-l-4 border-purple-500 rounded-r-lg p-4 mb-6"><p class="text-sm text-neutral-300"><strong class="text-purple-400">Em 1 frase:</strong> a IA faz o braçal de cada estação; o pensamento — e o volante — continuam sendo seus.</p></div>
 <div class="flex justify-start mt-6">
-<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-purple-500/20 border border-purple-500/30 text-purple-400 hover:bg-purple-500/30 transition-colors" data-inema-read-toggle="" type="button"><span aria-hidden="true" class="inema-read-icon">○</span><span class="inema-read-label">Marcar como lido</span></button>
+<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-purple-500/20 border border-purple-500/30 text-purple-400 hover:bg-purple-500/30 transition-colors" data-ARCKHÉ-read-toggle="" type="button"><span aria-hidden="true" class="ARCKHÉ-read-icon">○</span><span class="ARCKHÉ-read-label">Marcar como lido</span></button>
 </div>
 </section>
 <!-- TÓPICO 4 -->
-<section class="mb-16" data-inema-topic="modulo-3-6#topico-4" id="topico-4">
+<section class="mb-16" data-ARCKHÉ-topic="modulo-3-6#topico-4" id="topico-4">
 <div class="flex items-center justify-between gap-4 mb-6">
 <div class="flex items-center space-x-4"><span class="flex items-center justify-center w-12 h-12 rounded-full bg-purple-500/20 text-purple-400 font-bold text-xl flex-shrink-0">4</span><h2 class="text-2xl font-bold">♻️ Repetiu 3x? Vira skill</h2></div>
-<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm flex-shrink-0" data-inema-doubt-toggle="" title="Marcar dúvida neste tópico" type="button"><span aria-hidden="true">?</span><span class="hidden sm:inline">Tenho dúvida</span></button>
+<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm flex-shrink-0" data-ARCKHÉ-doubt-toggle="" title="Marcar dúvida neste tópico" type="button"><span aria-hidden="true">?</span><span class="hidden sm:inline">Tenho dúvida</span></button>
 </div>
 <div class="bg-primary/10 border border-primary/30 rounded-xl p-5 mb-6"><p class="text-neutral-200"><strong class="text-primary">🧠 Imagine assim:</strong> você anota a mesma receita de café num papelzinho toda manhã. Na terceira vez, para e pensa: "por que não colo isso na parede de uma vez?". Daí em diante, ninguém na casa precisa lembrar — está escrito. Skill é o papel na parede do seu fluxo de trabalho.</p></div>
-<p class="text-neutral-300 mb-4 leading-relaxed" data-inema-block="m3-6-t4-p1">Em programação existe um princípio famoso: <span class="termo" title="Don't Repeat Yourself — não duplique a mesma lógica no código.">DRY</span> ("Don't Repeat Yourself", não se repita). A ideia clássica: se você copia e cola o mesmo trecho de código, transforme em uma função única. O Matt aplica isso ao <strong>humano</strong>: se você fez o mesmo <em>plano</em>, o mesmo <em>fluxo de pensamento</em>, várias vezes na mão — pare e transforme em skill. A frase dele é direta: <em>"I've made this plan 100 times → turn it into a skill"</em> ("fiz esse plano 100 vezes → transforme numa skill").</p>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m3-6-t4-p2">A regra prática que funciona: <strong>repetiu umas três vezes, vira skill</strong>. Uma vez pode ser sorte; duas pode ser coincidência; na terceira já é um padrão — e padrão pede automação. Lembre da Trilha 2: dá pra empacotar <em>knowledge + skill</em> (o que você sabe e o que você já fez muitas vezes) num procedimento reutilizável. O que <strong>não</strong> dá pra empacotar é a <span class="termo" title="Sabedoria: saber QUANDO usar; precisa de contexto vivido, não cabe numa skill.">sabedoria</span> (saber QUANDO usar) — por isso o gatilho "repetiu 3x" é seu, não da IA. O <strong>erro comum</strong> são dois extremos: ou nunca empacotar (e refazer o mesmo plano pra sempre), ou empacotar tudo cedo demais (e encher o contexto de skills que você usou uma vez só). A terceira repetição é o ponto de equilíbrio.</p>
+<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHÉ-block="m3-6-t4-p1">Em programação existe um princípio famoso: <span class="termo" title="Don't Repeat Yourself — não duplique a mesma lógica no código.">DRY</span> ("Don't Repeat Yourself", não se repita). A ideia clássica: se você copia e cola o mesmo trecho de código, transforme em uma função única. O Matt aplica isso ao <strong>humano</strong>: se você fez o mesmo <em>plano</em>, o mesmo <em>fluxo de pensamento</em>, várias vezes na mão — pare e transforme em skill. A frase dele é direta: <em>"I've made this plan 100 times → turn it into a skill"</em> ("fiz esse plano 100 vezes → transforme numa skill").</p>
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m3-6-t4-p2">A regra prática que funciona: <strong>repetiu umas três vezes, vira skill</strong>. Uma vez pode ser sorte; duas pode ser coincidência; na terceira já é um padrão — e padrão pede automação. Lembre da Trilha 2: dá pra empacotar <em>knowledge + skill</em> (o que você sabe e o que você já fez muitas vezes) num procedimento reutilizável. O que <strong>não</strong> dá pra empacotar é a <span class="termo" title="Sabedoria: saber QUANDO usar; precisa de contexto vivido, não cabe numa skill.">sabedoria</span> (saber QUANDO usar) — por isso o gatilho "repetiu 3x" é seu, não da IA. O <strong>erro comum</strong> são dois extremos: ou nunca empacotar (e refazer o mesmo plano pra sempre), ou empacotar tudo cedo demais (e encher o contexto de skills que você usou uma vez só). A terceira repetição é o ponto de equilíbrio.</p>
 <div class="rounded-2xl border border-purple-500/30 bg-dark-900/40 p-3 sm:p-4 mb-6 overflow-hidden">
 <svg aria-label="Três repetições do mesmo plano feito à mão; na terceira, uma seta converte tudo numa única skill reutilizável que brilha" class="w-full h-auto" role="img" viewbox="0 0 1000 200">
 <defs>
@@ -389,18 +389,18 @@
 <p class="text-sm text-neutral-300 mt-3">Empacotar cedo demais cobra um preço que você já conhece da Trilha 3: toda skill <strong>vaza a sua description</strong> na janela de contexto. Uma skill que você usou uma vez só é puro custo, sem retorno. Esperar a terceira repetição garante que o padrão é real e recorrente — aí o investimento de escrever a skill se paga muitas vezes. É o equilíbrio entre não se repetir (DRY) e não inchar o contexto (higiene de contexto).</p>
 </details>
 <div class="flex justify-start mt-6">
-<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-purple-500/20 border border-purple-500/30 text-purple-400 hover:bg-purple-500/30 transition-colors" data-inema-read-toggle="" type="button"><span aria-hidden="true" class="inema-read-icon">○</span><span class="inema-read-label">Marcar como lido</span></button>
+<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-purple-500/20 border border-purple-500/30 text-purple-400 hover:bg-purple-500/30 transition-colors" data-ARCKHÉ-read-toggle="" type="button"><span aria-hidden="true" class="ARCKHÉ-read-icon">○</span><span class="ARCKHÉ-read-label">Marcar como lido</span></button>
 </div>
 </section>
 <!-- TÓPICO 5 -->
-<section class="mb-16" data-inema-topic="modulo-3-6#topico-5" id="topico-5">
+<section class="mb-16" data-ARCKHÉ-topic="modulo-3-6#topico-5" id="topico-5">
 <div class="flex items-center justify-between gap-4 mb-6">
 <div class="flex items-center space-x-4"><span class="flex items-center justify-center w-12 h-12 rounded-full bg-purple-500/20 text-purple-400 font-bold text-xl flex-shrink-0">5</span><h2 class="text-2xl font-bold">🌊 Distribuir pro time</h2></div>
-<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm flex-shrink-0" data-inema-doubt-toggle="" title="Marcar dúvida neste tópico" type="button"><span aria-hidden="true">?</span><span class="hidden sm:inline">Tenho dúvida</span></button>
+<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm flex-shrink-0" data-ARCKHÉ-doubt-toggle="" title="Marcar dúvida neste tópico" type="button"><span aria-hidden="true">?</span><span class="hidden sm:inline">Tenho dúvida</span></button>
 </div>
 <div class="bg-primary/10 border border-primary/30 rounded-xl p-5 mb-6"><p class="text-neutral-200"><strong class="text-primary">🧠 Imagine assim:</strong> um restaurante onde só o chef sabe fazer o molho secreto. Quando ele falta, o prato sai ruim. Agora escreva a receita e cole na cozinha: <em>todo</em> cozinheiro acerta o molho, sempre. O pior prato da casa subiu de nível. Skill compartilhada é a receita na parede da cozinha do time.</p></div>
-<p class="text-neutral-300 mb-4 leading-relaxed" data-inema-block="m3-6-t5-p1">Aqui a coisa fica grande. Depois de virar skill, o Matt <strong>distribui pro time</strong>: <em>"distribute to the team, everyone plans the same way"</em> ("distribua pro time, todo mundo planeja do mesmo jeito"). De repente o seu melhor fluxo de planejamento não mora só na sua cabeça — vira o padrão de <em>todos</em>. O júnior que planejava mal agora planeja com a mesma skill que o sênior. Isso é o que ele chama de <span class="termo" title="Raising the floor: elevar o piso — fazer o pior caso do time melhorar.">"raising the floor"</span> (elevar o piso): o pior caso do time sobe.</p>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m3-6-t5-p2">Repare na diferença entre <em>elevar o teto</em> e <strong>elevar o piso</strong>. Treinar uma estrela individual eleva o teto — o melhor fica melhor. Distribuir uma skill eleva o <em>piso</em> — o <em>pior</em> resultado possível do time melhora, porque ninguém mais parte do zero. E elevar o piso costuma render mais: um time onde o pior planejamento já é "bom" produz com qualidade muito mais consistente. Isso conecta com a Trilha 2 ("suas skills são o teto"): quando você empacota e distribui, você levanta o teto de <em>cada</em> pessoa de uma vez. O <strong>erro comum</strong> é tratar suas skills como segredo competitivo dentro do time — guardá-las só pra você não te faz mais valioso, faz o time inteiro mais lento.</p>
+<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHÉ-block="m3-6-t5-p1">Aqui a coisa fica grande. Depois de virar skill, o Matt <strong>distribui pro time</strong>: <em>"distribute to the team, everyone plans the same way"</em> ("distribua pro time, todo mundo planeja do mesmo jeito"). De repente o seu melhor fluxo de planejamento não mora só na sua cabeça — vira o padrão de <em>todos</em>. O júnior que planejava mal agora planeja com a mesma skill que o sênior. Isso é o que ele chama de <span class="termo" title="Raising the floor: elevar o piso — fazer o pior caso do time melhorar.">"raising the floor"</span> (elevar o piso): o pior caso do time sobe.</p>
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m3-6-t5-p2">Repare na diferença entre <em>elevar o teto</em> e <strong>elevar o piso</strong>. Treinar uma estrela individual eleva o teto — o melhor fica melhor. Distribuir uma skill eleva o <em>piso</em> — o <em>pior</em> resultado possível do time melhora, porque ninguém mais parte do zero. E elevar o piso costuma render mais: um time onde o pior planejamento já é "bom" produz com qualidade muito mais consistente. Isso conecta com a Trilha 2 ("suas skills são o teto"): quando você empacota e distribui, você levanta o teto de <em>cada</em> pessoa de uma vez. O <strong>erro comum</strong> é tratar suas skills como segredo competitivo dentro do time — guardá-las só pra você não te faz mais valioso, faz o time inteiro mais lento.</p>
 <div class="rounded-2xl border border-purple-500/30 bg-dark-900/40 p-3 sm:p-4 mb-6 overflow-hidden">
 <svg aria-label="Antes: membros do time em alturas muito diferentes, alguns muito baixos. Depois de distribuir a skill: o piso sobe e todos ficam acima de uma linha alta" class="w-full h-auto" role="img" viewbox="0 0 1000 220">
 <defs>
@@ -424,18 +424,18 @@
 <img alt="Ilustração: uma onda elevando várias figuras do time ao mesmo nível alto" class="w-full h-auto rounded-xl mb-6" loading="lazy" src="assets/img/m3-6-3.png"/>
 <div class="bg-dark-800/60 border-l-4 border-purple-500 rounded-r-lg p-4 mb-6"><p class="text-sm text-neutral-300"><strong class="text-purple-400">Em 1 frase:</strong> distribuir a skill eleva o piso — o pior planejamento do time vira, no mínimo, o seu melhor.</p></div>
 <div class="flex justify-start mt-6">
-<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-purple-500/20 border border-purple-500/30 text-purple-400 hover:bg-purple-500/30 transition-colors" data-inema-read-toggle="" type="button"><span aria-hidden="true" class="inema-read-icon">○</span><span class="inema-read-label">Marcar como lido</span></button>
+<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-purple-500/20 border border-purple-500/30 text-purple-400 hover:bg-purple-500/30 transition-colors" data-ARCKHÉ-read-toggle="" type="button"><span aria-hidden="true" class="ARCKHÉ-read-icon">○</span><span class="ARCKHÉ-read-label">Marcar como lido</span></button>
 </div>
 </section>
 <!-- TÓPICO 6 -->
-<section class="mb-16" data-inema-topic="modulo-3-6#topico-6" id="topico-6">
+<section class="mb-16" data-ARCKHÉ-topic="modulo-3-6#topico-6" id="topico-6">
 <div class="flex items-center justify-between gap-4 mb-6">
 <div class="flex items-center space-x-4"><span class="flex items-center justify-center w-12 h-12 rounded-full bg-purple-500/20 text-purple-400 font-bold text-xl flex-shrink-0">6</span><h2 class="text-2xl font-bold">🔁 Contribuir de volta</h2></div>
-<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm flex-shrink-0" data-inema-doubt-toggle="" title="Marcar dúvida neste tópico" type="button"><span aria-hidden="true">?</span><span class="hidden sm:inline">Tenho dúvida</span></button>
+<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm flex-shrink-0" data-ARCKHÉ-doubt-toggle="" title="Marcar dúvida neste tópico" type="button"><span aria-hidden="true">?</span><span class="hidden sm:inline">Tenho dúvida</span></button>
 </div>
 <div class="bg-primary/10 border border-primary/30 rounded-xl p-5 mb-6"><p class="text-neutral-200"><strong class="text-primary">🧠 Imagine assim:</strong> a receita na parede da cozinha não é sagrada. Quando um cozinheiro descobre que uma pitada de limão melhora o molho, ele <em>edita a receita na parede</em>. No dia seguinte, todos já fazem o molho melhor. A skill compartilhada é viva: melhora com o uso de todos.</p></div>
-<p class="text-neutral-300 mb-4 leading-relaxed" data-inema-block="m3-6-t6-p1">O último elo fecha o ciclo: <span class="termo" title="Quem usa a skill devolve melhorias pra todos — feito open-source, mas dentro do time.">contribuir de volta</span>. A frase completa do Matt é: <em>"distribute to the team, everyone plans the same way, contributing back to that skill, raising the floor"</em>. Ou seja: o time não só <em>usa</em> a skill — quando alguém percebe uma melhoria, devolve pra skill compartilhada. É o modelo do <span class="termo" title="Software cujo código é aberto e melhorado por muitas pessoas.">open-source</span> aplicado ao seu fluxo interno: muitos olhos, muitas melhorias, um artefato cada vez melhor.</p>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m3-6-t6-p2">É por isso que "elevar o piso" não é um evento único, mas um <strong>ciclo</strong>: cada contribuição sobe o piso de novo, e o novo piso vira o ponto de partida de todos. Repare como tudo da Trilha 3 conecta: anatomia da skill (3.1) te deu a peça; o custo de contexto (3.2) te ensinou a escondê-la quando preciso; a teach skill (3.3) e o ensino que retém (3.4) mostraram skills que aprendem; a grill-me (3.5) te deu a primeira estação; e agora você encadeia, empacota, distribui e melhora em time. O <strong>erro comum</strong> é tratar a skill como "pronta" depois de escrita — skills boas são vivas. A seguir, copie o pipeline completo e use hoje:</p>
+<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHÉ-block="m3-6-t6-p1">O último elo fecha o ciclo: <span class="termo" title="Quem usa a skill devolve melhorias pra todos — feito open-source, mas dentro do time.">contribuir de volta</span>. A frase completa do Matt é: <em>"distribute to the team, everyone plans the same way, contributing back to that skill, raising the floor"</em>. Ou seja: o time não só <em>usa</em> a skill — quando alguém percebe uma melhoria, devolve pra skill compartilhada. É o modelo do <span class="termo" title="Software cujo código é aberto e melhorado por muitas pessoas.">open-source</span> aplicado ao seu fluxo interno: muitos olhos, muitas melhorias, um artefato cada vez melhor.</p>
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m3-6-t6-p2">É por isso que "elevar o piso" não é um evento único, mas um <strong>ciclo</strong>: cada contribuição sobe o piso de novo, e o novo piso vira o ponto de partida de todos. Repare como tudo da Trilha 3 conecta: anatomia da skill (3.1) te deu a peça; o custo de contexto (3.2) te ensinou a escondê-la quando preciso; a teach skill (3.3) e o ensino que retém (3.4) mostraram skills que aprendem; a grill-me (3.5) te deu a primeira estação; e agora você encadeia, empacota, distribui e melhora em time. O <strong>erro comum</strong> é tratar a skill como "pronta" depois de escrita — skills boas são vivas. A seguir, copie o pipeline completo e use hoje:</p>
 <div class="copybox bg-dark-900 border border-purple-500/30 rounded-xl overflow-hidden mb-6">
 <div class="flex items-center justify-between px-4 py-2 bg-dark-800 border-b border-dark-600">
 <span class="text-xs text-purple-400 font-mono">pipeline-de-pensamento.txt</span>
@@ -465,18 +465,18 @@
 # DRY humano: fez este pipeline 3x? -&gt; vire skill -&gt; distribua pro time -&gt;
 #             todos contribuem de volta -&gt; o piso do time sobe.</pre>
 </div>
-<div class="inema-check mb-6 bg-dark-800 border border-dark-600 rounded-xl p-6" data-inema-check="modulo-3-6#q2">
+<div class="ARCKHÉ-check mb-6 bg-dark-800 border border-dark-600 rounded-xl p-6" data-ARCKHÉ-check="modulo-3-6#q2">
 <p class="font-medium mb-4">Recuperação rápida: o que significa "contribuir de volta" para uma skill compartilhada?</p>
-<div class="inema-check-options space-y-2">
-<button class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm" data-inema-check-option="0" type="button">Pagar uma taxa para usar a skill do time.</button>
-<button class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm" data-inema-check-option="1" type="button">Quem usa a skill devolve melhorias pra ela — feito open-source — elevando o piso de todos de novo.</button>
-<button class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm" data-inema-check-option="2" type="button">Travar a skill depois de escrita para ninguém mais mexer.</button>
+<div class="ARCKHÉ-check-options space-y-2">
+<button class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm" data-ARCKHÉ-check-option="0" type="button">Pagar uma taxa para usar a skill do time.</button>
+<button class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm" data-ARCKHÉ-check-option="1" type="button">Quem usa a skill devolve melhorias pra ela — feito open-source — elevando o piso de todos de novo.</button>
+<button class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm" data-ARCKHÉ-check-option="2" type="button">Travar a skill depois de escrita para ninguém mais mexer.</button>
 </div>
-<div aria-live="polite" class="mt-4 text-sm" data-inema-check-feedback="" role="status"></div>
+<div aria-live="polite" class="mt-4 text-sm" data-ARCKHÉ-check-feedback="" role="status"></div>
 </div>
 <div class="bg-dark-800/60 border-l-4 border-purple-500 rounded-r-lg p-4 mb-6"><p class="text-sm text-neutral-300"><strong class="text-purple-400">Em 1 frase:</strong> a skill é viva — quem usa melhora e devolve, e o piso do time sobe a cada contribuição.</p></div>
 <div class="flex justify-start mt-6">
-<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-purple-500/20 border border-purple-500/30 text-purple-400 hover:bg-purple-500/30 transition-colors" data-inema-read-toggle="" type="button"><span aria-hidden="true" class="inema-read-icon">○</span><span class="inema-read-label">Marcar como lido</span></button>
+<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-purple-500/20 border border-purple-500/30 text-purple-400 hover:bg-purple-500/30 transition-colors" data-ARCKHÉ-read-toggle="" type="button"><span aria-hidden="true" class="ARCKHÉ-read-icon">○</span><span class="ARCKHÉ-read-label">Marcar como lido</span></button>
 </div>
 </section>
 <!-- RESUMO -->
@@ -496,10 +496,10 @@
 </main>
 </div>
 </div>
-<footer class="border-t border-dark-600 py-8 mt-16"><div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 text-center text-neutral-500 text-sm"><p>HARNESS — Engenharia Agêntica · o método Matt Pocock · <a class="text-sky-400 hover:text-sky-300" href="https://inema.club" target="_blank">INEMA.CLUB</a></p></div></footer>
+<footer class="border-t border-dark-600 py-8 mt-16"><div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 text-center text-neutral-500 text-sm"><p>HARNESS — Engenharia Agêntica · o método Matt Pocock · <a class="text-sky-400 hover:text-sky-300" href="https://ARCKHÉ AI" target="_blank">ARCKHÉ AI</a></p></div></footer>
 <script>
     function toggleTopic(button){ const ti=button.closest('.topic-item'); if(!ti)return; const e=ti.querySelector('.topic-explanation'); if(e){e.classList.toggle('active'); button.setAttribute('aria-expanded', e.classList.contains('active'));} }
-    (function(){ const tt=document.getElementById('theme-toggle'),di=document.getElementById('theme-toggle-dark-icon'),li=document.getElementById('theme-toggle-light-icon'),h=document.documentElement; function s(){ if(h.classList.contains('dark')){li.classList.remove('hidden');di.classList.add('hidden');}else{di.classList.remove('hidden');li.classList.add('hidden');} } s(); tt&&tt.addEventListener('click',function(){h.classList.toggle('dark');var d=h.classList.contains('dark');h.style.colorScheme=d?'dark':'light';try{var p=JSON.parse(localStorage.getItem('inema.prefs')||'{}');p.theme=d?'inema-dark':'claro';localStorage.setItem('inema.prefs',JSON.stringify(p));localStorage.setItem('theme',d?'dark':'light');}catch(e){}s();}); })();
+    (function(){ const tt=document.getElementById('theme-toggle'),di=document.getElementById('theme-toggle-dark-icon'),li=document.getElementById('theme-toggle-light-icon'),h=document.documentElement; function s(){ if(h.classList.contains('dark')){li.classList.remove('hidden');di.classList.add('hidden');}else{di.classList.remove('hidden');li.classList.add('hidden');} } s(); tt&&tt.addEventListener('click',function(){h.classList.toggle('dark');var d=h.classList.contains('dark');h.style.colorScheme=d?'dark':'light';try{var p=JSON.parse(localStorage.getItem('ARCKHÉ.prefs')||'{}');p.theme=d?'ARCKHÉ-dark':'claro';localStorage.setItem('ARCKHÉ.prefs',JSON.stringify(p));localStorage.setItem('theme',d?'dark':'light');}catch(e){}s();}); })();
     function openModal(id){var m=document.getElementById(id);if(m){m.classList.remove('hidden');document.body.style.overflow='hidden';}}
     function closeModal(){document.querySelectorAll('.modal').forEach(function(m){m.classList.add('hidden');});document.body.style.overflow='auto';}
     document.addEventListener('keydown',function(e){if(e.key==='Escape')closeModal();});
@@ -508,10 +508,10 @@
 <script src="../../assets/learn.js"></script>
 <script>
     document.addEventListener('DOMContentLoaded', function () {
-      if (window.INEMA && typeof INEMA.init === 'function') INEMA.init();
-      if (window.INEMA && INEMA.registerCheck) {
-        INEMA.registerCheck('modulo-3-6#q1', { answer: 1, explain: { 0: 'Não é sobre tamanho de contexto — é sobre poder conferir e corrigir entre os passos.', 1: 'Isso! Cada checkpoint deixa você corrigir barato antes que o erro se propague.', 2: 'Velocidade não é o motivo; o motivo é o controle e os pontos de checagem.' } });
-        INEMA.registerCheck('modulo-3-6#q2', { answer: 1, explain: { 0: 'Não há taxa — é colaboração, não cobrança.', 1: 'Exato! Melhorias voltam pra skill compartilhada e elevam o piso de todos de novo.', 2: 'O oposto: skills boas são vivas e melhoram com o uso de todos.' } });
+      if (window.ARCKHÉ && typeof ARCKHÉ.init === 'function') ARCKHÉ.init();
+      if (window.ARCKHÉ && ARCKHÉ.registerCheck) {
+        ARCKHÉ.registerCheck('modulo-3-6#q1', { answer: 1, explain: { 0: 'Não é sobre tamanho de contexto — é sobre poder conferir e corrigir entre os passos.', 1: 'Isso! Cada checkpoint deixa você corrigir barato antes que o erro se propague.', 2: 'Velocidade não é o motivo; o motivo é o controle e os pontos de checagem.' } });
+        ARCKHÉ.registerCheck('modulo-3-6#q2', { answer: 1, explain: { 0: 'Não há taxa — é colaboração, não cobrança.', 1: 'Exato! Melhorias voltam pra skill compartilhada e elevam o piso de todos de novo.', 2: 'O oposto: skills boas são vivas e melhoram com o uso de todos.' } });
       }
     });
   </script>
