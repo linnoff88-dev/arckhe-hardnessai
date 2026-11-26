@@ -4,28 +4,28 @@
 <head>
 <meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
-<meta content="harness" name="inema-course"/>
+<meta content="harness" name="ARCKHÉ-course"/>
 <title>5.1 The 2-Step Reset | HARNESS</title>
 <script>
   (function () {
     try {
       var html = document.documentElement;
-      var DEF = { theme: 'inema-dark', font: 'inter', fontScale: 100, lineWidth: 68, leading: 1.7, accent: 'teal' };
+      var DEF = { theme: 'ARCKHÉ-dark', font: 'inter', fontScale: 100, lineWidth: 68, leading: 1.7, accent: 'teal' };
       function clone(o){var r={};for(var x in o)r[x]=o[x];return r;}
       var p = clone(DEF);
       try {
-        var raw = localStorage.getItem('inema.prefs');
+        var raw = localStorage.getItem('ARCKHÉ.prefs');
         if (raw) { var parsed = JSON.parse(raw); if (parsed && typeof parsed==='object'){ for (var k in DEF) if (parsed[k]!=null) p[k]=parsed[k]; } }
-        else { var legacy = localStorage.getItem('theme'); if (legacy==='light') p.theme='claro'; else if (legacy==='dark') p.theme='inema-dark'; }
+        else { var legacy = localStorage.getItem('theme'); if (legacy==='light') p.theme='claro'; else if (legacy==='dark') p.theme='ARCKHÉ-dark'; }
       } catch (e) { p = clone(DEF); }
-      var THEMES = { 'inema-dark':{dark:true,attr:null,cs:'dark'},'claro':{dark:false,attr:null,cs:'light'},'sepia':{dark:false,attr:'sepia',cs:'light'},'foco':{dark:null,attr:'foco',cs:null},'contraste':{dark:true,attr:'contraste',cs:'dark'} };
-      var t = THEMES[p.theme] || THEMES['inema-dark'];
+      var THEMES = { 'ARCKHÉ-dark':{dark:true,attr:null,cs:'dark'},'claro':{dark:false,attr:null,cs:'light'},'sepia':{dark:false,attr:'sepia',cs:'light'},'foco':{dark:null,attr:'foco',cs:null},'contraste':{dark:true,attr:'contraste',cs:'dark'} };
+      var t = THEMES[p.theme] || THEMES['ARCKHÉ-dark'];
       if (t.dark===true) html.classList.add('dark'); else if (t.dark===false) html.classList.remove('dark');
       if (t.attr) html.setAttribute('data-theme', t.attr); else html.removeAttribute('data-theme');
       html.style.colorScheme = (t.cs ? t.cs : (html.classList.contains('dark')?'dark':'light'));
       html.setAttribute('data-font', p.font||'inter'); html.setAttribute('data-accent', p.accent||'teal');
       var s = html.style, scale=(+p.fontScale||100);
-      s.setProperty('--inema-font-scale',(scale/100).toString()); s.setProperty('font-size',scale+'%');
+      s.setProperty('--ARCKHÉ-font-scale',(scale/100).toString()); s.setProperty('font-size',scale+'%');
       s.setProperty('--measure',(+p.lineWidth||68)+'ch'); s.setProperty('--lh-body',(+p.leading||1.7).toString());
     } catch (err) { try { document.documentElement.classList.add('dark'); document.documentElement.style.colorScheme='dark'; } catch(e){} }
   })();
@@ -36,7 +36,7 @@
   </script>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
 <link href="../../../assets/learn.css" rel="stylesheet"/>
-<script data-inema-manifest="" type="application/json">
+<script data-ARCKHÉ-manifest="" type="application/json">
 {
   "course": "harness",
   "tracks": [
@@ -128,8 +128,8 @@
     .dark .divide-dark-600 > :not([hidden]) ~ :not([hidden]) { border-color: #374151; }
     html:not(.dark) svg[role="img"] { filter: saturate(0.82) brightness(0.96); }
   </style>
-<link href="https://inematds.github.io/hardnessai/curso/trilha5/modulo-5-1.html" hreflang="pt-BR" rel="alternate"/><link href="https://inematds.github.io/hardnessai/en/curso/trilha5/modulo-5-1.html" hreflang="en" rel="alternate"/><link href="https://inematds.github.io/hardnessai/es/curso/trilha5/modulo-5-1.html" hreflang="es" rel="alternate"/></head>
-<body class="bg-dark-900 text-neutral-100 min-h-screen"><div class="inema-lang" style="position:fixed;right:14px;bottom:14px;z-index:9999;display:flex;gap:2px;padding:4px;border-radius:10px;background:rgba(12,12,16,.82);border:1px solid rgba(226,162,59,.45);font:600 12px/1 Sora,Inter,system-ui,sans-serif;backdrop-filter:blur(8px)" translate="no"><a href="../../../curso/trilha5/modulo-5-1.html" hreflang="pt-BR" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">PT</a><a href="modulo-5-1.html" hreflang="en" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#1a1206;background:#E2A23B">EN</a><a href="../../../es/curso/trilha5/modulo-5-1.html" hreflang="es" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">ES</a></div>
+<link href="https://linnoff88-dev.github.io/arckhe-/curso/trilha5/modulo-5-1.html" hreflang="pt-BR" rel="alternate"/><link href="https://linnoff88-dev.github.io/arckhe-/en/curso/trilha5/modulo-5-1.html" hreflang="en" rel="alternate"/><link href="https://linnoff88-dev.github.io/arckhe-/es/curso/trilha5/modulo-5-1.html" hreflang="es" rel="alternate"/></head>
+<body class="bg-dark-900 text-neutral-100 min-h-screen"><div class="ARCKHÉ-lang" style="position:fixed;right:14px;bottom:14px;z-index:9999;display:flex;gap:2px;padding:4px;border-radius:10px;background:rgba(12,12,16,.82);border:1px solid rgba(226,162,59,.45);font:600 12px/1 Sora,Inter,system-ui,sans-serif;backdrop-filter:blur(8px)" translate="no"><a href="../../../curso/trilha5/modulo-5-1.html" hreflang="pt-BR" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">PT</a><a href="modulo-5-1.html" hreflang="en" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#1a1206;background:#E2A23B">EN</a><a href="../../../es/curso/trilha5/modulo-5-1.html" hreflang="es" style="padding:6px 8px;border-radius:7px;text-decoration:none;color:#e9e9ee">ES</a></div>
 <a class="sr-only focus:not-sr-only focus:absolute focus:z-50 focus:top-2 focus:left-2 focus:px-4 focus:py-2 focus:bg-dark-800 focus:text-teal-400 focus:rounded-lg" href="#conteudo">Skip to content</a>
 <nav class="sticky top-0 z-50 bg-dark-900/95 backdrop-blur-sm border-b border-dark-600">
 <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -137,7 +137,7 @@
 <div class="flex items-center space-x-4">
 <a class="flex items-center space-x-2 text-yellow-400 hover:text-yellow-300" href="../../index.html"><span class="text-2xl">🏎️</span><span class="font-bold text-lg hidden sm:inline">HARNESS</span></a>
 <span class="text-neutral-600">|</span>
-<a class="text-sky-400 hover:text-sky-300 text-sm font-medium" href="https://inema.club" target="_blank">INEMA.CLUB</a>
+<a class="text-sky-400 hover:text-sky-300 text-sm font-medium" href="https://ARCKHÉ AI" target="_blank">ARCKHÉ AI</a>
 </div>
 <div class="flex items-center space-x-1 sm:space-x-2">
 <a class="px-3 py-1.5 rounded-lg text-sm font-semibold text-neutral-400 hover:text-emerald-400 hover:bg-emerald-500/10 transition-colors" href="../trilha1/index.html"><span class="sm:hidden">T1</span><span class="hidden sm:inline">Harness</span></a>
@@ -145,7 +145,7 @@
 <a class="px-3 py-1.5 rounded-lg text-sm font-semibold text-neutral-400 hover:text-purple-400 hover:bg-purple-500/10 transition-colors" href="../trilha3/index.html"><span class="sm:hidden">T3</span><span class="hidden sm:inline">Skills</span></a>
 <a class="px-3 py-1.5 rounded-lg text-sm font-semibold text-neutral-400 hover:text-amber-400 hover:bg-amber-500/10 transition-colors" href="../trilha4/index.html"><span class="sm:hidden">T4</span><span class="hidden sm:inline">Advanced</span></a>
 <a class="px-3 py-1.5 rounded-lg text-sm font-semibold text-teal-400 bg-teal-500/10" href="index.html"><span class="sm:hidden">T5</span><span class="hidden sm:inline">Solutions</span></a>
-<button class="hidden sm:inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg text-sm text-neutral-300 hover:text-neutral-100 hover:bg-dark-700 transition-colors ml-1" data-inema-journey-open="" type="button"><span aria-hidden="true">◷</span><span>My journey</span><span aria-hidden="true" class="inema-journey-badge hidden"></span></button>
+<button class="hidden sm:inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg text-sm text-neutral-300 hover:text-neutral-100 hover:bg-dark-700 transition-colors ml-1" data-ARCKHÉ-journey-open="" type="button"><span aria-hidden="true">◷</span><span>My journey</span><span aria-hidden="true" class="ARCKHÉ-journey-badge hidden"></span></button>
 <button aria-label="Switch theme" class="p-2 rounded-lg bg-dark-700 hover:bg-dark-600 transition-colors ml-1" id="theme-toggle">
 <svg class="hidden w-5 h-5 text-neutral-300" fill="currentColor" id="theme-toggle-dark-icon" viewbox="0 0 20 20"><path d="M17.293 13.293A8 8 0 016.707 2.707a8.001 8.001 0 1010.586 10.586z"></path></svg>
 <svg class="hidden w-5 h-5 text-neutral-300" fill="currentColor" id="theme-toggle-light-icon" viewbox="0 0 20 20"><path clip-rule="evenodd" d="M10 2a1 1 0 011 1v1a1 1 0 11-2 0V3a1 1 0 011-1zm4 8a4 4 0 11-8 0 4 4 0 018 0zm-.464 4.95l.707.707a1 1 0 001.414-1.414l-.707-.707a1 1 0 00-1.414 1.414zm2.12-10.607a1 1 0 010 1.414l-.706.707a1 1 0 11-1.414-1.414l.707-.707a1 1 0 011.414 0zM17 11a1 1 0 100-2h-1a1 1 0 100 2h1zm-7 4a1 1 0 011 1v1a1 1 0 11-2 0v-1a1 1 0 011-1zM5.05 6.464A1 1 0 106.465 5.05l-.708-.707a1 1 0 00-1.414 1.414l.707.707zm1.414 8.486l-.707.707a1 1 0 01-1.414-1.414l.707-.707a1 1 0 011.414 1.414zM4 11a1 1 0 100-2H3a1 1 0 000 2h1z" fill-rule="evenodd"></path></svg>
@@ -173,28 +173,28 @@
 <div class="bg-dark-800/50 rounded-lg p-3 border border-dark-600"><div class="text-xl font-bold text-teal-400">Practice</div><div class="text-xs text-neutral-400">Type</div></div>
 </div>
 <div class="mt-6 max-w-2xl">
-<div aria-label="Module 5.1 progress" aria-valuemax="100" aria-valuemin="0" class="inema-meter flex items-center gap-3" data-inema-meter="modulo:5-1" role="progressbar">
+<div aria-label="Module 5.1 progress" aria-valuemax="100" aria-valuemin="0" class="ARCKHÉ-meter flex items-center gap-3" data-ARCKHÉ-meter="modulo:5-1" role="progressbar">
 <span class="text-sm text-neutral-400">Progress:</span>
-<span class="inema-meter-pct text-teal-400 font-bold text-sm">0%</span>
-<span class="inema-meter-count text-xs text-neutral-500">0 of 6</span>
+<span class="ARCKHÉ-meter-pct text-teal-400 font-bold text-sm">0%</span>
+<span class="ARCKHÉ-meter-count text-xs text-neutral-500">0 of 6</span>
 </div>
 </div>
 </div>
 </header>
 <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-12">
 <div class="lg:grid lg:grid-cols-[230px_1fr] lg:gap-10">
-<nav aria-label="Page index" class="hidden lg:block sticky top-24 self-start" data-inema-toc="">
-<p class="text-sm text-neutral-400 mb-3">Section <span class="inema-toc-pos">1</span> of <span class="inema-toc-total">6</span></p>
+<nav aria-label="Page index" class="hidden lg:block sticky top-24 self-start" data-ARCKHÉ-toc="">
+<p class="text-sm text-neutral-400 mb-3">Section <span class="ARCKHÉ-toc-pos">1</span> of <span class="ARCKHÉ-toc-total">6</span></p>
 <ul class="space-y-1 text-sm">
-<li><a class="inema-toc-link block px-3 py-1.5 rounded-lg text-neutral-400 hover:text-teal-400 hover:bg-teal-500/10" href="#topico-1">1. Why reset</a></li>
-<li><a class="inema-toc-link block px-3 py-1.5 rounded-lg text-neutral-400 hover:text-teal-400 hover:bg-teal-500/10" href="#topico-2">2. Delete everything (step 1)</a></li>
-<li><a class="inema-toc-link block px-3 py-1.5 rounded-lg text-neutral-400 hover:text-teal-400 hover:bg-teal-500/10" href="#topico-3">3. Observe the agent on its own</a></li>
-<li><a class="inema-toc-link block px-3 py-1.5 rounded-lg text-neutral-400 hover:text-teal-400 hover:bg-teal-500/10" href="#topico-4">4. Repackage with procedures</a></li>
-<li><a class="inema-toc-link block px-3 py-1.5 rounded-lg text-neutral-400 hover:text-teal-400 hover:bg-teal-500/10" href="#topico-5">5. Bring In Only What’s Missing</a></li>
-<li><a class="inema-toc-link block px-3 py-1.5 rounded-lg text-neutral-400 hover:text-teal-400 hover:bg-teal-500/10" href="#topico-6">6. Customize to Experiment</a></li>
+<li><a class="ARCKHÉ-toc-link block px-3 py-1.5 rounded-lg text-neutral-400 hover:text-teal-400 hover:bg-teal-500/10" href="#topico-1">1. Why reset</a></li>
+<li><a class="ARCKHÉ-toc-link block px-3 py-1.5 rounded-lg text-neutral-400 hover:text-teal-400 hover:bg-teal-500/10" href="#topico-2">2. Delete everything (step 1)</a></li>
+<li><a class="ARCKHÉ-toc-link block px-3 py-1.5 rounded-lg text-neutral-400 hover:text-teal-400 hover:bg-teal-500/10" href="#topico-3">3. Observe the agent on its own</a></li>
+<li><a class="ARCKHÉ-toc-link block px-3 py-1.5 rounded-lg text-neutral-400 hover:text-teal-400 hover:bg-teal-500/10" href="#topico-4">4. Repackage with procedures</a></li>
+<li><a class="ARCKHÉ-toc-link block px-3 py-1.5 rounded-lg text-neutral-400 hover:text-teal-400 hover:bg-teal-500/10" href="#topico-5">5. Bring In Only What’s Missing</a></li>
+<li><a class="ARCKHÉ-toc-link block px-3 py-1.5 rounded-lg text-neutral-400 hover:text-teal-400 hover:bg-teal-500/10" href="#topico-6">6. Customize to Experiment</a></li>
 </ul>
 </nav>
-<main class="inema-prose min-w-0" id="conteudo">
+<main class="ARCKHÉ-prose min-w-0" id="conteudo">
 <!-- GLOSSÁRIO VIVO -->
 <div class="bg-dark-800 border border-teal-500/30 rounded-xl p-6 mb-12">
 <h2 class="text-lg font-bold text-teal-400 mb-2 flex items-center"><span class="mr-2">📖</span> Living glossary (read first — come back whenever you need to)</h2>
@@ -211,16 +211,16 @@
 </div>
 </div>
 <!-- TÓPICO 1 -->
-<section class="mb-16" data-inema-topic="modulo-5-1#topico-1" id="topico-1">
+<section class="mb-16" data-ARCKHÉ-topic="modulo-5-1#topico-1" id="topico-1">
 <div class="flex items-center justify-between gap-4 mb-6">
 <div class="flex items-center space-x-4"><span class="flex items-center justify-center w-12 h-12 rounded-full bg-teal-500/20 text-teal-400 font-bold text-xl flex-shrink-0">1</span><h2 class="text-2xl font-bold">🧹 Why reset</h2></div>
-<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm flex-shrink-0" data-inema-doubt-toggle="" title="Mark this topic as a question" type="button"><span aria-hidden="true">?</span><span class="hidden sm:inline">I have a question</span></button>
+<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm flex-shrink-0" data-ARCKHÉ-doubt-toggle="" title="Mark this topic as a question" type="button"><span aria-hidden="true">?</span><span class="hidden sm:inline">I have a question</span></button>
 </div>
 <div class="bg-primary/10 border border-primary/30 rounded-xl p-5 mb-6">
 <p class="text-neutral-200"><strong class="text-primary">🧠 Imagine it this way:</strong> your car has 40 accessories hanging off it — an old GPS, three phone mounts, stickers, stacked floor mats. You don’t even use half of them. The car gets heavier, and you forget what each thing does. The solution isn’t to "buy a better accessory": it’s to <em>empty the car</em> and just put back what you actually use.</p>
 </div>
-<p class="text-neutral-300 mb-4 leading-relaxed" data-inema-block="m5-1-t1-p1">At the end of the conversation, Matt Pocock gives advice that seems counterintuitive if you’re used to <em>accumulate</em> tools: <em>"everyone bloats up their context window with too much stuff."</em> Almost everyone stuffs the <span class="termo" title="The model’s working memory—the text it can “see” at once.">context window</span> with too much stuff—dozens of <span class="termo" title="Reusable procedures installed in the agent.">skills</span>, <span class="termo" title="Packages that install multiple skills at once.">plugins</span>, <span class="termo" title="External plugins (Model Context Protocol) that give the agent tools.">MCP servers</span> and instruction files it never opens. The result is <span class="termo" title="When AI uses up working memory on configuration you don't use.">context bloat</span>: the agent gets slower, more expensive, and, ironically, <strong>less smart</strong>, because some of their attention is lost managing what you’ve piled up.</p>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m5-1-t1-p2">The reason is straightforward: each skill carries a <em>description</em> that takes up space in the context, even when you don’t use it for that task (you saw this in module 3.2, “Skill context cost”). Add dozens of them and AI starts every conversation already loaded with noise. The <strong class="text-teal-400">two-step reset</strong> solves this at the root: instead of trying to fine-tune a mess that grew without intention, you go back to zero and rebuild with purpose. The <strong>common mistake</strong> here, the assumption is that “more skills = a better agent”—the opposite is true: a skill you don’t use is dead weight taking up space in your context every time.</p>
+<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHÉ-block="m5-1-t1-p1">At the end of the conversation, Matt Pocock gives advice that seems counterintuitive if you’re used to <em>accumulate</em> tools: <em>"everyone bloats up their context window with too much stuff."</em> Almost everyone stuffs the <span class="termo" title="The model’s working memory—the text it can “see” at once.">context window</span> with too much stuff—dozens of <span class="termo" title="Reusable procedures installed in the agent.">skills</span>, <span class="termo" title="Packages that install multiple skills at once.">plugins</span>, <span class="termo" title="External plugins (Model Context Protocol) that give the agent tools.">MCP servers</span> and instruction files it never opens. The result is <span class="termo" title="When AI uses up working memory on configuration you don't use.">context bloat</span>: the agent gets slower, more expensive, and, ironically, <strong>less smart</strong>, because some of their attention is lost managing what you’ve piled up.</p>
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m5-1-t1-p2">The reason is straightforward: each skill carries a <em>description</em> that takes up space in the context, even when you don’t use it for that task (you saw this in module 3.2, “Skill context cost”). Add dozens of them and AI starts every conversation already loaded with noise. The <strong class="text-teal-400">two-step reset</strong> solves this at the root: instead of trying to fine-tune a mess that grew without intention, you go back to zero and rebuild with purpose. The <strong>common mistake</strong> here, the assumption is that “more skills = a better agent”—the opposite is true: a skill you don’t use is dead weight taking up space in your context every time.</p>
 <div class="rounded-2xl border border-teal-500/30 bg-dark-900/40 p-3 sm:p-4 mb-6 overflow-hidden">
 <svg aria-label="Comparison: an overloaded context with many skills on the left; a clean context after the reset on the right" class="w-full h-auto" role="img" viewbox="0 0 1000 250">
 <defs>
@@ -265,20 +265,20 @@
 <p class="text-sm text-neutral-300"><strong class="text-teal-400">In one sentence:</strong> everyone bloats the context with too much stuff — resetting to zero is the fastest way to get a smarter agent.</p>
 </div>
 <div class="flex justify-start mt-6">
-<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-teal-500/20 border border-teal-500/30 text-teal-400 hover:bg-teal-500/30 transition-colors" data-inema-read-toggle="" type="button"><span aria-hidden="true" class="inema-read-icon">○</span><span class="inema-read-label">Mark as read</span></button>
+<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-teal-500/20 border border-teal-500/30 text-teal-400 hover:bg-teal-500/30 transition-colors" data-ARCKHÉ-read-toggle="" type="button"><span aria-hidden="true" class="ARCKHÉ-read-icon">○</span><span class="ARCKHÉ-read-label">Mark as read</span></button>
 </div>
 </section>
 <!-- TÓPICO 2 -->
-<section class="mb-16" data-inema-topic="modulo-5-1#topico-2" id="topico-2">
+<section class="mb-16" data-ARCKHÉ-topic="modulo-5-1#topico-2" id="topico-2">
 <div class="flex items-center justify-between gap-4 mb-6">
 <div class="flex items-center space-x-4"><span class="flex items-center justify-center w-12 h-12 rounded-full bg-teal-500/20 text-teal-400 font-bold text-xl flex-shrink-0">2</span><h2 class="text-2xl font-bold">🗑️ Delete everything (step 1)</h2></div>
-<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm flex-shrink-0" data-inema-doubt-toggle="" title="Mark this topic as a question" type="button"><span aria-hidden="true">?</span><span class="hidden sm:inline">I have a question</span></button>
+<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm flex-shrink-0" data-ARCKHÉ-doubt-toggle="" title="Mark this topic as a question" type="button"><span aria-hidden="true">?</span><span class="hidden sm:inline">I have a question</span></button>
 </div>
 <div class="bg-primary/10 border border-primary/30 rounded-xl p-5 mb-6">
 <p class="text-neutral-200"><strong class="text-primary">🧠 Imagine it this way:</strong> Before reorganizing a closet, you take EVERYTHING out and leave the closet empty. Only when it’s empty can you see the true size of the space and decide, one item at a time, what deserves to go back.</p>
 </div>
-<p class="text-neutral-300 mb-4 leading-relaxed" data-inema-block="m5-1-t2-p1">Step 1 is literal and radical. In Pocock's words: <em>"delete everything — every skill, plugin, MCP server, your CLAUDE.md, agents.md — go back to absolute zero."</em> Delete <strong>every</strong> skill, <strong>every</strong> plugin, <strong>every</strong> Your MCP server <span class="termo" title="File with permanent project/user instructions, loaded in every conversation.">CLAUDE.md</span> and your <span class="termo" title="Equivalent to CLAUDE.md for vendor-agnostic agents.">AGENTS.md</span>. Go back to absolute zero. It’s not “disable” or “clear a little” — it’s emptying it out. The idea is to be able to see the agent afterward without any of your layers on top.</p>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m5-1-t2-p2">Before running, do <strong>backup</strong> (resetting is reversible only if you saved the files). That’s why the copybox below first <em>move</em> everything to a safety folder instead of deleting it for good — that way you can return to zero without losing anything. In <span class="termo" title="The command-line tool that runs the Claude agent on your computer.">Claude Code</span>, the settings live in <code class="text-teal-300">~/.claude/</code> (skills, plugins, your <code class="text-teal-300">CLAUDE.md</code>) and the MCP servers are declared in a config file. Moving those folders already puts the agent in a blank slate.</p>
+<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHÉ-block="m5-1-t2-p1">Step 1 is literal and radical. In Pocock's words: <em>"delete everything — every skill, plugin, MCP server, your CLAUDE.md, agents.md — go back to absolute zero."</em> Delete <strong>every</strong> skill, <strong>every</strong> plugin, <strong>every</strong> Your MCP server <span class="termo" title="File with permanent project/user instructions, loaded in every conversation.">CLAUDE.md</span> and your <span class="termo" title="Equivalent to CLAUDE.md for vendor-agnostic agents.">AGENTS.md</span>. Go back to absolute zero. It’s not “disable” or “clear a little” — it’s emptying it out. The idea is to be able to see the agent afterward without any of your layers on top.</p>
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m5-1-t2-p2">Before running, do <strong>backup</strong> (resetting is reversible only if you saved the files). That’s why the copybox below first <em>move</em> everything to a safety folder instead of deleting it for good — that way you can return to zero without losing anything. In <span class="termo" title="The command-line tool that runs the Claude agent on your computer.">Claude Code</span>, the settings live in <code class="text-teal-300">~/.claude/</code> (skills, plugins, your <code class="text-teal-300">CLAUDE.md</code>) and the MCP servers are declared in a config file. Moving those folders already puts the agent in a blank slate.</p>
 <div class="copybox bg-dark-900 border border-teal-500/30 rounded-xl overflow-hidden mb-6">
 <div class="flex items-center justify-between px-4 py-2 bg-dark-800 border-b border-dark-600">
 <span class="text-xs text-teal-400 font-mono">reset-passo-1-blank-slate.sh</span>
@@ -359,18 +359,18 @@ echo "Agora abra o agente e OBSERVE-o no modo puro."</pre>
 <p class="text-sm text-neutral-300"><strong class="text-teal-400">In one sentence:</strong> deliberately clear it out—move skills, plugins, MCP, CLAUDE.md, and agents.md to a backup and return to absolute zero.</p>
 </div>
 <div class="flex justify-start mt-6">
-<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-teal-500/20 border border-teal-500/30 text-teal-400 hover:bg-teal-500/30 transition-colors" data-inema-read-toggle="" type="button"><span aria-hidden="true" class="inema-read-icon">○</span><span class="inema-read-label">Mark as read</span></button>
+<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-teal-500/20 border border-teal-500/30 text-teal-400 hover:bg-teal-500/30 transition-colors" data-ARCKHÉ-read-toggle="" type="button"><span aria-hidden="true" class="ARCKHÉ-read-icon">○</span><span class="ARCKHÉ-read-label">Mark as read</span></button>
 </div>
 </section>
 <!-- TÓPICO 3 -->
-<section class="mb-16" data-inema-topic="modulo-5-1#topico-3" id="topico-3">
+<section class="mb-16" data-ARCKHÉ-topic="modulo-5-1#topico-3" id="topico-3">
 <div class="flex items-center justify-between gap-4 mb-6">
 <div class="flex items-center space-x-4"><span class="flex items-center justify-center w-12 h-12 rounded-full bg-teal-500/20 text-teal-400 font-bold text-xl flex-shrink-0">3</span><h2 class="text-2xl font-bold">👀 Observe the agent on its own</h2></div>
-<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm flex-shrink-0" data-inema-doubt-toggle="" title="Mark this topic as a question" type="button"><span aria-hidden="true">?</span><span class="hidden sm:inline">I have a question</span></button>
+<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm flex-shrink-0" data-ARCKHÉ-doubt-toggle="" title="Mark this topic as a question" type="button"><span aria-hidden="true">?</span><span class="hidden sm:inline">I have a question</span></button>
 </div>
 <div class="bg-primary/10 border border-primary/30 rounded-xl p-5 mb-6"><p class="text-neutral-200"><strong class="text-primary">🧠 Imagine it this way:</strong> before giving someone crutches, you watch how they walk on their own. Maybe they already walk well — and the crutches were only getting in the way. You only find out after watching without help.</p></div>
-<p class="text-neutral-300 mb-4 leading-relaxed" data-inema-block="m5-1-t3-p1">With the blank slate ready, comes the part almost everyone skips: <strong>stop and take a look</strong>. Pocock is explicit—after deleting, <em>"observe the agent"</em>: see what the agent does in basic mode. Give it real tasks from your day and <strong>watch</strong> how it handles things without any of your layers. The goal isn’t to judge quickly; it’s to honestly discover what it can already handle on its own.</p>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m5-1-t3-p2">Why does this matter so much? Because today’s models are <strong>a lot</strong> more capable than they were when you installed half your skills. Many of them exist to "fix" behaviors the current model already gets right on its own — so they’re just adding noise. By observing the bare agent, you create a <strong>honest list of gaps</strong>: “it struggled here,” “it made up a pattern I don’t want,” “it was perfect here.” This list will guide step 2. The <strong>common mistake</strong> is resetting and, in a panic, putting everything back in the first half hour — you never get to see the agent on its own and lose all the learning.</p>
+<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHÉ-block="m5-1-t3-p1">With the blank slate ready, comes the part almost everyone skips: <strong>stop and take a look</strong>. Pocock is explicit—after deleting, <em>"observe the agent"</em>: see what the agent does in basic mode. Give it real tasks from your day and <strong>watch</strong> how it handles things without any of your layers. The goal isn’t to judge quickly; it’s to honestly discover what it can already handle on its own.</p>
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m5-1-t3-p2">Why does this matter so much? Because today’s models are <strong>a lot</strong> more capable than they were when you installed half your skills. Many of them exist to "fix" behaviors the current model already gets right on its own — so they’re just adding noise. By observing the bare agent, you create a <strong>honest list of gaps</strong>: “it struggled here,” “it made up a pattern I don’t want,” “it was perfect here.” This list will guide step 2. The <strong>common mistake</strong> is resetting and, in a panic, putting everything back in the first half hour — you never get to see the agent on its own and lose all the learning.</p>
 <div class="rounded-2xl border border-teal-500/30 bg-dark-900/40 p-3 sm:p-4 mb-6 overflow-hidden">
 <svg aria-label="Observation cycle: give a task to the pure agent, observe, note the gap" class="w-full h-auto" role="img" viewbox="0 0 1000 230">
 <defs>
@@ -395,29 +395,29 @@ echo "Agora abra o agente e OBSERVE-o no modo puro."</pre>
 </g>
 </svg>
 </div>
-<div class="inema-check mb-6 bg-dark-800 border border-dark-600 rounded-xl p-6" data-inema-check="modulo-5-1#q1">
+<div class="ARCKHÉ-check mb-6 bg-dark-800 border border-dark-600 rounded-xl p-6" data-ARCKHÉ-check="modulo-5-1#q1">
 <p class="font-medium mb-4">Quick retrieval: what is the goal of observing the unassisted agent right after the reset?</p>
-<div class="inema-check-options space-y-2">
-<button class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm" data-inema-check-option="0" type="button">Prove that the agent is useless without skills to justify reinstalling everything.</button>
-<button class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm" data-inema-check-option="1" type="button">Find out what it can already handle on its own and generate an honest list of real gaps.</button>
-<button class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm" data-inema-check-option="2" type="button">Speed up to put all the old skills back as quickly as possible.</button>
+<div class="ARCKHÉ-check-options space-y-2">
+<button class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm" data-ARCKHÉ-check-option="0" type="button">Prove that the agent is useless without skills to justify reinstalling everything.</button>
+<button class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm" data-ARCKHÉ-check-option="1" type="button">Find out what it can already handle on its own and generate an honest list of real gaps.</button>
+<button class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm" data-ARCKHÉ-check-option="2" type="button">Speed up to put all the old skills back as quickly as possible.</button>
 </div>
-<div aria-live="polite" class="mt-4 text-sm" data-inema-check-feedback="" role="status"></div>
+<div aria-live="polite" class="mt-4 text-sm" data-ARCKHÉ-check-feedback="" role="status"></div>
 </div>
 <div class="bg-dark-800/60 border-l-4 border-teal-500 rounded-r-lg p-4 mb-6"><p class="text-sm text-neutral-300"><strong class="text-teal-400">In one sentence:</strong> watch the pure agent work—it already does more than you think, and what’s missing becomes your list.</p></div>
 <div class="flex justify-start mt-6">
-<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-teal-500/20 border border-teal-500/30 text-teal-400 hover:bg-teal-500/30 transition-colors" data-inema-read-toggle="" type="button"><span aria-hidden="true" class="inema-read-icon">○</span><span class="inema-read-label">Mark as read</span></button>
+<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-teal-500/20 border border-teal-500/30 text-teal-400 hover:bg-teal-500/30 transition-colors" data-ARCKHÉ-read-toggle="" type="button"><span aria-hidden="true" class="ARCKHÉ-read-icon">○</span><span class="ARCKHÉ-read-label">Mark as read</span></button>
 </div>
 </section>
 <!-- TÓPICO 4 -->
-<section class="mb-16" data-inema-topic="modulo-5-1#topico-4" id="topico-4">
+<section class="mb-16" data-ARCKHÉ-topic="modulo-5-1#topico-4" id="topico-4">
 <div class="flex items-center justify-between gap-4 mb-6">
 <div class="flex items-center space-x-4"><span class="flex items-center justify-center w-12 h-12 rounded-full bg-teal-500/20 text-teal-400 font-bold text-xl flex-shrink-0">4</span><h2 class="text-2xl font-bold">🧱 Rebuild with procedures</h2></div>
-<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm flex-shrink-0" data-inema-doubt-toggle="" title="Mark this topic as a question" type="button"><span aria-hidden="true">?</span><span class="hidden sm:inline">I have a question</span></button>
+<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm flex-shrink-0" data-ARCKHÉ-doubt-toggle="" title="Mark this topic as a question" type="button"><span aria-hidden="true">?</span><span class="hidden sm:inline">I have a question</span></button>
 </div>
 <div class="bg-primary/10 border border-primary/30 rounded-xl p-5 mb-6"><p class="text-neutral-200"><strong class="text-primary">🧠 Imagine it this way:</strong> When renovating the empty closet, you don’t throw everything back in. You install shelves (structure) and put away one item at a time, asking, “Do I use this every week?” Anything that goes in gets a label and a place.</p></div>
-<p class="text-neutral-300 mb-4 leading-relaxed" data-inema-block="m5-1-t4-p1">Step 2 is to rebuild — but with a rule. Pocock specifies: when bringing things back, prefer <strong class="text-teal-400">procedures</strong>, not <strong>abilities</strong>. Remember the distinction (module 3.1): a <span class="termo" title="A command YOU invoke when you want it — it doesn’t use up context on its own.">procedure</span> is something you call on purpose (like a command <code class="text-teal-300">/grill-me</code>); a <span class="termo" title="A capability the model decides to use on its own — its description always takes up context.">ability</span> is something the model decides to invoke on its own, which is why its description <em>always</em> loads into the context. Procedures are "on demand": they only add weight when you invoke them. That's exactly the opposite of the bloat that prompted the reset.</p>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m5-1-t4-p2">Pocock adds an important detail: install it in a way that lets you <strong>customize and experiment</strong>. It’s not just “reinstalling from the same place”—it’s bringing in each piece with an understanding of why it exists and the ability to change it. The <strong>reason</strong>: this way, you stay in control of the harness (the theme of the entire course) instead of becoming dependent on an opaque package. The <strong>common mistake</strong> the trap is, in a hurry, installing a <span class="termo" title="A package that installs a bunch of skills/abilities at once.">plugin</span> giant that dumps 30 abilities—you just recreated the bloat you had deleted. Layer by layer, procedure by procedure.</p>
+<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHÉ-block="m5-1-t4-p1">Step 2 is to rebuild — but with a rule. Pocock specifies: when bringing things back, prefer <strong class="text-teal-400">procedures</strong>, not <strong>abilities</strong>. Remember the distinction (module 3.1): a <span class="termo" title="A command YOU invoke when you want it — it doesn’t use up context on its own.">procedure</span> is something you call on purpose (like a command <code class="text-teal-300">/grill-me</code>); a <span class="termo" title="A capability the model decides to use on its own — its description always takes up context.">ability</span> is something the model decides to invoke on its own, which is why its description <em>always</em> loads into the context. Procedures are "on demand": they only add weight when you invoke them. That's exactly the opposite of the bloat that prompted the reset.</p>
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m5-1-t4-p2">Pocock adds an important detail: install it in a way that lets you <strong>customize and experiment</strong>. It’s not just “reinstalling from the same place”—it’s bringing in each piece with an understanding of why it exists and the ability to change it. The <strong>reason</strong>: this way, you stay in control of the harness (the theme of the entire course) instead of becoming dependent on an opaque package. The <strong>common mistake</strong> the trap is, in a hurry, installing a <span class="termo" title="A package that installs a bunch of skills/abilities at once.">plugin</span> giant that dumps 30 abilities—you just recreated the bloat you had deleted. Layer by layer, procedure by procedure.</p>
 <div class="rounded-2xl border border-teal-500/30 bg-dark-900/40 p-3 sm:p-4 mb-6 overflow-hidden">
 <svg aria-label="Procedure only uses context when invoked; ability uses it all the time" class="w-full h-auto" role="img" viewbox="0 0 1000 240">
 <defs>
@@ -445,18 +445,18 @@ echo "Agora abra o agente e OBSERVE-o no modo puro."</pre>
 </div>
 <div class="bg-dark-800/60 border-l-4 border-teal-500 rounded-r-lg p-4 mb-6"><p class="text-sm text-neutral-300"><strong class="text-teal-400">In one sentence:</strong> rebuild with procedures (that you invoke) and in a customizable way — one layer at a time, never one giant plugin.</p></div>
 <div class="flex justify-start mt-6">
-<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-teal-500/20 border border-teal-500/30 text-teal-400 hover:bg-teal-500/30 transition-colors" data-inema-read-toggle="" type="button"><span aria-hidden="true" class="inema-read-icon">○</span><span class="inema-read-label">Mark as read</span></button>
+<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-teal-500/20 border border-teal-500/30 text-teal-400 hover:bg-teal-500/30 transition-colors" data-ARCKHÉ-read-toggle="" type="button"><span aria-hidden="true" class="ARCKHÉ-read-icon">○</span><span class="ARCKHÉ-read-label">Mark as read</span></button>
 </div>
 </section>
 <!-- TÓPICO 5 -->
-<section class="mb-16" data-inema-topic="modulo-5-1#topico-5" id="topico-5">
+<section class="mb-16" data-ARCKHÉ-topic="modulo-5-1#topico-5" id="topico-5">
 <div class="flex items-center justify-between gap-4 mb-6">
 <div class="flex items-center space-x-4"><span class="flex items-center justify-center w-12 h-12 rounded-full bg-teal-500/20 text-teal-400 font-bold text-xl flex-shrink-0">5</span><h2 class="text-2xl font-bold">🎯 Bring in only what’s missing</h2></div>
-<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm flex-shrink-0" data-inema-doubt-toggle="" title="Mark this topic as a question" type="button"><span aria-hidden="true">?</span><span class="hidden sm:inline">I have a question</span></button>
+<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm flex-shrink-0" data-ARCKHÉ-doubt-toggle="" title="Mark this topic as a question" type="button"><span aria-hidden="true">?</span><span class="hidden sm:inline">I have a question</span></button>
 </div>
 <div class="bg-primary/10 border border-primary/30 rounded-xl p-5 mb-6"><p class="text-neutral-200"><strong class="text-primary">🧠 Imagine it this way:</strong> back from the trip, you unpack only as you need things. On day 3, you still haven’t grabbed the coat—so maybe you didn’t need it after all. You bring back only what real life called for.</p></div>
-<p class="text-neutral-300 mb-4 leading-relaxed" data-inema-block="m5-1-t5-p1">This is the golden rule for step 2: <strong>bring back only what you miss</strong>. Pocock gives a concrete example—you might rediscover that you want the skill for <span class="termo" title="A skill from the 'superpowers' package that helps structure ideas before coding.">Superpowers brainstorming</span>, so install <em>this</em>, and only that. No “I’ll put everything back because it might be useful someday.” If a gap actually came up while you were observing the bare agent (topic 3), it deserves a new piece; if it didn’t, it doesn’t.</p>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m5-1-t5-p2">In practice, you install each skill you need with the command from the skills repository (Matt’s, for example). Pocock’s full workflow connects to the rest of the track: after rebuilding a lean harness, you <em>"finds problems → finds solutions → delegates the implementation to an AFK agent"</em> — and he sums up AFK like this: <em>"AFK is just incredible — takes a bit of setup, but then it goes crazy."</em> In other words: the reset isn’t an end in itself; it’s what leaves your harness clean enough for you to operate at a high level. Copy step 2 below:</p>
+<p class="text-neutral-300 mb-4 leading-relaxed" data-ARCKHÉ-block="m5-1-t5-p1">This is the golden rule for step 2: <strong>bring back only what you miss</strong>. Pocock gives a concrete example—you might rediscover that you want the skill for <span class="termo" title="A skill from the 'superpowers' package that helps structure ideas before coding.">Superpowers brainstorming</span>, so install <em>this</em>, and only that. No “I’ll put everything back because it might be useful someday.” If a gap actually came up while you were observing the bare agent (topic 3), it deserves a new piece; if it didn’t, it doesn’t.</p>
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m5-1-t5-p2">In practice, you install each skill you need with the command from the skills repository (Matt’s, for example). Pocock’s full workflow connects to the rest of the track: after rebuilding a lean harness, you <em>"finds problems → finds solutions → delegates the implementation to an AFK agent"</em> — and he sums up AFK like this: <em>"AFK is just incredible — takes a bit of setup, but then it goes crazy."</em> In other words: the reset isn’t an end in itself; it’s what leaves your harness clean enough for you to operate at a high level. Copy step 2 below:</p>
 <div class="copybox bg-dark-900 border border-teal-500/30 rounded-xl overflow-hidden mb-6">
 <div class="flex items-center justify-between px-4 py-2 bg-dark-800 border-b border-dark-600">
 <span class="text-xs text-teal-400 font-mono">reset-passo-2-recamadar.sh</span>
@@ -484,17 +484,17 @@ ls ~/.claude/skills
 </div>
 <div class="bg-dark-800/60 border-l-4 border-teal-500 rounded-r-lg p-4 mb-6"><p class="text-sm text-neutral-300"><strong class="text-teal-400">In one sentence:</strong> reinstall only what observation showed was missing — one skill at a time, via <code>npx skills latest add</code>.</p></div>
 <div class="flex justify-start mt-6">
-<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-teal-500/20 border border-teal-500/30 text-teal-400 hover:bg-teal-500/30 transition-colors" data-inema-read-toggle="" type="button"><span aria-hidden="true" class="inema-read-icon">○</span><span class="inema-read-label">Mark as read</span></button>
+<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-teal-500/20 border border-teal-500/30 text-teal-400 hover:bg-teal-500/30 transition-colors" data-ARCKHÉ-read-toggle="" type="button"><span aria-hidden="true" class="ARCKHÉ-read-icon">○</span><span class="ARCKHÉ-read-label">Mark as read</span></button>
 </div>
 </section>
 <!-- TÓPICO 6 -->
-<section class="mb-16" data-inema-topic="modulo-5-1#topico-6" id="topico-6">
+<section class="mb-16" data-ARCKHÉ-topic="modulo-5-1#topico-6" id="topico-6">
 <div class="flex items-center justify-between gap-4 mb-6">
 <div class="flex items-center space-x-4"><span class="flex items-center justify-center w-12 h-12 rounded-full bg-teal-500/20 text-teal-400 font-bold text-xl flex-shrink-0">6</span><h2 class="text-2xl font-bold">🧪 Customize to experiment</h2></div>
-<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm flex-shrink-0" data-inema-doubt-toggle="" title="Mark this topic as a question" type="button"><span aria-hidden="true">?</span><span class="hidden sm:inline">I have a question</span></button>
+<button aria-pressed="false" class="inline-flex items-center gap-1 px-3 py-1.5 rounded-lg bg-dark-700 border border-dark-600 text-neutral-300 hover:bg-dark-600 transition-colors text-sm flex-shrink-0" data-ARCKHÉ-doubt-toggle="" title="Mark this topic as a question" type="button"><span aria-hidden="true">?</span><span class="hidden sm:inline">I have a question</span></button>
 </div>
 <div class="bg-primary/10 border border-primary/30 rounded-xl p-5 mb-6"><p class="text-neutral-200"><strong class="text-primary">🧠 Imagine it this way:</strong> a recipe you downloaded isn’t law—it’s a starting point. You taste it, adjust the salt, swap an ingredient. The recipe becomes <em>yours</em>. Skills are the same: install them, but tweak them until they work your way.</p></div>
-<p class="text-neutral-300 mb-6 leading-relaxed" data-inema-block="m5-1-t6-p1">The last piece of advice is the one most people forget: install skills in a way that <strong class="text-teal-400">customizable</strong>, so you can experiment. Pocock emphasizes this on purpose—an outside skill is a good <em>start</em>, not the final word. When you install via <code class="text-teal-300">npx skills latest add</code>, the skill file lives on your machine, in <code class="text-teal-300">~/.claude/skills/</code>, and you can <strong>open and edit</strong>: adjust the tone, cut what doesn’t fit your project, adapt it to your workflow. That’s how the harness becomes <em>your</em> instead of a generic copy. Keep the cycle going: installed → used → didn’t work? Remove it; worked but something was missing? Edit it. The <strong>common mistake</strong> is treating an installed skill as untouchable and going back to accumulating — the reset only works if you keep pruning. Copy the checklist below and paste it at the top of your next reset:</p>
+<p class="text-neutral-300 mb-6 leading-relaxed" data-ARCKHÉ-block="m5-1-t6-p1">The last piece of advice is the one most people forget: install skills in a way that <strong class="text-teal-400">customizable</strong>, so you can experiment. Pocock emphasizes this on purpose—an outside skill is a good <em>start</em>, not the final word. When you install via <code class="text-teal-300">npx skills latest add</code>, the skill file lives on your machine, in <code class="text-teal-300">~/.claude/skills/</code>, and you can <strong>open and edit</strong>: adjust the tone, cut what doesn’t fit your project, adapt it to your workflow. That’s how the harness becomes <em>your</em> instead of a generic copy. Keep the cycle going: installed → used → didn’t work? Remove it; worked but something was missing? Edit it. The <strong>common mistake</strong> is treating an installed skill as untouchable and going back to accumulating — the reset only works if you keep pruning. Copy the checklist below and paste it at the top of your next reset:</p>
 <div class="copybox bg-dark-900 border border-teal-500/30 rounded-xl overflow-hidden mb-6">
 <div class="flex items-center justify-between px-4 py-2 bg-dark-800 border-b border-dark-600">
 <span class="text-xs text-teal-400 font-mono">checklist-reset-2-passos.txt</span>
@@ -536,18 +536,18 @@ DEPOIS: ache problema -&gt; ache soluçêo -&gt; delegue a um agente AFK.</pre>
 <text fill="#9ca3af" font-family="Inter,sans-serif" font-size="12" text-anchor="middle" x="430" y="22">…and repeat when it starts to bloat again (context hygiene)</text>
 </svg>
 </div>
-<div class="inema-check mb-6 bg-dark-800 border border-dark-600 rounded-xl p-6" data-inema-check="modulo-5-1#q2">
+<div class="ARCKHÉ-check mb-6 bg-dark-800 border border-dark-600 rounded-xl p-6" data-ARCKHÉ-check="modulo-5-1#q2">
 <p class="font-medium mb-4">Quick recall: when rebuilding in step 2, what does Pocock recommend prioritizing?</p>
-<div class="inema-check-options space-y-2">
-<button class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm" data-inema-check-option="0" type="button">Abilities, because the model decides everything on its own and takes less work.</button>
-<button class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm" data-inema-check-option="1" type="button">Restore the entire backup at once so you don't lose anything.</button>
-<button class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm" data-inema-check-option="2" type="button">Procedures, installed in a customizable way, bringing in only what was missing.</button>
+<div class="ARCKHÉ-check-options space-y-2">
+<button class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm" data-ARCKHÉ-check-option="0" type="button">Abilities, because the model decides everything on its own and takes less work.</button>
+<button class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm" data-ARCKHÉ-check-option="1" type="button">Restore the entire backup at once so you don't lose anything.</button>
+<button class="block w-full text-left px-4 py-2 rounded-lg bg-dark-700 border border-dark-600 hover:bg-dark-600 transition-colors text-sm" data-ARCKHÉ-check-option="2" type="button">Procedures, installed in a customizable way, bringing in only what was missing.</button>
 </div>
-<div aria-live="polite" class="mt-4 text-sm" data-inema-check-feedback="" role="status"></div>
+<div aria-live="polite" class="mt-4 text-sm" data-ARCKHÉ-check-feedback="" role="status"></div>
 </div>
 <div class="bg-dark-800/60 border-l-4 border-teal-500 rounded-r-lg p-4 mb-6"><p class="text-sm text-neutral-300"><strong class="text-teal-400">In one sentence:</strong> an installed skill is a starting point — open it, adapt it, and keep trimming it; resetting is a habit, not a one-time event.</p></div>
 <div class="flex justify-start mt-6">
-<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-teal-500/20 border border-teal-500/30 text-teal-400 hover:bg-teal-500/30 transition-colors" data-inema-read-toggle="" type="button"><span aria-hidden="true" class="inema-read-icon">○</span><span class="inema-read-label">Mark as read</span></button>
+<button aria-pressed="false" class="inline-flex items-center gap-2 px-4 py-2 rounded-lg bg-teal-500/20 border border-teal-500/30 text-teal-400 hover:bg-teal-500/30 transition-colors" data-ARCKHÉ-read-toggle="" type="button"><span aria-hidden="true" class="ARCKHÉ-read-icon">○</span><span class="ARCKHÉ-read-label">Mark as read</span></button>
 </div>
 </section>
 <!-- RESUMO -->
@@ -567,10 +567,10 @@ DEPOIS: ache problema -&gt; ache soluçêo -&gt; delegue a um agente AFK.</pre>
 </main>
 </div>
 </div>
-<footer class="border-t border-dark-600 py-8 mt-16"><div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 text-center text-neutral-500 text-sm"><p>HARNESS — Agentic Engineering · the Matt Pocock method · <a class="text-sky-400 hover:text-sky-300" href="https://inema.club" target="_blank">INEMA.CLUB</a></p></div></footer>
+<footer class="border-t border-dark-600 py-8 mt-16"><div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 text-center text-neutral-500 text-sm"><p>HARNESS — Agentic Engineering · the Matt Pocock method · <a class="text-sky-400 hover:text-sky-300" href="https://ARCKHÉ AI" target="_blank">ARCKHÉ AI</a></p></div></footer>
 <script>
     function toggleTopic(button){ const ti=button.closest('.topic-item'); if(!ti)return; const e=ti.querySelector('.topic-explanation'); if(e){e.classList.toggle('active'); button.setAttribute('aria-expanded', e.classList.contains('active'));} }
-    (function(){ const tt=document.getElementById('theme-toggle'),di=document.getElementById('theme-toggle-dark-icon'),li=document.getElementById('theme-toggle-light-icon'),h=document.documentElement; function s(){ if(h.classList.contains('dark')){li.classList.remove('hidden');di.classList.add('hidden');}else{di.classList.remove('hidden');li.classList.add('hidden');} } s(); tt&&tt.addEventListener('click',function(){h.classList.toggle('dark');var d=h.classList.contains('dark');h.style.colorScheme=d?'dark':'light';try{var p=JSON.parse(localStorage.getItem('inema.prefs')||'{}');p.theme=d?'inema-dark':'claro';localStorage.setItem('inema.prefs',JSON.stringify(p));localStorage.setItem('theme',d?'dark':'light');}catch(e){}s();}); })();
+    (function(){ const tt=document.getElementById('theme-toggle'),di=document.getElementById('theme-toggle-dark-icon'),li=document.getElementById('theme-toggle-light-icon'),h=document.documentElement; function s(){ if(h.classList.contains('dark')){li.classList.remove('hidden');di.classList.add('hidden');}else{di.classList.remove('hidden');li.classList.add('hidden');} } s(); tt&&tt.addEventListener('click',function(){h.classList.toggle('dark');var d=h.classList.contains('dark');h.style.colorScheme=d?'dark':'light';try{var p=JSON.parse(localStorage.getItem('ARCKHÉ.prefs')||'{}');p.theme=d?'ARCKHÉ-dark':'claro';localStorage.setItem('ARCKHÉ.prefs',JSON.stringify(p));localStorage.setItem('theme',d?'dark':'light');}catch(e){}s();}); })();
     function openModal(id){var m=document.getElementById(id);if(m){m.classList.remove('hidden');document.body.style.overflow='hidden';}}
     function closeModal(){document.querySelectorAll('.modal').forEach(function(m){m.classList.add('hidden');});document.body.style.overflow='auto';}
     document.addEventListener('keydown',function(e){if(e.key==='Escape')closeModal();});
@@ -579,10 +579,10 @@ DEPOIS: ache problema -&gt; ache soluçêo -&gt; delegue a um agente AFK.</pre>
 <script src="../../../assets/learn.js"></script>
 <script>
     document.addEventListener('DOMContentLoaded', function () {
-      if (window.INEMA && typeof INEMA.init === 'function') INEMA.init();
-      if (window.INEMA && INEMA.registerCheck) {
-        INEMA.registerCheck('modulo-5-1#q1', { answer: 1, explain: { 0: 'Nêo — o objetivo nêo é depreciar o agente, é entender o que ele já faz.', 1: 'Isso! Observar gera a lista honesta de lacunas que guia o passo 2.', 2: 'Esse é justamente o erro — você perde o aprendizado de ver o agente puro.' } });
-        INEMA.registerCheck('modulo-5-1#q2', { answer: 2, explain: { 0: 'Abilities pesam no contexto sempre — é o que motivou o reset.', 1: 'Reinstalar tudo recria o bloat que você acabou de apagar.', 2: 'Exato! Procedures, customizáveis, só o que fez falta — uma camada por vez.' } });
+      if (window.ARCKHÉ && typeof ARCKHÉ.init === 'function') ARCKHÉ.init();
+      if (window.ARCKHÉ && ARCKHÉ.registerCheck) {
+        ARCKHÉ.registerCheck('modulo-5-1#q1', { answer: 1, explain: { 0: 'Nêo — o objetivo nêo é depreciar o agente, é entender o que ele já faz.', 1: 'Isso! Observar gera a lista honesta de lacunas que guia o passo 2.', 2: 'Esse é justamente o erro — você perde o aprendizado de ver o agente puro.' } });
+        ARCKHÉ.registerCheck('modulo-5-1#q2', { answer: 2, explain: { 0: 'Abilities pesam no contexto sempre — é o que motivou o reset.', 1: 'Reinstalar tudo recria o bloat que você acabou de apagar.', 2: 'Exato! Procedures, customizáveis, só o que fez falta — uma camada por vez.' } });
       }
     });
   </script>

@@ -1,14 +1,14 @@
 # BUILD-PLAN — Curso "HARNESS" (método Matt Pocock)
 
-Fonte de verdade do build. courseId = **`harness`**. Formato **INEMA curso v2**.
+Fonte de verdade do build. courseId = **`harness`**. Formato **ARCKHÉ curso v2**.
 Emoji do curso: 🏎️ · Título: **HARNESS — Engenharia Agêntica (o método Matt Pocock)**.
 Base: transcriçêo do vídeo `nQwJVHCtDDY` (David Ondrej × Matt Pocock).
 
 ## Decisões travadas
 - Assets compartilhados: `assets/learn.css` + `assets/learn.js` via `<link>`/`<script src>` relativo.
   REL: landing = `.` ; trilha index e módulos = `../..`.
-- Manifesto idêntico em TODA página (`<script type="application/json" data-inema-manifest>`).
-- `<meta name="inema-course" content="harness">` em toda página.
+- Manifesto idêntico em TODA página (`<script type="application/json" data-ARCKHÉ-manifest>`).
+- `<meta name="ARCKHÉ-course" content="harness">` em toda página.
 - Agentes REPLICAM o exemplar-ouro (`curso/trilha1/modulo-1-1.html`), nêo re-derivam do MASTER.
 - 27 módulos, 6 tópicos cada (162 tópicos). Heros raster: flux2-klein (nêo-comercial).
 - Referências visuais: `refs/moodboard/` (telas reais do vídeo).
@@ -119,7 +119,7 @@ T1 emerald · T2 blue · T3 purple · T4 amber · T5 teal.
 
 ## STATUS DO BUILD — ✅ COMPLETO (verificado no browser)
 - [x] Fundaçêo (dirs + assets learn.css/js + plano + brief + transcriçêo)
-- [x] 6 heros inemaimg (landing + 5 trilhas)
+- [x] 6 heros ARCKHÉimg (landing + 5 trilhas)
 - [x] Landing index.html
 - [x] 5 índices de trilha (T1..T5) — todos com 36 acordeões, hero img+SVG, mapa
 - [x] 30 módulos (6 por trilha) — 6 tópicos, marcar-lido, dúvida, SVG, check
