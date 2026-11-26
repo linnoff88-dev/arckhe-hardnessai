@@ -50,10 +50,10 @@
     ]},
     { "n": "2", "title": "Habilidades Humanas", "modules": [
       { "id": "2-1", "title": "Tático × Estratégico", "topics": 6, "href": "curso/trilha2/modulo-2-1.html" },
-      { "id": "2-2", "title": "Suas skills são o teto", "topics": 6, "href": "curso/trilha2/modulo-2-2.html" },
+      { "id": "2-2", "title": "Suas skills sêo o teto", "topics": 6, "href": "curso/trilha2/modulo-2-2.html" },
       { "id": "2-3", "title": "Conhecimento × Habilidade × Sabedoria", "topics": 6, "href": "curso/trilha2/modulo-2-3.html" },
-      { "id": "2-4", "title": "Fundamentos de delegação", "topics": 6, "href": "curso/trilha2/modulo-2-4.html" },
-      { "id": "2-5", "title": "Comunicação & ditado", "topics": 6, "href": "curso/trilha2/modulo-2-5.html" },
+      { "id": "2-4", "title": "Fundamentos de delegaçêo", "topics": 6, "href": "curso/trilha2/modulo-2-4.html" },
+      { "id": "2-5", "title": "Comunicaçêo & ditado", "topics": 6, "href": "curso/trilha2/modulo-2-5.html" },
       { "id": "2-6", "title": "Você no controle do produto", "topics": 6, "href": "curso/trilha2/modulo-2-6.html" }
     ]},
     { "n": "3", "title": "Habilidades de IA (Skills)", "modules": [
@@ -87,7 +87,7 @@
     body { font-family: 'Inter', sans-serif; }
     .dark body { background-color: #111827; }
     [id^="topico-"], [id^="modulo-"] { scroll-margin-top: 5rem; }
-    /* termo com definição (tooltip + sublinhado pontilhado) */
+    /* termo com definiçêo (tooltip + sublinhado pontilhado) */
     .termo { border-bottom: 1px dashed #2dd4bf; cursor: help; font-weight: 600; color: #5eead4; }
     html:not(.dark) .termo { color: #0f766e; border-color: #0d9488; }
     .copybox pre { white-space: pre-wrap; word-break: break-word; }
@@ -342,8 +342,8 @@ echo "Agora abra o agente e OBSERVE-o no modo puro."</pre>
 </div>
 <img alt="Illustration: a terminal removing layers of an agent's configuration, leaving it clean" class="w-full h-auto rounded-xl mb-6" loading="lazy" src="../../../curso/trilha5/assets/img/m5-1-2.png"/>
 <div class="bg-blue-900/20 border border-blue-500/30 rounded-xl p-6 mb-6">
-<h3 class="font-semibold text-blue-400 mb-3">🔬 Worked example: João’s reset</h3>
-<p class="text-neutral-300 text-sm mb-3">João had 28 skills installed, 4 MCP servers, and a CLAUDE.md that had grown to 600 lines over several months. The agent was slow and sometimes "forgot" the request halfway through.</p>
+<h3 class="font-semibold text-blue-400 mb-3">🔬 Worked example: Joêo’s reset</h3>
+<p class="text-neutral-300 text-sm mb-3">Joêo had 28 skills installed, 4 MCP servers, and a CLAUDE.md that had grown to 600 lines over several months. The agent was slow and sometimes "forgot" the request halfway through.</p>
 <ol class="list-decimal list-inside text-xs text-neutral-300 space-y-1">
 <li>Ran the script above → everything went to <code class="text-blue-300">~/.claude-backup-20260619-201500</code>.</li>
 <li>Opened the agent: initial context dropped from ~40k tokens of config to practically zero.</li>
@@ -467,7 +467,7 @@ echo "Agora abra o agente e OBSERVE-o no modo puro."</pre>
 # um jeito que você possa CUSTOMIZAR/experimentar.
 
 # Você observou o agente puro e sentiu falta de "brainstorming"?
-# Então traga SÓ ela (não o pacote inteiro):
+# Entêo traga SÓ ela (nêo o pacote inteiro):
 npx skills latest add brainstorming
 
 # Sentiu falta de mais uma? Adicione conforme a lacuna aparecer:
@@ -478,8 +478,8 @@ npx skills latest add grill-me
 ls ~/.claude/skills
 
 # DICA: prefira instalar como PROCEDURE (você invoca, ex.: /grill-me)
-# em vez de ability (o modelo invoca sozinho e a descrição pesa sempre).
-# E NÃO reinstale o backup inteiro — ele continua em ~/.claude-backup-*
+# em vez de ability (o modelo invoca sozinho e a descriçêo pesa sempre).
+# E NêO reinstale o backup inteiro — ele continua em ~/.claude-backup-*
 # só como rede de segurança.</pre>
 </div>
 <div class="bg-dark-800/60 border-l-4 border-teal-500 rounded-r-lg p-4 mb-6"><p class="text-sm text-neutral-300"><strong class="text-teal-400">In one sentence:</strong> reinstall only what observation showed was missing — one skill at a time, via <code>npx skills latest add</code>.</p></div>
@@ -506,16 +506,16 @@ PASSO 1 — DELETAR TUDO (blank slate):
 [ ] backup das skills, plugins, MCP, CLAUDE.md e AGENTS.md
 [ ] volte ao ZERO absoluto (mova tudo pra fora)
 [ ] abra o agente e OBSERVE-o no modo puro com tarefas reais
-[ ] anote as LACUNAS de verdade (não as imaginárias)
+[ ] anote as LACUNAS de verdade (nêo as imaginárias)
 
-PASSO 2 — RECAMADAR COM INTENÇÃO:
+PASSO 2 — RECAMADAR COM INTENÇêO:
 [ ] traga de volta SÓ o que sentiu falta
 [ ] prefira PROCEDURES (você invoca) a abilities (o modelo invoca)
 [ ] instale de jeito CUSTOMIZÁVEL: npx skills latest add &lt;skill&gt;
 [ ] abra a skill e ADAPTE ao seu projeto/estilo
 [ ] uma camada por vez — nunca um plugin gigante
 
-DEPOIS: ache problema -&gt; ache solução -&gt; delegue a um agente AFK.</pre>
+DEPOIS: ache problema -&gt; ache soluçêo -&gt; delegue a um agente AFK.</pre>
 </div>
 <div class="rounded-2xl border border-teal-500/30 bg-dark-900/40 p-3 sm:p-4 mb-6 overflow-hidden">
 <svg aria-label="Continuous improvement cycle: delete, observe, re-layer with procedures, customize, repeat" class="w-full h-auto" role="img" viewbox="0 0 1000 180">
@@ -581,7 +581,7 @@ DEPOIS: ache problema -&gt; ache solução -&gt; delegue a um agente AFK.</pre>
     document.addEventListener('DOMContentLoaded', function () {
       if (window.INEMA && typeof INEMA.init === 'function') INEMA.init();
       if (window.INEMA && INEMA.registerCheck) {
-        INEMA.registerCheck('modulo-5-1#q1', { answer: 1, explain: { 0: 'Não — o objetivo não é depreciar o agente, é entender o que ele já faz.', 1: 'Isso! Observar gera a lista honesta de lacunas que guia o passo 2.', 2: 'Esse é justamente o erro — você perde o aprendizado de ver o agente puro.' } });
+        INEMA.registerCheck('modulo-5-1#q1', { answer: 1, explain: { 0: 'Nêo — o objetivo nêo é depreciar o agente, é entender o que ele já faz.', 1: 'Isso! Observar gera a lista honesta de lacunas que guia o passo 2.', 2: 'Esse é justamente o erro — você perde o aprendizado de ver o agente puro.' } });
         INEMA.registerCheck('modulo-5-1#q2', { answer: 2, explain: { 0: 'Abilities pesam no contexto sempre — é o que motivou o reset.', 1: 'Reinstalar tudo recria o bloat que você acabou de apagar.', 2: 'Exato! Procedures, customizáveis, só o que fez falta — uma camada por vez.' } });
       }
     });

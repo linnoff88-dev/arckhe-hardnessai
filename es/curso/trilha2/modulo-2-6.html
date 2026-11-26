@@ -50,10 +50,10 @@
     ]},
     { "n": "2", "title": "Habilidades Humanas", "modules": [
       { "id": "2-1", "title": "Tático × Estratégico", "topics": 6, "href": "curso/trilha2/modulo-2-1.html" },
-      { "id": "2-2", "title": "Suas skills são o teto", "topics": 6, "href": "curso/trilha2/modulo-2-2.html" },
+      { "id": "2-2", "title": "Suas skills sêo o teto", "topics": 6, "href": "curso/trilha2/modulo-2-2.html" },
       { "id": "2-3", "title": "Conhecimento × Habilidade × Sabedoria", "topics": 6, "href": "curso/trilha2/modulo-2-3.html" },
-      { "id": "2-4", "title": "Fundamentos de delegação", "topics": 6, "href": "curso/trilha2/modulo-2-4.html" },
-      { "id": "2-5", "title": "Comunicação & ditado", "topics": 6, "href": "curso/trilha2/modulo-2-5.html" },
+      { "id": "2-4", "title": "Fundamentos de delegaçêo", "topics": 6, "href": "curso/trilha2/modulo-2-4.html" },
+      { "id": "2-5", "title": "Comunicaçêo & ditado", "topics": 6, "href": "curso/trilha2/modulo-2-5.html" },
       { "id": "2-6", "title": "Você no controle do produto", "topics": 6, "href": "curso/trilha2/modulo-2-6.html" }
     ]},
     { "n": "3", "title": "Habilidades de IA (Skills)", "modules": [
@@ -87,7 +87,7 @@
     body { font-family: 'Inter', sans-serif; }
     .dark body { background-color: #111827; }
     [id^="topico-"], [id^="modulo-"] { scroll-margin-top: 5rem; }
-    /* termo com definição (tooltip + sublinhado pontilhado) */
+    /* termo com definiçêo (tooltip + sublinhado pontilhado) */
     .termo { border-bottom: 1px dashed #60a5fa; cursor: help; font-weight: 600; color: #93c5fd; }
     html:not(.dark) .termo { color: #1d4ed8; border-color: #2563eb; }
     .copybox pre { white-space: pre-wrap; word-break: break-word; }
@@ -431,12 +431,12 @@
 <span class="text-xs text-blue-400 font-mono">controle-do-produto.txt</span>
 <button class="text-xs px-2 py-1 rounded bg-blue-500/20 text-blue-400 hover:bg-blue-500/30 transition-colors" onclick="copyBox(this)" type="button">copiar</button>
 </div>
-<pre class="p-4 text-sm text-neutral-200 font-mono leading-relaxed">Antes de mandar a IA construir, garanta que a VISÃO é SUA:
-[ ] VISÃO — sei o que estou construindo e POR QUÊ (não pedi a ideia pra IA)?
+<pre class="p-4 text-sm text-neutral-200 font-mono leading-relaxed">Antes de mandar a IA construir, garanta que a VISêO é SUA:
+[ ] VISêO — sei o que estou construindo e POR QUÊ (nêo pedi a ideia pra IA)?
 [ ] CLIENTE — falei com gente real e sei qual dor estou resolvendo?
-[ ] FEATURES — escolhi poucas, certas (não virei um app de mil features)?
+[ ] FEATURES — escolhi poucas, certas (nêo virei um app de mil features)?
 [ ] REMOVER — perguntei à IA o que TIRAR / simplificar / melhorar a UX?
-[ ] EXECUÇÃO — usei a IA só pra implementar e prototipar mais rápido?
+[ ] EXECUÇêO — usei a IA só pra implementar e prototipar mais rápido?
 Se a IA está decidindo o produto por você, pare: o volante é seu.</pre>
 </div>
 <img alt="Ilustración: un emprendedor al volante de un auto con motor turbo (la IA), que conduce con firmeza hacia una visión clara" class="w-full h-auto rounded-xl mb-6" loading="lazy" src="../../../curso/trilha2/assets/img/m2-6-3.png"/>
@@ -501,8 +501,8 @@ Se a IA está decidindo o produto por você, pare: o volante é seu.</pre>
     document.addEventListener('DOMContentLoaded', function () {
       if (window.ARCKHÉ && typeof ARCKHÉ.init === 'function') ARCKHÉ.init();
       if (window.ARCKHÉ && ARCKHÉ.registerCheck) {
-        ARCKHÉ.registerCheck('modulo-2-6#q1', { answer: 1, explain: { 0: 'Esse é justamente o buraco: o custo de confusão e manutenção continua — botar tudo incha o produto.', 1: 'Isso! Construir ficou barato, mas decidir o que NÃO fazer ficou mais importante.', 2: 'Não — a IA é ruim em ideia original; a escolha das features continua sua.' } });
-        ARCKHÉ.registerCheck('modulo-2-6#q2', { answer: 1, explain: { 0: 'Não — a IA é ruim em ideia original; a visão tem que ser sua.', 1: 'Exato! A IA dá vantagem na execução; visão, clientes e features ficam com você.', 2: 'Não — falar com clientes reais é fundamento que a IA não substitui.' } });
+        ARCKHÉ.registerCheck('modulo-2-6#q1', { answer: 1, explain: { 0: 'Esse é justamente o buraco: o custo de confusêo e manutençêo continua — botar tudo incha o produto.', 1: 'Isso! Construir ficou barato, mas decidir o que NêO fazer ficou mais importante.', 2: 'Nêo — a IA é ruim em ideia original; a escolha das features continua sua.' } });
+        ARCKHÉ.registerCheck('modulo-2-6#q2', { answer: 1, explain: { 0: 'Nêo — a IA é ruim em ideia original; a visêo tem que ser sua.', 1: 'Exato! A IA dá vantagem na execuçêo; visêo, clientes e features ficam com você.', 2: 'Nêo — falar com clientes reais é fundamento que a IA nêo substitui.' } });
       }
     });
   </script>

@@ -50,10 +50,10 @@
     ]},
     { "n": "2", "title": "Habilidades Humanas", "modules": [
       { "id": "2-1", "title": "Tático × Estratégico", "topics": 6, "href": "curso/trilha2/modulo-2-1.html" },
-      { "id": "2-2", "title": "Suas skills são o teto", "topics": 6, "href": "curso/trilha2/modulo-2-2.html" },
+      { "id": "2-2", "title": "Suas skills sêo o teto", "topics": 6, "href": "curso/trilha2/modulo-2-2.html" },
       { "id": "2-3", "title": "Conhecimento × Habilidade × Sabedoria", "topics": 6, "href": "curso/trilha2/modulo-2-3.html" },
-      { "id": "2-4", "title": "Fundamentos de delegação", "topics": 6, "href": "curso/trilha2/modulo-2-4.html" },
-      { "id": "2-5", "title": "Comunicação & ditado", "topics": 6, "href": "curso/trilha2/modulo-2-5.html" },
+      { "id": "2-4", "title": "Fundamentos de delegaçêo", "topics": 6, "href": "curso/trilha2/modulo-2-4.html" },
+      { "id": "2-5", "title": "Comunicaçêo & ditado", "topics": 6, "href": "curso/trilha2/modulo-2-5.html" },
       { "id": "2-6", "title": "Você no controle do produto", "topics": 6, "href": "curso/trilha2/modulo-2-6.html" }
     ]},
     { "n": "3", "title": "Habilidades de IA (Skills)", "modules": [
@@ -87,7 +87,7 @@
     body { font-family: 'Inter', sans-serif; }
     .dark body { background-color: #111827; }
     [id^="topico-"], [id^="modulo-"] { scroll-margin-top: 5rem; }
-    /* termo com definição (tooltip + sublinhado pontilhado) */
+    /* termo com definiçêo (tooltip + sublinhado pontilhado) */
     .termo { border-bottom: 1px dashed #34d399; cursor: help; font-weight: 600; color: #6ee7b7; }
     html:not(.dark) .termo { color: #047857; border-color: #059669; }
     .copybox pre { white-space: pre-wrap; word-break: break-word; }
@@ -418,18 +418,18 @@
 <span class="text-xs text-emerald-400 font-mono">checklist-agnostico.txt</span>
 <button class="text-xs px-2 py-1 rounded bg-emerald-500/20 text-emerald-400 hover:bg-emerald-500/30 transition-colors" onclick="copyBox(this)" type="button">copiar</button>
 </div>
-<pre class="p-4 text-sm text-neutral-200 font-mono leading-relaxed">VISTORIA DE AGNOSTICISMO — rode antes de cada decisão de setup
-Pergunta de filtro: "isto continua valendo se eu trocar o modelo amanhã?"
+<pre class="p-4 text-sm text-neutral-200 font-mono leading-relaxed">VISTORIA DE AGNOSTICISMO — rode antes de cada decisêo de setup
+Pergunta de filtro: "isto continua valendo se eu trocar o modelo amanhê?"
 
 [ ] MODELO trocável? Mudar de IA é editar 1 linha de config — ou refazer tudo?
 [ ] SKILLS portáteis? Funcionam em Claude Code, Codex etc. — ou só num app?
-[ ] FUNDAMENTOS no lugar? git + testes + organização + docs + escopo claro.
+[ ] FUNDAMENTOS no lugar? git + testes + organizaçêo + docs + escopo claro.
 [ ] PROMPTS sem manha? Pedidos claros em inglês/português simples,
-    não truques que dependem de um modelo específico.
+    nêo truques que dependem de um modelo específico.
 [ ] CODEBASE organizado? Qualquer modelo (até o barato) navega fácil.
-[ ] RITMO próprio? Adota modelo novo quando comprovado (~1 mês), não no hype.
+[ ] RITMO próprio? Adota modelo novo quando comprovado (~1 mês), nêo no hype.
 
-3+ "não" = seu setup está casado com um motor. Blinde antes de otimizar.</pre>
+3+ "nêo" = seu setup está casado com um motor. Blinde antes de otimizar.</pre>
 </div>
 <div class="rounded-2xl border border-emerald-500/30 bg-dark-900/40 p-3 sm:p-4 mb-6 overflow-hidden">
 <svg aria-label="Embudo de filtro: las herramientas y los trucos pasan por la pregunta agnóstica; solo lo que sobrevive al cambio de modelo pasa a formar parte del setup" class="w-full h-auto" role="img" viewbox="0 0 1000 180">
@@ -494,8 +494,8 @@ Pergunta de filtro: "isto continua valendo se eu trocar o modelo amanhã?"
     document.addEventListener('DOMContentLoaded', function () {
       if (window.ARCKHÉ && typeof ARCKHÉ.init === 'function') ARCKHÉ.init();
       if (window.ARCKHÉ && ARCKHÉ.registerCheck) {
-        ARCKHÉ.registerCheck('modulo-1-3#q1', { answer: 1, explain: { 0: 'Não — otimização sem freio cria dependência; existe o "over".', 1: 'Isso! Over-otimizar cria lock-in: quebra na troca e tira o foco dos fundamentos.', 2: 'A otimização do harness não deixa o modelo lento; o risco é a dependência.' } });
-        ARCKHÉ.registerCheck('modulo-1-3#q2', { answer: 1, explain: { 0: 'Não — o filtro não é sobre potência/custo do modelo.', 1: 'Exato! Se não sobrevive à troca de modelo, é dependência, não patrimônio.', 2: 'Seguir o hype é justamente o anti-padrão do vibe coder.' } });
+        ARCKHÉ.registerCheck('modulo-1-3#q1', { answer: 1, explain: { 0: 'Nêo — otimizaçêo sem freio cria dependência; existe o "over".', 1: 'Isso! Over-otimizar cria lock-in: quebra na troca e tira o foco dos fundamentos.', 2: 'A otimizaçêo do harness nêo deixa o modelo lento; o risco é a dependência.' } });
+        ARCKHÉ.registerCheck('modulo-1-3#q2', { answer: 1, explain: { 0: 'Nêo — o filtro nêo é sobre potência/custo do modelo.', 1: 'Exato! Se nêo sobrevive à troca de modelo, é dependência, nêo patrimônio.', 2: 'Seguir o hype é justamente o anti-padrêo do vibe coder.' } });
       }
     });
   </script>

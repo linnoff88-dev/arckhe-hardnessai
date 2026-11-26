@@ -50,10 +50,10 @@
     ]},
     { "n": "2", "title": "Habilidades Humanas", "modules": [
       { "id": "2-1", "title": "Tático × Estratégico", "topics": 6, "href": "curso/trilha2/modulo-2-1.html" },
-      { "id": "2-2", "title": "Suas skills são o teto", "topics": 6, "href": "curso/trilha2/modulo-2-2.html" },
+      { "id": "2-2", "title": "Suas skills sêo o teto", "topics": 6, "href": "curso/trilha2/modulo-2-2.html" },
       { "id": "2-3", "title": "Conhecimento × Habilidade × Sabedoria", "topics": 6, "href": "curso/trilha2/modulo-2-3.html" },
-      { "id": "2-4", "title": "Fundamentos de delegação", "topics": 6, "href": "curso/trilha2/modulo-2-4.html" },
-      { "id": "2-5", "title": "Comunicação & ditado", "topics": 6, "href": "curso/trilha2/modulo-2-5.html" },
+      { "id": "2-4", "title": "Fundamentos de delegaçêo", "topics": 6, "href": "curso/trilha2/modulo-2-4.html" },
+      { "id": "2-5", "title": "Comunicaçêo & ditado", "topics": 6, "href": "curso/trilha2/modulo-2-5.html" },
       { "id": "2-6", "title": "Você no controle do produto", "topics": 6, "href": "curso/trilha2/modulo-2-6.html" }
     ]},
     { "n": "3", "title": "Habilidades de IA (Skills)", "modules": [
@@ -87,7 +87,7 @@
     body { font-family: 'Inter', sans-serif; }
     .dark body { background-color: #111827; }
     [id^="topico-"], [id^="modulo-"] { scroll-margin-top: 5rem; }
-    /* termo com definição (tooltip + sublinhado pontilhado) */
+    /* termo com definiçêo (tooltip + sublinhado pontilhado) */
     .termo { border-bottom: 1px dashed #34d399; cursor: help; font-weight: 600; color: #6ee7b7; }
     html:not(.dark) .termo { color: #047857; border-color: #059669; }
     .copybox pre { white-space: pre-wrap; word-break: break-word; }
@@ -414,10 +414,10 @@ Objetivo: baratear mudanças futuras.
 Regras (guard rails):
 1. Quebre em módulos pequenos por responsabilidade (1 arquivo = 1 tema).
 2. Adicione TIPOS nas funções públicas (assinaturas explícitas).
-3. NÃO toque na lógica de negócio — só na organização.
+3. NêO toque na lógica de negócio — só na organizaçêo.
 4. Rode os testes existentes ao final; todos têm que continuar passando.
 5. Se faltar teste pra um caminho crítico, escreva o teste antes de mover o código.
-Entregue: lista do que mudou + confirmação de testes verdes.</pre>
+Entregue: lista do que mudou + confirmaçêo de testes verdes.</pre>
 </div>
 <div class="bg-dark-800/60 border-l-4 border-emerald-500 rounded-r-lg p-4 mb-6"><p class="text-sm text-neutral-300"><strong class="text-emerald-400">In one sentence:</strong> refactoring is sharpening the axe — spend tokens once to save tokens on every subsequent change.</p></div>
 <div class="flex justify-start mt-6">
@@ -437,12 +437,12 @@ Entregue: lista do que mudou + confirmação de testes verdes.</pre>
 <span class="text-xs text-emerald-400 font-mono">diagnostico-tokens-por-mudanca.txt</span>
 <button class="text-xs px-2 py-1 rounded bg-emerald-500/20 text-emerald-400 hover:bg-emerald-500/30 transition-colors" onclick="copyBox(this)" type="button">copy</button>
 </div>
-<pre class="p-4 text-sm text-neutral-200 font-mono leading-relaxed">Tarefa gastou tokens demais? Diagnostique o HARNESS, não o modelo:
+<pre class="p-4 text-sm text-neutral-200 font-mono leading-relaxed">Tarefa gastou tokens demais? Diagnostique o HARNESS, nêo o modelo:
 [ ] ARQUITETURA — a IA teve que ler arquivos gigantes/irrelevantes?
 [ ] GUARD RAILS — faltou type/teste/lint pra barrar o erro na hora?
 [ ] DOCS — faltou um README/comentário apontando o lugar certo?
-[ ] REPETIÇÃO — a IA tentou, errou e retentou o mesmo erro várias vezes?
-Ação: refatore a área cara + adicione 1 guard rail.
+[ ] REPETIÇêO — a IA tentou, errou e retentou o mesmo erro várias vezes?
+Açêo: refatore a área cara + adicione 1 guard rail.
 Depois, reduza o modelo (ex.: do caro pro barato) e confirme que ainda passa.
 Meta: o número de "tokens por mudança" cair na próxima vez.</pre>
 </div>
@@ -508,8 +508,8 @@ Meta: o número de "tokens por mudança" cair na próxima vez.</pre>
     document.addEventListener('DOMContentLoaded', function () {
       if (window.ARCKHÉ && typeof ARCKHÉ.init === 'function') ARCKHÉ.init();
       if (window.ARCKHÉ && ARCKHÉ.registerCheck) {
-        ARCKHÉ.registerCheck('modulo-1-5#q1', { answer: 1, explain: { 0: 'Isso é o contrário — usar modelo barato é o RESULTADO de um bom harness, não o hamstring.', 1: 'Isso! Hamstring = amarrar a perna da IA com um codebase ruim, e aí você precisa do modelo caro.', 2: 'Isso é um limite de orçamento, não o hamstring. Hamstring é sobre a qualidade do codebase.' } });
-        ARCKHÉ.registerCheck('modulo-1-5#q2', { answer: 1, explain: { 0: 'O total do mês esconde a causa — pode subir só porque você trabalhou mais.', 1: 'Exato! "Tokens por mudança" isola o custo de uma tarefa típica e mostra se o harness melhorou.', 2: 'A novidade do modelo não diz nada sobre o seu custo por tarefa.' } });
+        ARCKHÉ.registerCheck('modulo-1-5#q1', { answer: 1, explain: { 0: 'Isso é o contrário — usar modelo barato é o RESULTADO de um bom harness, nêo o hamstring.', 1: 'Isso! Hamstring = amarrar a perna da IA com um codebase ruim, e aí você precisa do modelo caro.', 2: 'Isso é um limite de orçamento, nêo o hamstring. Hamstring é sobre a qualidade do codebase.' } });
+        ARCKHÉ.registerCheck('modulo-1-5#q2', { answer: 1, explain: { 0: 'O total do mês esconde a causa — pode subir só porque você trabalhou mais.', 1: 'Exato! "Tokens por mudança" isola o custo de uma tarefa típica e mostra se o harness melhorou.', 2: 'A novidade do modelo nêo diz nada sobre o seu custo por tarefa.' } });
       }
     });
   </script>

@@ -50,10 +50,10 @@
     ]},
     { "n": "2", "title": "Habilidades Humanas", "modules": [
       { "id": "2-1", "title": "Tático × Estratégico", "topics": 6, "href": "curso/trilha2/modulo-2-1.html" },
-      { "id": "2-2", "title": "Suas skills são o teto", "topics": 6, "href": "curso/trilha2/modulo-2-2.html" },
+      { "id": "2-2", "title": "Suas skills sêo o teto", "topics": 6, "href": "curso/trilha2/modulo-2-2.html" },
       { "id": "2-3", "title": "Conhecimento × Habilidade × Sabedoria", "topics": 6, "href": "curso/trilha2/modulo-2-3.html" },
-      { "id": "2-4", "title": "Fundamentos de delegação", "topics": 6, "href": "curso/trilha2/modulo-2-4.html" },
-      { "id": "2-5", "title": "Comunicação & ditado", "topics": 6, "href": "curso/trilha2/modulo-2-5.html" },
+      { "id": "2-4", "title": "Fundamentos de delegaçêo", "topics": 6, "href": "curso/trilha2/modulo-2-4.html" },
+      { "id": "2-5", "title": "Comunicaçêo & ditado", "topics": 6, "href": "curso/trilha2/modulo-2-5.html" },
       { "id": "2-6", "title": "Você no controle do produto", "topics": 6, "href": "curso/trilha2/modulo-2-6.html" }
     ]},
     { "n": "3", "title": "Habilidades de IA (Skills)", "modules": [
@@ -87,7 +87,7 @@
     body { font-family: 'Inter', sans-serif; }
     .dark body { background-color: #111827; }
     [id^="topico-"], [id^="modulo-"] { scroll-margin-top: 5rem; }
-    /* termo com definição (tooltip + sublinhado pontilhado) */
+    /* termo com definiçêo (tooltip + sublinhado pontilhado) */
     .termo { border-bottom: 1px dashed #fbbf24; cursor: help; font-weight: 600; color: #fcd34d; }
     html:not(.dark) .termo { color: #92400e; border-color: #d97706; }
     .copybox pre { white-space: pre-wrap; word-break: break-word; }
@@ -403,13 +403,13 @@
 <button class="text-xs px-2 py-1 rounded bg-amber-500/20 text-amber-400 hover:bg-amber-500/30 transition-colors" onclick="copyBox(this)" type="button">copy</button>
 </div>
 <pre class="p-4 text-sm text-neutral-200 font-mono leading-relaxed"># Rodar um agente DENTRO de uma sandbox (container Docker ou Podman).
-# Troque "docker" por "podman" — os comandos são compatíveis.
+# Troque "docker" por "podman" — os comandos sêo compatíveis.
 
 docker run --rm -it \
   --name agente-1 \                 # nome da caixa; --rm = some ao terminar
-  --network none \                  # SEM rede: bloqueia exfiltração de chaves
+  --network none \                  # SEM rede: bloqueia exfiltraçêo de chaves
   --memory 4g --cpus 2 \            # limites de recurso por agente
-  -v "$PWD":/work -w /work \        # monta SÓ esta pasta (não a home inteira)
+  -v "$PWD":/work -w /work \        # monta SÓ esta pasta (nêo a home inteira)
   agent-sandbox:latest \           # imagem com Node, git e o CLI do agente
   claude --dangerously-skip-permissions \
          -p "Implemente a issue #795 e rode os testes"
@@ -498,10 +498,10 @@ done
 <pre class="p-4 text-sm text-neutral-200 font-mono leading-relaxed">Antes de soltar a frota de agentes AFK em paralelo:
 [ ] SANDBOX — cada agente roda numa caixa isolada (Sand Castle / Docker / Podman / Vercel)?
 [ ] SEGREDOS — só as env vars mínimas entram na caixa? (rede off ou restrita?)
-[ ] ESCOPO — cada tarefa é independente e bem-escopada (não dependem uma da outra)?
+[ ] ESCOPO — cada tarefa é independente e bem-escopada (nêo dependem uma da outra)?
 [ ] DESCARTÁVEL — se uma caixa der ruim, eu jogo fora sem perder nada real?
-[ ] SAÍDA — o resultado sai como PR/commit pra eu revisar (não direto na main)?
-Se algum falhar: NÃO paralelize ainda. Conserte o harness primeiro.</pre>
+[ ] SAÍDA — o resultado sai como PR/commit pra eu revisar (nêo direto na main)?
+Se algum falhar: NêO paralelize ainda. Conserte o harness primeiro.</pre>
 </div>
 <div class="rounded-2xl border border-amber-500/30 bg-dark-900/40 p-3 sm:p-4 mb-6 overflow-hidden">
 <svg aria-label="You at the center, dispatching tasks to a fleet of agents, each in its own sandbox, and getting pull requests back to review" class="w-full h-auto" role="img" viewbox="0 0 1000 200">
@@ -573,8 +573,8 @@ Se algum falhar: NÃO paralelize ainda. Conserte o harness primeiro.</pre>
     document.addEventListener('DOMContentLoaded', function () {
       if (window.ARCKHÉ && typeof ARCKHÉ.init === 'function') ARCKHÉ.init();
       if (window.ARCKHÉ && ARCKHÉ.registerCheck) {
-        ARCKHÉ.registerCheck('modulo-4-2#q1', { answer: 1, explain: { 0: 'Não — "bonzinho" não tem a ver; a sandbox isola em qualquer lugar.', 1: 'Isso! Na nuvem você escala a frota sem gastar CPU/memória/disco do seu computador.', 2: 'Ao contrário — a Vercel sandbox É uma sandbox; ela não roda na sua máquina real.' } });
-        ARCKHÉ.registerCheck('modulo-4-2#q2', { answer: 1, explain: { 0: 'A sandbox isola — não muda a inteligência do modelo.', 1: 'Exato! Isolamento descartável = um agente não danifica a máquina nem atrapalha o outro, então dá pra abrir muitas caixas.', 2: 'Não — você ainda revisa a saída (PRs); a sandbox não dispensa o review.' } });
+        ARCKHÉ.registerCheck('modulo-4-2#q1', { answer: 1, explain: { 0: 'Nêo — "bonzinho" nêo tem a ver; a sandbox isola em qualquer lugar.', 1: 'Isso! Na nuvem você escala a frota sem gastar CPU/memória/disco do seu computador.', 2: 'Ao contrário — a Vercel sandbox É uma sandbox; ela nêo roda na sua máquina real.' } });
+        ARCKHÉ.registerCheck('modulo-4-2#q2', { answer: 1, explain: { 0: 'A sandbox isola — nêo muda a inteligência do modelo.', 1: 'Exato! Isolamento descartável = um agente nêo danifica a máquina nem atrapalha o outro, entêo dá pra abrir muitas caixas.', 2: 'Nêo — você ainda revisa a saída (PRs); a sandbox nêo dispensa o review.' } });
       }
     });
   </script>

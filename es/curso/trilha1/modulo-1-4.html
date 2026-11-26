@@ -50,10 +50,10 @@
     ]},
     { "n": "2", "title": "Habilidades Humanas", "modules": [
       { "id": "2-1", "title": "Tático × Estratégico", "topics": 6, "href": "curso/trilha2/modulo-2-1.html" },
-      { "id": "2-2", "title": "Suas skills são o teto", "topics": 6, "href": "curso/trilha2/modulo-2-2.html" },
+      { "id": "2-2", "title": "Suas skills sêo o teto", "topics": 6, "href": "curso/trilha2/modulo-2-2.html" },
       { "id": "2-3", "title": "Conhecimento × Habilidade × Sabedoria", "topics": 6, "href": "curso/trilha2/modulo-2-3.html" },
-      { "id": "2-4", "title": "Fundamentos de delegação", "topics": 6, "href": "curso/trilha2/modulo-2-4.html" },
-      { "id": "2-5", "title": "Comunicação & ditado", "topics": 6, "href": "curso/trilha2/modulo-2-5.html" },
+      { "id": "2-4", "title": "Fundamentos de delegaçêo", "topics": 6, "href": "curso/trilha2/modulo-2-4.html" },
+      { "id": "2-5", "title": "Comunicaçêo & ditado", "topics": 6, "href": "curso/trilha2/modulo-2-5.html" },
       { "id": "2-6", "title": "Você no controle do produto", "topics": 6, "href": "curso/trilha2/modulo-2-6.html" }
     ]},
     { "n": "3", "title": "Habilidades de IA (Skills)", "modules": [
@@ -87,7 +87,7 @@
     body { font-family: 'Inter', sans-serif; }
     .dark body { background-color: #111827; }
     [id^="topico-"], [id^="modulo-"] { scroll-margin-top: 5rem; }
-    /* termo com definição (tooltip + sublinhado pontilhado) */
+    /* termo com definiçêo (tooltip + sublinhado pontilhado) */
     .termo { border-bottom: 1px dashed #34d399; cursor: help; font-weight: 600; color: #6ee7b7; }
     html:not(.dark) .termo { color: #047857; border-color: #059669; }
     .copybox pre { white-space: pre-wrap; word-break: break-word; }
@@ -448,10 +448,10 @@
 <pre class="p-4 text-sm text-neutral-200 font-mono leading-relaxed">O agente patinou no projeto? Antes de trocar de modelo, cheque a AX:
 [ ] NAVEGABILIDADE — pastas/nomes dizem o que contêm? O caminho é óbvio?
 [ ] GUARD RAILS — tem tipos + testes + linter avisando o erro CEDO?
-[ ] DOCS QUE APONTAM — há "comece aqui", o padrão do projeto, "mude X -&gt; veja Y"?
+[ ] DOCS QUE APONTAM — há "comece aqui", o padrêo do projeto, "mude X -&gt; veja Y"?
 [ ] CODEBASE LIMPO — fácil de mudar, ou um labirinto que gasta tokens?
-Sinais de boa AX: acerta de 1a · acha rápido · não quebra o resto · poucos tokens.
-Se 2+ falharam, o problema é a AX (o ambiente) — não o modelo.</pre>
+Sinais de boa AX: acerta de 1a · acha rápido · nêo quebra o resto · poucos tokens.
+Se 2+ falharam, o problema é a AX (o ambiente) — nêo o modelo.</pre>
 </div>
 <div class="rounded-2xl border border-emerald-500/30 bg-dark-900/40 p-3 sm:p-4 mb-6 overflow-hidden">
 <svg aria-label="Cuatro palancas de AX (navegabilidad, guard rails, documentación, codebase limpio) que convergen en señales de buenos resultados del agente" class="w-full h-auto" role="img" viewbox="0 0 1000 180">
@@ -512,8 +512,8 @@ Se 2+ falharam, o problema é a AX (o ambiente) — não o modelo.</pre>
     document.addEventListener('DOMContentLoaded', function () {
       if (window.ARCKHÉ && typeof ARCKHÉ.init === 'function') ARCKHÉ.init();
       if (window.ARCKHÉ && ARCKHÉ.registerCheck) {
-        ARCKHÉ.registerCheck('modulo-1-4#q1', { answer: 1, explain: { 0: 'O agente não depende de doc externa pra isso — o ganho vem do overlap.', 1: 'Isso! Humano e agente batem nos mesmos obstáculos — o famoso "huge overlap".', 2: 'Quase: há sobreposição enorme, mas não são 100% idênticas (há ajustes só-pra-agente).' } });
-        ARCKHÉ.registerCheck('modulo-1-4#q2', { answer: 1, explain: { 0: 'Bonito não é métrica — AX se mede pelo comportamento do agente.', 1: 'Exato! Acerto de 1ª, rapidez pra achar, nada quebrado e poucos tokens = boa AX.', 2: 'Modelo caro não é sinal de boa AX — boa AX deixa até um modelo barato ir bem.' } });
+        ARCKHÉ.registerCheck('modulo-1-4#q1', { answer: 1, explain: { 0: 'O agente nêo depende de doc externa pra isso — o ganho vem do overlap.', 1: 'Isso! Humano e agente batem nos mesmos obstáculos — o famoso "huge overlap".', 2: 'Quase: há sobreposiçêo enorme, mas nêo sêo 100% idênticas (há ajustes só-pra-agente).' } });
+        ARCKHÉ.registerCheck('modulo-1-4#q2', { answer: 1, explain: { 0: 'Bonito nêo é métrica — AX se mede pelo comportamento do agente.', 1: 'Exato! Acerto de 1ª, rapidez pra achar, nada quebrado e poucos tokens = boa AX.', 2: 'Modelo caro nêo é sinal de boa AX — boa AX deixa até um modelo barato ir bem.' } });
       }
     });
   </script>

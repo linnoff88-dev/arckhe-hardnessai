@@ -50,10 +50,10 @@
     ]},
     { "n": "2", "title": "Habilidades Humanas", "modules": [
       { "id": "2-1", "title": "Tático × Estratégico", "topics": 6, "href": "curso/trilha2/modulo-2-1.html" },
-      { "id": "2-2", "title": "Suas skills são o teto", "topics": 6, "href": "curso/trilha2/modulo-2-2.html" },
+      { "id": "2-2", "title": "Suas skills sêo o teto", "topics": 6, "href": "curso/trilha2/modulo-2-2.html" },
       { "id": "2-3", "title": "Conhecimento × Habilidade × Sabedoria", "topics": 6, "href": "curso/trilha2/modulo-2-3.html" },
-      { "id": "2-4", "title": "Fundamentos de delegação", "topics": 6, "href": "curso/trilha2/modulo-2-4.html" },
-      { "id": "2-5", "title": "Comunicação & ditado", "topics": 6, "href": "curso/trilha2/modulo-2-5.html" },
+      { "id": "2-4", "title": "Fundamentos de delegaçêo", "topics": 6, "href": "curso/trilha2/modulo-2-4.html" },
+      { "id": "2-5", "title": "Comunicaçêo & ditado", "topics": 6, "href": "curso/trilha2/modulo-2-5.html" },
       { "id": "2-6", "title": "Você no controle do produto", "topics": 6, "href": "curso/trilha2/modulo-2-6.html" }
     ]},
     { "n": "3", "title": "Habilidades de IA (Skills)", "modules": [
@@ -87,7 +87,7 @@
     body { font-family: 'Inter', sans-serif; }
     .dark body { background-color: #111827; }
     [id^="topico-"], [id^="modulo-"] { scroll-margin-top: 5rem; }
-    /* termo com definição (tooltip + sublinhado pontilhado) */
+    /* termo com definiçêo (tooltip + sublinhado pontilhado) */
     .termo { border-bottom: 1px dashed #c084fc; cursor: help; font-weight: 600; color: #d8b4fe; }
     html:not(.dark) .termo { color: #6d28d9; border-color: #7c3aed; }
     .copybox pre { white-space: pre-wrap; word-break: break-word; }
@@ -441,25 +441,25 @@
 <span class="text-xs text-purple-400 font-mono">pipeline-de-pensamiento.txt</span>
 <button class="text-xs px-2 py-1 rounded bg-purple-500/20 text-purple-400 hover:bg-purple-500/30 transition-colors" onclick="copyBox(this)" type="button">copiar</button>
 </div>
-<pre class="p-4 text-sm text-neutral-200 font-mono leading-relaxed"># PIPELINE: da ideia crua ao backlog (rode UMA estação por vez, conferindo entre elas)
+<pre class="p-4 text-sm text-neutral-200 font-mono leading-relaxed"># PIPELINE: da ideia crua ao backlog (rode UMA estaçêo por vez, conferindo entre elas)
 
-# 1) grill-me — alinhe a visão antes de qualquer código
+# 1) grill-me — alinhe a visêo antes de qualquer código
 /grill-me
 &gt; Interview me relentlessly about every aspect of this plan until we reach a
 &gt; shared understanding. Ask one question at a time and give your recommended
 &gt; answer. If a question can be answered by exploring the codebase, do that instead.
-# -&gt; CONFIRA: o entendimento bate com a minha visão? (se não, ajuste aqui)
+# -&gt; CONFIRA: o entendimento bate com a minha visêo? (se nêo, ajuste aqui)
 
 # 2) two-PRD — transforme o alinhamento num PRD
 /two-prd
 &gt; Com base no que alinhamos, escreva um PRD: objetivo, requisitos, escopo,
 &gt; o que está FORA do escopo, e critérios de aceite.
-# -&gt; CONFIRA: os requisitos estão certos? falta algo? (corrija o PRD aqui)
+# -&gt; CONFIRA: os requisitos estêo certos? falta algo? (corrija o PRD aqui)
 
 # 3) to-issues — quebre o PRD em tarefas pequenas
 /to-issues
 &gt; Quebre este PRD em issues pequenas e independentes. Cada issue: título,
-&gt; descrição e critério de aceite. Sem implementar nada ainda.
+&gt; descriçêo e critério de aceite. Sem implementar nada ainda.
 # -&gt; CONFIRA: cada issue é pequena e clara? entregue no backlog.
 
 # DRY humano: fez este pipeline 3x? -&gt; vire skill -&gt; distribua pro time -&gt;
@@ -510,8 +510,8 @@
     document.addEventListener('DOMContentLoaded', function () {
       if (window.ARCKHÉ && typeof ARCKHÉ.init === 'function') ARCKHÉ.init();
       if (window.ARCKHÉ && ARCKHÉ.registerCheck) {
-        ARCKHÉ.registerCheck('modulo-3-6#q1', { answer: 1, explain: { 0: 'Não é sobre tamanho de contexto — é sobre poder conferir e corrigir entre os passos.', 1: 'Isso! Cada checkpoint deixa você corrigir barato antes que o erro se propague.', 2: 'Velocidade não é o motivo; o motivo é o controle e os pontos de checagem.' } });
-        ARCKHÉ.registerCheck('modulo-3-6#q2', { answer: 1, explain: { 0: 'Não há taxa — é colaboração, não cobrança.', 1: 'Exato! Melhorias voltam pra skill compartilhada e elevam o piso de todos de novo.', 2: 'O oposto: skills boas são vivas e melhoram com o uso de todos.' } });
+        ARCKHÉ.registerCheck('modulo-3-6#q1', { answer: 1, explain: { 0: 'Nêo é sobre tamanho de contexto — é sobre poder conferir e corrigir entre os passos.', 1: 'Isso! Cada checkpoint deixa você corrigir barato antes que o erro se propague.', 2: 'Velocidade nêo é o motivo; o motivo é o controle e os pontos de checagem.' } });
+        ARCKHÉ.registerCheck('modulo-3-6#q2', { answer: 1, explain: { 0: 'Nêo há taxa — é colaboraçêo, nêo cobrança.', 1: 'Exato! Melhorias voltam pra skill compartilhada e elevam o piso de todos de novo.', 2: 'O oposto: skills boas sêo vivas e melhoram com o uso de todos.' } });
       }
     });
   </script>

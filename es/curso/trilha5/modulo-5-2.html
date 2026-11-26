@@ -50,10 +50,10 @@
     ]},
     { "n": "2", "title": "Habilidades Humanas", "modules": [
       { "id": "2-1", "title": "Tático × Estratégico", "topics": 6, "href": "curso/trilha2/modulo-2-1.html" },
-      { "id": "2-2", "title": "Suas skills são o teto", "topics": 6, "href": "curso/trilha2/modulo-2-2.html" },
+      { "id": "2-2", "title": "Suas skills sêo o teto", "topics": 6, "href": "curso/trilha2/modulo-2-2.html" },
       { "id": "2-3", "title": "Conhecimento × Habilidade × Sabedoria", "topics": 6, "href": "curso/trilha2/modulo-2-3.html" },
-      { "id": "2-4", "title": "Fundamentos de delegação", "topics": 6, "href": "curso/trilha2/modulo-2-4.html" },
-      { "id": "2-5", "title": "Comunicação & ditado", "topics": 6, "href": "curso/trilha2/modulo-2-5.html" },
+      { "id": "2-4", "title": "Fundamentos de delegaçêo", "topics": 6, "href": "curso/trilha2/modulo-2-4.html" },
+      { "id": "2-5", "title": "Comunicaçêo & ditado", "topics": 6, "href": "curso/trilha2/modulo-2-5.html" },
       { "id": "2-6", "title": "Você no controle do produto", "topics": 6, "href": "curso/trilha2/modulo-2-6.html" }
     ]},
     { "n": "3", "title": "Habilidades de IA (Skills)", "modules": [
@@ -87,7 +87,7 @@
     body { font-family: 'Inter', sans-serif; }
     .dark body { background-color: #111827; }
     [id^="topico-"], [id^="modulo-"] { scroll-margin-top: 5rem; }
-    /* termo com definição (tooltip + sublinhado pontilhado) */
+    /* termo com definiçêo (tooltip + sublinhado pontilhado) */
     .termo { border-bottom: 1px dashed #2dd4bf; cursor: help; font-weight: 600; color: #5eead4; }
     html:not(.dark) .termo { color: #0f766e; border-color: #0d9488; }
     .copybox pre { white-space: pre-wrap; word-break: break-word; }
@@ -432,12 +432,12 @@ Luego entrevístame, una pregunta a la vez, hasta que entiendas mi visión al 98
 name: grill-me
 description: Entrevista adversarial antes de implementar.
 ---
-Descreva a minha visão com as suas palavras. Liste as N decisões
+Descreva a minha visêo com as suas palavras. Liste as N decisões
 mais consequentes (arquitetura + produto), priorizando CUSTO e
 SIMPLICIDADE. Me entreviste uma pergunta por vez até 98% de
 entendimento, sempre com a sua resposta recomendada. Se a
 resposta estiver no codebase, explore o codebase em vez de
-perguntar. (N = 5 pra bug fix, 10 padrão, 15 pra projeto novo.)</pre>
+perguntar. (N = 5 pra bug fix, 10 padrêo, 15 pra projeto novo.)</pre>
 </div>
 <div class="bg-dark-800/60 border-l-4 border-teal-500 rounded-r-lg p-4 mb-6"><p class="text-sm text-neutral-300"><strong class="text-teal-400">En 1 frase:</strong> mantén la estructura (describe → enumera → entrevista hasta el 98%) y ajusta la cantidad, el enfoque y el disparador de codebase a tu proyecto.</p></div>
 <div class="flex justify-start mt-6">
@@ -482,12 +482,12 @@ perguntar. (N = 5 pra bug fix, 10 padrão, 15 pra projeto novo.)</pre>
 <button class="text-xs px-2 py-1 rounded bg-teal-500/20 text-teal-400 hover:bg-teal-500/30 transition-colors" onclick="copyBox(this)" type="button">copiar</button>
 </div>
 <pre class="p-4 text-sm text-neutral-200 font-mono leading-relaxed">Antes de rodar a grill-me, cheque:
-[ ] A skill está CURTA (4-5 frases)? Não inchei de regras?
+[ ] A skill está CURTA (4-5 frases)? Nêo inchei de regras?
 [ ] A tarefa é nova/ambígua/cara de errar? (Se trivial, pule.)
 [ ] Incluí "uma pergunta por vez" + "dê sua resposta recomendada"?
 [ ] Incluí "explore o codebase em vez de me perguntar"?
 [ ] Vou responder DE VERDADE (nada de "tanto faz")?
-[ ] Lembro que o palpite da IA é sugestão — eu decido o produto?</pre>
+[ ] Lembro que o palpite da IA é sugestêo — eu decido o produto?</pre>
 </div>
 <div class="ARCKHÉ-check mb-6 bg-dark-800 border border-dark-600 rounded-xl p-6" data-ARCKHÉ-check="modulo-5-2#q2">
 <p class="font-medium mb-4">Recuperación rápida: ¿cuál de estos NO es un error al usar la grill-me?</p>
@@ -534,8 +534,8 @@ perguntar. (N = 5 pra bug fix, 10 padrão, 15 pra projeto novo.)</pre>
     document.addEventListener('DOMContentLoaded', function () {
       if (window.ARCKHÉ && typeof ARCKHÉ.init === 'function') ARCKHÉ.init();
       if (window.ARCKHÉ && ARCKHÉ.registerCheck) {
-        ARCKHÉ.registerCheck('modulo-5-2#q1', { answer: 1, explain: { 0: 'A IA até chega perto, mas o motivo prático é outro.', 1: 'Isso! Os 2% finais só aparecem ao codar — caçá-los na entrevista é desperdício.', 2: 'Não existe esse "limite de 98%"; é um alvo de alinhamento, não de tokens.' } });
-        ARCKHÉ.registerCheck('modulo-5-2#q2', { answer: 1, explain: { 0: 'É erro sim — inflar a skill mata o foco dela.', 1: 'Correto! Corrigir o palpite quando contraria sua visão é exatamente o uso certo — você é o dono do produto.', 2: 'É erro grave — responder no automático produz um 98% falso e traz retrabalho.' } });
+        ARCKHÉ.registerCheck('modulo-5-2#q1', { answer: 1, explain: { 0: 'A IA até chega perto, mas o motivo prático é outro.', 1: 'Isso! Os 2% finais só aparecem ao codar — caçá-los na entrevista é desperdício.', 2: 'Nêo existe esse "limite de 98%"; é um alvo de alinhamento, nêo de tokens.' } });
+        ARCKHÉ.registerCheck('modulo-5-2#q2', { answer: 1, explain: { 0: 'É erro sim — inflar a skill mata o foco dela.', 1: 'Correto! Corrigir o palpite quando contraria sua visêo é exatamente o uso certo — você é o dono do produto.', 2: 'É erro grave — responder no automático produz um 98% falso e traz retrabalho.' } });
       }
     });
   </script>
