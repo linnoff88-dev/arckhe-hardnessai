@@ -1,26 +1,29 @@
-[![arckhe-hardnessai — ARCKHÉ AI](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-hardnessai/)
-
 # arckhe-hardnessai — ARCKHÉ AI
 
-Conteúdo do ecossistema **ARCKHÉ AI** publicado neste repositório.
+[![arckhe-hardnessai](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-hardnessai/guia/)
 
-**URL:** https://linnoff88-dev.github.io/arckhe-hardnessai/
+**Conteúdo completo:** [https://linnoff88-dev.github.io/arckhe-hardnessai/guia/](https://linnoff88-dev.github.io/arckhe-hardnessai/guia/)
 
-## Estrutura
+## O que há neste repositório
 
-| Pasta | Conteúdo |
-|---|---|
-| `assets/` | Conteúdo publicado |
-| `curso/` | Conteúdo publicado |
-| `en/` | Conteúdo publicado |
-| `es/` | Conteúdo publicado |
-| `i18n/` | Conteúdo publicado |
+- `BUILD-PLAN.md`
+- `SOURCE-NOTES.md`
+- `assets`
+- `curso`
+- `en`
+- `es`
+- `guia`
+- `i18n`
+- `index.html`
 
-## Navegação
+## Na mesma família (N14)
 
-- [Página publicada](https://linnoff88-dev.github.io/arckhe-hardnessai/)
-- [Repositório](https://github.com/linnoff88-dev/arckhe-hardnessai)
+Outros projetos do núcleo **N14** — Claude Code / Codex (ferramentas e cursos):
+
+- [claude-code-2-na-pratica](https://linnoff88-dev.github.io/arckhe-claude-code-2-na-pratica/guia/)
+- [claude-gestor-agentes](https://linnoff88-dev.github.io/arckhe-claude-gestor-agentes/guia/)
+- [medidor-de-limite](https://linnoff88-dev.github.io/arckhe-medidor-de-limite/guia/)
 
 ---
 
-ARCKHÉ AI · [linnoff88-dev/arckhe-hardnessai](https://github.com/linnoff88-dev/arckhe-hardnessai)
+ARCKHÉ AI · [arckhe-hardnessai](https://github.com/linnoff88-dev/arckhe-hardnessai)
